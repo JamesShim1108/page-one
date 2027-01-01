@@ -3,7 +3,7 @@ import { image, order, section, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.13", {
   summary:
-    "In 1969, a river in Cleveland caught fire. Four years later, drivers sat in lines for blocks to buy gasoline. Both events changed what government does.",
+    "How environmental problems and the energy crises of the 1970s led to new government policies.",
   minutes: 8,
   goals: [
     "Explain why the environmental movement grew.",

@@ -150,7 +150,7 @@ export const bank = build("7.5", [
       ["It compares two things by using the word “like.”", "The word is not there."],
     ],
     "D",
-    "This turns personification around. It tells us how the writer feels about the banker, and how he deals with other people.",
+    "This turns personification around. It indicates how the writer feels about the banker, and how he deals with other people.",
     "What clicks shut?",
   ),
   question(
@@ -185,7 +185,7 @@ export const bank = build("7.5", [
     [
       [
         "Choose death, because the title of the story is “The Dead.”",
-        "The title is a clue and not an answer.",
+        "The title is a clue rather than an answer.",
       ],
       [
         "Show how the passage keeps more than one in play, and say what they mean together.",
@@ -209,7 +209,7 @@ export const bank = build("7.5", [
     "motif",
     7,
     "hard",
-    "You have noticed that windows appear five times in a story. What should you do before you write about them?",
+    "A student notices that windows appear five times in a story. What should the student do before writing about them?",
     [
       [
         "Count the doors as well, to see which are more common.",
@@ -217,7 +217,7 @@ export const bank = build("7.5", [
       ],
       [
         "Write one paragraph for each of the five windows.",
-        "This makes a list and not an argument.",
+        "This makes a list rather than an argument.",
       ],
       [
         "Look up what windows symbolize, and use the first answer.",

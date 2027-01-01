@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -273,7 +273,7 @@
       "title": "The Tragedy of the Commons",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One extra cow helps the family that owns it. If every family adds one, the pasture dies."
+      "summary": "How individual use of shared resources can lead to their depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -304,10 +304,10 @@
     "title": "Integrated Pest Management",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Before you reach for the spray, try the ladybugs."
+    "summary": "How integrated pest management combines biological, physical, and limited chemical controls."
   },
   "framework": null,
-  "contentRevision": "f9881373c3b7a1c2",
+  "contentRevision": "0de9fd65ec1f5366",
   "questions": [
     {
       "id": "apes-5-14-q01",
@@ -327,7 +327,7 @@
       "choiceExplanations": [
         "IPM combines methods and limits chemicals.",
         "“Integrated” means combined. Biological, physical, and limited chemical methods work together.",
-        "The aim is to keep damage low and not to remove all insects.",
+        "The aim is to keep damage low rather than to remove all insects.",
         "IPM allows limited use of them."
       ],
       "nearMissIndex": 0,
@@ -357,11 +357,11 @@
       "choiceExplanations": [
         "This is physical control.",
         "This is chemical control.",
-        "This is physical control too.",
+        "This is physical control as well.",
         "A living enemy of the pest does the work."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a living thing that attacks the pest.",
+      "distinguisher": "Identify a living thing that attacks the pest.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -387,7 +387,7 @@
       "choiceExplanations": [
         "A pest that eats only corn finds beans the next year and cannot feed.",
         "No poison is used.",
-        "The crop is changed and not its taste.",
+        "The crop is changed rather than its taste.",
         "The pests lose their food and die, and they are not carried away."
       ],
       "nearMissIndex": 1,
@@ -408,7 +408,7 @@
       "prompt": "What does a farmer who uses IPM do before spraying?",
       "choices": [
         "Sprays a small amount every day as a habit",
-        "Waits until the whole crop has been lost",
+        "Waits until the entire crop has been lost",
         "Counts the pests",
         "Removes all of the natural predators"
       ],
@@ -443,12 +443,12 @@
         "It can be complex and take more labor."
       ],
       "correctAnswer": 3,
-      "explanation": "Farmers have to know the pests, check the fields, and choose among several methods.",
+      "explanation": "Farmers must know the pests, check the fields, and choose among several methods.",
       "choiceExplanations": [
         "It slows resistance.",
         "It puts less.",
         "It is used on many crops.",
-        "Farmers have to know the pests, check the fields, and choose among several methods."
+        "Farmers must know the pests, check the fields, and choose among several methods."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What does it ask of the farmer?",
@@ -549,7 +549,7 @@
         "This is evidence against IPM."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a figure about cost over the long term.",
+      "distinguisher": "Identify a figure about cost over the long term.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

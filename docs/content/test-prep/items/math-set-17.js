@@ -26,7 +26,7 @@ export const items = [
     options: [
       ["3", "Then 9x + 6 = 12x − 5, which has one solution."],
       ["4", null],
-      ["12", "The coefficient on the left is 3a and not a."],
+      ["12", "The coefficient on the left is 3a rather than a."],
       ["−5/2", "This makes the constants equal and leaves one solution, x = 0."],
     ],
     near: "C",
@@ -39,7 +39,7 @@ export const items = [
     options: [
       ["7m + 3b = 413", "This gives each item the price of the other."],
       ["10(m + b) = 413", "This charges $10 for each item sold."],
-      ["m + b = 413", "This counts the items and not the dollars."],
+      ["m + b = 413", "This counts the items rather than the dollars."],
       ["3m + 7b = 413", null],
     ],
     near: "A",
@@ -106,15 +106,15 @@ export const items = [
       choicePoints: { A: [45], B: [1380], C: [1], D: [30] },
     },
     explanation:
-      "When d changes, 45d changes, and 30 stays the same. It is a fixed charge, such as a fee for a life jacket.",
+      "When d changes, 45d changes, and 30 remains the same. It is a fixed charge, such as a fee for a life jacket.",
   }),
   choice("009", "linear-functions", "hard", {
     stem: "For the linear function g, g(3) = 11 and g(8) = −4. Which equation defines g?",
     options: [
-      ["g(x) = −3x + 11", "Here g(3) is 2, since 11 is the value at 3 and not at 0."],
+      ["g(x) = −3x + 11", "Here g(3) is 2, since 11 is the value at 3 rather than at 0."],
       ["g(x) = 3x + 2", "Here g(8) is 26, but the values fall as x rises."],
       ["g(x) = −3x + 20", null],
-      ["g(x) = −(1/3)x + 12", "The slope is upside down, so g(8) is not −4."],
+      ["g(x) = −(1/3)x + 12", "The slope is inverted, so g(8) is not −4."],
     ],
     near: "A",
     // The values of each function at 3 and at 8 (three times the values for D).
@@ -156,10 +156,13 @@ export const items = [
   choice("012", "linear-systems", "hard", {
     stem: "6x − 9y = 15\nkx + 12y = −20\n\nIn the given system of equations, k is a constant. The system has infinitely many solutions. What is the value of k?",
     options: [
-      ["−6", "The second equation is −4/3 of the first, and not −1 of it."],
-      ["8", "This has the wrong sign, because the second equation is −4/3 of the first."],
+      ["−6", "The second equation is −4/3 of the first, not −1 of it."],
+      [
+        "8",
+        "This has the incorrect sign, because the second equation is −4/3 of the first.",
+      ],
       ["−8", null],
-      ["−9/2", "This multiplies 6 by −3/4, which is the ratio upside down."],
+      ["−9/2", "This multiplies 6 by −3/4, which is the ratio inverted."],
     ],
     near: "B",
     values: ["6 * 12 / -9", ["-6", "8", "-8", "R(-9, 2)"]],
@@ -225,7 +228,7 @@ export const items = [
       ["8/(2x − 1)", "Fractions are not added by adding the tops and the bottoms."],
       ["(8x − 7)/((x − 2)(x + 1))", null],
       ["(8x − 1)/((x − 2)(x + 1))", "This multiplies each top by its own bottom."],
-      ["15/((x − 2)(x + 1))", "This is the product and not the sum."],
+      ["15/((x − 2)(x + 1))", "This is the product rather than the sum."],
     ],
     near: "C",
     // The value at x = 4 is 3/2 + 1 = 5/2.
@@ -269,7 +272,7 @@ export const items = [
       choicePoints: { A: [13], B: [12], C: [-11], D: [15] },
     },
     explanation:
-      "There are no real solutions when b² − 4(4)(9) is negative, which means b² < 144. So b must be between −12 and 12.",
+      "There are no real solutions when b² − 4(4)(9) is negative, which means b² < 144. Therefore, b must be between −12 and 12.",
   }),
   typed("023", "nonlinear-equations", "hard", {
     stem: "|2x − 9| = 15\n\nWhat is the sum of the solutions to the given equation?",
@@ -317,7 +320,7 @@ export const items = [
       ["1", "This counts only the high point at (0, 3)."],
       ["2", "This counts only the two outer points."],
       ["3", null],
-      ["4", "A line a little lower than y = 3 would meet the curve four times."],
+      ["4", "A line slightly lower than y = 3 would meet the curve four times."],
     ],
     near: "D",
     // The curve is at 3 when (x² − 4)² = 16, so x² = 0 or x² = 8.
@@ -339,7 +342,7 @@ export const items = [
     acceptedAnswers: ["80"],
     compute: "68 * 100 / 85",
     explanation:
-      "The price after the discount is 85% of the old price. So 0.85p = 68, and p = 80. Adding 15% of 68 would give too little, because the 15% was taken from the larger price.",
+      "The price after the discount is 85% of the old price. Therefore, 0.85p = 68, and p = 80. Adding 15% of 68 would give too little, because the 15% was taken from the larger price.",
   }),
   choice("029", "ratios-rates", "medium", {
     stem: "A car travels at a constant speed of 66 feet per second. What is its speed in miles per hour? (1 mile = 5,280 feet)",
@@ -352,13 +355,13 @@ export const items = [
     near: "C",
     values: ["R(66 * 3600, 5280)", ["45", "R(484, 5)", "R(3, 4)", "66"]],
     explanation:
-      "In one hour there are 3,600 seconds, so the car goes 66(3,600) = 237,600 feet. Divide by 5,280 feet per mile to get 45 miles.",
+      "In one hour there are 3,600 seconds, so the car goes 66(3,600) = 237,600 feet. Divide by 5,280 feet per mile to obtain 45 miles.",
   }),
   typed("030", "circles", "medium", {
     stem: "A circle has a radius of 12 inches. An arc of the circle has a length of 5π inches. What is the measure, in degrees, of the central angle for this arc?",
     acceptedAnswers: ["75"],
     compute: "5 * 360 / 24",
     explanation:
-      "The whole circle is 2π(12) = 24π inches around. The arc is 5π/24π = 5/24 of it, and 5/24 of 360° is 75°.",
+      "The entire circle is 2π(12) = 24π inches around. The arc is 5π/24π = 5/24 of it, and 5/24 of 360° is 75°.",
   }),
 ];

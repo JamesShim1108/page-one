@@ -160,11 +160,11 @@ export function clearTestPrep(storage = browserStorage()) {
 
 export function transferPanel({ open = false, confirming = false, message = "" } = {}) {
   return `<details class="tp-how tp-transfer" ${open ? "open" : ""}><summary>Move or clear your progress</summary>
-    <p>Your answers, reviews, words, and finished lessons are kept in this browser only. To use them on another device, save a file here and load it there.</p>
+    <p>Your answers, reviews, words, and finished lessons are kept in this browser only. To use them on another device, save a file here and load it on the other device.</p>
     <div class="actions"><button type="button" class="btn secondary" data-tp-transfer="save">Save a file</button>
       <label class="btn secondary tp-transfer-file">Load a file<input type="file" accept="application/json,.json" data-tp-transfer-file></label>
       <button type="button" class="text-button" data-tp-transfer="clear">Clear progress</button></div>
-    ${confirming ? '<div class="note" role="alert"><p>Clear all PSAT/SAT progress in this browser, including words, finished lessons, and any full test in progress? This cannot be undone.</p><div class="actions"><button type="button" class="btn" data-tp-transfer="confirm">Yes, clear it</button><button type="button" class="btn secondary" data-tp-transfer="cancel">Cancel</button></div></div>' : ""}
+    ${confirming ? '<div class="note" role="alert"><p>Clear all PSAT/SAT progress in this browser, including words, finished lessons, and any full test in progress? This cannot be undone.</p><div class="actions"><button type="button" class="btn" data-tp-transfer="confirm">Confirm and clear</button><button type="button" class="btn secondary" data-tp-transfer="cancel">Cancel</button></div></div>' : ""}
     <p class="tp-transfer-message" role="status">${esc(message)}</p></details>`;
 }
 

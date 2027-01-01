@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.2", {
-  summary: "Where the highest and lowest values of a function can be.",
+  summary:
+    "How the extreme value theorem and critical points locate the extrema of a function.",
   minutes: 11,
   learningGoals: [
     "FUN-1.C Justify conclusions about functions by applying the Extreme Value Theorem.",

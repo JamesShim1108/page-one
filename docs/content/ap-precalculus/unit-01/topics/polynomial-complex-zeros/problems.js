@@ -146,7 +146,7 @@ export const problems = [
           part("What is the least possible degree of p?", ask.number("Least degree", 3)),
         ],
         solution: [
-          `Nonreal zeros of a polynomial with real coefficients come in conjugate pairs, so ${cx(re, im)} forces its conjugate ${cx(re, -im)} to be a zero too.`,
+          `Nonreal zeros of a polynomial with real coefficients come in conjugate pairs, so ${cx(re, im)} forces its conjugate ${cx(re, -im)} to be a zero as well.`,
           `The zeros ${num(real)}, ${cx(re, im)}, and ${cx(re, -im)} give at least 3 linear factors, so the least possible degree is 3.`,
         ],
         data: { re, im, real },

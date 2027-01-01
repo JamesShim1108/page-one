@@ -18,7 +18,7 @@ export const bank = build("1.8", [
       ],
       [
         "Maryland could close the bank, but it could not tax it.",
-        "States could not get in the way of the bank at all.",
+        "States could not interfere with the bank at all.",
       ],
     ],
     "C",
@@ -33,12 +33,12 @@ export const bank = build("1.8", [
     [
       ["The Supremacy Clause", "This clause was used in McCulloch."],
       ["The Necessary and Proper Clause", "This clause was used in McCulloch."],
-      ["The Establishment Clause", "This clause is about religion."],
+      ["The Establishment Clause", "This clause concerns religion."],
       ["The Commerce Clause", null],
     ],
     "B",
     "Congress had claimed that guns near schools affected trade among the states.",
-    "Lopez goes with Commerce. McCulloch goes with the other two.",
+    "Lopez corresponds to Commerce. McCulloch goes with the other two.",
   ),
   question(
     "four-clauses",
@@ -62,7 +62,7 @@ export const bank = build("1.8", [
     "How did the Court in McCulloch explain that Congress could create a bank, though the Constitution does not mention one?",
     [
       [
-        "A bank is a kind of trade among the states.",
+        "A bank is a type of trade among the states.",
         "The Court did not rest its decision on the Commerce Clause.",
       ],
       ["The states had given Congress permission.", "Maryland opposed the bank."],
@@ -71,7 +71,7 @@ export const bank = build("1.8", [
     ],
     "A",
     "The Necessary and Proper Clause allows means that help Congress to use its listed powers.",
-    "Look for the link from an unlisted means to a listed end.",
+    "Identify the link from an unlisted means to a listed end.",
   ),
   question(
     "lopez",
@@ -95,7 +95,7 @@ export const bank = build("1.8", [
     ],
     "B",
     "The Court found that the law had gone past what the Commerce Clause allows.",
-    "The question was where the power came from, and not whether guns near schools are a good idea.",
+    "The question was where the power came from, not whether guns near schools are a good idea.",
   ),
   question(
     "lopez",
@@ -146,7 +146,7 @@ export const bank = build("1.8", [
     "four-clauses",
     5,
     "hard",
-    "Which claim about federalism does the evidence from both McCulloch and Lopez support?",
+    "Which of the following claims about federalism does the evidence from both McCulloch and Lopez support?",
     [
       [
         "The Tenth Amendment has no effect on national power.",
@@ -167,6 +167,6 @@ export const bank = build("1.8", [
     ],
     "A",
     "The same document led to one decision that expanded national power and one that limited it.",
-    "A good claim must fit both cases and not just one.",
+    "A good claim must fit both cases rather than just one.",
   ),
 ]);

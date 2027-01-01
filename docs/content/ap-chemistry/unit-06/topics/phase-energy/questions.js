@@ -5,22 +5,22 @@ export const bank = build("6.5", [
     "curve",
     1,
     "easy",
-    "Water boils at 100°C, and you turn up the burner. What happens to the temperature of the water?",
+    "Water is boiling at 100°C, and the heat from the burner is increased. What happens to the temperature of the water?",
     [
       ["It rises above 100°C.", "It does not change while the water boils."],
-      ["It stays at 100°C.", null],
+      ["It remains at 100°C.", null],
       ["It rises, but more slowly.", "The energy goes into vaporization."],
-      ["It falls, because energy leaves as steam.", "It stays the same."],
+      ["It falls, because energy leaves as steam.", "It remains the same."],
     ],
     "C",
-    "The water boils faster, but its temperature stays constant during the phase change.",
-    "Look at the flat part of the heating curve.",
+    "The water boils faster, but its temperature remains constant during the phase change.",
+    "Consider the flat part of the heating curve.",
   ),
   question(
     "curve",
     1,
     "easy",
-    "On a flat part of a heating curve, where does the energy go?",
+    "On a horizontal segment of a heating curve, how is the added energy used?",
     [
       ["Into making the particles move faster", "Then the temperature would rise."],
       ["Into breaking covalent bonds in the molecules", "The molecules stay whole."],
@@ -65,7 +65,7 @@ export const bank = build("6.5", [
     "calculate",
     5,
     "medium",
-    "How much energy turns 9.00 g of liquid water at 100°C into steam at 100°C? (ΔH of vaporization = 40.7 kJ/mol)",
+    "How much energy is required to convert 9.00 g of liquid water at 100°C to steam at 100°C? (ΔH of vaporization = 40.7 kJ/mol)",
     [
       ["366 kJ", "Convert grams to moles first."],
       ["81.4 kJ", "Multiply by 0.500 mol. Do not divide."],
@@ -83,7 +83,7 @@ export const bank = build("6.5", [
     "Why is the enthalpy of vaporization of water much larger than its enthalpy of fusion?",
     [
       [
-        "Boiling happens at a higher temperature.",
+        "Boiling occurs at a higher temperature.",
         "This is not the reason for the energy.",
       ],
       ["Boiling separates the molecules almost completely.", null],
@@ -98,10 +98,10 @@ export const bank = build("6.5", [
     "calculate",
     5,
     "medium",
-    "Which calculation gives the energy that turns 10.0 g of ice at 0°C into water at 20.0°C?",
+    "Which calculation gives the energy required to convert 10.0 g of ice at 0°C to water at 20.0°C?",
     [
-      ["10.0 × 4.18 × 20.0 only", "The ice has to melt first."],
-      ["(10.0/18.0) × 6.01 only", "The water has to warm up afterward."],
+      ["10.0 × 4.18 × 20.0 only", "The ice must melt first."],
+      ["(10.0/18.0) × 6.01 only", "The water must warm up afterward."],
       ["(10.0/18.0) × 6,010 + 10.0 × 4.18 × 20.0, in joules", null],
       [
         "(10.0/18.0) × 6.01 + 10.0 × 4.18 × 20.0, added as written",
@@ -109,7 +109,7 @@ export const bank = build("6.5", [
       ],
     ],
     "D",
-    "Melt, and then warm. Both parts have to be in the same unit.",
+    "Melt, and then warm. Both parts must be in the same unit.",
     "Two steps, and one unit.",
   ),
   question(

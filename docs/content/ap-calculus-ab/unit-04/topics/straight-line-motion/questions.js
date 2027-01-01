@@ -48,7 +48,7 @@ export const bank = build("4.2", [
     "A particle has velocity v(t) = 3t² − 12 for t ≥ 0. When is the particle at rest?",
     [
       ["t = 0", "v(0) = −12. The acceleration is 0 at this time."],
-      ["t = 4", "This solves 3t = 12 and leaves out the square."],
+      ["t = 4", "This solves 3t = 12 and omits the square."],
       ["t = 12", "This is not a zero of v(t)."],
       ["t = 2", null],
     ],
@@ -69,7 +69,7 @@ export const bank = build("4.2", [
       ],
       [
         "It is decreasing, because the velocity is negative.",
-        "The conclusion is right, but the reason needs both signs.",
+        "The conclusion is correct, but the reason needs both signs.",
       ],
       [
         "It is increasing, because 4 is greater than 3.",
@@ -108,7 +108,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "v(t) = 3t² − 6t = 3t(t − 2), so the particle is at rest at t = 2. a(t) = 6t − 6, so a(2) = 6.",
-    "A velocity of 0 at one instant says nothing about how fast the velocity is changing.",
+    "A velocity of 0 at one instant does not address how fast the velocity is changing.",
   ),
   question(
     "speeding-up",
@@ -125,7 +125,7 @@ export const bank = build("4.2", [
       ["3 < t < 4", "The particle is speeding up here, but it is moving right."],
     ],
     "C",
-    "On 1 < t < 2 the graph is below the axis and falling. So v and a are both negative.",
+    "On 1 < t < 2 the graph is below the axis and falling. Therefore, v and a are both negative.",
     "Moving left: the graph is below the axis. Speeding up: it is moving away from the axis.",
     velocityGraph,
   ),
@@ -149,7 +149,7 @@ export const bank = build("4.2", [
     "three-functions",
     3,
     "hard",
-    "The table gives values of the differentiable velocity function v of a particle. Which statement justifies that the particle is at rest at some time between t = 5 and t = 7?",
+    "The table gives values of the differentiable velocity function v of a particle. Which of the following statements justifies that the particle is at rest at some time between t = 5 and t = 7?",
     [
       ["v is continuous, and 0 is between v(5) and v(7).", null],
       [

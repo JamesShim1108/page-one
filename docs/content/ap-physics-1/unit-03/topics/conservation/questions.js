@@ -5,12 +5,12 @@ export const bank = build("3.4", [
     "mechanical",
     2,
     "easy",
-    "A ball is dropped from rest from a height of 5 m. Ignore air resistance. How fast is it just before it lands?",
+    "A ball is dropped from rest from a height of 5 m. Air resistance is negligible. How fast is it just before it lands?",
     [
       ["50 m/s", "This multiplies g by the height."],
       ["10 m/s", null],
       ["100 m/s", "You found v². One more step gives v."],
-      ["7.1 m/s", "This leaves out the 2: √(gh)."],
+      ["7.1 m/s", "This omits the 2: √(gh)."],
     ],
     "A",
     "mgh = ½mv², so v = √(2(10)(5)) = 10 m/s.",
@@ -38,12 +38,12 @@ export const bank = build("3.4", [
     "system",
     3,
     "medium",
-    "A student studies a falling rock and writes: “Gravity does work mgh on the rock, and the rock also loses potential energy mgh, so ΔK = 2mgh.” What is wrong?",
+    "A student studies a falling rock and writes: “Gravity does work mgh on the rock, and the rock also loses potential energy mgh, so ΔK = 2mgh.” What is the error?",
     [
       ["The student counts the effect of gravity twice.", null],
       [
         "The rock gains potential energy as it falls.",
-        "The potential energy of the rock–Earth system goes down.",
+        "The potential energy of the rock–Earth system decreases.",
       ],
       ["Kinetic energy cannot come from gravity.", "It does: ΔK = mgh."],
       [
@@ -74,10 +74,10 @@ export const bank = build("3.4", [
     "mechanical",
     2,
     "medium",
-    "A 0.50 kg block is pushed against a spring with k = 200 N/m, which is squeezed by 0.10 m. The block is let go on a smooth level floor. How fast does it leave the spring?",
+    "A 0.50 kg block is pushed against a spring with k = 200 N/m, which is squeezed by 0.10 m. The block is released on a smooth level floor. How fast does it leave the spring?",
     [
       ["4.0 m/s", "This is v². Take the square root."],
-      ["1.4 m/s", "This leaves out one of the two factors of ½."],
+      ["1.4 m/s", "This omits one of the two factors of ½."],
       ["20 m/s", "This is the force of the spring at the start."],
       ["2.0 m/s", null],
     ],
@@ -89,7 +89,7 @@ export const bank = build("3.4", [
     "charts",
     3,
     "medium",
-    "A block slides across a rough, level floor and stops. The system is the block and the floor. Which statement about the energy is correct?",
+    "A block slides across a rough, level floor and stops. The system is the block and the floor. Which of the following statements about the energy is correct?",
     [
       [
         "The energy of the system is destroyed by friction.",
@@ -106,7 +106,7 @@ export const bank = build("3.4", [
       ],
     ],
     "A",
-    "Friction acts inside the system. The total stays the same, and the thermal energy grows as the kinetic energy falls.",
+    "Friction acts inside the system. The total remains the same, and the thermal energy grows as the kinetic energy falls.",
     "Feel the brakes of a bicycle after a stop. Where did the energy go?",
   ),
   question(
@@ -130,21 +130,21 @@ export const bank = build("3.4", [
       ],
     ],
     "D",
-    "K stays the same, and U grows. The additional energy comes from the crane, which is outside the system.",
+    "K remains the same, and U grows. The additional energy comes from the crane, which is outside the system.",
     "Does K + U change? What is outside?",
   ),
   question(
     "mechanical",
     2,
     "hard",
-    "A pendulum bob is pulled to the side until it is 0.45 m above its lowest point, and it is let go from rest. The cord is 1.0 m long, and the bob’s mass is 2 kg. What is the tension in the cord at the lowest point?",
+    "A pendulum bob is pulled to the side until it is 0.45 m above its lowest point, and it is released from rest. The cord is 1.0 m long, and the bob’s mass is 2 kg. What is the tension in the cord at the lowest point?",
     [
       ["38 N", null],
       ["18 N", "This is mv²/r, the net force. The cord also has to balance the weight."],
       ["29 N", "This adds only half of the needed net force. Use v², not ½v²."],
       [
         "20 N",
-        "This is the weight. The bob moves in a circle, so the cord has to pull harder.",
+        "This is the weight. The bob moves in a circle, so the cord must pull harder.",
       ],
     ],
     "D",

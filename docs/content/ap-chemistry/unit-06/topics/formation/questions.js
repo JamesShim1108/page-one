@@ -28,13 +28,13 @@ export const bank = build("6.8", [
     ],
     "D",
     "It is an element in its standard state.",
-    "Look for an element in its usual form.",
+    "Identify an element in its usual form.",
   ),
   question(
     "meaning",
     1,
     "easy",
-    "Which equation goes with ΔH°f of NH₃(g)?",
+    "Which equation corresponds to ΔH°f of NH₃(g)?",
     [
       ["N₂(g) + 3 H₂(g) → 2 NH₃(g)", "This makes 2 mol."],
       ["N(g) + 3 H(g) → NH₃(g)", "The elements must be in their standard states."],

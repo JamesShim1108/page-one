@@ -33,12 +33,12 @@ export const items = [
       ["exceedingly simple", null],
       [
         "exceedingly complicated",
-        "A complicated set of ideas would not go with a short list or with such quick progress.",
+        "A complicated set of ideas would not be consistent with a short list or with such quick progress.",
       ],
-      ["exceedingly expensive", "The text says nothing about cost."],
+      ["exceedingly expensive", "The text does not address cost."],
       ["exceedingly ancient", "The movement has grown “in so short a time.”"],
     ],
-    "The principles “are not many, and they are” something that goes with being few. A short list of simple ideas also helps to explain such quick progress.",
+    "The principles “are not many, and they are” something that is consistent with being few. A short list of simple ideas also helps to explain such quick progress.",
   ),
   item(
     "002",
@@ -57,7 +57,7 @@ export const items = [
         "reluctantly burned",
         "Pinchot is describing waste, and nothing shows that anyone was sorry to do it.",
       ],
-      ["profitably burned", "Oil that is burned to get rid of it brings in no money."],
+      ["profitably burned", "Oil that is burned to eliminate it brings in no money."],
     ],
     "The oil was burned on purpose, in “great volumes.” The word must describe something done as a regular practice.",
   ),
@@ -70,11 +70,11 @@ export const items = [
     "A",
     [
       ["contributions", "Books that came late did not help her to make progress."],
-      ["rewards", "The text lists difficulties and not prizes."],
+      ["rewards", "The text lists difficulties rather than prizes."],
       ["drawbacks", null],
       [
         "witnesses",
-        "The people in the text are helpers, and the blank is about what slowed her down.",
+        "The people in the text are helpers, and the blank concerns what slowed her down.",
       ],
     ],
     "“In spite” of her advantages, there was something serious in the way. The next sentence gives examples: too much to spell out, and books that were not ready in time.",
@@ -110,11 +110,11 @@ export const items = [
     [
       [
         "graceful",
-        "The text is about his mood, and “unsatisfied” does not go with grace.",
+        "The text concerns his mood, and “unsatisfied” is not consistent with grace.",
       ],
       ["purposeless", null],
       ["determined", "He wishes “there were something to do,” so he has no aim."],
-      ["threatening", "He is restless and not angry with anyone."],
+      ["threatening", "He is restless rather than angry with anyone."],
     ],
     "He is “restless” and wishes “there were something to do.” His gesture, like his walk, has no aim.",
   ),
@@ -129,9 +129,9 @@ export const items = [
       ["deliberation", null],
       [
         "enthusiasm",
-        "Too much enthusiasm would lead to haste, and the second danger has to be a different one.",
+        "Too much enthusiasm would lead to haste, and the second danger must be a different one.",
       ],
-      ["secrecy", "Nothing in the text is about hiding the plan."],
+      ["secrecy", "Nothing in the text concerns hiding the plan."],
       [
         "rainfall",
         "“Drowned” is a figure of speech, and the plan is not in danger from water.",
@@ -178,7 +178,7 @@ export const items = [
       ],
       [
         "It describes a storm and then lists the damage that it did to the roads and trees.",
-        "The roads are “hidden” and not damaged.",
+        "The roads are “hidden” rather than damaged.",
       ],
       [
         "It compares a snowstorm in the daytime with another storm that came at night.",
@@ -206,7 +206,7 @@ export const items = [
       ["To explain which kinds of works may end sadly and which should not", null],
       [
         "To describe the plot of a tragedy that he once enjoyed",
-        "He names authors and not plots.",
+        "He names authors rather than plots.",
       ],
       [
         "To show that the best critics agree with him about endings",
@@ -264,7 +264,7 @@ export const items = [
       ["It turns a small scene into an example of a larger idea.", null],
       [
         "It repeats what the idealists have said about humanity.",
-        "The idealists come later, and he says that they lack this kind of love.",
+        "The idealists come later, and he says that they lack this type of love.",
       ],
       [
         "It explains why the train had stopped at the station.",
@@ -297,7 +297,7 @@ export const items = [
         "Pinchot wants them “developed” as well as preserved.",
       ],
     ],
-    "Pinchot wants resources to serve “the many” and not “the profit of a few.” Roosevelt says that people of “small or moderate means” can enjoy wild nature only if there are laws and public parks.",
+    "Pinchot wants resources to serve “the many” rather than “the profit of a few.” Roosevelt says that people of “small or moderate means” can enjoy wild nature only if there are laws and public parks.",
   ),
   item(
     "013",
@@ -366,7 +366,7 @@ export const items = [
       ],
       [
         "Most of the trees are cut down by people who hate nature.",
-        "Muir names “fun or a dollar” as the reasons and says nothing about hate.",
+        "Muir names “fun or a dollar” as the reasons and does not address hate.",
       ],
     ],
     "Muir warns that trees cannot defend themselves and that old forests cannot be replaced. Pinchot calls for “measures of greater vigor.” Both think that too little is being done.",
@@ -391,10 +391,10 @@ export const items = [
       ],
       [
         "lions rather than deer",
-        "This is a change of animals and has nothing to do with how lovely the place is.",
+        "This is a change of animals and is unrelated to how lovely the place is.",
       ],
     ],
-    "Muir compares the bear’s home to Eden, which is a paradise. So a visitor might expect to meet angels there, and the bear comes as a surprise.",
+    "Muir compares the bear’s home to Eden, which is a paradise. Therefore, a visitor might expect to meet angels there, and the bear comes as a surprise.",
   ),
   item(
     "017",
@@ -430,7 +430,7 @@ export const items = [
     [
       [
         "he would be angry with me for taking them",
-        "She put them on to learn something and not to annoy him.",
+        "She put them on to learn something rather than to annoy him.",
       ],
       ["they might help solve the mystery", null],
       [
@@ -459,14 +459,14 @@ export const items = [
       ["fresh blood and fresh thoughts from the streets", null],
       [
         "laws that are written in simpler language",
-        "The text is about how people see a trial and not about the words of the law.",
+        "The text concerns how people see a trial rather than the words of the law.",
       ],
       [
         "a rule that every trial must end in a single day",
         "Nothing in the text concerns the length of a trial.",
       ],
     ],
-    "People who see trials every day no longer really see them. “Therefore” calls for a cure: new people, to whom it is not “the usual man in the usual place.” This is an argument for juries.",
+    "People who see trials every day no longer actually see them. “Therefore” calls for a cure: new people, to whom it is not “the usual man in the usual place.” This is an argument for juries.",
   ),
   item(
     "020",
@@ -551,7 +551,7 @@ export const items = [
       ],
       [
         "Compost alone raised the harvest from 14 to 24 kilograms, and extra water alone left it at about 14.",
-        "This is right as far as it goes, but it leaves out what water did together with compost.",
+        "This is right as far as it goes, but it omits what water did together with compost.",
       ],
       [
         "The plot with neither one gave 14 kilograms, the smallest harvest of the four.",
@@ -588,11 +588,11 @@ export const items = [
       ],
       [
         "The share of books returned late was 9% in 2021 and 10% in 2022.",
-        "This leaves out the readers and stops before the last year.",
+        "This omits the readers and stops before the last year.",
       ],
       [
         "The number of books lent rose from 61,000 in 2021 to 79,000 in 2023.",
-        "This shows more use of the library, but the claim is about readers and late books.",
+        "This shows more use of the library, but the claim concerns readers and late books.",
       ],
     ],
     "The claim has two halves: readers came back, and late books did not become more common. The answer has a figure for each half.",
@@ -716,7 +716,7 @@ export const items = [
       ],
       [
         "it was on a small island without trees that a biologist put several hives.",
-        "The opening phrase has to describe the word that follows it, and “it” was not hoping.",
+        "The opening phrase must describe the word that follows it, and “it” was not hoping.",
       ],
     ],
     "The opening phrase describes a person who hopes to learn something. So the first words after the comma must name that person.",
@@ -765,7 +765,7 @@ export const items = [
         "Nevertheless,",
         "The serious faces fit with what comes before and do not go against it.",
       ],
-      ["Similarly,", "This is an effect and not a second case of the same kind."],
+      ["Similarly,", "This is an effect rather than a second case of the same kind."],
       ["As a result,", null],
       ["Meanwhile,", "The sentence is not about something else that was happening."],
     ],
@@ -812,11 +812,11 @@ export const items = [
       ],
       [
         "The climbing club that Tabei started was only for women.",
-        "This gives one fact and leaves out who she was.",
+        "This gives one fact and omits who she was.",
       ],
       [
         "Mount Everest, the highest mountain in Asia, was climbed by Tabei in 1975.",
-        "This introduces the mountain and not the climber.",
+        "This introduces the mountain rather than the climber.",
       ],
     ],
     "For people who do not know her, say who she was and why she matters. This choice does both.",
@@ -848,7 +848,7 @@ export const items = [
       ],
       [
         "Steel was used in the Brooklyn Bridge in New York and in the Forth Bridge in Scotland.",
-        "This is something that they share too.",
+        "This is something that they share as well.",
       ],
     ],
     "“While” sets one way of holding up a bridge against the other.",
@@ -868,11 +868,11 @@ export const items = [
     [
       [
         "After three months with plants beside their desks, 29 of 40 office workers said that they felt calmer.",
-        "This gives the result and leaves out the limitation.",
+        "This gives the result and omits the limitation.",
       ],
       [
         "The study took place in one office for three months, and it had no group of workers without plants.",
-        "This gives limits of the study and leaves out the result.",
+        "This gives limits of the study and omits the result.",
       ],
       [
         "Of 40 workers who were given plants, 29 said that they felt calmer, but no group without plants was studied for comparison.",

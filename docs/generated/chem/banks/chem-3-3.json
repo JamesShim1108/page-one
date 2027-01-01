@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Properties of Substances and Mixtures",
     "period": "AP Exam weighting 18–22%",
     "status": "ready",
-    "description": "Explain boiling points, gases, solutions, and color by how particles attract each other, how they move, and what light they absorb.",
+    "description": "Explain boiling points, gas behavior, solutions, and color through intermolecular forces, particle motion, and the absorption of light.",
     "quizzes": [
       {
         "id": "chem-3-practice",
@@ -309,7 +309,7 @@
         "Gas particles move quickly."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think about the space between the particles and not about the particles.",
+      "distinguisher": "Think about the space between the particles rather than about the particles.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -333,13 +333,13 @@
       "correctAnswer": 3,
       "explanation": "Crystalline solids have a repeating pattern, and amorphous solids do not.",
       "choiceExplanations": [
-        "The particles of any solid stay in place.",
+        "The particles of any solid remain in place.",
         "The particles of any solid touch.",
         "Without attractions it would not be a solid.",
         "Crystalline solids have a repeating pattern, and amorphous solids do not."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Both are solids, so the particles in both stay in place.",
+      "distinguisher": "Both are solids, so the particles in both remain in place.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -433,19 +433,19 @@
       "concept": "three-phases",
       "difficulty": "medium",
       "skill": "models",
-      "prompt": "A student draws liquid ammonia, NH₃, boiling. In the drawing, the gas is made of separate N and H atoms. What is wrong?",
+      "prompt": "A student draws liquid ammonia, NH₃, boiling. In the drawing, the gas is made of separate N and H atoms. What is the error?",
       "choices": [
         "The atoms should be touching.",
         "The gas should have more atoms than the liquid.",
         "The gas should be made of whole NH₃ molecules.",
-        "Nothing is wrong, because boiling breaks bonds."
+        "There is no error, because boiling breaks bonds."
       ],
       "correctAnswer": 2,
-      "explanation": "Boiling is a change of phase. The molecules move apart, but each one stays whole.",
+      "explanation": "Boiling is a change of phase. The molecules move apart, but each one remains whole.",
       "choiceExplanations": [
         "Gas particles are far apart.",
         "The number of atoms does not change.",
-        "Boiling is a change of phase. The molecules move apart, but each one stays whole.",
+        "Boiling is a change of phase. The molecules move apart, but each one remains whole.",
         "Boiling overcomes forces between molecules and leaves the N–H bonds whole."
       ],
       "nearMissIndex": 3,
@@ -463,7 +463,7 @@
       "concept": "molar-volume",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Ice floats on liquid water. What does this say about the two phases?",
+      "prompt": "Ice floats on liquid water. What does this indicate about the two phases?",
       "choices": [
         "Molecules of ice have less mass than molecules of liquid water.",
         "The same mass takes up less space as ice.",
@@ -506,10 +506,10 @@
         "In the liquid the molecules touch, so 18 mL is close to their own volume. 18/30,600 = 0.00059, or 0.059%.",
         "Divide 18 by 30,600, and then multiply by 100.",
         "This uses the volume of the liquid as a percent.",
-        "This is about the share that is empty space."
+        "This concerns the share that is empty space."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "The question asks about the molecules and not about the empty space.",
+      "distinguisher": "The question asks about the molecules rather than about the empty space.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

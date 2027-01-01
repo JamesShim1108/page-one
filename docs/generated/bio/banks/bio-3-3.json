@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -165,7 +165,7 @@
       "title": "Enzymes",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Your cells do in a thousandth of a second what would take years without help."
+      "summary": "How enzymes lower activation energy and speed up biological reactions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -196,10 +196,10 @@
     "title": "Cellular Energy",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "You are a very tidy thing in an untidy universe, and it costs you lunch every day."
+    "summary": "How living systems maintain order through a constant input of energy, in accordance with the laws of thermodynamics."
   },
   "framework": null,
-  "contentRevision": "6d8d14384d9b1555",
+  "contentRevision": "aa00b8b0041a54ba",
   "questions": [
     {
       "id": "bio-3-3-q01",
@@ -219,11 +219,11 @@
       "choiceExplanations": [
         "Order is lost unless energy keeps coming in.",
         "A cell depends on its reactions.",
-        "Heat is given off, and it is not the aim.",
+        "Heat is released, and it is not the aim.",
         "Energy cannot be created."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "What happens to a room that nobody tidies?",
+      "distinguisher": "What happens to a room that no one tidies?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -248,7 +248,7 @@
       "explanation": "The cell uses this energy to do work.",
       "choiceExplanations": [
         "This is how ATP is made.",
-        "The sugar stays in place.",
+        "The sugar remains in place.",
         "The cell uses this energy to do work.",
         "ATP has no amino acids."
       ],
@@ -283,7 +283,7 @@
         "The steps form a chain."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of an assembly line.",
+      "distinguisher": "Consider an assembly line.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -297,7 +297,7 @@
       "concept": "coupling",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Joining two amino acids needs energy. How can a cell make this happen?",
+      "prompt": "Joining two amino acids needs energy. How can a cell accomplish this?",
       "choices": [
         "By waiting until the amino acids gain energy by themselves",
         "By linking it to the breakdown of ATP",
@@ -313,7 +313,7 @@
         "Two costs do not make a payment."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What kind of reaction could pay for it?",
+      "distinguisher": "What type of reaction could pay for it?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -335,12 +335,12 @@
         "The one that changes X to Y"
       ],
       "correctAnswer": 3,
-      "explanation": "X builds up to 95, and there is no Y or Z. The line is blocked right after X.",
+      "explanation": "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X.",
       "choiceExplanations": [
         "Plenty of X is made.",
-        "Y would build up, and there is none.",
+        "Y would accumulate, and there is none.",
         "This is not a step in the pathway.",
-        "X builds up to 95, and there is no Y or Z. The line is blocked right after X."
+        "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Find where the material piles up.",
@@ -392,10 +392,10 @@
       "skill": "argumentation",
       "prompt": "A student says, “Living things become more ordered as they grow, so they break the laws of energy.” What is the best response?",
       "choices": [
-        "The student is right, and life cannot be explained by science.",
-        "The student is wrong, because living things do not become more ordered.",
-        "The student is wrong, because living things take in energy.",
-        "The student is right, but only about organisms that eat other organisms."
+        "The student is correct, and life cannot be explained by science.",
+        "The student is incorrect, because living things do not become more ordered.",
+        "The student is incorrect, because living things take in energy.",
+        "The student is correct, but only about organisms that eat other organisms."
       ],
       "correctAnswer": 2,
       "explanation": "The order inside is paid for by energy from outside, and the surroundings become more disordered.",
@@ -420,7 +420,7 @@
       "concept": "pathways",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Glycolysis takes place in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
+      "prompt": "Glycolysis occurs in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
       "choices": [
         "It arose very early, before the major groups of life split apart.",
         "It arose recently and spread as animals moved to new places.",
@@ -454,16 +454,16 @@
       "choices": [
         "45 units are released, because the two amounts add.",
         "All 31 units are stored in the product of reaction 1.",
-        "17 more units have to be supplied before either can go.",
+        "17 more units must be supplied before either can go.",
         "17 units are left over, and much of this is lost as heat."
       ],
       "correctAnswer": 3,
-      "explanation": "31 − 14 = 17. Because energy is left over, the pair can go forward.",
+      "explanation": "31 − 14 = 17. Because energy remains, the pair can go forward.",
       "choiceExplanations": [
         "One reaction uses energy that the other releases.",
         "Only 14 are needed there.",
         "Reaction 2 releases more than enough.",
-        "31 − 14 = 17. Because energy is left over, the pair can go forward."
+        "31 − 14 = 17. Because energy remains, the pair can go forward."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Subtract the cost from the payment.",

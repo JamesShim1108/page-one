@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.9", {
-  summary: "How to balance a redox equation by splitting it into two halves.",
+  summary: "How to balance redox equations with half-reactions.",
   minutes: 12,
   learningGoals: [
     "4.9.A Represent a balanced redox reaction equation using half-reactions.",

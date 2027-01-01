@@ -53,7 +53,7 @@ export const bank = build("3.1", [
     "attitudes",
     1,
     "medium",
-    "A geographer studies a village where brides leave home to live with their husbands’ families. Which statement shows cultural relativism?",
+    "A geographer studies a village where brides leave home to live with their husbands’ families. Which of the following statements shows cultural relativism?",
     [
       [
         "“This custom is backward and should end.”",
@@ -74,12 +74,12 @@ export const bank = build("3.1", [
     "traits",
     1,
     "medium",
-    "In one culture, land belongs to the whole family and is never sold. What kind of trait is the belief that land is sacred?",
+    "In one culture, land belongs to the entire family and is never sold. What type of trait is the belief that land is sacred?",
     [
       ["An artifact", "An artifact is a thing that people make."],
       ["A mentifact", null],
       ["A region", "A region is an area with something in common."],
-      ["A form of pollution", "This has nothing to do with beliefs."],
+      ["A form of pollution", "This is unrelated to beliefs."],
     ],
     "D",
     "It is an idea. The rule that the family owns the land together would be a sociofact.",
@@ -89,16 +89,16 @@ export const bank = build("3.1", [
     "folk-popular",
     2,
     "medium",
-    "House styles in a mountain region differ from valley to valley but have changed little in 200 years. New suburbs across a country look alike but change every ten years. What does this show?",
+    "House styles in a mountain region differ from valley to valley but have changed little in 200 years. New suburbs across a country look alike but change every ten years. What does this demonstrate?",
     [
       ["Folk culture varies over space, and popular culture varies over time.", null],
       [
         "Popular culture varies over space, and folk culture varies over time.",
         "This reverses the pattern.",
       ],
-      ["Both kinds of culture vary in the same way.", "The two examples differ."],
+      ["Both types of culture vary in the same way.", "The two examples differ."],
       [
-        "Neither kind of culture can be seen in buildings.",
+        "Neither type of culture can be seen in buildings.",
         "Both are seen in houses here.",
       ],
     ],
@@ -147,11 +147,11 @@ export const bank = build("3.1", [
       ],
       [
         "“How can we make a better map of where this language is spoken?”",
-        "This is about data.",
+        "This concerns data.",
       ],
     ],
     "C",
     "Critics worry that relativism gives no way to object to harm. Supporters answer that understanding does not require approval.",
-    "What might go wrong if nobody ever judged a practice?",
+    "What might go wrong if no one ever judged a practice?",
   ),
 ]);

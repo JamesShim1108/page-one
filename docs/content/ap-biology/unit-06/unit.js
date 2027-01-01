@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–16%",
   status: "ready",
   description:
-    "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
   quizzes: [
     {
       id: "bio-6-practice",

@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(1, 1, {
     title: "A ball from the roof",
     headline:
-      "Derive, calculate, and sketch the motion of a ball that is thrown sideways.",
+      "Derive, calculate, and sketch the motion of a ball that is launched horizontally.",
     kind: "Mathematical routines",
     prompt:
       "A student throws a ball horizontally from the flat roof of a building of height H. The ball leaves with speed v₀ and lands on the level ground. Air resistance is negligible.",
@@ -21,7 +21,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity stays the same.",
+          "The graph is a horizontal line at v₀. Nothing pushes the ball sideways, so its horizontal velocity remains the same.",
         review: ["1.5", "separate", "Two motions at once"],
       },
       {
@@ -63,7 +63,7 @@ export const writingQuizzes = [
           ],
           [
             "Speed",
-            "Earn the point for combining the components to get 25 m/s, with units.",
+            "Earn the point for combining the components to obtain 25 m/s, with units.",
           ],
         ],
         answer:
@@ -74,10 +74,10 @@ export const writingQuizzes = [
         id: "d1",
         ask: "The student throws a second ball from the same roof with speed 2v₀. Does it take more time, less time, or the same time to land? Justify your answer.",
         points: [
-          ["Same time", "Earn the point for saying that the time is the same."],
+          ["Same time", "Earn the point for stating that the time is the same."],
           [
             "Reason",
-            "Earn the point for saying that the time depends only on H and g, or that the vertical motions are identical.",
+            "Earn the point for stating that the time depends only on H and g, or that the vertical motions are identical.",
           ],
         ],
         answer:
@@ -89,13 +89,13 @@ export const writingQuizzes = [
       "In (c), you may use the time instead: t = √(2(20)/10) = 2 s, and v_y = 10(2) = 20 m/s.",
     errors: [
       "Using v₀ in the vertical equation. The ball leaves horizontally, so its first vertical velocity is zero.",
-      "Adding 15 and 20 to get 35 m/s. The two components are perpendicular.",
-      "Saying in (d) that the faster ball lands sooner. It lands farther away, at the same time.",
+      "Adding 15 and 20 to obtain 35 m/s. The two components are perpendicular.",
+      "Stating in (d) that the faster ball lands sooner. It lands farther away, at the same time.",
     ],
   }),
   frq(1, 2, {
     title: "Measuring g with a falling ball",
-    headline: "Plan an experiment, choose a graph, and use a slope.",
+    headline: "Design an experiment, select a graph, and interpret its slope.",
     kind: "Experimental design and analysis",
     prompt:
       "Students want to find the acceleration due to gravity, g. They have a small steel ball, a meterstick, a stopwatch or a video camera, and a stand that can hold the ball at different heights.",
@@ -115,7 +115,7 @@ export const writingQuizzes = [
     parts: [
       {
         id: "a1",
-        ask: "Describe a procedure to collect data that can be used to find g. Say what you measure, with what, and what you change.",
+        ask: "Describe a procedure to collect data that can be used to find g. Explain what you measure, with what, and what you change.",
         points: [
           [
             "Measurements",
@@ -190,10 +190,10 @@ export const writingQuizzes = [
         id: "d1",
         ask: "A student starts the stopwatch slightly late in every trial. Is the value of g from this data too large, too small, or unchanged? Justify your answer.",
         points: [
-          ["Too large", "Earn the point for saying that g comes out too large."],
+          ["Too large", "Earn the point for stating that g comes out too large."],
           [
             "Reason",
-            "Earn the point for saying that the measured times are too short, so t² is too small and the slope of h against t² is too steep.",
+            "Earn the point for stating that the measured times are too short, so t² is too small and the slope of h against t² is too steep.",
           ],
         ],
         answer:

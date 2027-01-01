@@ -2,7 +2,7 @@ import { lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("4.2", {
   summary:
-    "In 1914, European empires ruled most of Africa. Today it has 54 states. The lines on the map are left over from both.",
+    "How colonialism, independence movements, and devolution shaped contemporary political boundaries.",
   minutes: 8,
   learningGoals: [
     "PSO-4.B Explain the processes that have shaped contemporary political geography.",

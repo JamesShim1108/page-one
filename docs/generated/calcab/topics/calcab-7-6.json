@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcab-7-practice",
@@ -203,7 +203,7 @@
       "title": "Modeling Situations with Differential Equations",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "An equation that does not tell you where something is, but only how it is changing."
+      "summary": "How to write a differential equation that models a described relationship."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Finding General Solutions Using Separation of Variables",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice."
+    "summary": "How to find general solutions by separation of variables."
   },
   "framework": null,
-  "contentRevision": "c7504bd2ec4f179c",
+  "contentRevision": "039353f07f88e173",
   "lesson": {
     "schemaVersion": 1,
     "id": "calcab-7-6",
@@ -468,7 +468,7 @@
       "fiveable-7",
       "albert-7"
     ],
-    "summary": "Put every y on one side and every x on the other. Then do what Unit 6 taught you, twice.",
+    "summary": "How to find general solutions by separation of variables.",
     "minutes": 10,
     "learningGoals": [
       "FUN-7.D Determine general solutions to differential equations."

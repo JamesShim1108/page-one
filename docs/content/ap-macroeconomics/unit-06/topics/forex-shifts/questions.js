@@ -14,7 +14,7 @@ export const bank = build("6.4", [
       ["It appreciates, because the demand for dollars rises.", null],
       [
         "It does not change, because music is a service.",
-        "Services are paid for in dollars too.",
+        "Services are paid for in dollars as well.",
       ],
       ["It depreciates, because the demand for dollars falls.", "Demand rises."],
     ],
@@ -46,7 +46,7 @@ export const bank = build("6.4", [
       ["It depreciates, because its bonds pay less.", null],
       [
         "It does not change, because prices are the same.",
-        "Interest rates move currencies too.",
+        "Interest rates move currencies as well.",
       ],
       [
         "It appreciates, because firms invest more.",
@@ -94,7 +94,7 @@ export const bank = build("6.4", [
       ["Rates fall, and the currency depreciates.", "Borrowing raises interest rates."],
       [
         "Rates fall, and the currency appreciates.",
-        "Neither the direction of rates nor the link is right.",
+        "Neither the direction of rates nor the link is correct.",
       ],
       [
         "Rates rise, and the currency depreciates.",
@@ -110,7 +110,7 @@ export const bank = build("6.4", [
     "reasons",
     3,
     "medium",
-    "A country puts a high tariff on imported cars. What happens to its currency?",
+    "A country imposes a high tariff on imported cars. What happens to its currency?",
     [
       [
         "It depreciates, because its people buy fewer imports.",
@@ -146,7 +146,7 @@ export const bank = build("6.4", [
       ],
       ["It depreciates, because fewer people want lira.", null],
       [
-        "It stays the same, because prices are not currencies.",
+        "It remains the same, because prices are not currencies.",
         "Prices change what people want to buy and where.",
       ],
     ],
@@ -158,11 +158,11 @@ export const bank = build("6.4", [
     "policy",
     3,
     "hard",
-    "A country’s central bank raises interest rates while its government cuts a large deficit. What can you say about the currency?",
+    "A country’s central bank raises interest rates while its government cuts a large deficit. What can be concluded about the currency?",
     [
       ["The direction is unclear without more information.", null],
       ["It surely depreciates.", "The central bank pushes interest rates up."],
-      ["It cannot change.", "It would stay the same only if the effects were equal."],
+      ["It cannot change.", "It would remain the same only if the effects were equal."],
       ["It surely appreciates.", "The smaller deficit pushes interest rates down."],
     ],
     "B",

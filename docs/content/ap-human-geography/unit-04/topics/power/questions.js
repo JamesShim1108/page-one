@@ -14,7 +14,7 @@ export const bank = build("4.3", [
       ["A narrow passage that is important for travel or trade", null],
       [
         "A border that has been closed because of a dispute",
-        "This is about policy and not about shape.",
+        "This concerns policy rather than shape.",
       ],
       [
         "A city whose streets carry too much traffic",
@@ -29,7 +29,7 @@ export const bank = build("4.3", [
     "squeezed",
     1,
     "easy",
-    "Which of these is a choke point?",
+    "Which of the following is a choke point?",
     [
       ["The Sahara", "This is a large desert."],
       ["The Great Plains", "This is a wide, open region."],
@@ -59,7 +59,7 @@ export const bank = build("4.3", [
     "control",
     1,
     "medium",
-    "A company from a rich country owns most of the mines in a poorer, independent country, and its loans shape that country’s laws. What is this an example of?",
+    "A company from a rich country owns most of the mines in a poorer, independent country, and its loans shape that country’s laws. Of which concept is this an example?",
     [
       ["Colonialism", "The country is independent and has its own government."],
       ["Devolution", "No power has moved to regions within a state."],
@@ -67,7 +67,7 @@ export const bank = build("4.3", [
       ["Self-determination", "The people’s choices are being limited."],
     ],
     "A",
-    "In neocolonialism, control is economic or political and not by direct rule.",
+    "In neocolonialism, control is economic or political rather than by direct rule.",
     "“Neo” means new. How is it like the old kind, and how does it differ?",
   ),
   question(
@@ -98,7 +98,7 @@ export const bank = build("4.3", [
     "control",
     2,
     "medium",
-    "Which statement best shows political power expressed through control of a resource?",
+    "Which of the following statements best shows political power expressed through control of a resource?",
     [
       [
         "A city paints its buses green and names them after rivers.",
@@ -107,7 +107,7 @@ export const bank = build("4.3", [
       ["A state on a river builds a dam and limits the flow downstream.", null],
       [
         "A town holds an election for mayor and four council seats.",
-        "This is about government within a town.",
+        "This concerns government within a town.",
       ],
       [
         "A country has many tall mountains along its northern coast.",
@@ -149,11 +149,11 @@ export const bank = build("4.3", [
       ],
       [
         "A country signs a trade agreement with three of its neighbors.",
-        "This is about exchange.",
+        "This concerns exchange.",
       ],
       [
         "A family moves to another country to find work.",
-        "They are leaving a place and not claiming one.",
+        "They are leaving a place rather than claiming one.",
       ],
     ],
     "C",

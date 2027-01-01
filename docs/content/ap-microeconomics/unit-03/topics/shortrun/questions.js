@@ -27,7 +27,7 @@ export const bank = build("3.2", [
     "kinds",
     1,
     "easy",
-    "Which of these is a fixed cost for a bakery in the short run?",
+    "Which of the following is a fixed cost for a bakery in the short run?",
     [
       ["The flour in each loaf", "More loaves need more flour."],
       ["The monthly rent for the shop", null],
@@ -51,7 +51,7 @@ export const bank = build("3.2", [
     ],
     "A",
     "At zero output, the only cost is the fixed cost.",
-    "Look at the row with no candles.",
+    "Consider the row with no candles.",
     shop,
   ),
   question(
@@ -129,10 +129,10 @@ export const bank = build("3.2", [
     "medium",
     "Why does a firm’s marginal cost curve slope upward in the short run after some point?",
     [
-      ["The price of each input rises with time.", "Input prices can stay the same."],
+      ["The price of each input rises with time.", "Input prices can remain the same."],
       ["The fixed cost grows with output.", "Fixed costs do not change."],
       ["The marginal product of its variable inputs falls.", null],
-      ["Buyers pay less for each additional unit.", "This is about demand."],
+      ["Buyers pay less for each additional unit.", "This concerns demand."],
     ],
     "D",
     "If each worker adds less output for the same wage, one more unit costs more.",

@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.4", {
-  summary: "Volcanoes, forests, and your own lungs all add carbon dioxide to the air.",
+  summary: "The natural sources of carbon dioxide and particulates.",
   minutes: 4,
   learningGoals: ["STB-2.D Describe natural sources of CO₂ and particulates."],
   bigIdea:

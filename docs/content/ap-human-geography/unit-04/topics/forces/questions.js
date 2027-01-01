@@ -39,13 +39,13 @@ export const bank = build("4.10", [
     ],
     "A",
     "A shared language, a trusted government, or a national team can bring people together.",
-    "Think of a petal, which is attached to the center of a flower.",
+    "Consider a petal, which is attached to the center of a flower.",
   ),
   question(
     "two-forces",
     1,
     "easy",
-    "Which of these is a centrifugal force?",
+    "Which of the following is a centrifugal force?",
     [
       ["A national holiday that everyone enjoys", "This brings people together."],
       [
@@ -91,7 +91,7 @@ export const bank = build("4.10", [
         "This is unlikely and is not the reason.",
       ],
       ["It forces people to give up their language.", "Building roads does not do this."],
-      ["It shows people that the state serves them too.", null],
+      ["It shows people that the state serves them as well.", null],
       ["It lets the region become independent.", "This would be the reverse."],
     ],
     "A",
@@ -102,7 +102,7 @@ export const bank = build("4.10", [
     "two-forces",
     1,
     "medium",
-    "In one country, religion unites 95 percent of the people. In another, two religions compete for power. What does this show?",
+    "In one country, religion unites 95 percent of the people. In another, two religions compete for power. What does this demonstrate?",
     [
       [
         "Religion always acts as a centripetal force within a state.",
@@ -134,7 +134,7 @@ export const bank = build("4.10", [
       ["A stronger sense of a shared culture", "This is a result of centripetal forces."],
     ],
     "D",
-    "If a group feels left out, it may turn to its own identity and leaders.",
+    "If a group feels excluded, it may turn to its own identity and leaders.",
     "What might people do if they no longer feel that they belong?",
   ),
   question(
@@ -165,7 +165,7 @@ export const bank = build("4.10", [
     "together",
     5,
     "hard",
-    "Which country in the table is most likely to stay together, and why?",
+    "Which country in the table is most likely to remain together, and why?",
     [
       ["Country P, because it has several forces that unite it", null],
       [

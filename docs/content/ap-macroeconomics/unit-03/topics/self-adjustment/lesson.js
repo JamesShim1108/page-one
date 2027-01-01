@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("3.7", {
-  summary: "What if the government does nothing? Give it time, and wages do the work.",
+  summary: "How wages and prices adjust in the long run in the absence of policy action.",
   minutes: 9,
   learningGoals: [
     "MOD-2.I Explain how the economy returns to full employment in the long run without any policy.",

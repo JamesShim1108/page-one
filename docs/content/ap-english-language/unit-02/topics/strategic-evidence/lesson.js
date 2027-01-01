@@ -2,7 +2,7 @@ import { excerpts, lesson as build, section, sort, table } from "../../../kit.js
 
 export const lesson = build("2.2", {
   summary:
-    "Evidence is not a pile. Each piece has a job, and you should know what it is.",
+    "How to select evidence that serves a specific purpose and sufficiently supports a claim.",
   minutes: 7,
   learningGoals: [
     "3.A (CLE-1) Identify and explain claims and evidence within an argument.",

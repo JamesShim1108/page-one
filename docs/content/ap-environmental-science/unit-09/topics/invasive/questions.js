@@ -37,7 +37,7 @@ export const bank = build("9.8", [
     "Which traits are typical of invasive species?",
     [
       [
-        "They eat one kind of food and breed slowly.",
+        "They eat one type of food and breed slowly.",
         "These are traits of K-selected specialists.",
       ],
       ["They live only in the place where they evolved.", "These are native species."],
@@ -46,7 +46,7 @@ export const bank = build("9.8", [
     ],
     "A",
     "They can use many resources, and their numbers grow fast.",
-    "Think of r-selected species from Unit 3.",
+    "Consider r-selected species from Unit 3.",
   ),
   question(
     "why",
@@ -69,7 +69,10 @@ export const bank = build("9.8", [
     "medium",
     "How did zebra mussels most likely cause the fall in young perch?",
     [
-      ["They hunted and ate the young perch.", "Mussels filter tiny food from water."],
+      [
+        "They hunted and ate the young perch.",
+        "Mussels filter very small food from water.",
+      ],
       ["They made the water too cloudy for perch to see.", "The water became clearer."],
       ["They ate the plankton that young perch need.", null],
       [
@@ -105,7 +108,7 @@ export const bank = build("9.8", [
     "What is a risk of biological control?",
     [
       ["It uses too much electricity.", "It needs very little."],
-      ["The new species may harm native species too.", null],
+      ["The new species may harm native species as well.", null],
       [
         "It leaves chemicals in the soil.",
         "This is a risk of herbicides and pesticides.",
@@ -120,7 +123,7 @@ export const bank = build("9.8", [
     "control",
     7,
     "medium",
-    "Which step would best keep zebra mussels out of a lake that has none?",
+    "Which measure would best prevent zebra mussels from entering a lake that has none?",
     [
       [
         "Adding more fish to the lake each spring",
@@ -141,7 +144,7 @@ export const bank = build("9.8", [
     "control",
     7,
     "hard",
-    "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant for good?",
+    "Goats were brought to an island and are eating a rare plant. Which plan has the best chance of saving the plant permanently?",
     [
       ["Remove all of the goats and stop new ones from landing", null],
       ["Bring in wolves to hunt the goats", "Wolves could eat native animals as well."],

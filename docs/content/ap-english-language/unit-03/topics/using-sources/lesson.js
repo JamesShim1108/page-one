@@ -1,7 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
-  summary: "Bring in a source, make it work for your claim, and say whose it is.",
+  summary: "How to introduce, integrate, and attribute sources in support of a claim.",
   minutes: 8,
   learningGoals: [
     "3.A (CLE-1) Identify and explain claims and evidence within an argument.",

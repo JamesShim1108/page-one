@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Heredity",
     "period": "AP Exam weighting 8–11%",
     "status": "ready",
-    "description": "Follow chromosomes through meiosis, use Mendel’s ratios and test them, and find out what it means when the numbers do not fit.",
+    "description": "Trace chromosomes through meiosis, apply and test Mendelian ratios, and interpret results that depart from them.",
     "quizzes": [
       {
         "id": "bio-5-practice",
@@ -189,7 +189,7 @@
       "title": "Meiosis",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one."
+      "summary": "How meiosis produces haploid gametes from diploid cells, and how it compares with mitosis."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Meiosis and Genetic Diversity",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Two parents could have trillions of different children. Here is where all of that variety comes from, and what happens when the machinery slips."
+    "summary": "How crossing over, independent assortment, and fertilization generate variation, and what results from nondisjunction."
   },
   "framework": null,
-  "contentRevision": "77af4f40339f4944",
+  "contentRevision": "1cbd2a4aaf3102c6",
   "questions": [
     {
       "id": "bio-5-2-q01",
@@ -231,7 +231,7 @@
       "concept": "cross",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "When does crossing over take place?",
+      "prompt": "When does crossing over occur?",
       "choices": [
         "Anaphase II",
         "Prophase I",
@@ -247,7 +247,7 @@
         "The chromosomes have not yet paired up."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "They have to be next to each other in order to trade.",
+      "distinguisher": "They must be next to each other in order to trade.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -299,9 +299,9 @@
         "The exchange of DNA between homologous chromosomes"
       ],
       "correctAnswer": 0,
-      "explanation": "When chromosomes or chromatids do not separate, some gametes get an extra one and others are missing one.",
+      "explanation": "When chromosomes or chromatids do not separate, some gametes receive an extra one and others are missing one.",
       "choiceExplanations": [
-        "When chromosomes or chromatids do not separate, some gametes get an extra one and others are missing one.",
+        "When chromosomes or chromatids do not separate, some gametes receive an extra one and others are missing one.",
         "This is fertilization.",
         "This is a point mutation.",
         "This is crossing over, which is normal."
@@ -331,7 +331,7 @@
       "correctAnswer": 2,
       "explanation": "There are 3 pairs, and each can face either way. 2 × 2 × 2 = 8.",
       "choiceExplanations": [
-        "This is the number of chromosomes and not the number of combinations.",
+        "This is the number of chromosomes rather than the number of combinations.",
         "This is 3², but each pair has two ways to line up.",
         "There are 3 pairs, and each can face either way. 2 × 2 × 2 = 8.",
         "This is 2⁶. Use the number of pairs, which is 3."
@@ -367,7 +367,7 @@
         "In metaphase I, the mother’s chromosome may face either pole. The way that one pair faces does not affect the next pair."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think about how the pairs stand in metaphase I.",
+      "distinguisher": "Consider how the pairs stand in metaphase I.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -381,7 +381,7 @@
       "concept": "error",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "Look at the table. In which division did the error happen, and how do you know?",
+      "prompt": "Based on the table, in which division did the error occur, and what evidence supports this conclusion?",
       "choices": [
         "Meiosis II, because no gamete is normal",
         "Meiosis I, because all four gametes are affected",
@@ -389,11 +389,11 @@
         "Meiosis I, because two gametes are normal"
       ],
       "correctAnswer": 1,
-      "explanation": "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong too.",
+      "explanation": "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are abnormal, so all four gametes are abnormal as well.",
       "choiceExplanations": [
         "An error in meiosis II would leave two of the gametes normal.",
-        "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are wrong, so all four gametes are wrong too.",
-        "This is true of an error in meiosis I. Look at all four.",
+        "If a homologous pair fails to separate in meiosis I, both cells that enter meiosis II are abnormal, so all four gametes are abnormal as well.",
+        "This is true of an error in meiosis I. Consider all four.",
         "None of these gametes has the normal number, 4."
       ],
       "nearMissIndex": 2,
@@ -499,16 +499,16 @@
       "skill": "argumentation",
       "prompt": "A scientist breeds yeast cells that cannot form chiasmata. She compares their spores with the spores of normal yeast. Which difference should she expect?",
       "choices": [
-        "Alleles on the same chromosome will stay together more often in the mutant.",
+        "Alleles on the same chromosome will remain together more often in the mutant.",
         "The mutant’s spores will be diploid.",
         "The mutant’s spores will show more new combinations of alleles.",
         "The mutant’s spores will all be genetically identical."
       ],
       "correctAnswer": 0,
-      "explanation": "Without crossing over, each chromosome is passed on in one piece, so alleles that sit on the same chromosome go together.",
+      "explanation": "Without crossing over, each chromosome is passed on in one piece, so alleles that are located on the same chromosome go together.",
       "choiceExplanations": [
-        "Without crossing over, each chromosome is passed on in one piece, so alleles that sit on the same chromosome go together.",
-        "The question does not say that the divisions fail to take place.",
+        "Without crossing over, each chromosome is passed on in one piece, so alleles that are located on the same chromosome go together.",
+        "The question does not say that the divisions fail to occur.",
         "Taking away a source of variation would not add variation.",
         "Independent assortment still mixes whole chromosomes."
       ],
@@ -530,7 +530,7 @@
       "prompt": "Which question could be tested by looking at sperm cells from one mouse?",
       "choices": [
         "Do mice with more offspring live longer?",
-        "Does heat change how often crossing over takes place?",
+        "Does heat change how often crossing over occurs?",
         "Is sexual reproduction better than asexual reproduction?",
         "Which female will choose this mouse as a mate?"
       ],
@@ -540,10 +540,10 @@
         "This would take many mice, followed over their lives.",
         "You could compare the share of recombinant sperm made at two temperatures. This has one factor to change and one thing to measure.",
         "“Better” would have to be defined, and one mouse could not settle it.",
-        "Sperm cells would not tell you this."
+        "Sperm cells would not indicate this."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a factor that you can change and a result that you can count in sperm.",
+      "distinguisher": "Identify a factor that you can change and a result that you can count in sperm.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -565,12 +565,12 @@
         "It usually comes from having an extra copy of chromosome 21."
       ],
       "correctAnswer": 3,
-      "explanation": "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes and not 46.",
+      "explanation": "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes rather than 46.",
       "choiceExplanations": [
         "A change in one gene would not change the count.",
         "Such a trade would not change the number of chromosomes.",
         "Nothing has been lost. There is something extra.",
-        "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes and not 46."
+        "Most people with Down syndrome have three copies of chromosome 21, usually because of nondisjunction. A count shows 47 chromosomes rather than 46."
       ],
       "nearMissIndex": 2,
       "distinguisher": "The test counts. What would make the count come out differently?",

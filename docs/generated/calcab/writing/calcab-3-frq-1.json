@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Composite, Implicit, and Inverse Functions",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "description": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
     "quizzes": [
       {
         "id": "calcab-3-practice",
@@ -169,7 +169,7 @@
       "title": "The Chain Rule",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "How to differentiate a function inside another function."
+      "summary": "How to differentiate composite functions with the chain rule."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -361,7 +361,7 @@
         "field": "c",
         "label": "(c) Substitution",
         "points": 1,
-        "guidance": "Earn the point for substituting into the equation of the curve to get 3x² = 12."
+        "guidance": "Earn the point for substituting into the equation of the curve to obtain 3x² = 12."
       },
       {
         "id": "c-p3",
@@ -391,7 +391,7 @@
       "Differentiating xy as dy/dx, without the product rule.",
       "Forgetting to distribute the minus sign to both terms from xy.",
       "Stopping at x = 2 and x = −2 in part (c), without the y-coordinates.",
-      "Leaving out the factor f′(x) in part (d)."
+      "Omitting the factor f′(x) in part (d)."
     ],
     "title": "A tilted ellipse",
     "headline": "Differentiate a curve implicitly, and find its tangent lines.",

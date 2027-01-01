@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -416,7 +416,7 @@
         "field": "a",
         "label": "(a) Pairs",
         "points": 1,
-        "guidance": "Earn the point for saying that each runner gives two times, one for each kind of shoe, so the two lists are not independent."
+        "guidance": "Earn the point for stating that each runner gives two times, one for each type of shoe, so the two lists are not independent."
       },
       {
         "id": "b-p1",
@@ -437,14 +437,14 @@
         "field": "c",
         "label": "(c) Randomization",
         "points": 1,
-        "guidance": "Earn the point for saying that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)"
+        "guidance": "Earn the point for stating that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)"
       },
       {
         "id": "c-p2",
         "field": "c",
         "label": "(c) Sample data",
         "points": 1,
-        "guidance": "Earn the point for saying that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers."
+        "guidance": "Earn the point for stating that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers."
       },
       {
         "id": "d-p1",
@@ -482,7 +482,7 @@
         "guidance": "Earn the point for a valid reason, such as that the runners were 12 volunteers from one team and not a random sample, or that the test is about the mean and not about every runner."
       }
     ],
-    "modelResponse": "(a) Each runner ran in both kinds of shoe, so each time in the old shoes has a partner, the same runner’s time in the new shoes. The two lists are not independent, and the coach should work with the 12 differences.\n\n(b) Use a one-sample t-test for a population mean difference. Let μd be the mean difference in time for a mile, in seconds (old − new), for all runners like those in the study. H₀: μd = 0, and Hₐ: μd > 0.\n\n(c) The order of the shoes was decided at random for each runner, so the randomization condition is met, and no 10% check is needed for an experiment. There are fewer than 30 differences, but their dotplot is roughly symmetric with no outliers.\n\n(d) The standard error is 2.4/√12 ≈ 0.693, so t = 1.8/0.693 ≈ 2.60, with 11 degrees of freedom. The area to the right is about 0.012.\n\n(e) Because 0.012 is less than 0.05, we reject H₀. There is convincing evidence that, for runners like those in the study, the mean time for a mile is shorter in the new shoes than in the old ones.\n\n(f) The runners were volunteers from one school team and not a random sample of all people, so the result may not apply to others. The test is also about the average, and some runners may have been slower in the new shoes.",
+    "modelResponse": "(a) Each runner ran in both types of shoe, so each time in the old shoes has a partner, the same runner’s time in the new shoes. The two lists are not independent, and the coach should work with the 12 differences.\n\n(b) Use a one-sample t-test for a population mean difference. Let μd be the mean difference in time for a mile, in seconds (old − new), for all runners like those in the study. H₀: μd = 0, and Hₐ: μd > 0.\n\n(c) The order of the shoes was decided at random for each runner, so the randomization condition is met, and no 10% check is needed for an experiment. There are fewer than 30 differences, but their dotplot is roughly symmetric with no outliers.\n\n(d) The standard error is 2.4/√12 ≈ 0.693, so t = 1.8/0.693 ≈ 2.60, with 11 degrees of freedom. The area to the right is about 0.012.\n\n(e) Because 0.012 is less than 0.05, we reject H₀. There is convincing evidence that, for runners like those in the study, the mean time for a mile is shorter in the new shoes than in the old ones.\n\n(f) The runners were volunteers from one school team and not a random sample of all people, so the result may not apply to others. The test is also about the average, and some runners may have been slower in the new shoes.",
     "alternateModel": "If you subtract the other way (new − old), the mean is −1.8, Hₐ is μd < 0, and t is −2.60. The p-value and the conclusion are the same.",
     "commonErrors": [
       "Using a two-sample t-test. The same 12 runners are in both lists.",
@@ -492,6 +492,6 @@
     ],
     "title": "Do the new shoes help?",
     "headline": "Test a claim about paired data, from the design to the conclusion.",
-    "prompt": "Twelve volunteers who run for a school team each ran one mile in their old shoes and one mile in a new kind of shoe, a week apart. The order was decided at random for each runner. The coach wants to know whether times are shorter, on average, in the new shoes. For the differences (old − new), the mean is 1.8 seconds, and the standard deviation is 2.4 seconds. A dotplot of the 12 differences is roughly symmetric with no outliers. (The data are made up for practice.)"
+    "prompt": "Twelve volunteers who run for a school team each ran one mile in their old shoes and one mile in a new type of shoe, a week apart. The order was decided at random for each runner. The coach wants to know whether times are shorter, on average, in the new shoes. For the differences (old − new), the mean is 1.8 seconds, and the standard deviation is 2.4 seconds. A dotplot of the 12 differences is roughly symmetric with no outliers. (The data are hypothetical.)"
   }
 }

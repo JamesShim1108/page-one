@@ -44,7 +44,7 @@ export const bank = build("2.3", [
     ],
     "C",
     "One party holds the White House, and the other controls a chamber of Congress.",
-    "Think of parties and not of levels of government.",
+    "Think of parties rather than of levels of government.",
   ),
   question(
     "maps",
@@ -88,7 +88,7 @@ export const bank = build("2.3", [
       ],
     ],
     "D",
-    "The first column goes up while the second goes down, which fits the idea of gridlock.",
+    "The first column increases while the second decreases, which fits the idea of gridlock.",
     "Describe the pattern without claiming a cause.",
     votes,
   ),
@@ -126,10 +126,7 @@ export const bank = build("2.3", [
         "The member will worry most about voters from the other party.",
         "Those voters cannot defeat the member.",
       ],
-      [
-        "The member will no longer need to run for election.",
-        "Elections still take place.",
-      ],
+      ["The member will no longer need to run for election.", "Elections still occur."],
       [
         "The member will be more likely to compromise with the other party.",
         "This could anger the voters who matter most in a primary.",
@@ -137,8 +134,8 @@ export const bank = build("2.3", [
       ["The member will worry most about a primary challenger.", null],
     ],
     "A",
-    "The only real contest is inside the party, so the member stays close to its strongest supporters.",
-    "Ask which election the member could actually lose.",
+    "The only real contest is inside the party, so the member remains close to its strongest supporters.",
+    "Determine which election the member could actually lose.",
   ),
   question(
     "party",
@@ -146,14 +143,14 @@ export const bank = build("2.3", [
     "hard",
     "A president with nine months left in office names a judge. The Senate, led by the other party, refuses to hold a hearing. Which two ideas best explain this?",
     [
-      ["Judicial review and the pocket veto", "Neither is about Senate hearings."],
+      ["Judicial review and the pocket veto", "Neither concerns Senate hearings."],
       ["Pork-barrel spending and logrolling", "No trade or project is involved."],
       ["Divided government and a lame-duck president", null],
       ["Redistricting and the delegate model", "Neither explains the refusal."],
     ],
     "D",
     "The two branches are held by different parties, and the president’s time is almost up.",
-    "Look at who controls what, and at the calendar.",
+    "Consider who controls what, and the election calendar.",
   ),
   question(
     "models",

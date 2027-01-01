@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.6", {
   summary:
-    "When two curves cross, the top becomes the bottom. If you do not notice, the areas cancel.",
+    "How to find the total area between curves that intersect at more than two points.",
   minutes: 7,
   learningGoals: ["CHA-5.A Calculate areas in the plane using the definite integral."],
   bigIdea: "Split at every crossing, and make every piece positive.",

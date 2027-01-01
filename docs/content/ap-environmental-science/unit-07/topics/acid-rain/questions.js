@@ -17,7 +17,7 @@ export const bank = build("7.7", [
     "form",
     1,
     "easy",
-    "Which two pollutants are the main causes of acid rain?",
+    "Which two pollutants are the primary causes of acid rain?",
     [
       [
         "Carbon monoxide and particles of lead",
@@ -61,7 +61,7 @@ export const bank = build("7.7", [
       ],
     ],
     "B",
-    "The gases can travel hundreds of kilometers. Places downwind get the acid.",
+    "The gases can travel hundreds of kilometers. Places downwind receive the acid.",
     "What moves the gases?",
   ),
   question(
@@ -87,7 +87,7 @@ export const bank = build("7.7", [
     [
       ["Lake A lies on limestone, and Lake B lies on granite.", "This is reversed."],
       ["Lake A is farther from the sun.", "This makes no sense for two lakes on Earth."],
-      ["Lake B gets no rain for most of the year.", "Both lakes get the same rain."],
+      ["Lake B gets no rain for most of the year.", "Both lakes receive the same rain."],
       ["Lake B lies on limestone, and Lake A lies on granite.", null],
     ],
     "C",
@@ -103,7 +103,7 @@ export const bank = build("7.7", [
     [
       ["2 times", "The pH changed by 2, but each step is a factor of 10."],
       ["100 times", null],
-      ["20 times", "The factors of 10 are multiplied and not added."],
+      ["20 times", "The factors of 10 are multiplied rather than added."],
       ["0.7 times", "This divides one pH by the other."],
     ],
     "A",
@@ -133,7 +133,7 @@ export const bank = build("7.7", [
     "rock",
     7,
     "hard",
-    "A state wants to help lakes that acid rain has harmed. Which plan deals with the cause and not only the effect?",
+    "A state wants to help lakes that acid rain has harmed. Which plan addresses the cause rather than only the effect?",
     [
       ["Require scrubbers on coal plants that lie upwind", null],
       ["Bring in fish that can live in acidic water", "This accepts the damage."],

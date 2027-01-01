@@ -15,7 +15,7 @@ export const bank = topicBank("7.3", [
       ["the Dominican Republic", "It was not under Spanish rule in 1898."],
     ],
     "Cubans had been fighting for independence since 1895.",
-    "The Panama choice is close because the United States also acted there, but this was five years later.",
+    "The “Panama” choice is plausible because the United States also acted there, but this was five years later.",
   ),
   mc(
     "q02",
@@ -25,7 +25,7 @@ export const bank = topicBank("7.3", [
     1,
     "Newspapers printed shocking stories of Spanish cruelty in Cuba",
     [
-      ["Spain had attacked cities on the coast of Florida", "No such attack took place."],
+      ["Spain had attacked cities on the coast of Florida", "No such attack occurred."],
       [
         "Spain had refused to sell the Philippines to American buyers who had offered to pay",
         "The Philippines were not the issue before the war.",
@@ -36,7 +36,7 @@ export const bank = topicBank("7.3", [
       ],
     ],
     "The sinking of the battleship Maine in Havana harbor then turned anger into a demand for war.",
-    "The attacked cities choice is close because Americans did believe that Spain had attacked the Maine, but that was in Havana.",
+    "The “attacked cities” choice is plausible because Americans did believe that Spain had attacked the Maine, but that was in Havana.",
     { r: "causation" },
   ),
   mc(
@@ -58,7 +58,7 @@ export const bank = topicBank("7.3", [
       ],
     ],
     "The United States paid $20 million for the Philippines.",
-    "The Cuba choice is close because the war was fought over Cuba, but the island became independent, with limits.",
+    "The “Cuba” choice is plausible because the war was fought over Cuba, but the island became independent, with limits.",
   ),
   mc(
     "q04",
@@ -71,12 +71,12 @@ export const bank = topicBank("7.3", [
       ["making the island a state", "Cuba was never a state."],
       [
         "giving the island back to Spain for a term of twenty years",
-        "Spain left for good in 1898.",
+        "Spain left permanently in 1898.",
       ],
       ["banning all trade between the two countries", "Trade grew."],
     ],
     "Cuba had to accept the amendment in its constitution, and it also gave the navy a base at Guantánamo Bay.",
-    "The state choice is close because some Americans did want to annex Cuba, but Congress had promised in the Teller Amendment not to.",
+    "The “state” choice is plausible because some Americans did want to annex Cuba, but Congress had promised in the Teller Amendment not to.",
   ),
   mc(
     "q05",
@@ -94,7 +94,7 @@ export const bank = topicBank("7.3", [
       ],
     ],
     "They had been fighting Spain before the Americans arrived.",
-    "The state choice is close because it is about the status of the islands, but Aguinaldo had declared a republic.",
+    "The “state” choice is plausible because it is about the status of the islands, but Aguinaldo had declared a republic.",
   ),
   mc(
     "q06",
@@ -107,7 +107,7 @@ export const bank = topicBank("7.3", [
       ["It was fought with the help of the navy", "Both wars were."],
       [
         "It began after the treaty with Spain had been signed in Paris in December 1898",
-        "The date says nothing about size.",
+        "The date does not address size.",
       ],
       [
         "It was opposed by the Anti-Imperialist League",
@@ -115,7 +115,7 @@ export const bank = topicBank("7.3", [
       ],
     ],
     "Fighting with Spain lasted for about four months in 1898.",
-    "The began after choice is close because it is a true fact about the war, but it does not compare the two wars.",
+    "The “began after” choice is plausible because it is a true fact about the war, but it does not compare the two wars.",
   ),
   mc(
     "q07",
@@ -133,7 +133,7 @@ export const bank = topicBank("7.3", [
       ],
     ],
     "With the Philippines as a base, Secretary of State John Hay asked other powers for an “Open Door” to trade in China.",
-    "The China choice is close because China was a main concern, but the aim was to keep its markets open.",
+    "The “China” choice is plausible because China was a main concern, but the aim was to keep its markets open.",
     { r: "causation" },
   ),
   mc(
@@ -157,7 +157,7 @@ export const bank = topicBank("7.3", [
         "This was not about control of a colony.",
       ],
     ],
-    "Marines stayed in Haiti until 1934, while the United States spoke of self-government.",
-    "The Allies choice is close because Wilson also spoke of democracy in 1917, but the United States did not rule its allies.",
+    "Marines remained in Haiti until 1934, while the United States spoke of self-government.",
+    "The “Allies” choice is plausible because Wilson also spoke of democracy in 1917, but the United States did not rule its allies.",
   ),
 ]);

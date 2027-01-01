@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.14", {
   summary:
-    "In 1945, Berlin and Tokyo were rubble, London was broke, and Detroit was booming. What would the United States do with its new power?",
+    "How victory in World War II, and the condition of its allies and rivals, made the United States the leading world power.",
   minutes: 8,
   goals: [
     "Explain why the United States came out of the war so strong.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "Where people live, how populations grow and age, and why people move. Read pyramids, rates, and models along the way.",
+    "Examine population distribution, growth, aging, and migration through population pyramids, demographic rates, and models.",
   quizzes: [
     {
       id: "hug-2-practice",

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcab-7-practice",
@@ -203,7 +203,7 @@
       "title": "Modeling Situations with Differential Equations",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "An equation that does not tell you where something is, but only how it is changing."
+      "summary": "How to write a differential equation that models a described relationship."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Sketching Slope Fields",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "At each point, draw a short line with the slope that the equation gives. Then step back and look."
+    "summary": "How to construct a slope field from a differential equation."
   },
   "framework": null,
-  "contentRevision": "278fb98c663bd82e",
+  "contentRevision": "f2d2b0fb061c6bab",
   "questions": [
     {
       "id": "calcab-7-3-q01",
@@ -261,7 +261,7 @@
         "This subtracts them."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The equation tells you the slope at every point.",
+      "distinguisher": "The equation indicates the slope at every point.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -865,7 +865,7 @@
         "At (1, 1), the slope would be 2."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at two easy places: the points where x = 0, and the point (1, 1).",
+      "distinguisher": "Consider two easy places: the points where x = 0, and the point (1, 1).",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -1331,12 +1331,12 @@
         "dy/dx depends only on x, and not on y at all."
       ],
       "correctAnswer": 3,
-      "explanation": "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y.",
+      "explanation": "In a column, x remains the same and y changes. If the slope does not change, it does not depend on y.",
       "choiceExplanations": [
         "Then the segments in each row would be parallel.",
         "Then all of the segments would be parallel, in every column.",
         "Then the slopes would usually change up and down a column.",
-        "In a column, x stays the same and y changes. If the slope does not change, it does not depend on y."
+        "In a column, x remains the same and y changes. If the slope does not change, it does not depend on y."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Which coordinate changes as you go up a column?",
@@ -1353,7 +1353,7 @@
       "concept": "draw",
       "difficulty": "medium",
       "skill": "representations",
-      "prompt": "At which of these points is the slope of dy/dx = (y − 1)/x negative?",
+      "prompt": "At which of the following points is the slope of dy/dx = (y − 1)/x negative?",
       "choices": [
         "(2, 3)",
         "(−2, 5)",
@@ -1429,7 +1429,7 @@
         "The slopes are zero along the y-axis."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The slope has to be zero on y = 0 and never negative.",
+      "distinguisher": "The slope must be zero on y = 0 and never negative.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

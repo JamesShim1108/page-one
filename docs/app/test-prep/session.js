@@ -143,7 +143,7 @@ export function createTestPrepSession({
   const skillsById = new Map(testSkills(test).map((skill) => [skill.id, skill]));
   const byId = new Map(items.map((item) => [item.id, item]));
   const label = retest
-    ? `Weak spots: ${scope.domain || scope.section || scope.skill ? scopeLabel(test, scope) : test.title}`
+    ? `Areas to improve: ${scope.domain || scope.section || scope.skill ? scopeLabel(test, scope) : test.title}`
     : mode === "module"
       ? `${scopeLabel(test, { section: scope.section })} module`
       : kind === "smart"
@@ -350,11 +350,11 @@ export function createTestPrepSession({
     if (retest)
       return `<section class="tp-results" aria-labelledby="tp-results-title">
       <h2 id="tp-results-title" tabindex="-1">${summary.correct} of ${summary.total} correct</h2>
-      <p class="muted">A question leaves this test when you get it right twice in a row. ${progress.saved ? "Your weak spots are updated on this device." : "This browser is not saving progress, so your weak spots will not update."}</p>
+      <p class="muted">A question is removed from this test after you answer it correctly twice in a row. ${progress.saved ? "Your areas to improve have been updated on this device." : "This browser is not saving progress, so your areas to improve will not be updated."}</p>
       ${nextStep(summary)}
       ${groupTable("By skill", summary.bySkill)}
       <h3>Review every question</h3>${reviewList(summary)}
-      <div class="actions">${button("restart", "Make a new test")}${link(weakSpotsPath(test.id, scope.domain), "Back to weak spots", "btn secondary")}</div>
+      <div class="actions">${button("restart", "Make a new test")}${link(weakSpotsPath(test.id, scope.domain), "Back to areas to improve", "btn secondary")}</div>
     </section>`;
     const estimate = sectionEstimate(test, summary.correct, summary.total);
     return `<section class="tp-results" aria-labelledby="tp-results-title">
@@ -372,10 +372,10 @@ export function createTestPrepSession({
 
   function emptyPractice() {
     if (retest)
-      return `<section class="empty-state"><h2>No missed questions here.</h2><p>Questions you miss will make up this test, up to ${WEAK_TEST_SIZE} at a time.</p>${link(weakSpotsPath(test.id, scope.domain), "Back to weak spots", "btn")}</section>`;
+      return `<section class="empty-state"><h2>No missed questions are available.</h2><p>This test is built from questions you miss, up to ${WEAK_TEST_SIZE} at a time.</p>${link(weakSpotsPath(test.id, scope.domain), "Back to areas to improve", "btn")}</section>`;
     if (kind === "missed")
-      return `<section class="empty-state"><h2>Nothing to redo.</h2><p>Questions you miss will wait here until you get them right.</p>${link(`/test-practice/${test.id}?mode=smart`, "Start a mixed set", "btn")}</section>`;
-    return `<section class="empty-state"><h2>No practice items here yet.</h2><p>Items for this skill are still being written.</p>${link(`/test-prep/${test.id}`, "Back to skills", "btn")}</section>`;
+      return `<section class="empty-state"><h2>No questions to retry.</h2><p>Questions you miss will remain here until you answer them correctly.</p>${link(`/test-practice/${test.id}?mode=smart`, "Start a mixed set", "btn")}</section>`;
+    return `<section class="empty-state"><h2>No practice items are available.</h2><p>Items for this skill are still being written.</p>${link(`/test-prep/${test.id}`, "Back to skills", "btn")}</section>`;
   }
 
   // Under the explanation: say why it was missed, then try the same idea again.
@@ -387,7 +387,7 @@ export function createTestPrepSession({
     );
     const again =
       kind !== "endless" && templatesFor(item.skillId, test.id).length
-        ? button("similar", "Try one like it", { secondary: true })
+        ? button("similar", "Try a similar question", { secondary: true })
         : "";
     if (state.result?.correct && !guesses.has(item.id))
       return again ? `<div class="tp-after">${again}</div>` : "";
@@ -396,7 +396,7 @@ export function createTestPrepSession({
     const why =
       state.result?.correct || item.generated
         ? ""
-        : `<fieldset class="tp-why"><legend>What happened?</legend>${MISS_REASONS.map((reason) => `<button type="button" class="tp-chip" data-tp-why="${reason.id}" aria-pressed="${chosen === reason.id}">${esc(reason.label)}</button>`).join("")}<p aria-live="polite">${esc(advice)}</p></fieldset>`;
+        : `<fieldset class="tp-why"><legend>What caused the error?</legend>${MISS_REASONS.map((reason) => `<button type="button" class="tp-chip" data-tp-why="${reason.id}" aria-pressed="${chosen === reason.id}">${esc(reason.label)}</button>`).join("")}<p aria-live="polite">${esc(advice)}</p></fieldset>`;
     return `<div class="tp-after">${why}<div class="tp-after-links">${again}${guideLink}</div></div>`;
   }
 
@@ -406,7 +406,7 @@ export function createTestPrepSession({
     if (kind === "endless") {
       const checked = [...states.values()].filter((entry) => entry.checked);
       const right = checked.filter((entry) => entry.result?.correct).length;
-      return `<p class="tp-progress">${checked.length ? `${right} of ${checked.length} correct so far` : "New numbers every time. Stop whenever you like."}</p>`;
+      return `<p class="tp-progress">${checked.length ? `${right} of ${checked.length} correct so far` : "Each problem uses new values. You may stop at any time."}</p>`;
     }
     return `<div class="tp-dots" role="img" aria-label="Question ${index + 1} of ${ids.length}">${ids
       .map((id, position) => {
@@ -432,7 +432,7 @@ export function createTestPrepSession({
     const previous = index > 0 ? button("prev", "Previous", { secondary: true }) : "";
     const forward =
       unending && last
-        ? `${button("finish", "Stop here", { secondary: true })}${button("more", `${kind === "random" ? "Next" : "Next question"} ${arrow}`)}`
+        ? `${button("finish", "End practice", { secondary: true })}${button("more", `${kind === "random" ? "Next" : "Next question"} ${arrow}`)}`
         : last
           ? button("finish", `See results ${arrow}`)
           : button("next", `Next ${arrow}`);
@@ -450,7 +450,7 @@ export function createTestPrepSession({
         total: unending ? null : ids.length,
         instant: kind === "random",
         footer,
-        tag: item.generated ? "New numbers" : REASON_LABELS[reasons[item.id]] || "",
+        tag: item.generated ? "New values" : REASON_LABELS[reasons[item.id]] || "",
         before: guess,
         after: afterAnswer(item, state),
       })}`;
@@ -463,7 +463,7 @@ export function createTestPrepSession({
     const target = missed.sort(
       (left, right) => left.correct / left.total - right.correct / right.total,
     )[0];
-    return `<aside class="tp-next-step"><p class="eyebrow">Best next step</p><p><strong>${esc(target.title)}</strong> gave you the most trouble here. The guide takes about three minutes.</p>${link(`/test-skill/${test.id}?skill=${target.id}`, `Open the guide ${arrow}`, "btn")}</aside>`;
+    return `<aside class="tp-next-step"><p class="eyebrow">Best next step</p><p><strong>${esc(target.title)}</strong> accounted for the most errors in this set. The guide takes about three minutes.</p>${link(`/test-skill/${test.id}?skill=${target.id}`, `Open the guide ${arrow}`, "btn")}</aside>`;
   }
 
   // Time per question in this set, beside the time that test day allows.
@@ -480,7 +480,7 @@ export function createTestPrepSession({
       })
       .filter(Boolean);
     if (!rows.length) return "";
-    return `<section class="tp-pace" aria-labelledby="tp-pace-title"><h3 id="tp-pace-title">Your pace</h3><dl>${rows.join("")}</dl><p class="muted">Get them right first. Speed comes with practice.</p></section>`;
+    return `<section class="tp-pace" aria-labelledby="tp-pace-title"><h3 id="tp-pace-title">Your pace</h3><dl>${rows.join("")}</dl><p class="muted">Prioritize accuracy first. Speed develops with practice.</p></section>`;
   }
 
   function practiceResults() {

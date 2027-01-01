@@ -6,10 +6,10 @@ export const writingQuizzes = [
   frq(3, 1, {
     title: "An enzyme from a stomach",
     headline:
-      "Read a pH experiment, explain a result, and predict the effect of an inhibitor.",
+      "Interpret a pH experiment, explain a result, and predict the effect of an inhibitor.",
     kind: "Long question",
     prompt:
-      "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are made up for practice.)",
+      "Pepsin is an enzyme that breaks down protein in the stomach. Students mixed pepsin with egg white, a protein, at five values of pH. All tubes were kept at 37 °C and had the same amounts of enzyme and egg white. After 10 minutes, the students measured how much protein had been broken down. (The data are hypothetical.)",
     blocks: [
       table(
         "Protein broken down by pepsin",
@@ -30,7 +30,7 @@ export const writingQuizzes = [
         points: [
           [
             "Activation energy",
-            "Earn the point for saying that the enzyme lowers the activation energy of the reaction.",
+            "Earn the point for stating that the enzyme lowers the activation energy of the reaction.",
           ],
         ],
         answer:
@@ -83,15 +83,15 @@ export const writingQuizzes = [
         points: [
           [
             "Shape",
-            "Earn the point for saying that the pH changed the shape of the enzyme (denatured it) by changing bonds or charges.",
+            "Earn the point for stating that the pH changed the shape of the enzyme (denatured it) by changing bonds or charges.",
           ],
           [
             "Function",
-            "Earn the point for saying that the substrate could then no longer bind to the active site.",
+            "Earn the point for stating that the substrate could then no longer bind to the active site.",
           ],
         ],
         answer:
-          "At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction takes place.",
+          "At pH 8, there are far fewer H⁺ ions than in the stomach. This changes the charges on the enzyme’s R groups and breaks the bonds that hold its shape. The enzyme is denatured. Its active site no longer fits the protein, so no reaction occurs.",
         review: ["3.2", "temperature-ph", "Temperature and pH"],
       },
       {
@@ -100,11 +100,11 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that less protein will be broken down.",
+            "Earn the point for stating that less protein will be broken down.",
           ],
         ],
         answer: "Less than 30 mg of protein will be broken down in 10 minutes.",
-        review: ["3.2", "inhibitors", "Two kinds of inhibitors"],
+        review: ["3.2", "inhibitors", "Two types of inhibitors"],
       },
       {
         id: "d2",
@@ -112,26 +112,26 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that the inhibitor binds to the active site, so the protein cannot bind there.",
+            "Earn the point for stating that the inhibitor binds to the active site, so the protein cannot bind there.",
           ],
         ],
         answer:
           "A competitive inhibitor binds to the active site. While it is there, the egg white protein cannot bind, so fewer molecules of pepsin are at work at any moment.",
-        review: ["3.2", "inhibitors", "Two kinds of inhibitors"],
+        review: ["3.2", "inhibitors", "Two types of inhibitors"],
       },
     ],
     alternate:
       "In (b2), boiled pepsin at pH 2 also works as a control. It has the same molecules as the working enzyme but not the shape.",
     errors: [
-      "Saying that the enzyme “dies” at pH 8. Enzymes are not alive. Write that it is denatured.",
-      "Saying that the enzyme gives energy to the reaction in part (a).",
+      "Stating that the enzyme “dies” at pH 8. Enzymes are not alive. Write that it is denatured.",
+      "Stating that the enzyme gives energy to the reaction in part (a).",
       "Stopping at “it is denatured” in part (c2). Link the shape to the binding of the substrate.",
-      "Mixing up the active site and an allosteric site in part (d2).",
+      "Confusing the active site and an allosteric site in part (d2).",
     ],
   }),
   frq(3, 2, {
     title: "A leaky membrane",
-    headline: "Follow the effect of a lost gradient through a mitochondrion.",
+    headline: "Trace the effect of a lost gradient through a mitochondrion.",
     kind: "Short question",
     prompt:
       "In the 1930s, some people took a drug called DNP to lose weight. DNP carries protons across the inner membrane of a mitochondrion, so that they do not pass through ATP synthase. The drug was banned after it caused deaths.",
@@ -142,7 +142,7 @@ export const writingQuizzes = [
         points: [
           [
             "Role",
-            "Earn the point for saying that protons flow down the gradient through ATP synthase, and this drives the making of ATP.",
+            "Earn the point for stating that protons flow down the gradient through ATP synthase, and this drives the making of ATP.",
           ],
         ],
         answer:
@@ -155,7 +155,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explanation",
-            "Earn the point for saying that the gradient is reduced, so fewer protons pass through ATP synthase.",
+            "Earn the point for stating that the gradient is reduced, so fewer protons pass through ATP synthase.",
           ],
         ],
         answer:
@@ -165,7 +165,7 @@ export const writingQuizzes = [
       {
         id: "c",
         ask: "Predict the effect of DNP on the person’s body temperature.",
-        points: [["Prediction", "Earn the point for saying that it will rise."]],
+        points: [["Prediction", "Earn the point for stating that it will rise."]],
         answer: "The person’s body temperature will rise.",
         review: ["3.5", "chain", "The electron transport chain"],
       },
@@ -175,7 +175,7 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that energy that would have been stored in ATP is released as heat.",
+            "Earn the point for stating that energy that would have been stored in ATP is released as heat.",
           ],
         ],
         answer:
@@ -184,10 +184,10 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), you can compare DNP with the protein that hibernating animals use to stay warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
+      "In (d), you can compare DNP with the protein that hibernating animals use to remain warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
     errors: [
-      "Saying that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
-      "Saying that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",
+      "Stating that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
+      "Stating that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",
       "Predicting a temperature in (c) with no link to energy in (d).",
     ],
   }),

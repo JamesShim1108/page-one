@@ -19,7 +19,7 @@ export const bank = build("5.3", [
     [
       [
         "f(x) is positive.",
-        "The sign of f′ gives the direction of f and not its height.",
+        "The sign of f′ gives the direction of f rather than its height.",
       ],
       ["f is increasing.", null],
       ["f′ is increasing.", "f′ is positive, but it could be going up or down."],
@@ -27,7 +27,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "A positive derivative means that the slope is positive, so f is increasing.",
-    "“Positive” describes f′ here. It tells you that f rises.",
+    "“Positive” describes f′ here. It indicates that f rises.",
   ),
   question(
     "sign-chart",
@@ -57,7 +57,7 @@ export const bank = build("5.3", [
     ],
     "B",
     "f is decreasing where f′(x) < 0, that is, where the graph of f′ is below the x-axis.",
-    "Read the height of the graph of f′ and not its direction.",
+    "Read the height of the graph of f′ rather than its direction.",
     primeGraph,
   ),
   question(
@@ -67,7 +67,7 @@ export const bank = build("5.3", [
     "On which intervals is f(x) = x³ + 3x² − 24x increasing?",
     [
       ["−4 < x < 2", "f′(0) = −24 is negative."],
-      ["x < −2 and x > 4", "These use the wrong signs for the critical points."],
+      ["x < −2 and x > 4", "These use the incorrect signs for the critical points."],
       ["x > −1", "This is where f″(x) = 6x + 6 is positive."],
       ["x < −4 and x > 2", null],
     ],
@@ -105,7 +105,7 @@ export const bank = build("5.3", [
       ["f′(x) > 0 for all x in (0, 2).", null],
     ],
     "B",
-    "The rule needs a positive derivative on the whole interval.",
+    "The rule needs a positive derivative on the entire interval.",
     "“f′ is positive” and “f′ is increasing” are different statements.",
   ),
   question(

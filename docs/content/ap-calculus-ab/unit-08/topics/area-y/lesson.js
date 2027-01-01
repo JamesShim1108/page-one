@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.5", {
-  summary: "Some regions are awkward from above and easy from the side. Turn your head.",
+  summary: "How to find the area between two curves by integrating with respect to y.",
   minutes: 7,
   learningGoals: ["CHA-5.A Calculate areas in the plane using the definite integral."],
   bigIdea: "Area = ∫ (right − left) dy, with everything written in terms of y.",

@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.15", {
-  summary: "A warmer world is a larger world, if you are a mosquito.",
+  summary:
+    "How pathogens spread through the environment, and how climate change affects their range.",
   minutes: 7,
   learningGoals: [
     "EIN-3.D Explain human pathogens and their cycling through the environment.",

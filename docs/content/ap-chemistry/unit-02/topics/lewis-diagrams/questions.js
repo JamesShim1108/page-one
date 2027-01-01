@@ -10,7 +10,7 @@ export const bank = build("2.5", [
       ["26", null],
       ["12", "This adds one chlorine atom only: 5 + 7."],
       ["66", "This adds the atomic numbers. Only valence electrons are counted."],
-      ["24", "Phosphorus has 5 valence electrons and not 3."],
+      ["24", "Phosphorus has 5 valence electrons rather than 3."],
     ],
     "B",
     "Phosphorus has 5 and each chlorine has 7, so the total is 5 + 3(7) = 26.",
@@ -37,8 +37,8 @@ export const bank = build("2.5", [
     "medium",
     "How many valence electrons are in the sulfate ion, SO₄²⁻?",
     [
-      ["30", "This leaves out the two electrons from the charge."],
-      ["28", "The charge is negative, so electrons are added and not removed."],
+      ["30", "This omits the two electrons from the charge."],
+      ["28", "The charge is negative, so electrons are added rather than removed."],
       [
         "48",
         "This adds the atomic numbers of S and four O atoms. Count only valence electrons.",

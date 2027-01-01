@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Social Psychology and Personality",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "description": "Examine social influence, theories of personality, motivation, and emotion.",
     "quizzes": [
       {
         "id": "psych-4-practice",
@@ -197,7 +197,7 @@
       "title": "Attribution Theory and Person Perception",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How we explain what people do, and why our explanations are often unfair."
+      "summary": "How people explain behavior, and how biases affect their attributions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Attitude Formation and Attitude Change",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Where our attitudes about people come from, and what makes them change."
+    "summary": "How attitudes form and change, including stereotypes, prejudice, and cognitive dissonance."
   },
   "framework": null,
-  "contentRevision": "3422bf4adce76337",
+  "contentRevision": "06e1f1b9a99bd9e8",
   "questions": [
     {
       "id": "psych-4-2-q01",
@@ -231,7 +231,7 @@
       "concept": "thought-feeling-action",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A store owner refuses to interview anyone over the age of 50. What is this an example of?",
+      "prompt": "A store owner refuses to interview anyone over the age of 50. Of which concept is this an example?",
       "choices": [
         "A stereotype",
         "Discrimination",
@@ -244,7 +244,7 @@
         "A stereotype is a thought, such as “older people are slow.”",
         "Refusing to interview people because of their group is an action.",
         "The owner acts openly. The question describes behavior.",
-        "Nothing here shows a conflict or any discomfort."
+        "The information provided does not show a conflict or any discomfort."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Thought, feeling, or action? A refusal is an action.",
@@ -261,7 +261,7 @@
       "concept": "implicit-attitudes",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Fans of one team say, “Our fans are all kinds of people, but fans of the other team are all the same.” What does this show?",
+      "prompt": "Fans of one team say, “Our fans are all kinds of people, but fans of the other team are all the same.” What does this demonstrate?",
       "choices": [
         "The just-world phenomenon",
         "Belief perseverance",
@@ -291,7 +291,7 @@
       "concept": "keep-or-change",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Omar sees strong evidence that his favorite diet does not work, but he believes in it as much as before. What does this show?",
+      "prompt": "Omar sees strong evidence that his favorite diet does not work, but he believes in it as much as before. What does this demonstrate?",
       "choices": [
         "Belief perseverance",
         "Cognitive dissonance leading to a change of attitude",
@@ -303,8 +303,8 @@
       "choiceExplanations": [
         "He holds on to a belief in spite of evidence against it.",
         "His attitude has not changed.",
-        "This is about judging other cultures.",
-        "This is about favoring one’s own group."
+        "This concerns judging other cultures.",
+        "This concerns favoring one’s own group."
       ],
       "nearMissIndex": 1,
       "distinguisher": "To persevere is to keep going. The belief keeps going.",
@@ -397,7 +397,7 @@
         "All the groups did the same task."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask who had a good reason for lying. Those without one had to change something else.",
+      "distinguisher": "Determine who had a good reason for lying. Those without one had to change something else.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -448,7 +448,7 @@
         "Surveys are often used with large groups.",
         "A task can measure an attitude, but it does not show its cause.",
         "A survey can report only what people are aware of and willing to say. Fast responses are harder to control.",
-        "The kind of measure does not replace random assignment."
+        "The type of measure does not replace random assignment."
       ],
       "nearMissIndex": 1,
       "distinguisher": "“Implicit” means not stated. A survey asks for statements.",
@@ -465,7 +465,7 @@
       "concept": "thought-feeling-action",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Which sequence goes from stereotype to prejudice to discrimination?",
+      "prompt": "Which sequence correctly progresses from stereotype to prejudice to discrimination?",
       "choices": [
         "“Artists are lazy.” Disliking artists. Refusing to rent a room to an artist.",
         "Disliking artists. “Artists are lazy.” Refusing to rent a room to an artist.",
@@ -537,7 +537,7 @@
       "choiceExplanations": [
         "This shows the bias but not how to reduce it.",
         "The finding shows that a shared goal, one that needs both groups, can improve attitudes between them.",
-        "This is about competition. It does not show that working together helps.",
+        "This concerns competition. It does not show that working together helps.",
         "This is not about attitudes toward another group."
       ],
       "nearMissIndex": 2,

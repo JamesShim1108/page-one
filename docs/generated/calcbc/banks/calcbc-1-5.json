@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -359,10 +359,10 @@
         "This uses f(2) = 5 in place of the limit of f.",
         "This drops the negative sign on the limit of g.",
         "lim x→2 f(x) = 3 and lim x→2 g(x) = −1, so the product has limit −3.",
-        "Both f and g have limits at 2, so the product does too."
+        "Both f and g have limits at 2, so the product does as well."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Read the open circle for the limit and not the filled one.",
+      "distinguisher": "Read the open circle for the limit rather than the filled one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -445,7 +445,7 @@
         "The inside approaches 9, and f is continuous at 9, so the limit is f(9) = √9 + 1 = 4."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The outer function acts on what g approaches and not on what x approaches.",
+      "distinguisher": "The outer function acts on what g approaches rather than on what x approaches.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -469,8 +469,8 @@
       "correctAnswer": 2,
       "explanation": "The quotient law needs a nonzero denominator limit. With 0/0 the result depends on the functions.",
       "choiceExplanations": [
-        "This happens for some pairs, such as f = g, but not for all.",
-        "This happens for some pairs, such as f(x) = x² and g(x) = x at a = 0.",
+        "This occurs for some pairs, such as f = g, but not for all.",
+        "This occurs for some pairs, such as f(x) = x² and g(x) = x at a = 0.",
         "The quotient law needs a nonzero denominator limit. With 0/0 the result depends on the functions.",
         "For many pairs the limit exists, so this cannot be concluded."
       ],
@@ -489,7 +489,7 @@
       "concept": "limit-laws",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "Neither lim x→0 f(x) nor lim x→0 g(x) exists. Which statement about lim x→0 (f(x) + g(x)) is true?",
+      "prompt": "Neither lim x→0 f(x) nor lim x→0 g(x) exists. Which of the following statements about lim x→0 (f(x) + g(x)) is true?",
       "choices": [
         "It cannot exist.",
         "It must exist.",
@@ -535,7 +535,7 @@
         "The limit still exists, because the inside approaches 2 only from above and f settles on one height."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask whether the inside ever equals 2 for x near 0. Here it does not.",
+      "distinguisher": "Determine whether the inside ever equals 2 for x near 0. Here it does not.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

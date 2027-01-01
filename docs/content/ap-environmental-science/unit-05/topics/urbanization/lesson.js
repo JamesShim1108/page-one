@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("5.10", {
-  summary:
-    "Rain that falls on a field sinks in. Rain that falls on a parking lot has only one place to go.",
+  summary: "How urbanization affects the water cycle, the carbon cycle, and land use.",
   minutes: 7,
   learningGoals: ["EIN-2.M Describe the effects of urbanization on the environment."],
   bigIdea:

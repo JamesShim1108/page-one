@@ -43,13 +43,13 @@ export const bank = build("2.6", [
     ],
     "C",
     "It was added after Franklin Roosevelt had won four elections.",
-    "Think about which president’s career led to it.",
+    "Consider which president’s career led to it.",
   ),
   question(
     "two-views",
     1,
     "easy",
-    "Which statement fits a limited view of presidential power?",
+    "Which of the following statements fits a limited view of presidential power?",
     [
       [
         "A president may do anything that the Constitution does not forbid.",
@@ -66,7 +66,7 @@ export const bank = build("2.6", [
       ],
     ],
     "A",
-    "The power has to be given before it can be used.",
+    "The power must be given before it can be used.",
     "One view asks where it is allowed. The other asks where it is forbidden.",
   ),
   question(
@@ -82,7 +82,7 @@ export const bank = build("2.6", [
       ["It says that one person can act faster and more secretly than a group.", null],
       [
         "It says that one person is less likely to make a mistake.",
-        "He writes of speed and secrecy and not of being right.",
+        "He writes of speed and secrecy rather than of being right.",
       ],
       [
         "It says that the people would prefer to have a king instead of a president.",
@@ -111,7 +111,7 @@ export const bank = build("2.6", [
       ],
       [
         "Voters are choosing members of the House.",
-        "This has nothing to do with the executive.",
+        "This is unrelated to the executive.",
       ],
     ],
     "B",
@@ -141,13 +141,13 @@ export const bank = build("2.6", [
     ],
     "A",
     "The Civil War, the Great Depression, and the attacks of 2001 all led to wider claims of power.",
-    "Think of the presidents who are linked with a crisis.",
+    "Consider the presidents who are linked with a crisis.",
   ),
   question(
     "push-back",
     1,
     "hard",
-    "In 1952, the Supreme Court ruled that President Truman could not take over steel mills without a law. Which idea does this best show?",
+    "In 1952, the Supreme Court ruled that President Truman could not take over steel mills without a law. Which idea does this illustrate?",
     [
       ["The Court may command the armed forces in a war.", "It has no such power."],
       ["The president may never act on the economy.", "The ruling did not go this far."],
@@ -177,7 +177,7 @@ export const bank = build("2.6", [
       ],
       [
         "No. 70 calls for a weak president, and No. 51 calls for a strong one.",
-        "No. 70 calls for a strong one, and No. 51 is about checks.",
+        "No. 70 calls for a strong one, and No. 51 concerns checks.",
       ],
       [
         "No. 51 was written to prove that No. 70 was mistaken about the executive.",
@@ -186,6 +186,6 @@ export const bank = build("2.6", [
     ],
     "C",
     "Hamilton explains why the office should be strong, and Madison explains how strength is kept in bounds.",
-    "Look for a sentence that makes the two fit together.",
+    "Identify a sentence that makes the two fit together.",
   ),
 ]);

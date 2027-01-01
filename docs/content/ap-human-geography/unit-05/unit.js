@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "Where our food comes from, how farming changed the land, and who gains and loses from the way we eat.",
+    "Examine the origins of agriculture, its effects on the land, and the distribution of its benefits and costs.",
   quizzes: [
     {
       id: "hug-5-practice",

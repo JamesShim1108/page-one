@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -260,10 +260,10 @@
     "title": "Independent Events and Unions of Events",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Two events are independent if news about one is no news about the other."
+    "summary": "How to determine whether events are independent, and how to find the probability of a union."
   },
   "framework": null,
-  "contentRevision": "12392848f36fd5ac",
+  "contentRevision": "bcb27d30aeeb28bf",
   "questions": [
     {
       "id": "stats-2-7-q01",
@@ -339,12 +339,12 @@
         "A coin lands on heads, and a die shows a 6."
       ],
       "correctAnswer": 3,
-      "explanation": "The coin tells you nothing about the die.",
+      "explanation": "The coin indicates nothing about the die.",
       "choiceExplanations": [
         "Rain makes wet grass more likely.",
         "The two are linked.",
         "The first card changes what is left.",
-        "The coin tells you nothing about the die."
+        "The coin indicates nothing about the die."
       ],
       "nearMissIndex": 2,
       "distinguisher": "In which pair does one event give no news about the other?",
@@ -374,7 +374,7 @@
         "The groups have different sizes. Compare proportions.",
         "42/140 = 0.30, and 90/300 = 0.30. Knowing the grade does not change the probability.",
         "This shows that they are not mutually exclusive.",
-        "This is about grades only."
+        "This concerns grades only."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Compare a conditional probability with the overall one.",
@@ -515,7 +515,7 @@
       "concept": "not-the-same",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "P(A) = 0.4, P(B) = 0.5, and P(A ∪ B) = 0.7. Which statement is true?",
+      "prompt": "P(A) = 0.4, P(B) = 0.5, and P(A ∪ B) = 0.7. Which of the following statements is true?",
       "choices": [
         "A and B are mutually exclusive but not independent.",
         "A and B are neither independent nor mutually exclusive.",
@@ -525,7 +525,7 @@
       "correctAnswer": 3,
       "explanation": "The overlap is 0.4 + 0.5 − 0.7 = 0.2, and 0.4 × 0.5 = 0.2.",
       "choiceExplanations": [
-        "The overlap is 0.2 and not 0.",
+        "The overlap is 0.2 rather than 0.",
         "Compare the overlap with 0.4 × 0.5.",
         "Events with probabilities greater than 0 cannot be both.",
         "The overlap is 0.4 + 0.5 − 0.7 = 0.2, and 0.4 × 0.5 = 0.2."

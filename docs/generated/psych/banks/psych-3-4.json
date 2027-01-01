@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "description": "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
     "quizzes": [
       {
         "id": "psych-3-practice",
@@ -205,7 +205,7 @@
       "title": "Themes and Methods in Developmental Psychology",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "The big questions about how people change, and two ways to study them."
+      "summary": "The major themes of developmental psychology, and the use of cross-sectional and longitudinal research."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Cognitive Development Across the Lifespan",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "How thinking changes from infancy to old age, in stages and with help from others."
+    "summary": "How cognitive abilities change throughout life, according to major theories of development."
   },
   "framework": null,
-  "contentRevision": "e3eeb57dbfb8f50a",
+  "contentRevision": "9b8f68ac1ed9a7f6",
   "questions": [
     {
       "id": "psych-3-4-q01",
@@ -249,7 +249,7 @@
       "correctAnswer": 3,
       "explanation": "The baby knows that the toy still exists, although it is out of sight.",
       "choiceExplanations": [
-        "Conservation is about amounts that change shape.",
+        "Conservation concerns amounts that change shape.",
         "This is difficulty taking another person’s point of view.",
         "This is abstract thinking and comes much later.",
         "The baby knows that the toy still exists, although it is out of sight."
@@ -269,7 +269,7 @@
       "concept": "schemas",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A toddler who knows the word “car” points to a truck and says “car.” What is this an example of?",
+      "prompt": "A toddler who knows the word “car” points to a truck and says “car.” Of which concept is this an example?",
       "choices": [
         "Assimilation",
         "Accommodation",
@@ -285,7 +285,7 @@
         "The child does not say that the truck has feelings."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "If the schema stays the same, it is assimilation. If it changes, it is accommodation.",
+      "distinguisher": "If the schema remains the same, it is assimilation. If it changes, it is accommodation.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -329,7 +329,7 @@
       "concept": "piagets-stages",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "During a phone call, Grandma asks four-year-old Max whether he is wearing a hat. Max nods. Which characteristic of Piaget’s preoperational stage does this show?",
+      "prompt": "During a phone call, Grandma asks four-year-old Max whether he is wearing a hat. Max nods. Which characteristic of Piaget’s preoperational stage does this illustrate?",
       "choices": [
         "Animism",
         "Egocentrism",
@@ -359,7 +359,7 @@
       "concept": "schemas",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Priya thought that all birds could fly. After reading about penguins, she decides that some birds cannot. Which process does this show?",
+      "prompt": "Priya thought that all birds could fly. After reading about penguins, she decides that some birds cannot. Which process does this illustrate?",
       "choices": [
         "Assimilation",
         "Animism",
@@ -371,11 +371,11 @@
       "choiceExplanations": [
         "Her idea of a bird changed. Assimilation would leave it the same.",
         "This is a belief that objects have feelings.",
-        "This is about things that are out of sight.",
+        "This concerns things that are out of sight.",
         "She changed her schema for birds to fit new information."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask whether the category itself is different after the experience.",
+      "distinguisher": "Determine whether the category itself is different after the experience.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -389,7 +389,7 @@
       "concept": "piagets-stages",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Based on the table, which statement is best supported?",
+      "prompt": "Based on the table, which of the following statements is best supported?",
       "choices": [
         "No four-year-olds understand conservation.",
         "All children understand conservation by age 8.",
@@ -405,7 +405,7 @@
         "The percentages rise gradually with age."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Read the numbers and not the theory. The rise is gradual, although Piaget described separate stages.",
+      "distinguisher": "Read the numbers rather than the theory. The rise is gradual, although Piaget described separate stages.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -479,12 +479,12 @@
         "remembering a list of random numbers quickly."
       ],
       "correctAnswer": 0,
-      "explanation": "Vocabulary is part of crystallized intelligence, which stays fairly stable.",
+      "explanation": "Vocabulary is part of crystallized intelligence, which remains fairly stable.",
       "choiceExplanations": [
-        "Vocabulary is part of crystallized intelligence, which stays fairly stable.",
+        "Vocabulary is part of crystallized intelligence, which remains fairly stable.",
         "This is fluid intelligence, which tends to decline.",
         "Reaction time slows with age.",
-        "Tasks that need speed and new material usually get harder."
+        "Tasks that need speed and new material usually become harder."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Crystallized means built up over years. Fluid means quick and new.",
@@ -512,12 +512,12 @@
       "explanation": "She thinks that spreading out the row changes the number, and she does not use the fact that it can be pushed back.",
       "choiceExplanations": [
         "She knows that the coins exist, and scaffolding is something that a helper provides.",
-        "Neither one is about number.",
+        "Neither one concerns number.",
         "These are processes that people use at every age.",
         "She thinks that spreading out the row changes the number, and she does not use the fact that it can be pushed back."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Two ideas are missing: the amount stays the same, and the action can be undone.",
+      "distinguisher": "Two ideas are missing: the amount remains the same, and the action can be undone.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -543,11 +543,11 @@
       "choiceExplanations": [
         "Longer looking suggests that babies expected the object to be there.",
         "If babies are surprised by a vanished object, they may understand object permanence earlier than he thought.",
-        "The finding is about timing and not about the order.",
+        "The finding concerns timing rather than the order.",
         "The finding does not compare ways of learning."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Match the size of the claim to the evidence. The ages may be wrong even if the order is right.",
+      "distinguisher": "Match the size of the claim to the evidence. The ages may be wrong even if the order is correct.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

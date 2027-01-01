@@ -55,7 +55,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explains the evidence",
-            "Earn the point for saying why the evidence supports the claim, and not only repeating it.",
+            "Earn the point for stating why the evidence supports the claim, and not only repeating it.",
           ],
           [
             "Applies a concept",
@@ -85,7 +85,7 @@ export const writingQuizzes = [
         points: [
           [
             "Explains the evidence",
-            "Earn the point for saying why this evidence supports the claim.",
+            "Earn the point for stating why this evidence supports the claim.",
           ],
           [
             "Applies a different concept",

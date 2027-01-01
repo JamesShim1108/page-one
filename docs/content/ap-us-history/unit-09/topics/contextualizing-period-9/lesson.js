@@ -3,7 +3,7 @@ import { order, section, sort, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.1", {
   summary:
-    "From 1980 to today: a conservative turn, a world with one superpower, and a computer in every pocket. How do you study a period that has not ended?",
+    "The context for Period 9: the growth of conservatism, the end of the Cold War, and technological change since 1980.",
   minutes: 7,
   goals: [
     "Name three large shifts since 1980.",

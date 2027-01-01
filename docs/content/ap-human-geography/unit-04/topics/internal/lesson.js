@@ -2,7 +2,7 @@ import { image, lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("4.6", {
   summary:
-    "Fifty voters, five districts, and three maps. The same people can elect three different governments.",
+    "How voting districts, redistricting, and gerrymandering affect election results.",
   minutes: 8,
   learningGoals: [
     "IMP-4.B Explain the nature and function of international and internal boundaries, including voting districts.",

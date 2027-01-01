@@ -127,7 +127,7 @@ export const writingQuizzes = [
           prove:
             "She calls them “murderous wretches” who went on “burning, and destroying,” and she describes only what they did to the people of Lancaster.",
           explain:
-            "As a colonist who lived through the attack, she saw the war as an assault on her family and community, so her account leaves out the Native perspective.",
+            "As a colonist who lived through the attack, she saw the war as an assault on her family and community, so her account omits the Native perspective.",
         },
         alternatives:
           "A response can also point out that she describes the attack as a personal catastrophe, calling it the “dolefulest day,” if it explains how that shapes her portrayal.",

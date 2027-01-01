@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.16", {
-  summary:
-    "More than half of the seafood that people eat is now raised on farms and not caught in the wild.",
+  summary: "The benefits and environmental costs of aquaculture.",
   minutes: 5,
   learningGoals: ["STB-1.F Describe the benefits and drawbacks of aquaculture."],
   bigIdea:

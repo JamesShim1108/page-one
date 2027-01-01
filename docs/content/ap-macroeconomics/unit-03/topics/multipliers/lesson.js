@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
-  summary:
-    "Spend a dollar, and the economy may grow by four. Follow the dollar to see how.",
+  summary: "How to calculate the spending and tax multipliers.",
   minutes: 11,
   learningGoals: [
     "MOD-2.B Define the multipliers, the MPC, and the MPS, and use them to calculate changes in real GDP.",

@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
-  summary: "How f″ shows which way a graph bends.",
+  summary: "How the second derivative determines the concavity of a graph.",
   minutes: 11,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

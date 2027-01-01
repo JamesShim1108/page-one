@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 5–10%",
   status: "ready",
   description:
-    "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
   quizzes: [
     {
       id: "calcab-3-practice",

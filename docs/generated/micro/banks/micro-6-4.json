@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Market Failure and the Role of Government",
     "period": "AP Exam weighting 8–13%",
     "status": "ready",
-    "description": "Find out when a market makes too much or too little, and what can be done about it.",
+    "description": "Identify when markets produce inefficient quantities, and evaluate the policies that can correct them.",
     "quizzes": [
       {
         "id": "micro-6-practice",
@@ -189,7 +189,7 @@
       "title": "Socially Efficient and Inefficient Market Outcomes",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "The invisible hand works well. This unit is about when it misses."
+      "summary": "How to distinguish socially efficient outcomes from inefficient ones, and what causes market failure."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "The Effects of Government Intervention in Different Market Structures",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "The same price ceiling can empty the shelves in one market and fill them in another."
+    "summary": "How government policies affect efficiency in different market structures."
   },
   "framework": null,
-  "contentRevision": "cc23ab85c8fd6d38",
+  "contentRevision": "9c9eada7cebd595d",
   "questions": [
     {
       "id": "micro-6-4-q01",
@@ -231,12 +231,12 @@
       "concept": "lump",
       "difficulty": "easy",
       "skill": "principles-and-models",
-      "prompt": "A monopoly must pay a lump-sum tax. It stays in business. What happens in the short run?",
+      "prompt": "A monopoly must pay a lump-sum tax. It remains in business. What happens in the short run?",
       "choices": [
         "Its price rises, and its output falls.",
         "Its profit falls, and nothing else changes.",
-        "Its output falls, and its price stays the same.",
-        "Its price rises, and its output stays the same."
+        "Its output falls, and its price remains the same.",
+        "Its price rises, and its output remains the same."
       ],
       "correctAnswer": 1,
       "explanation": "A lump-sum tax is a fixed cost, so MR = MC at the same quantity.",
@@ -303,7 +303,7 @@
       "choiceExplanations": [
         "At G, the price equals ATC, so economic profit is zero.",
         "Here the price is below ATC, so the company has a loss.",
-        "This gives the quantity at F and not a price on demand.",
+        "This gives the quantity at F rather than a price on demand.",
         "This is the company’s own choice, with a profit."
       ],
       "nearMissIndex": 3,
@@ -419,7 +419,7 @@
       "concept": "natural",
       "difficulty": "medium",
       "skill": "interpretation",
-      "prompt": "How large a lump-sum subsidy does the company need to stay in business at the socially optimal price?",
+      "prompt": "How large a lump-sum subsidy does the company need to remain in business at the socially optimal price?",
       "choices": [
         "$3",
         "$64",
@@ -649,7 +649,7 @@
       "choiceExplanations": [
         "MC falls to $4. 40 − 2Q = 4 gives Q = 18, and the price is 40 − 18 = $22.",
         "Subtract 18 from 40.",
-        "A subsidy of $6 raises the quantity by 3 and not by 6.",
+        "A subsidy of $6 raises the quantity by 3 rather than by 6.",
         "This is the result without the subsidy."
       ],
       "nearMissIndex": 1,

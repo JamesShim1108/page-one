@@ -29,7 +29,7 @@ export const bank = build("1.6", [
       ["Synesthesia", "This is when one sense triggers an experience in another."],
     ],
     "A",
-    "Sensitivity falls when a stimulus stays the same.",
+    "Sensitivity falls when a stimulus remains the same.",
     "The smell is still detectable. Her response to it faded because it did not change.",
   ),
   question(
@@ -78,7 +78,7 @@ export const bank = build("1.6", [
     ],
     "B",
     "Each addition is 2 percent of the starting weight, and 2 percent of 600 is 12. This fits Weber's law.",
-    "Look for a constant proportion, not a constant amount.",
+    "Identify a constant proportion, not a constant amount.",
     weightTable,
   ),
   question(
@@ -103,7 +103,7 @@ export const bank = build("1.6", [
     "hearing",
     1,
     "medium",
-    "After years of work beside loud engines, a mechanic has damaged hair cells in his inner ear. What kind of hearing loss does he have?",
+    "After years of work beside loud engines, a mechanic has damaged hair cells in his inner ear. What type of hearing loss does he have?",
     [
       ["Conduction deafness", "This comes from a problem in the outer or middle ear."],
       ["Sensorineural deafness", null],
@@ -115,13 +115,13 @@ export const bank = build("1.6", [
     ],
     "A",
     "Sensorineural deafness follows damage to the hair cells or the auditory nerve.",
-    "Ask where the problem is: a blocked path is conduction, and damaged cells or nerves are sensorineural.",
+    "Determine where the problem is: a blocked path is conduction, and damaged cells or nerves are sensorineural.",
   ),
   question(
     "chemical-senses",
     1,
     "medium",
-    "Which statement about smell is correct?",
+    "Which of the following statements about smell is correct?",
     [
       [
         "Its signals pass through the thalamus before any other area",
@@ -146,7 +146,7 @@ export const bank = build("1.6", [
     [
       [
         "Rubbing repairs the damaged tissue quickly",
-        "The theory is about signals and not about healing.",
+        "The theory concerns signals rather than healing.",
       ],
       [
         "Rubbing makes warm and cold receptors work together",
@@ -178,7 +178,7 @@ export const bank = build("1.6", [
         "This is the just-noticeable difference.",
       ],
       [
-        "The tone that people stop noticing after a while",
+        "The tone that people stop noticing after some time",
         "This describes sensory adaptation.",
       ],
     ],
@@ -190,7 +190,7 @@ export const bank = build("1.6", [
     "hearing",
     4,
     "hard",
-    "Some neurons cannot fire faster than about 1,000 times a second, yet people hear tones with much higher frequencies. Which claim do these facts best support?",
+    "Some neurons cannot fire faster than about 1,000 times a second, yet people hear tones with much higher frequencies. Which of the following claims do these facts best support?",
     [
       [
         "Frequency theory alone explains all of human hearing",

@@ -20,7 +20,7 @@ export const bank = build("1.5", [
     "separate",
     3,
     "easy",
-    "At the same moment, one ball is dropped and another is thrown horizontally at 15 m/s from the same height. Ignore air resistance. Which one reaches the level ground first?",
+    "At the same moment, one ball is dropped and another is thrown horizontally at 15 m/s from the same height. Air resistance is negligible. Which one reaches the level ground first?",
     [
       [
         "The dropped ball, because its path is shorter",
@@ -56,10 +56,10 @@ export const bank = build("1.5", [
     "solve",
     3,
     "medium",
-    "A ball is thrown at an angle from level ground. Ignore air resistance. What is true at the highest point of its path?",
+    "A ball is thrown at an angle from level ground. Air resistance is negligible. What is true at the highest point of its path?",
     [
       ["Its velocity is zero.", "Only the vertical part is zero."],
-      ["Its acceleration is zero.", "Gravity acts during the whole flight."],
+      ["Its acceleration is zero.", "Gravity acts during the entire flight."],
       ["Its velocity is horizontal, and its acceleration is down.", null],
       [
         "Its velocity and acceleration point in the same direction.",
@@ -68,7 +68,7 @@ export const bank = build("1.5", [
     ],
     "A",
     "At the top v_y = 0, but v_x has not changed. The acceleration is 10 m/s² down at every point.",
-    "Look at the two components one at a time.",
+    "Consider the two components one at a time.",
   ),
   question(
     "compare",
@@ -128,7 +128,7 @@ export const bank = build("1.5", [
       ["17 m/s", "This adds 12 and 5. Perpendicular components do not add like that."],
       ["13 m/s", null],
       ["5.0 m/s", "This is only the vertical part."],
-      ["12 m/s", "This leaves out the vertical velocity."],
+      ["12 m/s", "This omits the vertical velocity."],
     ],
     "C",
     "v_x = 12 m/s and v_y = 10 × 0.50 = 5.0 m/s. The speed is √(12² + 5.0²) = 13 m/s.",
@@ -157,7 +157,10 @@ export const bank = build("1.5", [
     [
       ["2D", null],
       ["4D", "The time depends on the square root of the height."],
-      ["16D", "Squaring the height goes the wrong way. Solve h = ½gt² for t."],
+      [
+        "16D",
+        "Squaring the height is the reverse of the correct step. Solve h = ½gt² for t.",
+      ],
       ["D", "A higher cliff gives more time, so the ball goes farther."],
     ],
     "B",

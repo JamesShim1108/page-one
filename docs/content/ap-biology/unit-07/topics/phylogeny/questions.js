@@ -105,11 +105,11 @@ export const bank = build("7.9", [
     "kinds",
     6,
     "medium",
-    "A student says that two species are close relatives because they are next to each other at the tips of a tree. What is wrong with this?",
+    "A student says that two species are close relatives because they are next to each other at the tips of a tree. What is the error in this reasoning?",
     [
       ["Species at the tips are always extinct.", "They are usually living."],
       ["Branches can be turned at a node without changing the meaning.", null],
-      ["Only the length of the names matters.", "The names have nothing to do with it."],
+      ["Only the length of the names matters.", "The names are unrelated to it."],
       [
         "Species that are next to each other at the tips are never related.",
         "Sometimes they are.",
@@ -117,7 +117,7 @@ export const bank = build("7.9", [
     ],
     "C",
     "Order along the tips can be changed freely. What counts is how recently the two share a node.",
-    "Think of a mobile that hangs from the ceiling. What changes when it turns, and what does not?",
+    "Consider a mobile that hangs from the ceiling. What changes when it turns, and what does not?",
   ),
   question(
     "build",
@@ -185,7 +185,7 @@ export const bank = build("7.9", [
     [
       ["48 million years ago", "Divide by the rate. Do not multiply."],
       ["24 million years ago", "There are 2 differences for each million years."],
-      ["2 million years ago", "This is the rate and not the answer."],
+      ["2 million years ago", "This is the rate rather than the answer."],
       ["12 million years ago", null],
     ],
     "C",

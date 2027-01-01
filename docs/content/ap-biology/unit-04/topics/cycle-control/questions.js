@@ -26,15 +26,15 @@ export const bank = build("4.6", [
         "A checkpoint can only slow a cell down.",
       ],
       ["To make sure that one stage is finished before the next begins", null],
-      ["To cut the number of chromosomes in half", "This happens in meiosis."],
+      ["To cut the number of chromosomes in half", "This occurs in meiosis."],
       [
         "To give the cell enough time to take in some water",
         "Water is not what is checked.",
       ],
     ],
     "A",
-    "The cell goes on only if conditions have been met. Otherwise, it stops and repairs the problem.",
-    "Think of a guard at a gate and not of an engine.",
+    "The cell proceeds only if conditions have been met. Otherwise, it stops and repairs the problem.",
+    "Think of a guard at a gate rather than of an engine.",
   ),
   question(
     "checkpoints",
@@ -49,7 +49,7 @@ export const bank = build("4.6", [
     ],
     "A",
     "If one chromosome were not attached, one new cell would get too many and the other too few.",
-    "Ask what has to be true just before the chromatids are pulled apart.",
+    "Determine what has to be true just before the chromatids are pulled apart.",
   ),
   question(
     "cyclins",
@@ -80,7 +80,7 @@ export const bank = build("4.6", [
     ],
     "D",
     "The amount of protein Y does not change, so its activity depends on protein X, which is highest at the start of M.",
-    "Having the kinase is not enough. Ask when it has the most partners.",
+    "Having the kinase is not enough. Determine when it has the most partners.",
     levels,
   ),
   question(
@@ -102,17 +102,17 @@ export const bank = build("4.6", [
     ],
     "B",
     "The loss of one cell is better for the organism than a line of cells with damaged DNA.",
-    "Ask what is best for the whole organism and not for the one cell.",
+    "Determine what is best for the entire organism rather than for the one cell.",
   ),
   question(
     "failure",
     6,
     "medium",
-    "In some tumors, both copies of the gene for p53 are broken. Why does this help the tumor to grow?",
+    "In some tumors, both copies of the gene for p53 are nonfunctional. Why does this promote tumor growth?",
     [
       [
         "p53 normally makes the cell divide, and now it does so faster.",
-        "p53 is a brake and not an engine.",
+        "p53 is a brake rather than an engine.",
       ],
       [
         "p53 normally carries food to the cell, and now the cell needs less.",
@@ -126,7 +126,7 @@ export const bank = build("4.6", [
     ],
     "A",
     "p53 stops the cycle when DNA is damaged, or starts apoptosis. Without it, damaged cells go on dividing.",
-    "A tumor suppressor does what its name says. Ask what is lost when it is gone.",
+    "A tumor suppressor does what its name says. Determine what is lost when it is gone.",
   ),
   question(
     "cyclins",
@@ -136,7 +136,7 @@ export const bank = build("4.6", [
     [
       [
         "The cell will stop in G1, because protein X is missing.",
-        "Protein X stays high, so it is not missing.",
+        "Protein X remains high, so it is not missing.",
       ],
       ["Protein Y will stay active when it should have been switched off.", null],
       [
@@ -145,19 +145,19 @@ export const bank = build("4.6", [
       ],
       [
         "The cell will copy its DNA without any kinase activity at all.",
-        "There would be more kinase activity and not less.",
+        "There would be more kinase activity rather than less.",
       ],
     ],
     "A",
-    "Protein X switches protein Y on. If X is not removed, Y goes on adding phosphates, and the normal order of the cycle is upset.",
-    "Ask what the drop from 100 to 3 normally does to protein Y.",
+    "Protein X switches protein Y on. If X is not removed, Y continues adding phosphates, and the normal order of the cycle is upset.",
+    "Determine what the drop from 100 to 3 normally does to protein Y.",
     levels,
   ),
   question(
     "failure",
     6,
     "hard",
-    "A drug holds spindle fibers in place so that chromatids cannot separate. In a trial, many tumor cells stopped in M and then died. Which explanation fits best?",
+    "A drug holds spindle fibers in place so that chromatids cannot separate. In a trial, many tumor cells stopped in M and then died. Which explanation is most appropriate?",
     [
       [
         "The drug damaged the DNA, so the cells stopped before they copied it.",
@@ -177,7 +177,7 @@ export const bank = build("4.6", [
       ],
     ],
     "A",
-    "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is stuck there may start its own death.",
+    "The checkpoint does not let a cell go on until the chromosomes are ready to separate. A cell that is arrested there may start its own death.",
     "Use the clue in the question: in which stage did the cells stop?",
   ),
 ]);

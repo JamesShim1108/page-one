@@ -51,7 +51,7 @@ export const bank = {
         "Unrealistic targets and diverted labor caused mass starvation.",
         "The Nationalists were defeated in 1949.",
         "Harvests fell sharply.",
-        "Land stayed in collective hands.",
+        "Land remained in collective hands.",
       ],
       nearMissIndex: 2,
       distinguisher:
@@ -274,7 +274,7 @@ export const bank = {
       sourceIds: ["ced-topic-8-4"],
       choiceExplanations: [
         "Neither joined the Warsaw Pact.",
-        "Castro stayed in power.",
+        "Castro remained in power.",
         "Both seized land, and both conflicted with US businesses and policy.",
         "Castro led Cuba's revolution.",
       ],

@@ -2,7 +2,7 @@ import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.2", {
   summary:
-    "Why does a welder earn more this year? Look at what welders make, and at who else can weld.",
+    "What shifts the supply of and demand for labor and other factors of production.",
   minutes: 7,
   learningGoals: [
     "PRD-4.B Explain how changes in the determinants of factor demand and factor supply affect a factor market.",

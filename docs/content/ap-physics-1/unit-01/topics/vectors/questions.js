@@ -5,16 +5,16 @@ export const bank = build("1.1", [
     "kinds",
     3,
     "easy",
-    "Which of these is a vector?",
+    "Which of the following is a vector?",
     [
       ["A mass of 3 kg", "Mass has a size and no direction."],
       ["A displacement of 6 m to the west", null],
       ["A time of 4 s", "Time does not point anywhere in space."],
-      ["A speed of 12 m/s", "Speed is only the size of a velocity."],
+      ["A speed of 12 m/s", "Speed is only the magnitude of a velocity."],
     ],
     "D",
     "A vector has a size and a direction, and “to the west” is a direction.",
-    "Look for the one that says which way.",
+    "Identify the one that says which way.",
   ),
   question(
     "signs",
@@ -41,7 +41,7 @@ export const bank = build("1.1", [
     "signs",
     3,
     "medium",
-    "Up is positive. Ball A has a velocity of −14 m/s, and ball B has a velocity of +9 m/s. Which statement is correct?",
+    "Up is positive. Ball A has a velocity of −14 m/s, and ball B has a velocity of +9 m/s. Which of the following statements is correct?",
     [
       ["Ball A is faster, and it is moving down.", null],
       [
@@ -59,18 +59,18 @@ export const bank = build("1.1", [
     ],
     "D",
     "The speeds are 14 m/s and 9 m/s. The minus sign says that ball A moves down.",
-    "What does the minus sign tell you, and what does the number tell you?",
+    "What does the minus sign indicate, and what does the number indicate?",
   ),
   question(
     "arrows",
     1,
     "easy",
-    "Vector P is drawn as an arrow 4 cm long that points left, and it stands for 20 m/s. With the same scale, how would you draw a velocity of 30 m/s to the right?",
+    "Vector P is drawn as an arrow 4 cm long that points left, and it stands for 20 m/s. Using the same scale, how should a velocity of 30 m/s to the right be drawn?",
     [
-      ["An arrow 4 cm long that points right", "The length has to grow with the speed."],
+      ["An arrow 4 cm long that points right", "The length must grow with the speed."],
       [
         "An arrow 6 cm long that points left",
-        "The length is right, but this arrow points the wrong way.",
+        "The length is correct, but this arrow points in the wrong direction.",
       ],
       ["An arrow 6 cm long that points right", null],
       [
@@ -79,7 +79,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "Each centimeter stands for 20 ÷ 4 = 5 m/s. So 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
+    "Each centimeter stands for 20 ÷ 4 = 5 m/s. Therefore, 30 m/s needs 30 ÷ 5 = 6 cm, and the arrow points right.",
     "Check both the length and the way it points.",
   ),
   question(
@@ -90,11 +90,11 @@ export const bank = build("1.1", [
     [
       [
         "Displacement +15 m, distance 115 m",
-        "The distance is right. Add the displacements again: 40 − 65 + 10.",
+        "The distance is correct. Add the displacements again: 40 − 65 + 10.",
       ],
       [
         "Displacement −15 m, distance 15 m",
-        "This gives the size of the displacement as the distance.",
+        "This gives the magnitude of the displacement as the distance.",
       ],
       [
         "Displacement 115 m, distance −15 m",
@@ -110,7 +110,7 @@ export const bank = build("1.1", [
     "signs",
     3,
     "medium",
-    "A student chooses up as positive and writes +15 m/s for a ball that is thrown up. Later in the same problem, she writes +10 m/s² for the acceleration due to gravity. What is wrong?",
+    "A student chooses up as positive and writes +15 m/s for a ball that is thrown up. Later in the same problem, she writes +10 m/s² for the acceleration due to gravity. What is the error?",
     [
       [
         "The first velocity should be negative, because gravity pulls the ball down.",
@@ -119,22 +119,22 @@ export const bank = build("1.1", [
       ["The acceleration should be −10 m/s², because it points down.", null],
       [
         "Both signs should be positive only while the ball is rising.",
-        "The choice of direction holds for the whole problem.",
+        "The choice of direction holds for the entire problem.",
       ],
       [
-        "Nothing is wrong, because gravity always has a positive sign.",
+        "There is no error, because gravity always has a positive sign.",
         "The sign depends on the direction that she chose as positive.",
       ],
     ],
     "A",
-    "Once up is positive, everything that points down is negative. Gravity points down during the whole flight.",
+    "Once up is positive, everything that points down is negative. Gravity points down during the entire flight.",
     "Which way does each of the two vectors point?",
   ),
   question(
     "kinds",
     3,
     "medium",
-    "A car goes around a circular track at a steady 40 m/s and returns to its starting point. Which of these quantities is not zero for the full lap?",
+    "A car travels around a circular track at a constant 40 m/s and returns to its starting point. Which of the following quantities is not zero for the full lap?",
     [
       [
         "Its displacement",
@@ -148,7 +148,7 @@ export const bank = build("1.1", [
       ],
     ],
     "B",
-    "Distance adds up the whole path, so it equals the length of the track.",
+    "Distance includes the entire path, so it equals the length of the track.",
     "Which quantity cares about the path?",
   ),
   question(

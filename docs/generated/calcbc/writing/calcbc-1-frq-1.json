@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -352,14 +352,14 @@
         "field": "b",
         "label": "(b) Value of k",
         "points": 1,
-        "guidance": "Earn the point for solving 3k − 1 = 5 to get k = 2."
+        "guidance": "Earn the point for solving 3k − 1 = 5 to obtain k = 2."
       },
       {
         "id": "b-p3",
         "field": "b",
         "label": "(b) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that with k = 2 the two one-sided limits are equal and that they equal f(3)."
+        "guidance": "Earn the point for stating that with k = 2 the two one-sided limits are equal and that they equal f(3)."
       },
       {
         "id": "c-p1",
@@ -380,7 +380,7 @@
         "field": "d",
         "label": "(d) Continuity",
         "points": 1,
-        "guidance": "Earn the point for saying that h is continuous on [1, 2], for example because it is a polynomial."
+        "guidance": "Earn the point for stating that h is continuous on [1, 2], for example because it is a polynomial."
       },
       {
         "id": "d-p2",
@@ -390,13 +390,13 @@
         "guidance": "Earn the point for h(1) = −3 and h(2) = 5, and for concluding that 0 is between them, so such a c exists."
       }
     ],
-    "modelResponse": "(a) For x < 3, f(x) = (x − 3)(x + 2)/(x − 3) = x + 2. So the limit from the left is 3 + 2 = 5.\n\n(b) From the right, f(x) = kx − 1 approaches 3k − 1, and f(3) = 3k − 1. Setting 3k − 1 = 5 gives k = 2. With k = 2, the limit from the left is 5, the limit from the right is 5, and f(3) = 5. The limit equals the value of the function, so f is continuous at x = 3.\n\n(c) As x approaches ∞ or −∞, g(x) approaches 6/2 = 3, so y = 3 is a horizontal asymptote. The denominator 2x² − 8 is 0 at x = 2 and x = −2. The numerator is 26 at x = 2 and 22 at x = −2, so neither is a hole. The vertical asymptotes are x = 2 and x = −2.\n\n(d) h is a polynomial, so it is continuous on [1, 2]. h(1) = −3 and h(2) = 5. Because 0 is between −3 and 5, the Intermediate Value Theorem says that h(c) = 0 for some c with 1 < c < 2.",
+    "modelResponse": "(a) For x < 3, f(x) = (x − 3)(x + 2)/(x − 3) = x + 2. Therefore, the limit from the left is 3 + 2 = 5.\n\n(b) From the right, f(x) = kx − 1 approaches 3k − 1, and f(3) = 3k − 1. Setting 3k − 1 = 5 gives k = 2. With k = 2, the limit from the left is 5, the limit from the right is 5, and f(3) = 5. The limit equals the value of the function, so f is continuous at x = 3.\n\n(c) As x approaches ∞ or −∞, g(x) approaches 6/2 = 3, so y = 3 is a horizontal asymptote. The denominator 2x² − 8 is 0 at x = 2 and x = −2. The numerator is 26 at x = 2 and 22 at x = −2, so neither is a hole. The vertical asymptotes are x = 2 and x = −2.\n\n(d) h is a polynomial, so it is continuous on [1, 2]. h(1) = −3 and h(2) = 5. Because 0 is between −3 and 5, the Intermediate Value Theorem says that h(c) = 0 for some c with 1 < c < 2.",
     "alternateModel": "In (a), a table of values that approach 5 from the left supports an estimate, but factoring shows the exact limit. In (c), dividing the top and bottom of g by x² also shows that the limit is 3.",
     "commonErrors": [
       "Writing that the limit “equals 0/0” in part (a).",
       "Finding k in part (b) without mentioning f(3).",
       "Naming only x = 2 in part (c), because x² = 4 has two solutions.",
-      "Using the Intermediate Value Theorem in part (d) without saying that h is continuous."
+      "Using the Intermediate Value Theorem in part (d) without stating that h is continuous."
     ],
     "title": "Limits, continuity, and the IVT",
     "headline": "Find limits, make a function continuous, and justify a zero.",

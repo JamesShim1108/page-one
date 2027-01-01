@@ -9,7 +9,7 @@ export const bank = build("7.1", [
     [
       ["P = kt", "This says that P itself is proportional to t."],
       ["dP/dt = kP", null],
-      ["dP/dt = kt", "This makes the rate proportional to t and not to P."],
+      ["dP/dt = kt", "This makes the rate proportional to t rather than to P."],
       ["dP/dt = P + k", "“Proportional to” means multiplied by a constant."],
     ],
     "C",
@@ -23,7 +23,7 @@ export const bank = build("7.1", [
     "The rate at which a balloon’s volume V decreases is proportional to the square of its surface area S. If k is a positive constant, which equation models this?",
     [
       ["dV/dt = kS²", "V decreases, so its rate must be negative."],
-      ["V = −kS²", "This describes the volume and not its rate."],
+      ["V = −kS²", "This describes the volume rather than its rate."],
       ["dV/dt = −k/S²", "This would be inversely proportional."],
       ["dV/dt = −kS²", null],
     ],
@@ -35,7 +35,7 @@ export const bank = build("7.1", [
     "parts",
     2,
     "easy",
-    "Which of these is a differential equation?",
+    "Which of the following is a differential equation?",
     [
       ["dy/dx = 3xy", null],
       ["x² + y² = 25", "This relates x and y with no derivative."],
@@ -44,7 +44,7 @@ export const bank = build("7.1", [
     ],
     "C",
     "A differential equation has at least one derivative of an unknown function in it.",
-    "Look for a derivative.",
+    "Identify a derivative.",
   ),
   question(
     "words",
@@ -52,7 +52,10 @@ export const bank = build("7.1", [
     "medium",
     "The temperature H of soup in a room at 70°F falls at a rate proportional to the difference between H and 70. With k > 0, which equation models this?",
     [
-      ["dH/dt = −kH", "The rate depends on the difference from 70 and not on H alone."],
+      [
+        "dH/dt = −kH",
+        "The rate depends on the difference from 70 rather than on H alone.",
+      ],
       ["dH/dt = k(H − 70)", "H is above 70, so this rate would be positive."],
       ["dH/dt = −k(H − 70)", null],
       ["dH/dt = −k(70 − H)", "70 − H is negative, so this rate would be positive."],
@@ -69,7 +72,7 @@ export const bank = build("7.1", [
     [
       ["dW/dt = 5W − 0.02", "The 5 does not depend on W, and the leak does."],
       ["dW/dt = 5 + 0.02W", "Water that leaks out makes W smaller."],
-      ["W = 5t − 0.02W", "This gives an amount and not a rate."],
+      ["W = 5t − 0.02W", "This gives an amount rather than a rate."],
       ["dW/dt = 5 − 0.02W", null],
     ],
     "B",
@@ -82,10 +85,10 @@ export const bank = build("7.1", [
     "medium",
     "A rumor spreads through a school of 800 students. The rate at which the number N who have heard it grows is proportional to the product of N and the number who have not heard it. Which equation models this?",
     [
-      ["dN/dt = kN", "This leaves out the students who have not heard it."],
+      ["dN/dt = kN", "This omits the students who have not heard it."],
       ["dN/dt = kN(800 − N)", null],
       ["dN/dt = 800kN", "The number who have not heard it is 800 − N."],
-      ["dN/dt = k(800 − N)", "This leaves out the students who spread it."],
+      ["dN/dt = k(800 − N)", "This omits the students who spread it."],
     ],
     "C",
     "The number who have not heard it is 800 − N. A product of N and this number is N(800 − N).",
@@ -97,10 +100,10 @@ export const bank = build("7.1", [
     "hard",
     "For dP/dt = 0.3P − 60, for which values of P is the population decreasing?",
     [
-      ["P > 200", "Try P = 300: 90 − 60 is positive."],
+      ["P > 200", "Test P = 300: 90 − 60 is positive."],
       ["P < 60", "The rate is also negative for values such as P = 100."],
       ["P < 200", null],
-      ["P < 0.3", "This uses the constant and not the point where the rate is zero."],
+      ["P < 0.3", "This uses the constant rather than the point where the rate is zero."],
     ],
     "A",
     "The rate is zero when 0.3P = 60, so P = 200. For smaller P, the rate is negative.",
@@ -114,11 +117,11 @@ export const bank = build("7.1", [
     [
       ["1/day", null],
       ["grams per day", "These are the units of dy/dt."],
-      ["days", "k has to be per day and not days."],
+      ["days", "k must be per day rather than days."],
       ["grams", "k times grams has to give grams per day."],
     ],
     "B",
-    "The left side is in grams per day, and y is in grams. So k is in 1/day.",
-    "Units have to match on both sides. What times grams gives grams per day?",
+    "The left side is in grams per day, and y is in grams. Therefore, k is in 1/day.",
+    "Units must match on both sides. What times grams gives grams per day?",
   ),
 ]);

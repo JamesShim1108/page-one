@@ -18,7 +18,7 @@ export const bank = topicBank("1.7", [
     wrong: [
       [
         "The Spanish conquest of the Aztec Empire, which showed monarchs that overseas ventures could be profitable",
-        "The conquest of the Aztecs came after the first voyages, so it was a result of exploration and not its long-term cause.",
+        "The conquest of the Aztecs came after the first voyages, so it was a result of exploration rather than its long-term cause.",
       ],
       [
         "The Protestant Reformation, which divided Europe's Christians and encouraged Catholic monarchs to send explorers",
@@ -45,7 +45,7 @@ export const bank = topicBank("1.7", [
     at: 1,
     wrong: [
       [
-        "Better ships and instruments were the main reason monarchs wanted to find new trade routes to Asia",
+        "Better ships and instruments were the primary reason monarchs wanted to find new trade routes to Asia",
         "Technology made voyages possible but did not give monarchs their reasons for wanting wealth and power.",
       ],
       [
@@ -86,7 +86,7 @@ export const bank = topicBank("1.7", [
       ],
     ],
     why: "Rulers did not plan the epidemics, but widespread disease devastated Native populations and helped the conquest succeed.",
-    d: "Importing enslaved Africans was a consequence of earlier developments, but it was a deliberate choice and not an unintended result.",
+    d: "Importing enslaved Africans was a consequence of earlier developments, but it was a deliberate choice rather than an unintended result.",
   },
   {
     id: "q04",
@@ -114,7 +114,7 @@ export const bank = topicBank("1.7", [
       ],
     ],
     why: "Population loss created labor shortages, which led colonists and the Crown to rely more heavily on enslaved Africans.",
-    d: "The near miss uses the right events but reverses their order, which changes the causal story.",
+    d: "The closest incorrect choice uses the right events but reverses their order, which changes the causal story.",
   },
   {
     id: "q05",
@@ -169,7 +169,7 @@ export const bank = topicBank("1.7", [
         "This concerns the Inca, not the Aztecs, and does not show the role of allies.",
       ],
     ],
-    why: "Large numbers of Native allies who shared Spain's goal of ending Aztec rule would show that allies, and not disease, tipped the balance.",
+    why: "Large numbers of Native allies who shared Spain's goal of ending Aztec rule would show that allies, not disease, tipped the balance.",
     d: "Smallpox is real evidence in the debate, but it supports the opposing argument that disease mattered most.",
   },
   {
@@ -236,11 +236,11 @@ export const bank = topicBank("1.7", [
     kc: ["KC-1.2.II.A"],
     q: "Which of the following best describes a difference between Interpretation A and Interpretation B?",
     right:
-      "A stresses disease as the main cause of Spanish success, while B stresses the actions of Native allies",
+      "A stresses disease as the primary cause of Spanish success, while B stresses the actions of Native allies",
     at: 1,
     wrong: [
       [
-        "A stresses Spanish weapons as the main cause of Spanish success, while B stresses the role of disease",
+        "A stresses Spanish weapons as the primary cause of Spanish success, while B stresses the role of disease",
         "A stresses disease, not weapons, and B stresses allies.",
       ],
       [
@@ -253,7 +253,7 @@ export const bank = topicBank("1.7", [
       ],
     ],
     why: "Interpretation A emphasizes epidemics, and Interpretation B emphasizes Native allies who acted for their own reasons.",
-    d: "Weapons appear in neither passage as the main cause, so the near miss misstates both arguments.",
+    d: "Weapons appear in neither passage as the primary cause, so the closest incorrect choice misstates both arguments.",
     stim: [excerpts.originalConquestDisease, excerpts.originalConquestAllies],
   },
   {
@@ -278,7 +278,7 @@ export const bank = topicBank("1.7", [
       ],
       [
         "Silver mines at Potosí produced great wealth for Spain in the late 1500s",
-        "This concerns the results of conquest and not how conquest succeeded.",
+        "This concerns the results of conquest rather than how conquest succeeded.",
       ],
     ],
     why: "The Tlaxcalan alliance shows Native allies pursuing their own goals and helping the Spanish defeat the Aztecs.",

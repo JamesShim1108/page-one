@@ -118,7 +118,7 @@ export const bank = build("6.3", [
       ],
     ],
     "A",
-    "He catches himself “boasting.” This is attractive. It also tells us that judgment is coming.",
+    "He catches himself “boasting.” This is attractive. It also indicates that judgment is coming.",
     "Can one sentence make you trust him and make you watch him?",
     n,
   ),
@@ -202,7 +202,7 @@ export const bank = build("6.3", [
       ],
     ],
     "D",
-    "What a narrator repeats, and what she leaves out, tells us where she is standing.",
+    "What a narrator repeats, and what she omits, indicates where she is standing.",
     "Why would someone mention a thing four times?",
   ),
   question(

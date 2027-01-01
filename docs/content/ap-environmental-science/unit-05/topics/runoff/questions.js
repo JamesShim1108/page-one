@@ -48,13 +48,10 @@ export const bank = build("5.13", [
     "methods",
     1,
     "medium",
-    "How does better public transport help to reduce urban runoff?",
+    "How does improved public transportation help reduce urban runoff?",
     [
       ["Fewer cars need fewer parking lots.", null],
-      [
-        "Trains run faster than cars when it rains.",
-        "This has nothing to do with runoff.",
-      ],
+      ["Trains run faster than cars when it rains.", "This is unrelated to runoff."],
       ["Buses soak up rain with their tires.", "They do not."],
       ["Passengers carry water away from the city on their coats.", "They do not."],
     ],
@@ -103,7 +100,7 @@ export const bank = build("5.13", [
     "test",
     4,
     "medium",
-    "Why did the researchers put the two lots side by side?",
+    "Why did the researchers place the two lots side by side?",
     [
       ["To make the study cost more", "Researchers try to avoid extra cost."],
       ["To give both lots the same rain", null],
@@ -147,7 +144,7 @@ export const bank = build("5.13", [
       ],
       ["It has no effect on runoff in any storm.", "It cut runoff in every storm."],
       [
-        "It works better as storms get larger.",
+        "It works better as storms become larger.",
         "The share that it stops falls from 100% to about 37%.",
       ],
     ],

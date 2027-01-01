@@ -102,7 +102,7 @@ export const writingQuizzes = [
           answer:
             "The Yuan government forced everyone in the empire to accept its paper money.",
           prove:
-            "Polo writes that nobody “dares to refuse them on pain of death,” and that merchants bringing gold, silver, gems, or pearls could sell them only to the emperor.",
+            "Polo writes that no one “dares to refuse them on pain of death,” and that merchants bringing gold, silver, gems, or pearls could sell them only to the emperor.",
           explain:
             "Both rules made the state the authority over how people paid and who could buy the most valuable goods, so commerce flowed through the emperor's currency and court.",
         },
@@ -158,7 +158,7 @@ export const writingQuizzes = [
           prove:
             "He describes notes accepted everywhere without complaint, yet in 1287 Kublai Khan issued a new currency, each note worth five of the old ones, which suggests the earlier notes had lost much of their value.",
           explain:
-            "A merchant writing for readers who had never seen paper money had reasons to stress its marvels and leave out its problems, so historians should check his account against Chinese records.",
+            "A merchant writing for readers who had never seen paper money had reasons to stress its marvels and omit its problems, so historians should check his account against Chinese records.",
         },
         alternatives:
           "Answers can also explain that Polo saw the system as a foreigner close to the court and merchants, or that he dictated the book years after leaving China, relying on memory.",
@@ -333,7 +333,7 @@ export const writingQuizzes = [
           prove:
             "Arab and Persian merchants settled in Swahili cities such as Kilwa and married into local families, and Swahili developed as a Bantu language with many Arabic loanwords.",
           explain:
-            "Because merchants stayed for months or settled permanently while waiting for the winds, cultural exchange became part of everyday life in the ports rather than a brief contact.",
+            "Because merchants remained for months or settled permanently while waiting for the winds, cultural exchange became part of everyday life in the ports rather than a brief contact.",
         },
         alternatives:
           "Chinese merchant communities in Southeast Asia, or Muslim communities in Calicut and Quanzhou that built mosques and appointed judges, can also work.",
@@ -834,7 +834,7 @@ export const writingQuizzes = [
     rubric: leqRubric,
     scaffold: leqScaffold,
     modelResponse:
-      "Long before 1200, merchants crossed the Sahara by camel and sailed the Indian Ocean with the monsoon winds. In the centuries after 1200, both networks grew as states such as Mali and the Swahili city-states drew revenue from trade and as Islam, already established in North Africa and Arabia, spread along commercial routes.\n\nThe trans-Saharan and Indian Ocean networks shaped economic and cultural life in similar ways, enriching trade-based states and spreading Islam among merchants and rulers. However, the Indian Ocean's maritime geography produced more diverse port communities and a broader range of goods than the desert routes.\n\nEconomically, both networks allowed states to grow rich by controlling and taxing trade. Mali's rulers taxed the gold that moved north and the salt that moved south, and Mansa Musa's pilgrimage of 1324–1325 displayed wealth so great that it was remembered in Cairo for years. On the Swahili coast, Kilwa grew wealthy as a link between Indian Ocean merchants and the gold of the southern African interior. In both cases, rulers gained power not by producing most goods themselves but by controlling where goods changed hands.\n\nCulturally, both networks spread Islam first among elites and traders. Muslim merchants and scholars crossed the Sahara, and by the 1300s Timbuktu had become a center of Islamic learning supported by Mali's rulers. Along the Swahili coast, mosques were built in coral stone, and Swahili absorbed many Arabic words. Yet in both regions many rural people kept local religious practices, so Islam's spread was real but uneven.\n\nThe networks differed in what geography made possible. Ships carried far larger loads than camel caravans, so Indian Ocean trade included bulk goods such as cotton cloth and timber, while trans-Saharan trade concentrated on gold, salt, and other goods valuable enough to justify desert transport. The monsoon calendar also kept merchants in port for months, producing diaspora communities of Arabs, Persians, Indians, and Chinese in cities from Kilwa to Malacca. Caravan cities such as Timbuktu were cosmopolitan too, but they drew mainly on North African and West African traders.\n\nIn conclusion, both networks tied economic power to the control of trade and spread Islam through merchants, but the Indian Ocean's maritime environment created a wider mix of goods and peoples than the desert routes could support.",
+      "Long before 1200, merchants crossed the Sahara by camel and sailed the Indian Ocean with the monsoon winds. In the centuries after 1200, both networks grew as states such as Mali and the Swahili city-states drew revenue from trade and as Islam, already established in North Africa and Arabia, spread along commercial routes.\n\nThe trans-Saharan and Indian Ocean networks shaped economic and cultural life in similar ways, enriching trade-based states and spreading Islam among merchants and rulers. However, the Indian Ocean's maritime geography produced more diverse port communities and a broader range of goods than the desert routes.\n\nEconomically, both networks allowed states to become wealthy by controlling and taxing trade. Mali's rulers taxed the gold that moved north and the salt that moved south, and Mansa Musa's pilgrimage of 1324–1325 displayed wealth so great that it was remembered in Cairo for years. On the Swahili coast, Kilwa grew wealthy as a link between Indian Ocean merchants and the gold of the southern African interior. In both cases, rulers gained power not by producing most goods themselves but by controlling where goods changed hands.\n\nCulturally, both networks spread Islam first among elites and traders. Muslim merchants and scholars crossed the Sahara, and by the 1300s Timbuktu had become a center of Islamic learning supported by Mali's rulers. Along the Swahili coast, mosques were built in coral stone, and Swahili absorbed many Arabic words. Yet in both regions many rural people kept local religious practices, so Islam's spread was real but uneven.\n\nThe networks differed in what geography made possible. Ships carried far larger loads than camel caravans, so Indian Ocean trade included bulk goods such as cotton cloth and timber, while trans-Saharan trade concentrated on gold, salt, and other goods valuable enough to justify desert transport. The monsoon calendar also kept merchants in port for months, producing diaspora communities of Arabs, Persians, Indians, and Chinese in cities from Kilwa to Malacca. Caravan cities such as Timbuktu were cosmopolitan too, but they drew mainly on North African and West African traders.\n\nIn conclusion, both networks tied economic power to the control of trade and spread Islam through merchants, but the Indian Ocean's maritime environment created a wider mix of goods and peoples than the desert routes could support.",
     modelNotes: [
       {
         label: "Contextualization",
@@ -1585,7 +1585,7 @@ export const writingQuizzes = [
     alternateModel:
       "Marco Polo's purpose, impressing European readers with the wealth of the East, could be used to explain why his account is strong on trade and court wealth but may exaggerate numbers.",
     commonErrors: [
-      "Writing “the author is biased” without saying how or why it matters.",
+      "Writing “the author is biased” without explaining how or why it matters.",
       "Describing the author without connecting the description to an argument.",
       "Treating a limitation as a reason to ignore the source entirely.",
     ],
@@ -1755,7 +1755,7 @@ export const writingQuizzes = [
     commonErrors: [
       "Summarizing each document in order instead of grouping them by claim.",
       "Treating a traveler's or official's numbers as exact without asking who the writer was and whom he was writing for.",
-      "Writing “Polo was biased” without saying how his audience or purpose affects the document's use.",
+      "Writing “Polo was biased” without explaining how his audience or purpose affects the document's use.",
       "Using Barani's price controls as proof that trade made Alauddin strong, when the document shows the sultan's power reshaping trade.",
       "Using developments after 1450 as the main outside evidence.",
     ],

@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.11", {
-  summary: "Four ways to let chance choose, and when each one is worth the trouble.",
+  summary: "How to select a random sample, and when each sampling method is appropriate.",
   minutes: 8,
   learningGoals: [
     "1.11.A Identify a sampling method, given a description of a study.",

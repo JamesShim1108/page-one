@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("7.2", {
   summary:
-    "A minister puts on a piece of black cloth. He does not change. The village does.",
+    "How a symbol can acquire several meanings within a community, examined in a story by Hawthorne.",
   minutes: 9,
   learningGoals: [
     "1.D (CHR-1) Describe how textual details reveal nuances and complexities in characters’ relationships with one another, with groups, and with forces.",

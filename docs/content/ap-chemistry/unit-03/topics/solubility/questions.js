@@ -63,8 +63,8 @@ export const bank = build("3.10", [
       ["Water molecules attract each other too strongly.", null],
     ],
     "B",
-    "Water molecules attract each other strongly. Hexane offers only weak attractions, so the water stays together.",
-    "The reason is stronger attraction between water molecules, and not repulsion.",
+    "Water molecules attract each other strongly. Hexane offers only weak attractions, so the water remains together.",
+    "The reason is stronger attraction between water molecules, not repulsion.",
   ),
   question(
     "like-dissolves-like",
@@ -76,7 +76,7 @@ export const bank = build("3.10", [
       ["R is NaCl, and S is C₁₀H₈.", null],
       [
         "R is NaCl, and S is KBr.",
-        "Both are ionic, so both would dissolve in water and not in hexane.",
+        "Both are ionic, so both would dissolve in water rather than in hexane.",
       ],
       [
         "R is C₁₀H₈, and S is I₂.",
@@ -110,7 +110,7 @@ export const bank = build("3.10", [
     "two-ended",
     4,
     "medium",
-    "Which of these molecules is likely to be the most soluble in water?",
+    "Which of the following molecules is likely to be the most soluble in water?",
     [
       ["C₃H₈", "It is nonpolar."],
       [

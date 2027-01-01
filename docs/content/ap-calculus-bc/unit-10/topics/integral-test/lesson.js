@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.4", {
-  summary:
-    "A series is a staircase, and an integral is a ramp. If one goes to infinity, so does the other.",
+  summary: "How to determine convergence with the integral test.",
   minutes: 7,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea:

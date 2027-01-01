@@ -19,10 +19,10 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "The leading term is −3x⁵: negative sign, odd degree. For large positive x, −3x⁵ is very negative, and for large negative x it is very positive. So lim x→−∞ p(x) = ∞ and lim x→∞ p(x) = −∞.",
+        "The leading term is −3x⁵: negative sign, odd degree. For large positive x, −3x⁵ is very negative, and for large negative x it is very positive. Therefore, lim x→−∞ p(x) = ∞ and lim x→∞ p(x) = −∞.",
       sourceIds: ["ced", "ced-topic-1-6"],
       choiceExplanations: [
-        "The description of the leading term is right, but the limits are reversed. A negative leading coefficient makes p(x) decrease without bound as x → ∞.",
+        "The description of the leading term is correct, but the limits are reversed. A negative leading coefficient makes p(x) decrease without bound as x → ∞.",
         "Negative sign and odd degree give lim x→−∞ p(x) = ∞ and lim x→∞ p(x) = −∞.",
         "The leading term is −3x⁵, not 2x² or 4. Its sign is negative and its degree is 5.",
         "The degree of the leading term, 5, is odd, so the two ends point in opposite directions.",
@@ -57,7 +57,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "Even degree means both ends match. The sign of the leading coefficient picks ∞ or −∞.",
+        "Even degree means both ends match. The sign of the leading coefficient determines ∞ or −∞.",
     },
     {
       id: "precalculus-1-6-q03",
@@ -256,7 +256,7 @@ export const bank = {
         "For x > 1000, x⁴ = x · x³ is greater than 1000x³.",
         "The functions are equal only at x = 0 and x = 1000.",
         "x⁴ − 1000x³ = x³(x − 1000) > 0 when x > 1000.",
-        "Steepness near x = 1 says nothing about large input values.",
+        "Steepness near x = 1 does not address large input values.",
       ],
       nearMissIndex: 0,
       distinguisher:

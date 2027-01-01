@@ -35,7 +35,7 @@ export const writingQuizzes = [
         points: [
           [
             "Relationship",
-            "Earn the point for saying that the price generally falls with distance, with evidence from the table or the exception of the vineyards.",
+            "Earn the point for stating that the price generally falls with distance, with evidence from the table or the exception of the vineyards.",
           ],
         ],
         answer:
@@ -74,7 +74,7 @@ export const writingQuizzes = [
         points: [
           [
             "Vineyards",
-            "Earn the point for saying that grapes for wine need a certain climate or slope, while the model assumes the same land everywhere.",
+            "Earn the point for stating that grapes for wine need a certain climate or slope, while the model assumes the same land everywhere.",
           ],
         ],
         answer:
@@ -109,17 +109,17 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (f), you could say that trucks and railways now bring wood from distant forests at a low cost.",
+      "In (f), you could state that trucks and railways now bring wood from distant forests at a low cost.",
     errors: [
       "Calling corn and wheat the most extensive in (a). Ranching uses less labor and money per acre.",
       "Giving no evidence in (b). Use a number or two.",
-      "Writing “the soil is good there” in (e) without saying what the model assumes.",
+      "Writing “the soil is good there” in (e) without stating what the model assumes.",
       "Making a prediction in (g) with no reason.",
     ],
   }),
   frq(5, 2, {
     title: "More food, more questions",
-    headline: "Weigh the effects of new ways of farming.",
+    headline: "Evaluate the effects of new agricultural practices.",
     kind: "No stimulus",
     prompt:
       "Since the 1960s, new seeds, chemicals, and machines have changed how food is produced and sold around the world.",
@@ -199,7 +199,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "If most farmers plant the same few kinds of seed, there is less variety, and one new disease could destroy a large part of the harvest.",
+          "If most farmers plant the same few types of seed, there is less variety, and one new disease could destroy a large part of the harvest.",
         review: ["5.11", "innovations", "How should we grow it?"],
       },
       {
@@ -219,10 +219,10 @@ export const writingQuizzes = [
     alternate:
       "In (b), Mexico, Pakistan, or the Philippines would work as well as India.",
     errors: [
-      "Leaving out the country in (b).",
+      "Omitting the country in (b).",
       "Writing “it was bad for the soil” in (c) without naming the practice that caused it.",
-      "Mixing up the Green Revolution and organic farming.",
-      "Saying in (g) that the world has too many people. The question says that there is enough food.",
+      "Confusing the Green Revolution and organic farming.",
+      "Stating in (g) that the world has too many people. The question says that there is enough food.",
     ],
   }),
 ];

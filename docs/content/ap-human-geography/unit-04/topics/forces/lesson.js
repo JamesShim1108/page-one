@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.10", {
-  summary:
-    "Every state is in a tug-of-war with itself. Some things pull people together, and others pull them apart.",
+  summary: "How centripetal and centrifugal forces unify or divide states.",
   minutes: 7,
   learningGoals: [
     "SPS-4.C Explain how the concepts of centrifugal and centripetal forces apply at the state scale.",

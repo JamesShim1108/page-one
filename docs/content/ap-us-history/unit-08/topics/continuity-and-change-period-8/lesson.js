@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.15", {
   summary:
-    "How much did the United States really change between 1945 and 1980? Practice an argument that has room for both answers.",
+    "A guide to arguing about continuity and change in the United States from 1945 to 1980.",
   minutes: 8,
   goals: [
     "Weigh change against continuity at home.",

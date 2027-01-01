@@ -2,7 +2,7 @@ import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
   summary:
-    "Two quantities stay the same along an orbit. They explain why a comet races past the Sun and crawls far away from it.",
+    "How conservation of energy and angular momentum describe the motion of satellites.",
   minutes: 9,
   learningGoals: [
     "6.6.A Describe the motion of two objects that interact only through gravity.",

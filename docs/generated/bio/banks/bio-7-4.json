@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -344,10 +344,10 @@
     "title": "Population Genetics",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Sometimes it is not the fittest. Sometimes it is the lucky."
+    "summary": "How mutation, genetic drift, and gene flow change the allele frequencies of populations."
   },
   "framework": null,
-  "contentRevision": "0fa476052034f53a",
+  "contentRevision": "ab5fe6881a58ce68",
   "questions": [
     {
       "id": "bio-7-4-q01",
@@ -415,7 +415,7 @@
       "concept": "flow",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Pollen from one field of flowers is blown to a field far away and fertilizes plants there. What is this an example of?",
+      "prompt": "Pollen from one field of flowers is blown to a field far away and fertilizes plants there. Of which concept is this an example?",
       "choices": [
         "Gene flow",
         "A bottleneck",
@@ -458,7 +458,7 @@
         "Numbers recover long before diversity does.",
         "The question says that survival was luck.",
         "This is a bottleneck. The 5,000 birds carry only the alleles that the 12 had, and a few new mutations.",
-        "Nothing here shows that they cannot breed with others."
+        "The information provided does not show that they cannot breed with others."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Where did all of the alleles in the 5,000 come from?",
@@ -485,7 +485,7 @@
       "correctAnswer": 3,
       "explanation": "A rare allele can become common by chance, because it was carried by one of only a few founders.",
       "choiceExplanations": [
-        "Nothing here says that the allele was helpful.",
+        "The information provided does not indicate that the allele was helpful.",
         "No one has moved between the two populations since.",
         "No one chose the trait.",
         "A rare allele can become common by chance, because it was carried by one of only a few founders."
@@ -535,20 +535,20 @@
       "concept": "chance",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Which conclusion do the data support?",
+      "prompt": "Which of the following conclusions do the data support?",
       "choices": [
         "Red is a helpful color for beetles.",
         "Large jars cause mutations.",
         "Allele frequencies vary more in small groups.",
-        "Drift takes place only in jars."
+        "Drift occurs only in jars."
       ],
       "correctAnswer": 2,
       "explanation": "All of the jars started at 0.50. After ten generations, the small jars ranged from 0.00 to 0.95, and the large ones only from 0.46 to 0.55.",
       "choiceExplanations": [
         "In some of the small jars, red disappeared.",
-        "Nothing here shows a new allele.",
+        "The information provided does not show a new allele.",
         "All of the jars started at 0.50. After ten generations, the small jars ranged from 0.00 to 0.95, and the large ones only from 0.46 to 0.55.",
-        "It takes place in all populations."
+        "It occurs in all populations."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Compare the spread of the numbers in the two rows.",
@@ -653,7 +653,7 @@
       "concept": "flow",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A road divides a forest, and the frogs on one side can no longer reach the other. Each side has about 40 frogs. What should happen to the two groups over many generations?",
+      "prompt": "A road divides a forest, and the frogs on one side can no longer reach the other. Each side has about 40 frogs. What is most likely to happen to the two populations over many generations?",
       "choices": [
         "They will become more alike.",
         "Their allele frequencies will drift apart.",

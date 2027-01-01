@@ -17,7 +17,7 @@ export const bank = build("8.10", [
     "order",
     1,
     "easy",
-    "Which order goes from the choice that saves the most to the one that saves the least?",
+    "Which list ranks the options from greatest savings to least savings?",
     [
       ["Recycle, reuse, reduce", "This order is reversed."],
       ["Reduce, reuse, recycle", null],

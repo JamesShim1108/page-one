@@ -39,8 +39,8 @@ export const bank = build("4.4", [
         "This is a price cut in another form.",
       ],
       [
-        "A café raises its prices after its rent goes up.",
-        "This is about price and cost.",
+        "A café raises its prices after its rent increases.",
+        "This concerns price and cost.",
       ],
       ["A café adds live music on Fridays.", null],
     ],
@@ -52,15 +52,15 @@ export const bank = build("4.4", [
     "long",
     4,
     "medium",
-    "How can you tell from the graph that this firm is in long-run equilibrium?",
+    "Which feature of the graph shows that this firm is in long-run equilibrium?",
     [
       ["Demand only touches ATC at Q₁.", null],
       ["MC crosses ATC at its lowest point.", "This is true on every correct graph."],
       ["Demand slopes down.", "This is true at any time."],
-      ["MR is below demand.", "This is true in the short run too."],
+      ["MR is below demand.", "This is true in the short run as well."],
     ],
     "D",
-    "Price equals ATC, so economic profit is zero, and nobody wants to enter or leave.",
+    "Price equals ATC, so economic profit is zero, and no one wants to enter or leave.",
     "What is the distance between P₁ and ATC?",
     long,
   ),
@@ -132,7 +132,7 @@ export const bank = build("4.4", [
     "short",
     3,
     "medium",
-    "A bakery’s advertising succeeds. People now believe that no other bread is like it. What happens to its demand curve?",
+    "A bakery’s advertising is successful, and consumers now believe that no other bread is comparable. What happens to its demand curve?",
     [
       [
         "It becomes flat, because all buyers now agree.",
@@ -160,11 +160,11 @@ export const bank = build("4.4", [
     [
       ["It becomes negative, because demand lies below ATC there.", null],
       [
-        "It stays at zero, because it is in long-run equilibrium.",
+        "It remains at zero, because it is in long-run equilibrium.",
         "It leaves this equilibrium when its output changes.",
       ],
-      ["It rises, because it sells more.", "Look at demand and ATC to the right of Q₁."],
-      ["It rises, because the average cost is lower.", "The price has to fall as well."],
+      ["It rises, because it sells more.", "Consider demand and ATC to the right of Q₁."],
+      ["It rises, because the average cost is lower.", "The price must fall as well."],
     ],
     "C",
     "Demand touches ATC only at Q₁. At every other quantity, the price is below the average cost.",

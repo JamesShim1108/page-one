@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -232,7 +232,7 @@
       "concept": "differentiable-implies-continuous",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "f is differentiable at x = 3. Which statement must be true?",
+      "prompt": "f is differentiable at x = 3. Which of the following statements must be true?",
       "choices": [
         "f′(3) = 0, so the graph is level at x = 3",
         "f is continuous at x = 3",
@@ -248,7 +248,7 @@
         "The statement is about one input only."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Knowing about x = 3 tells you nothing about other inputs.",
+      "distinguisher": "Knowing about x = 3 indicates nothing about other inputs.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -350,7 +350,7 @@
       "correctAnswer": 3,
       "explanation": "The difference quotient is ∛h/h = 1/h^(2/3), which grows without bound from both sides as h → 0.",
       "choiceExplanations": [
-        "The graph is steep at 0 and not level.",
+        "The graph is steep at 0 rather than level.",
         "The cube root of 0 is 0, and the graph passes through (0, 0) with no break.",
         "A corner has two different finite slopes. These slopes grow without bound.",
         "The difference quotient is ∛h/h = 1/h^(2/3), which grows without bound from both sides as h → 0."
@@ -370,7 +370,7 @@
       "concept": "differentiable-implies-continuous",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Let f(x) = x² for x ≤ 1 and f(x) = 2x for x > 1. Which statement is true at x = 1?",
+      "prompt": "Let f(x) = x² for x ≤ 1 and f(x) = 2x for x > 1. Which of the following statements is true at x = 1?",
       "choices": [
         "f is neither continuous nor differentiable",
         "f is differentiable, because both pieces have slope 2",
@@ -416,7 +416,7 @@
         "This uses the height, 10, as the slope."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Meeting at the same height makes f continuous. The slopes must match too.",
+      "distinguisher": "Meeting at the same height makes f continuous. The slopes must match as well.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -556,10 +556,10 @@
         "2 is the slope at x = 5. The limit of f(x) is a height.",
         "The derivative does not give the function’s value.",
         "f′(5) exists, so f is continuous at 5. That is exactly what lim x→5 f(x) = f(5) says.",
-        "Nothing here says that the derivative approaches 0."
+        "The information provided does not indicate that the derivative approaches 0."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The number 2 belongs to the difference quotient and not to f(x).",
+      "distinguisher": "The number 2 belongs to the difference quotient rather than to f(x).",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

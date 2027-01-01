@@ -8,7 +8,7 @@ export const writingQuizzes = [
   frq(8, 3, {
     title: "A curve, a horn, and a line",
     headline:
-      "Find a length, a volume that goes on forever, and a function from its length.",
+      "Find an arc length, the volume of an unbounded solid, and a function from its arc length.",
     kind: "Arc length and an improper volume, BC only",
     prompt:
       "The three parts of this question are about different functions. Show the work that leads to each answer.",
@@ -57,7 +57,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), you can also say that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
+      "In (c), you can also state that a graph whose length grows at a constant rate, with a slope that never changes sign, has a constant slope, and use a right triangle with sides 3, 4, and 5.",
     errors: [
       "Squaring f in place of f′ in part (a).",
       "Using infinity as if it were a number in part (b). Write a limit.",

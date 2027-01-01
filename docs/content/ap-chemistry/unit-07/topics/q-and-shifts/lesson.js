@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.10", {
-  summary: "Le Châtelier’s principle tells you which way. Q and K tell you why.",
+  summary: "How to use Q and K to explain the response of a system to a disturbance.",
   minutes: 7,
   learningGoals: [
     "7.10.A Explain the relationships between Q, K, and the direction in which a reversible reaction will proceed to reach equilibrium.",

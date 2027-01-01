@@ -16,14 +16,14 @@ export const bank = build("2.8", [
     "measuring",
     1,
     "easy",
-    "A test gives people nearly the same score each time they take it. Which quality does the test have?",
+    "A test gives people nearly the same score each time they take it. Which property does the test have?",
     [
       ["Validity", "Consistent scores can still measure the wrong thing."],
       ["Reliability", null],
       ["A growth mindset", "This is a belief that a person holds about ability."],
       [
         "General intelligence",
-        "This is an ability that a person might have and not a quality of a test.",
+        "This is an ability that a person might have rather than a quality of a test.",
       ],
     ],
     "A",
@@ -58,7 +58,7 @@ export const bank = build("2.8", [
     "theories",
     1,
     "medium",
-    "Spearman found that people who did well on one kind of mental test tended to do well on others. What did he conclude?",
+    "Spearman found that people who did well on one type of mental test tended to do well on others. What did he conclude?",
     [
       ["A single general ability underlies performance on many tasks", null],
       [
@@ -121,7 +121,7 @@ export const bank = build("2.8", [
     "measuring",
     3,
     "medium",
-    "Based on the table, which statement about the test is best supported?",
+    "Based on the table, which of the following statements about the test is best supported?",
     [
       [
         "It is valid but not reliable.",
@@ -161,13 +161,13 @@ export const bank = build("2.8", [
     ],
     "B",
     "Different settings could cause the scores to differ. Standardization keeps the procedure and conditions the same for all.",
-    "The problem is how the test was given and not what kind of test it is.",
+    "The problem is how the test was given rather than what type of test it is.",
   ),
   question(
     "scores-and-society",
     1,
     "medium",
-    "Before a hard math test, students in one group are reminded of a stereotype that people like them are bad at math. They score lower than similar students who were not reminded. Which concept explains this?",
+    "Before a difficult math test, students in one group are reminded of a negative stereotype about their group’s math ability. They score lower than similar students who were not reminded. Which concept explains this?",
     [
       ["The Flynn effect", "This is a rise in scores over generations."],
       [
@@ -188,19 +188,19 @@ export const bank = build("2.8", [
     "Someone claims, “This group’s average score is lower, so I know that this person from the group will score low.” Which response reasons best from what psychologists know?",
     [
       [
-        "The claim is right, because an average describes every member of a group.",
-        "An average describes a group as a whole and not each member.",
+        "The claim is correct, because an average describes every member of a group.",
+        "An average describes a group as a whole rather than each member.",
       ],
       [
-        "The claim is right, because group differences in scores are genetic.",
+        "The claim is correct, because group differences in scores are genetic.",
         "Environmental factors such as poverty and schooling affect scores, and this does not follow from an average.",
       ],
       [
-        "The claim is wrong, because intelligence tests never give the same result twice.",
+        "The claim is incorrect, because intelligence tests never give the same result twice.",
         "Many intelligence tests are highly reliable.",
       ],
       [
-        "The claim is wrong, because scores vary far more within groups than between them.",
+        "The claim is incorrect, because scores vary far more within groups than between them.",
         null,
       ],
     ],
@@ -212,7 +212,7 @@ export const bank = build("2.8", [
     "achievement",
     1,
     "hard",
-    "After failing a quiz, Dee says, “I haven’t found a way to study this yet. I’ll try practice questions.” Her friend says, “I’m just not a science person.” Which statement describes the two students best?",
+    "After failing a quiz, Dee says, “I haven’t found a way to study this yet. I’ll try practice questions.” Her friend says, “I’m just not a science person.” Which of the following statements describes the two students best?",
     [
       [
         "Dee shows a fixed mindset, and her friend shows a growth mindset.",

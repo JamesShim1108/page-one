@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -221,7 +221,7 @@
       "title": "Renewable and Nonrenewable Resources",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      "summary": "How renewable and nonrenewable energy sources differ."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -433,14 +433,14 @@
         "field": "b1",
         "label": "(b) (i) Description",
         "points": 1,
-        "guidance": "Earn the point for saying that heat boils water, and that steam spins a turbine, which turns a generator."
+        "guidance": "Earn the point for stating that heat boils water, and that steam spins a turbine, which turns a generator."
       },
       {
         "id": "b2-p1",
         "field": "b2",
         "label": "(b) (ii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that heat that is now wasted could warm homes, so less fuel would be needed for heating."
+        "guidance": "Earn the point for stating that heat that is now wasted could warm homes, so less fuel would be needed for heating."
       },
       {
         "id": "c1-p1",
@@ -454,18 +454,18 @@
         "field": "c2",
         "label": "(c) (ii) Disadvantage",
         "points": 1,
-        "guidance": "Earn the point for saying that birds or bats can be killed by the blades, or that habitat is cleared for roads and towers."
+        "guidance": "Earn the point for stating that birds or bats can be killed by the blades, or that habitat is cleared for roads and towers."
       },
       {
         "id": "c3-p1",
         "field": "c3",
         "label": "(c) (iii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that wind is intermittent, so the turbines make no electricity when the air is still."
+        "guidance": "Earn the point for stating that wind is intermittent, so the turbines make no electricity when the air is still."
       }
     ],
     "modelResponse": "(a) (i) 4,000 homes × 900 kWh/month × 12 months = 43,200,000 kWh.\n\n(a) (ii) 43,200,000 kWh × 0.45 kg/kWh = 19,440,000 kg. 19,440,000 ÷ 1,000 = 19,440 metric tons.\n\n(a) (iii) 19,440 metric tons of coal × 2.4 = 46,656 metric tons of CO₂.\n\n(b) (i) The heat turns water into steam. The steam spins a turbine, and the turbine turns a generator, which makes electricity.\n\n(b) (ii) The plant now wastes most of its heat. If it sent the heat to homes through pipes, the homes would burn less fuel in their own furnaces.\n\n(c) (i) 43,200,000 kWh ÷ 7,200,000 kWh per turbine = 6 turbines.\n\n(c) (ii) Birds and bats can be killed if they fly into the spinning blades.\n\n(c) (iii) Wind does not blow all of the time. On a still day, the turbines would make no electricity, and people would still need it.",
-    "alternateModel": "In (a3), you can also multiply 43,200,000 kWh by 0.45 and 2.4 to get 46,656,000 kg, and then divide by 1,000.",
+    "alternateModel": "In (a3), you can also multiply 43,200,000 kWh by 0.45 and 2.4 to obtain 46,656,000 kg, and then divide by 1,000.",
     "commonErrors": [
       "Stopping at one month in (a1).",
       "Leaving the answer to (a2) in kilograms when the question asks for metric tons.",
@@ -473,7 +473,7 @@
       "Giving noise or looks as the environmental disadvantage in (c2)."
     ],
     "title": "Heating a town",
-    "headline": "Do the energy math, and use it to choose a system.",
+    "headline": "Calculate energy use, and apply the results to select a system.",
     "prompt": "A town of 4,000 homes uses electricity from a coal plant. Each home uses 900 kWh of electricity per month. The plant burns 0.45 kg of coal to make 1 kWh, and each kilogram of coal releases 2.4 kg of carbon dioxide."
   }
 }

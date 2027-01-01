@@ -10,7 +10,7 @@ export const bank = build("3.7", [
       ["0.40 M", null],
       ["0.90 M", "This multiplies. Molarity is moles divided by liters."],
       ["2.5 M", "This divides liters by moles."],
-      ["0.60 M", "This is the number of moles and not the concentration."],
+      ["0.60 M", "This is the number of moles rather than the concentration."],
     ],
     "C",
     "0.60 mol ÷ 1.5 L = 0.40 M.",
@@ -35,7 +35,7 @@ export const bank = build("3.7", [
     "what-is-a-solution",
     1,
     "easy",
-    "Which of these is a solution?",
+    "Which of the following is a solution?",
     [
       ["Sand stirred into water", "The sand settles, so the parts are different."],
       ["Oil shaken with water", "Oil and water separate into layers."],
@@ -44,7 +44,7 @@ export const bank = build("3.7", [
     ],
     "B",
     "Air is a homogeneous mixture of gases. A solution does not have to be a liquid.",
-    "Ask whether every part of the mixture is the same.",
+    "Determine whether every part of the mixture is the same.",
   ),
   question(
     "ions-and-dilution",
@@ -89,7 +89,7 @@ export const bank = build("3.7", [
     ],
     "B",
     "0.1000 L × 1.00 M = 0.100 mol, which is 5.844 g. Filling to the mark at the end gives the right volume of solution.",
-    "Molarity uses the volume of the solution and not the volume of the water.",
+    "Molarity uses the volume of the solution rather than the volume of the water.",
   ),
   question(
     "making-one",
@@ -98,7 +98,7 @@ export const bank = build("3.7", [
     "What mass of glucose (180.16 g/mol) is needed to make 500.0 mL of a 0.200 M solution?",
     [
       ["36.0 g", "This is the mass for 1 L."],
-      ["90.1 g", "This is 0.500 mol, which leaves out the molarity."],
+      ["90.1 g", "This is 0.500 mol, which omits the molarity."],
       ["18.0 g", null],
       ["9.01 g", "Moles = 0.200 × 0.5000 = 0.100."],
     ],
@@ -121,14 +121,14 @@ export const bank = build("3.7", [
         "Solution was removed, and not only water.",
       ],
       [
-        "Exactly 0 M, because the solution must be thrown away",
+        "Exactly 0 M, because the solution must be discarded",
         "The flask still holds HCl.",
       ],
       ["Less than 1.0 M, because the solution was already too dilute", null],
     ],
     "A",
     "The extra water lowered the concentration. Taking out some of the solution does not change its concentration.",
-    "Removing part of a solution changes the amount and not the concentration.",
+    "Removing part of a solution changes the amount rather than the concentration.",
   ),
   question(
     "ions-and-dilution",
@@ -143,6 +143,6 @@ export const bank = build("3.7", [
     ],
     "D",
     "Moles of Cl⁻ = 0.020 + 2(0.020) = 0.060 mol. The volume is 0.200 L, so the concentration is 0.30 M.",
-    "Add moles, and not molarities. Then divide by the total volume.",
+    "Add moles, not molarities. Then divide by the total volume.",
   ),
 ]);

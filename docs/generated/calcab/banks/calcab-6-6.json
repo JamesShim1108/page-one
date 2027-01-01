@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build the methods for finding an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop techniques for evaluating integrals exactly.",
     "quizzes": [
       {
         "id": "calcab-6-practice",
@@ -201,7 +201,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -232,10 +232,10 @@
     "title": "Applying Properties of Definite Integrals",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "How to find integrals from shapes and from other integrals."
+    "summary": "How to evaluate definite integrals with geometry and the properties of integrals."
   },
   "framework": null,
-  "contentRevision": "f3248d8177fd6e39",
+  "contentRevision": "abf32811b80ce39e",
   "questions": [
     {
       "id": "calcab-6-6-q01",
@@ -314,9 +314,9 @@
       "explanation": "The graph is the upper half of a circle with radius 3. From 0 to 3 it is a quarter of the circle, with area (1/4)π(3)².",
       "choiceExplanations": [
         "The graph is the upper half of a circle with radius 3. From 0 to 3 it is a quarter of the circle, with area (1/4)π(3)².",
-        "This is the area of the whole upper half, from −3 to 3.",
+        "This is the area of the entire upper half, from −3 to 3.",
         "This is the area of the full circle.",
-        "The area of a circle is πr², so the radius has to be squared."
+        "The area of a circle is πr², so the radius must be squared."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Check the limits. Going from 0 to 3 covers only one quarter.",
@@ -344,9 +344,9 @@
       "explanation": "The integral is 3 · 6 − 2 · (−2) = 18 + 4 = 22.",
       "choiceExplanations": [
         "This is 18 − 4, but subtracting −4 adds 4.",
-        "This leaves out both constant factors.",
+        "This omits both constant factors.",
         "The integral is 3 · 6 − 2 · (−2) = 18 + 4 = 22.",
-        "This leaves out the factor of 2 on g."
+        "This omits the factor of 2 on g."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Put parentheses around −2 before you multiply.",
@@ -403,7 +403,7 @@
       "correctAnswer": 3,
       "explanation": "∫[2, 7] 3 dx is a rectangle with height 3 and width 5, and its area, 15, is added to k.",
       "choiceExplanations": [
-        "The 3 has to be integrated over an interval of width 5.",
+        "The 3 must be integrated over an interval of width 5.",
         "This multiplies by 3 instead of adding a rectangle.",
         "This is the rectangle alone, without the integral of f.",
         "∫[2, 7] 3 dx is a rectangle with height 3 and width 5, and its area, 15, is added to k."
@@ -464,7 +464,7 @@
       "explanation": "Split at the jump. ∫[0, 2] 3 dx = 6, and ∫[2, 4] x dx is a trapezoid with area (1/2)(2)(2 + 4) = 6.",
       "choiceExplanations": [
         "A jump does not stop a function from being integrated.",
-        "This uses f(x) = x on the whole interval.",
+        "This uses f(x) = x on the entire interval.",
         "Split at the jump. ∫[0, 2] 3 dx = 6, and ∫[2, 4] x dx is a trapezoid with area (1/2)(2)(2 + 4) = 6.",
         "This multiplies the width, 4, by 3.5, the average of the two end heights."
       ],

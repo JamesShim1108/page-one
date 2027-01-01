@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.6", {
   summary:
-    "Your eye and your liver have the same genes. The difference is in which ones are read.",
+    "How differential gene expression produces specialized cells from the same genome.",
   minutes: 7,
   learningGoals: [
     "6.6.A Explain how the binding of transcription factors to promoter regions affects gene expression and the phenotype of the organism.",
@@ -19,7 +19,7 @@ export const lesson = build("6.6", {
       [
         "Think of your genome as a library that every cell owns in full. A red blood cell in the making reads the books on hemoglobin. A pancreas cell reads the ones on insulin. Both read the ones on glycolysis.",
         table(
-          "mRNA from three genes (made up for practice)",
+          "mRNA from three genes (hypothetical data)",
           ["Gene", "Future red blood cells", "Pancreas cells", "Nerve cells"],
           [
             ["1", "high", "none", "none"],

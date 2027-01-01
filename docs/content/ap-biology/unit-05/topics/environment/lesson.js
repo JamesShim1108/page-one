@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.5", {
-  summary:
-    "Same genes, different results. Your DNA is less like a blueprint and more like a set of instructions that begins, “If it is cold...”",
+  summary: "How environmental factors influence gene expression and phenotype.",
   minutes: 7,
   learningGoals: [
     "5.5.A Explain how the same genotype can result in multiple phenotypes under different environmental conditions.",

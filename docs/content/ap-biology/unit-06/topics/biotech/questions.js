@@ -81,8 +81,8 @@ export const bank = build("6.8", [
       ["Cutting a protein into pieces", "PCR works on DNA."],
     ],
     "C",
-    "Even a tiny sample, such as one hair root, can give enough DNA to study.",
-    "Think of a copy machine.",
+    "Even a very small sample, such as one hair root, can give enough DNA to study.",
+    "Consider a copy machine.",
   ),
   question(
     "pcr",
@@ -103,7 +103,7 @@ export const bank = build("6.8", [
     ],
     "A",
     "Heat separates the strands. Cooling lets primers bind. Then polymerase extends them.",
-    "The strands have to be apart before anything can bind to them.",
+    "The strands must be apart before anything can bind to them.",
   ),
   question(
     "pcr",
@@ -128,7 +128,7 @@ export const bank = build("6.8", [
     [
       [
         "No, because his bands are not the same as the child’s",
-        "A child gets only half of its bands from the father.",
+        "A child receives only half of its bands from the father.",
       ],
       ["Yes, because he has the child’s other band", null],
       [
@@ -138,7 +138,7 @@ export const bank = build("6.8", [
       ["Yes, because every person shares all bands", "The lanes differ."],
     ],
     "C",
-    "The child has one band from the mother. The other has to come from the father, and the man has it.",
+    "The child has one band from the mother. The other must come from the father, and the man has it.",
     "Cross out the band that came from the mother. Does the man have the one that is left?",
     gel,
   ),
@@ -203,7 +203,7 @@ export const bank = build("6.8", [
     "bacteria",
     6,
     "hard",
-    "A human gene is put into bacteria so that they will make a human protein. Scientists use a DNA copy made from the mature mRNA and not the gene as it is in the chromosome. Why?",
+    "A human gene is inserted into bacteria so that they will make a human protein. Scientists use a DNA copy made from the mature mRNA and not the gene as it is in the chromosome. Why?",
     [
       ["The gene in the chromosome has no exons.", "It has exons and introns."],
       ["Bacteria can read only RNA.", "They transcribe DNA, as other cells do."],

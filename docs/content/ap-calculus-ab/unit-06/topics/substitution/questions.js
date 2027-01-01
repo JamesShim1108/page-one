@@ -52,17 +52,14 @@ export const bank = build("6.9", [
     "medium",
     "With u = x² + 1, ∫[0, 2] x(x² + 1)³ dx is equal to which integral?",
     [
-      [
-        "∫[0, 2] (1/2)u³ du",
-        "0 and 2 are values of x. The limits have to be values of u.",
-      ],
+      ["∫[0, 2] (1/2)u³ du", "0 and 2 are values of x. The limits must be values of u."],
       ["∫[1, 5] (1/2)u³ du", null],
       ["∫[1, 5] 2u³ du", "x dx = (1/2) du, so the constant is 1/2."],
       ["∫[1, 5] u³ du", "du = 2x dx, but the integral has only x dx."],
     ],
     "A",
     "x dx = (1/2) du. When x = 0, u = 1, and when x = 2, u = 5.",
-    "Put each old limit into u = x² + 1 to get the new one.",
+    "Substitute each original limit into u = x² + 1 to obtain the new one.",
   ),
   question(
     "choosing-u",
@@ -77,7 +74,7 @@ export const bank = build("6.9", [
     ],
     "A",
     "With u = ln x and du = (1/x) dx, the integral is ∫ u du = u²/2 + C.",
-    "Here ln x is in the numerator, so the integral in u is of u and not of 1/u.",
+    "Here ln x is in the numerator, so the integral in u is of u rather than of 1/u.",
   ),
   question(
     "definite",
@@ -87,9 +84,9 @@ export const bank = build("6.9", [
     [
       [
         "8",
-        "u runs from 9 to 25, and this uses (1/2)(25 − 9). It leaves out the square root.",
+        "u runs from 9 to 25, and this uses (1/2)(25 − 9). It omits the square root.",
       ],
-      ["4", "This leaves out the factor of 1/2 that comes with x dx."],
+      ["4", "This omits the factor of 1/2 that comes with x dx."],
       ["5", "This is the value at the top limit. Subtract √9."],
       ["2", null],
     ],
@@ -127,7 +124,7 @@ export const bank = build("6.9", [
       ],
     ],
     "B",
-    "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. So the integral is (1/2)(12) = 6.",
+    "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. Therefore, the integral is (1/2)(12) = 6.",
     "The graph is squeezed to half its width, so the area is half as large.",
   ),
 ]);

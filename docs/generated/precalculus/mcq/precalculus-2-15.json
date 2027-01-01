@@ -4,7 +4,7 @@
     "id": "precalculus",
     "title": "AP Precalculus",
     "shortTitle": "AP Precalculus",
-    "description": "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
+    "description": "Develop the understanding of functions that calculus requires: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
     "status": "ready",
     "period": "Functions and modeling",
     "subject": "Math",
@@ -428,7 +428,7 @@
       "concept": "semi-log",
       "difficulty": "Quick check",
       "skill": "support-conclusions",
-      "prompt": "A semi-log plot of a data set, with the y-axis logarithmically scaled, appears linear. Which conclusion is best supported?",
+      "prompt": "A semi-log plot of a data set, with the y-axis logarithmically scaled, appears linear. Which of the following conclusions is best supported?",
       "choices": [
         "A linear model is appropriate for the original data.",
         "A logarithmic model is appropriate for the original data.",
@@ -526,7 +526,7 @@
         "y = 3.162(10)ˣ"
       ],
       "correctAnswer": 1,
-      "explanation": "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. So y ≈ 10(3.162)ˣ.",
+      "explanation": "log a = 1 gives a = 10, and log b = 0.5 gives b = 10^0.5 ≈ 3.162. Therefore, y ≈ 10(3.162)ˣ.",
       "sourceIds": [
         "ced",
         "ced-topic-2-15"
@@ -578,12 +578,12 @@
       "concept": "semi-log",
       "difficulty": "Core",
       "skill": "support-conclusions",
-      "prompt": "Data values 3, 5, 9, 17, 33 are recorded at x = 0, 1, 2, 3, 4. A semi-log plot of y is not linear for small x but becomes nearly linear for large x. Which statement is best supported?",
+      "prompt": "Data values 3, 5, 9, 17, 33 are recorded at x = 0, 1, 2, 3, 4. A semi-log plot of y is not linear for small x but becomes nearly linear for large x. Which of the following statements is best supported?",
       "choices": [
         "A transformation of an exponential function can model the data.",
         "The data cannot be modeled by any exponential function.",
         "A linear model is appropriate, because the plot becomes linear.",
-        "The semi-log plot must be wrong, because exponential data are always linear on it."
+        "The semi-log plot must be incorrect, because exponential data are always linear on it."
       ],
       "correctAnswer": 0,
       "explanation": "If for large input values the logarithms of the outputs trend linear, transformations of an exponential function can be used to model the data. Here y − 1 = 2, 4, 8, 16, 32, so y = 2^(x + 1) + 1.",

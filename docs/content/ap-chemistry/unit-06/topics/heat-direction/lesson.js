@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.1", {
   summary:
-    "A hand warmer gets hot. A cold pack gets cold. In both, energy moves, and the direction is what matters.",
+    "How to classify processes as endothermic or exothermic from the direction of energy transfer.",
   minutes: 6,
   learningGoals: [
     "6.1.A Explain the relationship between experimental observations and energy changes associated with a chemical or physical transformation.",

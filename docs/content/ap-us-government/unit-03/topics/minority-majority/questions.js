@@ -28,7 +28,7 @@ export const bank = build("3.12", [
       ["The Thirteenth", null],
       ["The Fourteenth", "This gave citizenship and equal protection."],
       ["The Fifteenth", "This barred denying the vote because of race."],
-      ["The Tenth", "This is about powers kept by the states."],
+      ["The Tenth", "This concerns powers kept by the states."],
     ],
     "B",
     "It was ratified in 1865.",
@@ -42,7 +42,7 @@ export const bank = build("3.12", [
     [
       ["When a law sorts people by income", "This needs only a reasonable basis."],
       ["When a law sorts people by race", null],
-      ["When a law raises taxes on business", "Tax laws get a light review."],
+      ["When a law raises taxes on business", "Tax laws receive a light review."],
       ["When a law is passed by a small margin", "The vote does not matter."],
     ],
     "D",
@@ -57,7 +57,7 @@ export const bank = build("3.12", [
     [
       [
         "States may never think about race when they draw districts.",
-        "The Court said that race may not be the main reason without strict scrutiny.",
+        "The Court said that race may not be the primary reason without strict scrutiny.",
       ],
       [
         "Federal courts may not hear cases about districts.",
@@ -134,16 +134,16 @@ export const bank = build("3.12", [
       ["Plessy v. Ferguson upheld segregation for more than fifty years.", null],
       [
         "Congress passed the Voting Rights Act in 1965.",
-        "This is about Congress, and it protected rights.",
+        "This concerns Congress, and it protected rights.",
       ],
       [
         "The Thirteenth Amendment was added in 1865.",
-        "This is an amendment and not a ruling.",
+        "This is an amendment rather than a ruling.",
       ],
     ],
     "A",
     "The Court read the equal protection clause in a way that let states separate people by race.",
-    "Look for a ruling that a minority group lost.",
+    "Identify a ruling that a minority group lost.",
   ),
   question(
     "strict-scrutiny",

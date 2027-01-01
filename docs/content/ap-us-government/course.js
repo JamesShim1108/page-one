@@ -8,11 +8,11 @@ export const course = {
   title: "AP U.S. Government and Politics",
   shortTitle: "AP U.S. Government",
   description:
-    "See how the Constitution divides power, and why people still argue about where the lines are.",
+    "Examine how the Constitution divides power and why the limits of that power remain contested.",
   status: "ready",
   period: "Power, rights, and participation",
   subject: "Social sciences",
   order: 11,
   previewDescription:
-    "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for.",
+    "Analyze the foundational documents, compare Supreme Court cases, and practice the arguments required on the AP Exam.",
 };

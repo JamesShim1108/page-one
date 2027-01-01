@@ -61,7 +61,7 @@ export const writingQuizzes = [
           ["Condition", "Earn the point for setting y − 2x = 0, or y = 2x."],
           [
             "Substitution",
-            "Earn the point for substituting into the equation of the curve to get 3x² = 12.",
+            "Earn the point for substituting into the equation of the curve to obtain 3x² = 12.",
           ],
           ["Both points", "Earn the point for (2, 4) and (−2, −4)."],
         ],
@@ -87,7 +87,7 @@ export const writingQuizzes = [
       "Differentiating xy as dy/dx, without the product rule.",
       "Forgetting to distribute the minus sign to both terms from xy.",
       "Stopping at x = 2 and x = −2 in part (c), without the y-coordinates.",
-      "Leaving out the factor f′(x) in part (d).",
+      "Omitting the factor f′(x) in part (d).",
     ],
   }),
 ];

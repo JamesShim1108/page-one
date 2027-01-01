@@ -56,11 +56,11 @@ export const items = [
     options: [
       [
         "f(x) = 2x + 2",
-        "This is the line that is described, which equals f(x) + 5 and not f(x).",
+        "This is the line that is described, which equals f(x) + 5 rather than f(x).",
       ],
       ["f(x) = 2x + 7", "This adds 5 to the line, but f(x) is 5 less than the line."],
       ["f(x) = 2x − 3", null],
-      ["f(x) = 2x − 5", "This subtracts 5 but leaves out the y-intercept, 2."],
+      ["f(x) = 2x − 5", "This subtracts 5 but omits the y-intercept, 2."],
     ],
     near: "A",
     explanation:
@@ -96,7 +96,7 @@ export const items = [
     options: [
       ["4", "This is the value of x, but the question asks for y."],
       ["8", "This treats 2y as 2x and solves 3x + 2x = 40."],
-      ["11", "This divides 44 by 4 and leaves out the 3x term."],
+      ["11", "This divides 44 by 4 and omits the 3x term."],
       ["16", null],
     ],
     near: "A",
@@ -178,7 +178,7 @@ export const items = [
     near: "B",
     values: ["22 / 2", ["5.5", "8.5", "11", "17"]],
     explanation:
-      "2x − 6 = 2(x − 3), which is half of 4(x − 3). So its value is half of 22, or 11.",
+      "2x − 6 = 2(x − 3), which is half of 4(x − 3). Therefore, its value is half of 22, or 11.",
   }),
   choice("011", "linear-equations-one", "medium", {
     stem: "Tank A holds 480 liters of water and drains at 12 liters per minute. Tank B holds 90 liters of water and fills at 18 liters per minute. If both changes begin at the same time, after how many minutes will the tanks hold the same amount of water?",
@@ -284,7 +284,7 @@ export const items = [
     ],
     near: "B",
     explanation:
-      "To estimate a weekly average, the sample should come from the whole week. One lunch hour could be much busier or quieter than usual.",
+      "To estimate a weekly average, the sample should come from the entire week. One lunch hour could be much busier or quieter than usual.",
     // Points: does the choice name a sampling problem, and is it true of this study?
     verification: {
       kind: "predicate",
@@ -315,7 +315,7 @@ export const items = [
     ],
     near: "A",
     explanation:
-      "The employees chose how to travel, so those who bike may differ in other ways, such as living closer. Without random assignment, the study shows a link and not a cause.",
+      "The employees chose how to travel, so those who bike may differ in other ways, such as living closer. Without random assignment, the study shows a link rather than a cause.",
     // Points: is the claim judged supported, and does the reason concern assignment?
     verification: {
       kind: "predicate",
@@ -411,7 +411,10 @@ export const items = [
   choice("023", "area-volume", "medium", {
     stem: "A window is made of a square with sides 8 feet long and a semicircle on top. The diameter of the semicircle is the top side of the square. What is the area, in square feet, of the window?",
     options: [
-      ["64 + 4π", "This is half the circumference of the circle and not half its area."],
+      [
+        "64 + 4π",
+        "This is half the circumference of the circle rather than half its area.",
+      ],
       ["64 + 16π", "This adds the area of a whole circle."],
       ["64 + 32π", "This uses the diameter, 8, as the radius."],
       ["64 + 8π", null],
@@ -446,7 +449,7 @@ export const items = [
     near: "D",
     values: ["0.12 * 300 / 0.09 - 300", ["9", "100", "36", "400"]],
     explanation:
-      "The salt stays at 0.12(300) = 36 milliliters. For that to be 9%, the total must be 36/0.09 = 400 milliliters, so 100 milliliters of water should be added.",
+      "The salt remains at 0.12(300) = 36 milliliters. For that to be 9%, the total must be 36/0.09 = 400 milliliters, so 100 milliliters of water should be added.",
   }),
   choice("026", "percentages", "hard", {
     stem: "The length of a rectangle is increased by 10%, and its width is decreased by 10%. Which statement describes the change in the area of the rectangle?",
@@ -499,9 +502,9 @@ export const items = [
       ["16.8", "This is the increase in density, which must be added to 84."],
       [
         "67.2",
-        "This subtracts the increase, but the population goes up, so the density does too.",
+        "This subtracts the increase, but the population increases, so the density does as well.",
       ],
-      ["105", "This is the original population in thousands and not a density."],
+      ["105", "This is the original population in thousands rather than a density."],
     ],
     near: "B",
     values: ["(84 * 1250 + 21000) / 1250", ["100.8", "16.8", "67.2", "105"]],

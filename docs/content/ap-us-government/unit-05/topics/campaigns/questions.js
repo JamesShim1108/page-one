@@ -20,7 +20,7 @@ export const bank = build("5.10", [
     "easy",
     "A campaign shows one ad to young renters and a different ad to retired homeowners. What is this called?",
     [
-      ["Front-loading", "This is about the dates of primaries."],
+      ["Front-loading", "This concerns the dates of primaries."],
       ["Franking", "This is free mail for members of Congress."],
       ["Microtargeting", null],
       ["Realignment", "This is a lasting shift in who supports which party."],
@@ -64,7 +64,7 @@ export const bank = build("5.10", [
     ],
     "C",
     "Someone must ask for the money, and it is usually the candidate.",
-    "Think about how an official spends the day.",
+    "Consider how an official spends the day.",
   ),
   question(
     "long",
@@ -78,13 +78,13 @@ export const bank = build("5.10", [
       ],
       [
         "The Constitution rewards the first state to vote.",
-        "It says nothing about primaries.",
+        "It does not address primaries.",
       ],
       ["Turnout in November is counted from the date of the primary.", "It is not."],
       ["Candidates and reporters pay more attention to it.", null],
     ],
     "C",
-    "Early results decide who gets coverage and money afterward.",
+    "Early results decide who receives coverage and money afterward.",
     "What do candidates do in the first states?",
   ),
   question(
@@ -127,7 +127,7 @@ export const bank = build("5.10", [
     "four-features",
     3,
     "hard",
-    "Which conclusion goes beyond what the table can show?",
+    "Which of the following conclusions goes beyond what the table can show?",
     [
       [
         "The campaign spent a smaller share on television in 2024.",
@@ -144,7 +144,7 @@ export const bank = build("5.10", [
       ],
     ],
     "C",
-    "The table shows how money was spent, and not what it achieved.",
+    "The table shows how money was spent, not what it achieved.",
     "Which statement is about a result that is not in the table?",
     spending,
   ),

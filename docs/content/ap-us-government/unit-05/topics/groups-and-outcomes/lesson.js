@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.7", {
   summary:
-    "Movements, single-issue groups, and agencies all push on policy. See how each one does it, and when it works.",
+    "How interest groups, social movements, and other actors influence policy outcomes.",
   minutes: 7,
   learningGoals: [
     "5.7.A Explain how various political actors influence public policy outcomes.",

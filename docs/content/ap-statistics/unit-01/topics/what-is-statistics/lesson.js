@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
-  summary: "What a statistical study is, and what makes a question worth asking of data.",
+  summary: "How statistical questions guide the collection and analysis of data.",
   minutes: 6,
   learningGoals: [
     "1.1.A Identify components within a statistical study.",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.3", {
-  summary:
-    "Arc length again, and this time the formula is easier to remember than the old one.",
+  summary: "How to find the arc length of a curve defined by parametric equations.",
   minutes: 6,
   learningGoals: [
     "CHA-6.B Determine the length of a curve in the plane defined by parametric functions, using a definite integral.",

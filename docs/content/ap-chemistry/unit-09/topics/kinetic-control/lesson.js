@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.4", {
   summary:
-    "Your diamond is turning into graphite. Do not worry. It will take longer than the age of the Earth.",
+    "Why some thermodynamically favored reactions do not proceed at a measurable rate.",
   minutes: 4,
   learningGoals: [
     "9.4.A Explain, in terms of kinetics, why a thermodynamically favored reaction might not occur at a measurable rate.",

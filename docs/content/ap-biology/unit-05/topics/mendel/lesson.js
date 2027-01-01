@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("5.3", {
   summary:
-    "A monk counted peas for eight years. You will need his ratios, two rules of probability, and one test to see whether your own numbers fit.",
+    "How to apply Mendel’s laws, the rules of probability, and the chi-square test to genetic crosses.",
   minutes: 14,
   learningGoals: [
     "5.3.A Explain the inheritance of genes and traits as described by Mendel’s laws.",

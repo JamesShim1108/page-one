@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.6", {
-  summary: "A bleached coral is not dead yet. It is starving.",
+  summary: "The causes and effects of ocean warming, including coral bleaching.",
   minutes: 5,
   learningGoals: ["STB-4.G Explain the causes and effects of ocean warming."],
   bigIdea:

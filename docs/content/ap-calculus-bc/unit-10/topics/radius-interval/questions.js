@@ -23,7 +23,7 @@ export const bank = build("10.13", [
     "What is the center of Σ (x + 4)ⁿ/n?",
     [
       ["4", "x + 4 is 0 at x = −4."],
-      ["0", "The powers are of (x + 4) and not of x."],
+      ["0", "The powers are of (x + 4) rather than of x."],
       ["1/4", "The center makes x + 4 equal to 0."],
       ["−4", null],
     ],
@@ -38,12 +38,12 @@ export const bank = build("10.13", [
     "For which values of x does Σ xⁿ/n! converge?",
     [
       ["All real numbers", null],
-      ["−1 < x < 1", "The factorial makes the terms shrink for larger x too."],
-      ["x ≥ 0 only", "Negative values of x work too."],
+      ["−1 < x < 1", "The factorial makes the terms shrink for larger x as well."],
+      ["x ≥ 0 only", "Negative values of x work as well."],
       ["Only x = 0", "This would be Σ n!xⁿ."],
     ],
     "B",
-    "The ratio is |x|/(n + 1), which goes to 0 for every x.",
+    "The ratio is |x|/(n + 1), which approaches 0 for every x.",
     "Use the ratio test.",
   ),
   question(
@@ -59,7 +59,7 @@ export const bank = build("10.13", [
     ],
     "A",
     "|x − 1| < 4. At x = 5, Σ 1/n diverges. At x = −3, Σ (−1)ⁿ/n converges.",
-    "Put in each endpoint, and look at the series of numbers.",
+    "Substitute each endpoint, and examine the series of numbers.",
   ),
   question(
     "ends",
@@ -85,11 +85,11 @@ export const bank = build("10.13", [
       ["1/6", "Differentiating does not change the radius."],
       ["6", null],
       ["It cannot be found from this.", "There is a rule for it."],
-      ["5", "The power of x goes down by 1, but the radius does not."],
+      ["5", "The power of x decreases by 1, but the radius does not."],
     ],
     "C",
     "Term-by-term differentiation and integration keep the radius. Only the endpoints may change.",
-    "What stays the same when you differentiate term by term?",
+    "What remains the same when you differentiate term by term?",
   ),
   question(
     "ratio",

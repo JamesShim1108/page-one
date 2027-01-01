@@ -10,7 +10,7 @@ import {
 import { activities } from "./practice-activities.js";
 export const guide = {
   title: "Unit 2 study guide",
-  headline: "Networks of Exchange. Connect the routes.",
+  headline: "Networks of Exchange. A comprehensive review.",
   essential:
     "How did networks of exchange change economies, states, cultures, and environments from c. 1200 to c. 1450?",
   overview:

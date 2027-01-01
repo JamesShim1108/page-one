@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Thermodynamics and Electrochemistry",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+    "description": "Determine whether reactions are thermodynamically favored, relate free energy to K, and analyze galvanic and electrolytic cells.",
     "quizzes": [
       {
         "id": "chem-9-practice",
@@ -225,7 +225,7 @@
       "title": "Introduction to Entropy",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Open a bottle of perfume, and the smell fills the room. It never goes back into the bottle by itself. Entropy explains why."
+      "summary": "How to predict changes in entropy from the dispersal of matter and energy."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "Cell Potential Under Nonstandard Conditions",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "A battery dies when its reaction reaches equilibrium. On the way there, its voltage tells you how far it still has to go."
+    "summary": "How concentration affects cell potential under nonstandard conditions."
   },
   "framework": null,
-  "contentRevision": "43c7fc4ab4d70549",
+  "contentRevision": "441b765dcb45ebf7",
   "questions": [
     {
       "id": "chem-9-10-q01",
@@ -368,10 +368,10 @@
         "[Zn²⁺]/[Cu²⁺] = 1.0/0.010 = 100.",
         "The two concentrations are not equal.",
         "This is the voltage.",
-        "Zn²⁺ is the product, so it goes on top."
+        "Zn²⁺ is the product, so it belongs in the numerator."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Leave out the solids.",
+      "distinguisher": "Omit the solids.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -423,7 +423,7 @@
       "correctAnswer": 2,
       "explanation": "The cell is closer to equilibrium.",
       "choiceExplanations": [
-        "The concentration matters and not the volume.",
+        "The concentration matters rather than the volume.",
         "[Cu²⁺] changes.",
         "The cell is closer to equilibrium.",
         "The cell is not at equilibrium yet."
@@ -451,15 +451,15 @@
         "Q gets closer to K."
       ],
       "correctAnswer": 3,
-      "explanation": "Reactants are used up and products build up.",
+      "explanation": "Reactants are used up and products accumulate.",
       "choiceExplanations": [
         "Electrons go around the circuit.",
         "E° is a constant at a given temperature.",
         "This does not set the voltage.",
-        "Reactants are used up and products build up."
+        "Reactants are used up and products accumulate."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which quantity changes as the reaction goes on?",
+      "distinguisher": "Which quantity changes as the reaction continues?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -485,7 +485,7 @@
       "choiceExplanations": [
         "The concentrations are not equal, so E is not 0.",
         "Ag dissolves on the dilute side, and Ag⁺ turns into Ag on the concentrated side.",
-        "Reduction happens on the concentrated side.",
+        "Reduction occurs on the concentrated side.",
         "The cell moves toward equal concentrations."
       ],
       "nearMissIndex": 0,
@@ -503,7 +503,7 @@
       "concept": "nernst",
       "difficulty": "medium",
       "skill": "model-analysis",
-      "prompt": "Why should you not use Le Châtelier’s principle to explain a change in the voltage of a working cell?",
+      "prompt": "Why is Le Châtelier’s principle not appropriate for explaining a change in the voltage of a working cell?",
       "choices": [
         "It is only for gases.",
         "It is only for heating and cooling.",
@@ -513,8 +513,8 @@
       "correctAnswer": 2,
       "explanation": "Compare Q with K in place of it.",
       "choiceExplanations": [
-        "It works for solutions too.",
-        "It covers several kinds of stress.",
+        "It works for solutions as well.",
+        "It covers several types of stress.",
         "Compare Q with K in place of it.",
         "This does not matter."
       ],
@@ -545,7 +545,7 @@
       "choiceExplanations": [
         "E = 0.80 − (0.0257/2) ln(10⁴) = 0.80 − 0.01285 × 9.21 = 0.68 V.",
         "Divide by n = 2.",
-        "Use ln and not log.",
+        "Use ln rather than log.",
         "Q > 1, so the voltage is lower than E°."
       ],
       "nearMissIndex": 2,

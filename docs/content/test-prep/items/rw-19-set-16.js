@@ -54,7 +54,7 @@ export const items = [
       ],
       [
         "packs had stopped hunting deer by that time",
-        "The pack had a lower rate and not a rate of zero.",
+        "The pack had a lower rate rather than a rate of zero.",
       ],
       [
         "they had to share each one with several others",
@@ -62,7 +62,7 @@ export const items = [
       ],
       ["they did not need to share them", null],
     ],
-    "The pack’s rate per wolf was lower even though killing deer was easy for all. The difference is that a single wolf keeps the whole deer, so it kills more for each wolf counted.",
+    "The pack’s rate per wolf was lower even though killing deer was easy for all. The difference is that a single wolf keeps the entire deer, so it kills more for each wolf counted.",
   ),
   item(
     "003",
@@ -206,7 +206,7 @@ export const items = [
       ["is one that is soon destined to divide", null],
       [
         "has lost some of the DNA that it once had",
-        "It is making DNA and not losing it.",
+        "It is making DNA rather than losing it.",
       ],
     ],
     "If making new DNA means that a cell must divide, then a cell seen making DNA is about to divide.",
@@ -249,7 +249,7 @@ export const items = [
       ["seems much less than it is", null],
       [
         "has grown worse in every year since it was",
-        "The text compares places and not years.",
+        "The text compares places rather than years.",
       ],
       [
         "is just as easy to see as it is",
@@ -299,7 +299,7 @@ export const items = [
       ["By adding that another animal may also turn over the soil and improve it", null],
       [
         "By arguing that worms do not live long enough to affect the soil",
-        "Text 2 says nothing about worms.",
+        "Text 2 does not address worms.",
       ],
       [
         "By objecting that only people can plow and cultivate land",
@@ -310,7 +310,7 @@ export const items = [
         "They say that the animals may increase fertility.",
       ],
     ],
-    "Darwin compares worms with a gardener. The authors of Text 2 use the same kind of image, “plowing and cultivating,” for the kangaroo rat.",
+    "Darwin compares worms with a gardener. The authors of Text 2 use the same type of image, “plowing and cultivating,” for the kangaroo rat.",
   ),
   item(
     "013",
@@ -390,7 +390,7 @@ export const items = [
       ],
       [
         "brand L held 41 grams of water, more than brand M held.",
-        "This is true, and it says nothing about speed.",
+        "This is true, and it does not address speed.",
       ],
     ],
     "The claim links speed with the amount held. Brand K was the fastest, and yet two others held more than its 30 grams.",
@@ -455,7 +455,7 @@ export const items = [
     "D",
     [
       ["seen:", null],
-      ["seen;", "What follows is a list and not a complete sentence."],
+      ["seen;", "What follows is a list rather than a complete sentence."],
       ["seen", "Something must mark the start of the list."],
       [
         "seen,",
@@ -475,7 +475,7 @@ export const items = [
         "With only a comma here, two full sentences about the hive run together.",
       ],
       ["microscope", "Two complete sentences run together here."],
-      ["microscope and,", "The comma belongs before “and” and not after it."],
+      ["microscope and,", "The comma belongs before “and” rather than after it."],
       ["microscope;", null],
     ],
     "“Swammerdam looked inside” and “what he found there settled the question” are both complete sentences. A semicolon can join them.",
@@ -524,7 +524,10 @@ export const items = [
     "B",
     [
       ["is now kept", null],
-      ["are now kept", "The subject is “collection,” and not “letters” or “sisters.”"],
+      [
+        "are now kept",
+        "The subject is “collection,” rather than “letters” or “sisters.”",
+      ],
       ["were now kept", "The subject is singular, and “now” calls for the present."],
       ["have now been kept", "This is plural, and the subject is singular."],
     ],
@@ -602,7 +605,7 @@ export const items = [
       ],
       ["Similarly,", "The notebooks are not a second case beside the first."],
       ["Indeed,", null],
-      ["Later,", "The sentence gives proof and not a new event."],
+      ["Later,", "The sentence gives proof rather than a new event."],
     ],
     "The notebooks are proof that the plain style took hard work. “Indeed” adds a stronger or more exact point in support.",
   ),
@@ -679,11 +682,11 @@ export const items = [
       ],
       [
         "The creosote bush, the palo verde, the ocotillo, and the cactus all live in the deserts of North America.",
-        "This is about where they live and not about saving water.",
+        "This concerns where they live rather than saving water.",
       ],
       [
         "The creosote bush keeps its leaves all year, and a cactus has spines in place of leaves.",
-        "These are two separate facts and not a generalization.",
+        "These are two separate facts rather than a generalization.",
       ],
     ],
     "A generalization states what the examples have in common. Wax, dropped leaves, and spines all reduce the water lost through leaves.",
@@ -715,7 +718,7 @@ export const items = [
       ],
       [
         "Both pendulum clocks and quartz clocks need something that moves in a steady way.",
-        "This is a likeness and not a contrast.",
+        "This is a likeness rather than a contrast.",
       ],
     ],
     "The words “while” and the two figures set one kind against the other.",
@@ -743,7 +746,7 @@ export const items = [
       ],
       [
         "Biologists put on rubber masks, caught seven crows, tagged them, and later returned to the same park.",
-        "This gives the method and leaves out what was found.",
+        "This gives the method and omits what was found.",
       ],
       [
         "Crows are able to tell people apart, and they may remember a person who has harmed them.",

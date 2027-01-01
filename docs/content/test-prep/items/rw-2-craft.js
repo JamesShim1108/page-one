@@ -494,7 +494,7 @@ export const items = [
     stem: "Based on the texts, how would Du Bois (Text 2) most likely respond to Washington's statement (Text 1) that “there is as much dignity in tilling a field as in writing a poem”?",
     choices: choices([
       "He would agree and add that writing poetry distracts people from making economic progress.",
-      "He would argue that farming deserves less respect than other kinds of work.",
+      "He would argue that farming deserves less respect than other types of work.",
       "He would argue that Washington's focus on labor and money crowds out the higher aims of life.",
       "He would agree but argue that Washington underestimates how quickly the South's economy is growing.",
     ]),

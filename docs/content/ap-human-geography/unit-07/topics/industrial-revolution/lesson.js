@@ -2,7 +2,7 @@ import { lesson as build, order, section } from "../../../kit.js";
 
 export const lesson = build("7.1", {
   summary:
-    "In 1750, most cloth was made in cottages. A century later, one mill could make more in a day than a village did in a year.",
+    "How the Industrial Revolution changed production, populations, and class structure.",
   minutes: 7,
   learningGoals: [
     "SPS-7.A Explain how the Industrial Revolution facilitated the growth and diffusion of industrialization.",

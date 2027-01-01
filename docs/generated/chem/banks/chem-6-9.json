@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Thermochemistry",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Follow energy into and out of a system, measure it in a cup, and calculate it from bonds, tables, and other reactions.",
+    "description": "Trace energy into and out of a system, measure it by calorimetry, and calculate enthalpy changes from bond energies, enthalpies of formation, and Hess’s law.",
     "quizzes": [
       {
         "id": "chem-6-practice",
@@ -247,7 +247,7 @@
       "title": "Endothermic and Exothermic Processes",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "A hand warmer gets hot. A cold pack gets cold. In both, energy moves, and the direction is what matters."
+      "summary": "How to classify processes as endothermic or exothermic from the direction of energy transfer."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Hess’s Law",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "You cannot measure every reaction. But you can add up reactions that you have measured."
+    "summary": "How to use Hess’s law to combine known enthalpy changes."
   },
   "framework": null,
-  "contentRevision": "a168c80df92a9df5",
+  "contentRevision": "ef89984d1b45c49e",
   "questions": [
     {
       "id": "chem-6-9-q01",
@@ -327,12 +327,12 @@
         "+180 kJ/mol"
       ],
       "correctAnswer": 3,
-      "explanation": "Every coefficient is multiplied by 3, so ΔH is too.",
+      "explanation": "Every coefficient is multiplied by 3, so ΔH is as well.",
       "choiceExplanations": [
         "The equation has been multiplied.",
         "Multiply by 3. Do not divide.",
-        "The factor is 3 and not 6.",
-        "Every coefficient is multiplied by 3, so ΔH is too."
+        "The factor is 3 rather than 6.",
+        "Every coefficient is multiplied by 3, so ΔH is as well."
       ],
       "nearMissIndex": 1,
       "distinguisher": "By which number was the equation multiplied?",
@@ -365,7 +365,7 @@
         "They do not."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think of two trails to the same campsite.",
+      "distinguisher": "Consider two trails to the same campsite.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -387,11 +387,11 @@
         "−1,000 kJ/mol"
       ],
       "correctAnswer": 2,
-      "explanation": "The two reactions add up to the target: −50 + 20 = −30.",
+      "explanation": "The two reactions sum to the target: −50 + 20 = −30.",
       "choiceExplanations": [
         "The second value is positive.",
         "Keep the sign of the first value.",
-        "The two reactions add up to the target: −50 + 20 = −30.",
+        "The two reactions sum to the target: −50 + 20 = −30.",
         "Add the values. Do not multiply them."
       ],
       "nearMissIndex": 3,
@@ -469,7 +469,7 @@
       "concept": "solve",
       "difficulty": "medium",
       "skill": "model-analysis",
-      "prompt": "To reach a target equation, you reverse one reaction and double another. What must you do to the ΔH values?",
+      "prompt": "To obtain a target equation, one reaction is reversed and another is doubled. How must the ΔH values be adjusted?",
       "choices": [
         "Nothing, because energy is conserved",
         "Reverse both signs, and double both values",
@@ -480,7 +480,7 @@
       "explanation": "Do to each ΔH what you did to its equation.",
       "choiceExplanations": [
         "The values belong to the equations as written.",
-        "Each reaction gets its own change.",
+        "Each reaction has its own change.",
         "Do to each ΔH what you did to its equation.",
         "Multiply it by 2."
       ],
@@ -510,12 +510,12 @@
       "explanation": "−394 + 2(−286) + 890 = −76 kJ/mol.",
       "choiceExplanations": [
         "−394 + 2(−286) + 890 = −76 kJ/mol.",
-        "Reaction 2 has to be doubled.",
+        "Reaction 2 must be doubled.",
         "Check the signs when you add.",
         "Reverse reaction 3, so its sign changes."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "CH₄ has to be on the right, so which reaction is reversed?",
+      "distinguisher": "CH₄ must be on the right, so which reaction is reversed?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

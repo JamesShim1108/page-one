@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Test a claim about one proportion, and then estimate it.",
     kind: "Practices 3 and 4",
     prompt:
-      "A city has 60,000 adults. The mayor will build a dog park only if there is convincing evidence that more than half of all adults in the city want one. In a random sample of 400 adults, 224 say that they want the park. (The data are made up for practice.)",
+      "A city has 60,000 adults. The mayor will build a dog park only if there is convincing evidence that more than half of all adults in the city want one. In a random sample of 400 adults, 224 say that they want the park. (The data are hypothetical.)",
     parts: [
       {
         id: "a",
@@ -115,7 +115,7 @@ export const writingQuizzes = [
       "Use a chi-square test on an experiment, and then compare two of the groups.",
     kind: "Practices 2, 3, and 4",
     prompt:
-      "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are made up for practice.)",
+      "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are hypothetical.)",
     blocks: [
       table(
         "Reminders and habits",
@@ -150,7 +150,7 @@ export const writingQuizzes = [
           ["Expected count", "Earn the point for 80 × 120/240 = 40."],
           [
             "Conditions",
-            "Earn the point for random assignment and for saying that every expected count is 40, which is greater than 5.",
+            "Earn the point for random assignment and for stating that every expected count is 40, which is greater than 5.",
           ],
         ],
         answer:
@@ -214,7 +214,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be put down to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
+          "Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be attributed to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
         review: ["3.11", "say-it", "Say what it means"],
       },
     ],

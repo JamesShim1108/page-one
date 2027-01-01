@@ -525,7 +525,7 @@ export const problems = [
             : [
                 {
                   text: "If a point has polar coordinates (r, θ), then its rectangular coordinates are x = r sin θ and y = r cos θ.",
-                  why: "The formulas are swapped: x = r cos θ and y = r sin θ. For (1, 0), x = 1 cos 0 = 1, not 1 sin 0 = 0.",
+                  why: "The formulas are interchanged: x = r cos θ and y = r sin θ. For (1, 0), x = 1 cos 0 = 1, not 1 sin 0 = 0.",
                 },
                 {
                   text: "If a point has rectangular coordinates (x, y), then r = x + y.",

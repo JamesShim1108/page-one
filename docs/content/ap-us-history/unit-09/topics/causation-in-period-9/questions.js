@@ -6,7 +6,7 @@ export const bank = topicBank("9.7", [
     "q01",
     "chains",
     "5.B",
-    "Which of the following shows causes and effects in the right order?",
+    "Which of the following shows causes and effects in the correct order?",
     2,
     "Foreign competition grows, factories close, and union membership falls",
     [
@@ -24,7 +24,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "Each step helps to explain the next.",
-    "The house prices choice is close because it names the right parts of the crisis, but it has them in the wrong order.",
+    "The “house prices” choice is plausible because it names the right parts of the crisis, but it has them in the incorrect order.",
     { r: "causation", kc: ["KC-9.2.I"] },
   ),
   mc(
@@ -43,7 +43,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "Most historians see several causes, and a strong essay weighs them.",
-    "The remove the name choice is close because the claim gives him too much credit, but his role should be weighed and not left out.",
+    "The “remove the name” choice is plausible because the claim gives him too much credit, but his role should be weighed rather than left out.",
     { r: "causation", kc: ["KC-9.3.I"] },
   ),
   mc(
@@ -68,7 +68,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "Both facts show a Democratic president taking up conservative ideas.",
-    "The Obama choice is close because it is about Democrats after 1980, but it shows the party using government more.",
+    "The “Obama” choice is plausible because it is about Democrats after 1980, but it shows the party using government more.",
     { kc: ["KC-9.1.I"] },
   ),
   mc(
@@ -86,11 +86,11 @@ export const bank = topicBank("9.7", [
       ],
       [
         "The North American Free Trade Agreement, which let workers move freely among three countries",
-        "It covered goods and not the movement of workers.",
+        "It covered goods rather than the movement of workers.",
       ],
     ],
     "Family ties allowed each new group to grow.",
-    "The trade agreement choice is close because it did affect Mexico’s economy, but it did not open the border to workers.",
+    "The “trade agreement” choice is plausible because it did affect Mexico’s economy, but it did not open the border to workers.",
     { r: "causation", kc: ["KC-9.2.II"] },
   ),
   mc(
@@ -112,7 +112,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "It ranks two causes and gives a reason for the order.",
-    "The many ways choice is close because it is about causes, but it does not say which one was most important.",
+    "The “many ways” choice is plausible because it is about causes, but it does not say which one was most important.",
     { kc: ["KC-9.3"] },
   ),
   mc(
@@ -131,7 +131,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "It was the largest change in the organization of the government since 1947.",
-    "The Constitution choice is close because the power to act is needed, but a condition that is always present does not explain why something happens at a certain time.",
+    "The “Constitution” choice is plausible because the power to act is needed, but a condition that is always present does not explain why something occurs at a certain time.",
     { r: "causation", kc: ["KC-9.3.II"] },
   ),
   mc(
@@ -144,7 +144,7 @@ export const bank = topicBank("9.7", [
     [
       [
         "Did the president who signed the agreements win the next election?",
-        "This is about politics.",
+        "This concerns politics.",
       ],
       [
         "How many pages long were the agreements, and who wrote each part of them?",
@@ -153,7 +153,7 @@ export const bank = topicBank("9.7", [
       ["Were the agreements popular?", "Opinion does not show the effect."],
     ],
     "If jobs fell just as fast without the agreements, other causes, such as machines, must be important.",
-    "The popular choice is close because public opinion on trade is part of the period, but it does not test the cause.",
+    "The “popular” choice is plausible because public opinion on trade is part of the period, but it does not test the cause.",
     { r: "causation", kc: ["KC-9.2.I"] },
   ),
   mc(
@@ -172,7 +172,7 @@ export const bank = topicBank("9.7", [
       ],
     ],
     "It shows that anger at taxes was growing before Reagan was elected.",
-    "The Clinton choice is close because it is part of the same political era, but it came after the period that the essay explains.",
+    "The “Clinton” choice is plausible because it is part of the same political era, but it came after the period that the essay explains.",
     { kc: ["KC-9.1"] },
   ),
 ]);

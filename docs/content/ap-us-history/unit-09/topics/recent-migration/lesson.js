@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("9.5", {
   summary:
-    "In 1970, fewer than one person in twenty had been born abroad. By 2022, it was about one in seven, close to the share of 1910.",
+    "How immigration from Latin America and Asia, and migration within the country, changed the population after 1980.",
   minutes: 7,
   goals: [
     "Explain why immigration grew after 1980 and where people came from.",

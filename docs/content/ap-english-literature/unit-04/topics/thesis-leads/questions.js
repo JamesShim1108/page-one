@@ -21,7 +21,7 @@ export const bank = build("4.5", [
       ],
       [
         "say whether the writer enjoyed the story",
-        "This is an opinion about pleasure and not about meaning.",
+        "This is an opinion about pleasure rather than about meaning.",
       ],
     ],
     "A",
@@ -35,16 +35,16 @@ export const bank = build("4.5", [
     "What is a line of reasoning?",
     [
       ["a sentence that has been copied from the story", "This is a quotation."],
-      ["a line that is drawn under the title", "This has nothing to do with reasoning."],
+      ["a line that is drawn under the title", "This is unrelated to reasoning."],
       [
         "a list of all of the events in the order in which they happened",
-        "Events in order make a summary and not an argument.",
+        "Events in order make a summary rather than an argument.",
       ],
       ["the order of claims that leads a reader to accept the thesis", null],
     ],
     "C",
     "Each paragraph makes one claim, and each claim makes the next one possible.",
-    "Think of stepping stones across a stream.",
+    "Consider stepping stones across a stream.",
   ),
   question(
     "link",
@@ -89,7 +89,7 @@ export const bank = build("4.5", [
     ],
     "A",
     "It says something that must be shown, and it already suggests an order: the compliment, the complaint, and the hearing of it.",
-    "Which one tells you what the second paragraph will have to prove?",
+    "Which one indicates what the second paragraph will have to prove?",
     bm,
   ),
   question(
@@ -100,7 +100,7 @@ export const bank = build("4.5", [
     [
       [
         "his job, his house, and his wife’s mother",
-        "These are facts and not steps in an argument.",
+        "These are facts rather than steps in an argument.",
       ],
       [
         "three quotations about beauty, in order of length",
@@ -108,7 +108,7 @@ export const bank = build("4.5", [
       ],
       [
         "the first sentence of the passage, the last sentence, and then a sentence from somewhere in the middle",
-        "This order is about places on the page.",
+        "This order concerns places on the page.",
       ],
       [
         "his polite question, his hesitation over a word, and the moment when he says “shocks”",
@@ -172,8 +172,8 @@ export const bank = build("4.5", [
       ],
     ],
     "D",
-    "“At first” and “finally” tell us that the essay will move through time, from distance to speech.",
-    "Which one lets you guess the first and the last paragraph?",
+    "“At first” and “finally” indicate that the essay will move through time, from distance to speech.",
+    "Which one allows you to guess the first and the last paragraph?",
   ),
   question(
     "line",

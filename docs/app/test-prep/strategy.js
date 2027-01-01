@@ -13,10 +13,10 @@ export function strategyStatus(value, lesson) {
 
 // Where to use each idea next.
 const PRACTICE = {
-  "strategy-calculator": ["section=math&mode=random", "Try it on math problems"],
-  "strategy-choices": ["section=math&mode=random", "Try it on math problems"],
+  "strategy-calculator": ["section=math&mode=random", "Apply this to math problems"],
+  "strategy-choices": ["section=math&mode=random", "Apply this to math problems"],
   "strategy-pacing": ["section=math&mode=module", "Try a timed module"],
-  "strategy-wrong-answers": ["section=rw&mode=random", "Try it on reading questions"],
+  "strategy-wrong-answers": ["section=rw&mode=random", "Apply this to reading questions"],
 };
 
 export function createStrategyPage({ test, testPrep, lesson, store }) {
@@ -27,8 +27,8 @@ export function createStrategyPage({ test, testPrep, lesson, store }) {
 
   function page() {
     if (!lesson)
-      return `<div class="container tp-page"><section class="empty-state"><h1>That lesson does not exist</h1>${link(`/test-learn/${test.id}`, "See every lesson", "btn")}</section></div>`;
-    const [query, label] = PRACTICE[lesson.id] || ["mode=smart", "Do a mixed set"];
+      return `<div class="container tp-page"><section class="empty-state"><h1>This lesson could not be found</h1>${link(`/test-learn/${test.id}`, "View all lessons", "btn")}</section></div>`;
+    const [query, label] = PRACTICE[lesson.id] || ["mode=smart", "Start a mixed set"];
     return `<div class="container tp-page tp-guide">
       ${breadcrumbs([
         ["Home", "/"],
@@ -41,7 +41,7 @@ export function createStrategyPage({ test, testPrep, lesson, store }) {
         <p class="tp-lesson-lead">${esc(lesson.lead)}</p>
         <p class="tp-lesson-facts"><span>${lesson.minutes} minutes</span></p></div>
       ${partsView(lesson, states)}
-      <section class="tp-quiz-done"><h2>Keep these</h2><ul class="tp-recap">${lesson.recap.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>
+      <section class="tp-quiz-done"><h2>Key points</h2><ul class="tp-recap">${lesson.recap.map((line) => `<li>${esc(line)}</li>`).join("")}</ul>
         <div class="actions">${link(`/test-practice/${test.id}?${query}`, label, "btn")}${next ? link(strategyPath(test, next), `Next: ${esc(next.title)}`, "btn secondary") : ""}</div></section>
       <nav class="tp-guide-nav" aria-label="Lessons">${link(`/test-learn/${test.id}`, "All lessons", "text-link")}</nav>
     </div>`;

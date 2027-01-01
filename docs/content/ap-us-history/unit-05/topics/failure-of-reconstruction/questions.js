@@ -27,7 +27,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Planters kept their land, and Congress did not give land to the freed people.",
-    d: "The Sherman's order choice is close because Sherman did set aside land for freed families in 1865, but President Johnson returned most of it to its owners.",
+    d: "The “Sherman's order” choice is plausible because Sherman did set aside land for freed families in 1865, but President Johnson returned most of it to its owners.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Sharecropping gave families a plot to farm without cash, but it kept them poor and in debt.",
-    d: "The owned its farm choice is close because it also involves a share of the crop, but sharecroppers worked land that belonged to others.",
+    d: "The “owned its farm” choice is plausible because it also involves a share of the crop, but sharecroppers worked land that belonged to others.",
   },
   {
     id: "q03",
@@ -71,7 +71,7 @@ export const bank = topicBank("5.11", [
       ],
       [
         "They were paid wages that were too low to allow them to buy a farm",
-        "Sharecroppers received a share of the crop and not wages.",
+        "Sharecroppers received a share of the crop rather than wages.",
       ],
       [
         "The Freedmen's Bureau charged them high interest on money lent for seed",
@@ -79,7 +79,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Merchants charged high prices on credit, and sharecroppers who could not repay owed the debt into the next year.",
-    d: "The federal tax choice is close because farmers did pay taxes, but their debts came from credit given by merchants and landowners.",
+    d: "The “federal tax” choice is plausible because farmers did pay taxes, but their debts came from credit given by merchants and landowners.",
   },
   {
     id: "q04",
@@ -104,7 +104,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Planters had land but no cash to pay wages, and freed people had labor but no land, so they agreed to share the crop.",
-    d: "The shortage of buyers choice is close because cotton prices fell in later years, but cotton was still sold, and the system arose from a lack of cash and land.",
+    d: "The “shortage of buyers” choice is plausible because cotton prices fell in later years, but cotton was still sold, and the system arose from a lack of cash and land.",
   },
   {
     id: "q05",
@@ -130,7 +130,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "The Klan and similar groups attacked Black voters and Republicans, and fewer people voted as the violence grew.",
-    d: "The federal law choice is close because Congress did pass laws about officeholders, but the laws it passed protected Black voters and did not remove Republicans.",
+    d: "The “federal law” choice is plausible because Congress did pass laws about officeholders, but the laws it passed protected Black voters and did not remove Republicans.",
   },
   {
     id: "q06",
@@ -155,7 +155,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Southern Democrats accepted Hayes's election, and he soon ended the army's presence in the South.",
-    d: "The Tilden choice is close because Tilden won the popular vote, but the commission gave the disputed electoral votes to Hayes.",
+    d: "The “Tilden” choice is plausible because Tilden won the popular vote, but the commission gave the disputed electoral votes to Hayes.",
   },
   {
     id: "q07",
@@ -181,7 +181,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "The Court held that “separate but equal” facilities satisfied the Constitution, which supported segregation for decades.",
-    d: "The Brown choice is close because both cases concerned segregation, but Brown overturned the Plessy rule more than fifty years later.",
+    d: "The “Brown” choice is plausible because both cases concerned segregation, but Brown overturned the Plessy rule more than fifty years later.",
   },
   {
     id: "q08",
@@ -207,7 +207,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Slavery had ended, but the planters kept their land, and white Democrats regained control of state governments.",
-    d: "The voting freely choice is close because Black men did vote during Reconstruction, but the gain did not last.",
+    d: "The “voting freely” choice is plausible because Black men did vote during Reconstruction, but the gain did not last.",
   },
   {
     id: "t01",
@@ -232,7 +232,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Hayes calls local self-government “the imperative necessity” and says that only a government that “maintains inviolate the rights of all is a true self-government.”",
-    d: "The army choice is close because troops were still in some Southern states, but Hayes calls for self-government and not for continued military rule.",
+    d: "The “army” choice is plausible because troops were still in some Southern states, but Hayes calls for self-government rather than for continued military rule.",
     stim: excerpts.hayesInaugural,
   },
   {
@@ -259,7 +259,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Hayes had won a disputed election, and he addressed Southerners of both races as he moved to end federal oversight of the South.",
-    d: "The land grants choice is close because the freed people wanted land, but the excerpt makes no such promise.",
+    d: "The “land grants” choice is plausible because the freed people wanted land, but the excerpt makes no such promise.",
     stim: excerpts.hayesInaugural,
   },
   {
@@ -285,7 +285,7 @@ export const bank = topicBank("5.11", [
       ],
     ],
     why: "Hayes spoke of ending “the color line,” but Southern states soon passed Jim Crow laws, poll taxes, and literacy tests.",
-    d: "The Fifteenth Amendment choice is close because it concerned rights, but it was ratified in 1870, seven years before Hayes spoke.",
+    d: "The “Fifteenth Amendment” choice is plausible because it concerned rights, but it was ratified in 1870, seven years before Hayes spoke.",
     stim: excerpts.hayesInaugural,
   },
 ]);

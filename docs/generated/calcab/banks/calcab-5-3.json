@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -236,10 +236,10 @@
     "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How the sign of f′ shows where f rises and falls."
+    "summary": "How the sign of f′ determines where f increases and decreases."
   },
   "framework": null,
-  "contentRevision": "52f519e3e376953a",
+  "contentRevision": "9ca18902c1b150b6",
   "questions": [
     {
       "id": "calcab-5-3-q01",
@@ -257,13 +257,13 @@
       "correctAnswer": 1,
       "explanation": "A positive derivative means that the slope is positive, so f is increasing.",
       "choiceExplanations": [
-        "The sign of f′ gives the direction of f and not its height.",
+        "The sign of f′ gives the direction of f rather than its height.",
         "A positive derivative means that the slope is positive, so f is increasing.",
         "f′ is positive, but it could be going up or down.",
         "A relative maximum needs f′ to be 0 or undefined."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "“Positive” describes f′ here. It tells you that f rises.",
+      "distinguisher": "“Positive” describes f′ here. It indicates that f rises.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -323,7 +323,7 @@
         "f′ is above the axis here, so f is increasing."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Read the height of the graph of f′ and not its direction.",
+      "distinguisher": "Read the height of the graph of f′ rather than its direction.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -381,7 +381,7 @@
       "explanation": "f′(x) = 3x² + 6x − 24 = 3(x + 4)(x − 2), which is positive outside the interval from −4 to 2.",
       "choiceExplanations": [
         "f′(0) = −24 is negative.",
-        "These use the wrong signs for the critical points.",
+        "These use the incorrect signs for the critical points.",
         "This is where f″(x) = 6x + 6 is positive.",
         "f′(x) = 3x² + 6x − 24 = 3(x + 4)(x − 2), which is positive outside the interval from −4 to 2."
       ],
@@ -438,12 +438,12 @@
         "f′(x) > 0 for all x in (0, 2)."
       ],
       "correctAnswer": 3,
-      "explanation": "The rule needs a positive derivative on the whole interval.",
+      "explanation": "The rule needs a positive derivative on the entire interval.",
       "choiceExplanations": [
         "f could fall and then rise and still end higher.",
         "f′ could be increasing but still negative.",
         "One value does not settle an interval unless f′ is known not to change sign.",
-        "The rule needs a positive derivative on the whole interval."
+        "The rule needs a positive derivative on the entire interval."
       ],
       "nearMissIndex": 1,
       "distinguisher": "“f′ is positive” and “f′ is increasing” are different statements.",

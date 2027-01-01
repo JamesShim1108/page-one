@@ -19,11 +19,11 @@ export const bank = build("6.4", [
     "easy",
     "What is a primate city?",
     [
-      ["The oldest city in a country", "The term is about size and influence."],
-      ["A city over twice as big as any other in its country", null],
+      ["The oldest city in a country", "The term concerns size and influence."],
+      ["A city over twice as large as any other in its country", null],
       [
         "Any city that has a zoo, a university, and a stadium",
-        "The word has nothing to do with animals.",
+        "The word is unrelated to animals.",
       ],
       ["A city that has no suburbs", "Most primate cities have many."],
     ],
@@ -53,7 +53,7 @@ export const bank = build("6.4", [
     "In central place theory, what is the range of a good?",
     [
       ["The farthest that people will travel to buy it", null],
-      ["The highest price that people will pay for it", "The term is about distance."],
+      ["The highest price that people will pay for it", "The term concerns distance."],
       [
         "The variety of colors and sizes in the shop",
         "This is an everyday sense of the word.",
@@ -86,7 +86,7 @@ export const bank = build("6.4", [
     "medium",
     "Why are there many small towns with a gas station but few cities with a heart surgery center?",
     [
-      ["Doctors do not like to live in small towns", "The theory is about customers."],
+      ["Doctors do not like to live in small towns", "The theory concerns customers."],
       ["Gasoline has a longer range than surgery does", "It has a shorter one."],
       ["Small towns do not allow hospitals", "Many have one."],
       ["Surgery needs a much larger threshold of people", null],
@@ -111,7 +111,7 @@ export const bank = build("6.4", [
     ],
     "D",
     "New York and Philadelphia exchange more people and goods than New York and Boise do.",
-    "Two things matter: how big, and how far.",
+    "Two things matter: how large, and how far.",
   ),
   question(
     "places",
@@ -125,7 +125,7 @@ export const bank = build("6.4", [
         "The number of goods is not fixed.",
       ],
       ["They cover the land with no gaps and no overlap", null],
-      ["A circle is too hard to draw on a map", "Circles are easy to draw."],
+      ["A circle is too difficult to draw on a map", "Circles are easy to draw."],
     ],
     "A",
     "Circles would leave gaps or overlap. Hexagons are close to circles in shape and fit together.",

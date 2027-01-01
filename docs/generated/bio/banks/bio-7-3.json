@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Natural Selection",
     "period": "AP Exam weighting 13–20%",
     "status": "ready",
-    "description": "See how selection and chance change a population, test whether it is evolving, read a cladogram, and find out how one species becomes two.",
+    "description": "Explain how selection and chance change populations, test for evolution, interpret cladograms, and examine speciation.",
     "quizzes": [
       {
         "id": "bio-7-practice",
@@ -313,7 +313,7 @@
       "title": "Introduction to Natural Selection",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "More are born than can live. They are not all alike. The rest follows."
+      "summary": "How variation, heritability, and differential reproductive success produce natural selection."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -344,10 +344,10 @@
     "title": "Artificial Selection",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Kale, broccoli, and cabbage are one species. Someone, a long time ago, was choosing."
+    "summary": "How humans change populations through selective breeding, and how this compares with natural selection."
   },
   "framework": null,
-  "contentRevision": "0a57639c44edda5c",
+  "contentRevision": "a50f466d6759f2c5",
   "questions": [
     {
       "id": "bio-7-3-q01",
@@ -355,12 +355,12 @@
       "concept": "breeding",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "What makes selection “artificial”?",
+      "prompt": "What distinguishes artificial selection from natural selection?",
       "choices": [
         "The traits are not real.",
         "People choose which individuals breed.",
         "The mutations are made in a laboratory.",
-        "It happens only to plants."
+        "It occurs only to plants."
       ],
       "correctAnswer": 1,
       "explanation": "The process is the same as in nature, but human choice takes the place of the environment.",
@@ -385,7 +385,7 @@
       "concept": "breeding",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Cabbage, broccoli, and kale all came from one wild plant. How did this happen?",
+      "prompt": "Cabbage, broccoli, and kale all came from one wild plant. How did this occur?",
       "choices": [
         "Each came from a different wild species.",
         "The three were mixed together by nature.",
@@ -396,7 +396,7 @@
       "explanation": "Some farmers saved seeds from plants with large leaves, and others from plants with large flower heads. Over many generations, the lines became very different.",
       "choiceExplanations": [
         "The question says that all came from one.",
-        "The three were separated and not mixed.",
+        "The three were separated rather than mixed.",
         "Need does not produce traits.",
         "Some farmers saved seeds from plants with large leaves, and others from plants with large flower heads. Over many generations, the lines became very different."
       ],
@@ -448,7 +448,7 @@
       "prompt": "Describe the trend in the selected plants.",
       "choices": [
         "The mean fell and then rose.",
-        "The mean stayed the same.",
+        "The mean remained the same.",
         "The mean rose in every generation.",
         "The mean rose only in the last generation."
       ],
@@ -512,16 +512,16 @@
       "choices": [
         "To make sure that they had enough seeds",
         "To raise the mean number of hairs",
-        "To find out which soil is best",
+        "To determine which soil is best",
         "To show that the change came from the selection"
       ],
       "correctAnswer": 3,
-      "explanation": "If the random group had also changed, something else, such as the light, could be the cause. It stayed near 11.",
+      "explanation": "If the random group had also changed, something else, such as the light, could be the cause. It remained near 11.",
       "choiceExplanations": [
         "The number of seeds is not the point.",
         "These plants were not selected for hairs.",
         "The soil is not being tested.",
-        "If the random group had also changed, something else, such as the light, could be the cause. It stayed near 11."
+        "If the random group had also changed, something else, such as the light, could be the cause. It remained near 11."
       ],
       "nearMissIndex": 1,
       "distinguisher": "What would you wonder if there were only one group?",
@@ -601,7 +601,7 @@
       "concept": "cost",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A farmer plants one kind of corn, with nearly identical genes, in every field. What is the main risk?",
+      "prompt": "A farmer plants one type of corn, with nearly identical genes, in every field. What is the main risk?",
       "choices": [
         "The corn will evolve into another species in one season.",
         "The plants will need no water.",
@@ -609,11 +609,11 @@
         "The corn will have too many different traits."
       ],
       "correctAnswer": 2,
-      "explanation": "If one plant cannot resist a disease, neither can the others. Variation is a kind of insurance.",
+      "explanation": "If one plant cannot resist a disease, neither can the others. Variation is a type of insurance.",
       "choiceExplanations": [
         "This would take many generations and variation.",
         "Their need for water does not go away.",
-        "If one plant cannot resist a disease, neither can the others. Variation is a kind of insurance.",
+        "If one plant cannot resist a disease, neither can the others. Variation is a type of insurance.",
         "The plants are nearly all alike."
       ],
       "nearMissIndex": 0,
@@ -631,20 +631,20 @@
       "concept": "compare",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Wild sunflowers have many small heads. Farm sunflowers have one large head. If farm sunflowers were left alone in a wild field for hundreds of generations, what would most likely happen?",
+      "prompt": "Wild sunflowers have many small heads, whereas cultivated sunflowers have one large head. If cultivated sunflowers were left to grow unattended in a wild field for hundreds of generations, what would most likely happen?",
       "choices": [
         "Traits that help in the wild would become more common.",
         "Each plant would grow more heads during its life.",
         "They would grow even larger heads.",
-        "They would stay the same, because breeding cannot be undone."
+        "They would remain the same, because breeding cannot be undone."
       ],
       "correctAnswer": 0,
-      "explanation": "The kind of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
+      "explanation": "The type of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
       "choiceExplanations": [
-        "The kind of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
+        "The type of selection changes from people to nature. Traits that people liked may not be the ones that help a plant to survive.",
         "Change is in the population over generations.",
         "The people who chose large heads are gone.",
-        "Selection goes on, now by the environment."
+        "Selection continues, now by the environment."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Who is doing the choosing now?",
@@ -661,7 +661,7 @@
       "concept": "breeding",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "After generation 4, the mean stops rising, though the researchers go on choosing the hairiest plants. What is the best explanation?",
+      "prompt": "After generation 4, the mean stops increasing, although the researchers continue to select the hairiest plants. What is the best explanation?",
       "choices": [
         "The plants have reached the number that they need.",
         "The group has run out of variation in this trait.",
@@ -732,12 +732,12 @@
         "A line graph of mean height, with error bars"
       ],
       "correctAnswer": 3,
-      "explanation": "Generation goes on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean.",
+      "explanation": "Generation belongs on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean.",
       "choiceExplanations": [
         "Color is not the trait, and a pie chart does not show change over time.",
         "The tallest plant does not stand for the population.",
         "This shows only the end.",
-        "Generation goes on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean."
+        "Generation belongs on the x-axis and mean height on the y-axis. Error bars show how sure you can be of each mean."
       ],
       "nearMissIndex": 0,
       "distinguisher": "You need time on one axis and one number for each generation on the other.",

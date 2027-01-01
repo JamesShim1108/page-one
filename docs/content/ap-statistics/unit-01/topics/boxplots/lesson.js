@@ -9,7 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("1.8", {
-  summary: "Five numbers, one box, and what the picture leaves out.",
+  summary: "How to construct and interpret boxplots and the five-number summary.",
   minutes: 7,
   learningGoals: [
     "1.8.A Construct a graphical representation of summary statistics for quantitative data.",

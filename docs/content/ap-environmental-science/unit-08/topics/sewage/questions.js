@@ -40,7 +40,7 @@ export const bank = build("8.11", [
     "steps",
     1,
     "easy",
-    "What kind of process is secondary treatment?",
+    "What type of process is secondary treatment?",
     [
       ["Physical", "This describes primary treatment."],
       ["Geological", "No step uses this."],
@@ -63,14 +63,14 @@ export const bank = build("8.11", [
       ["To kill all of the bacteria in the tank", "The plant needs these bacteria."],
     ],
     "B",
-    "With more oxygen, bacteria break down organic matter faster.",
+    "With more oxygen, bacteria decompose organic matter faster.",
     "What do these bacteria need?",
   ),
   question(
     "match",
     1,
     "medium",
-    "What is the main purpose of tertiary treatment?",
+    "What is the primary purpose of tertiary treatment?",
     [
       ["To remove rags, sticks, and plastic bottles", "Primary treatment does this."],
       ["To add bacteria that eat organic matter", "Secondary treatment does this."],
@@ -146,7 +146,7 @@ export const bank = build("8.11", [
       ],
     ],
     "D",
-    "Metals such as lead and cadmium could enter crops and build up in the people who eat them.",
+    "Metals such as lead and cadmium could enter crops and accumulate in the people who eat them.",
     "Which part could harm people who eat the crops?",
   ),
 ]);

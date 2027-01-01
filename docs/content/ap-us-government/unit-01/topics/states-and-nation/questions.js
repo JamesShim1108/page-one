@@ -18,7 +18,7 @@ export const bank = build("1.7", [
     "kinds-of-power",
     1,
     "easy",
-    "The Constitution does not mention driver’s licenses, so the states issue them. What kind of power is this?",
+    "The Constitution does not mention driver’s licenses, so the states issue them. What type of power is this?",
     [
       ["Enumerated", "These powers are listed in the Constitution."],
       ["Reserved", null],
@@ -33,7 +33,7 @@ export const bank = build("1.7", [
     "money",
     1,
     "easy",
-    "Which kind of national aid gives a state the most freedom among these choices?",
+    "Which type of national aid gives a state the most freedom among these choices?",
     [
       ["A categorical grant", "This is for one narrow purpose and has rules."],
       ["An unfunded mandate", "This is a requirement with no money."],
@@ -63,14 +63,14 @@ export const bank = build("1.7", [
     "money",
     3,
     "medium",
-    "Which conclusion do the data best support?",
+    "Which of the following conclusions do the data best support?",
     [
       [
         "The national government gave the state less money each year.",
         "The totals are 100, 110, 115, and 130.",
       ],
       [
-        "The state asked for the change in the kinds of grants.",
+        "The state asked for the change in the types of grants.",
         "The table does not say who wanted the change.",
       ],
       [
@@ -81,7 +81,7 @@ export const bank = build("1.7", [
     ],
     "B",
     "Block grants grew from 20 to 85 while categorical grants fell, and block grants have fewer rules.",
-    "Use what you know about each kind of grant to explain the trend.",
+    "Use what you know about each type of grant to explain the trend.",
     grants,
   ),
   question(
@@ -109,7 +109,7 @@ export const bank = build("1.7", [
     ],
     "C",
     "Conditions on aid let Congress shape policy where it does not command directly.",
-    "Ask who holds the power, and what Congress can offer or take away.",
+    "Determine who holds the power, and what Congress can offer or take away.",
   ),
   question(
     "federalist-39",
@@ -133,7 +133,7 @@ export const bank = build("1.7", [
     "kinds-of-power",
     1,
     "hard",
-    "Congress has the listed power to raise and support armies. It passes a law that creates a military college. Which kind of power best describes the law?",
+    "Congress has the listed power to raise and support armies. It passes a law that creates a military college. Which type of power best describes the law?",
     [
       [
         "Reserved, because colleges are usually run by states",
@@ -164,7 +164,7 @@ export const bank = build("1.7", [
         "This leaves the choices with the state.",
       ],
       ["A block grant for community development", "This gives the state broad choice."],
-      ["A categorical grant that pays only for one kind of reading test", null],
+      ["A categorical grant that pays only for one type of reading test", null],
       [
         "A state tax that pays for local parks",
         "This does not come from the national government.",

@@ -115,7 +115,8 @@ export const bank = {
       concept: "environmental-debates",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about environmental debates after 1960 is most defensible?",
+      prompt:
+        "Which of the following claims about environmental debates after 1960 is most defensible?",
       choices: [
         "All nations quickly agreed on how to respond",
         "Environmental concerns were limited to Europe",
@@ -175,7 +176,7 @@ export const bank = {
         "be set by government agencies rather than markets",
         "fall to encourage economic growth",
         "include the cost of avoiding environmental damage",
-        "leave out environmental costs to keep goods cheap",
+        "omit environmental costs to keep goods cheap",
       ],
       correctAnswer: 2,
       explanation:
@@ -413,12 +414,12 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "Environmental concern was rising in 1969–1970, and Earth Day took place in April 1970.",
+        "Environmental concern was rising in 1969–1970, and Earth Day occurred in April 1970.",
       sourceIds: ["ced-topic-9-3"],
       choiceExplanations: [
         "No global treaty on pollution existed in 1970.",
         "The Kyoto Protocol was negotiated in 1997, decades after this address.",
-        "Environmental concern was rising in 1969–1970, and Earth Day took place in April 1970.",
+        "Environmental concern was rising in 1969–1970, and Earth Day occurred in April 1970.",
         "The passage describes the need for new regulation, not requests from industry.",
       ],
       nearMissIndex: 3,

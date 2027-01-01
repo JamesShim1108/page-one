@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("8.3", {
   summary:
-    "A worm finds a rose. Eight lines later, people have been arguing about it for two hundred years.",
+    "How ambiguity supports more than one interpretation, examined in a poem by Blake.",
   minutes: 9,
   learningGoals: [
     "5.B (FIG-1) Explain the function of specific words and phrases in a text, including ambiguous ones.",

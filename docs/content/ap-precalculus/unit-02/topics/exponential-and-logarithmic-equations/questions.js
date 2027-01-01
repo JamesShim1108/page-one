@@ -78,7 +78,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-2-13"],
       choiceExplanations: [
         "e^(5x) = (e⁵)ˣ, which has base e⁵ ≈ 148.4, not 5.",
-        "Divide-by-ln 5 gives the wrong base.",
+        "Divide-by-ln 5 gives the incorrect base.",
         "5 = e^(ln 5), so 5ˣ = e^((ln 5)x).",
         "A coefficient of ln 5 does not change eˣ into 5ˣ.",
       ],
@@ -103,7 +103,7 @@ export const bank = {
         "This is the reciprocal, log₂₀ 4.",
       ],
       nearMissIndex: 2,
-      distinguisher: "The base goes in the denominator of the change of base.",
+      distinguisher: "The base belongs in the denominator of the change of base.",
     },
     {
       id: "precalculus-2-13-q06",
@@ -121,7 +121,7 @@ export const bank = {
         "(0.5)³ = 1/8, not 8.",
         "The exponent −3 is correct, but a decreasing function reverses the inequality.",
         "(0.5)ˣ is decreasing, so larger outputs come from smaller inputs: x ≤ −3.",
-        "This uses 2³ = 8 with the wrong base and the wrong direction.",
+        "This uses 2³ = 8 with the incorrect base and the wrong direction.",
       ],
       nearMissIndex: 1,
       distinguisher: "Base less than 1: the inequality reverses.",
@@ -136,7 +136,7 @@ export const bank = {
       choices: ["x = −5", "x = ±5", "x = 8", "x = 5"],
       correctAnswer: 3,
       explanation:
-        "ln ((x + 3)(x − 3)) = ln 16, so x² − 9 = 16 and x = ±5. x = −5 is extraneous, because ln (−2) and ln (−8) are undefined. So x = 5.",
+        "ln ((x + 3)(x − 3)) = ln 16, so x² − 9 = 16 and x = ±5. x = −5 is extraneous, because ln (−2) and ln (−8) are undefined. Therefore, x = 5.",
       sourceIds: ["ced", "ced-topic-2-13"],
       choiceExplanations: [
         "−5 makes both arguments negative.",

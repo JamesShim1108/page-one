@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Decide which reactions can go by themselves, link that to K, and use it to build and run electrochemical cells.",
+    "Determine whether reactions are thermodynamically favored, relate free energy to K, and analyze galvanic and electrolytic cells.",
   quizzes: [
     {
       id: "chem-9-practice",

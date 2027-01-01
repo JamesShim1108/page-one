@@ -25,7 +25,7 @@ export const bank = build("5.7", [
         "A market where farmers sell what they grow to neighbors",
         "This is a farmers’ market.",
       ],
-      ["A loan that a government gives to a new farm", "This is one kind of policy."],
+      ["A loan that a government gives to a new farm", "This is one type of policy."],
     ],
     "A",
     "It includes seeds, machines, processing plants, and supermarkets, and not only farms.",
@@ -39,7 +39,7 @@ export const bank = build("5.7", [
     [
       [
         "A small farm uses less water than a large one",
-        "The term is about cost for each item.",
+        "The term concerns cost for each item.",
       ],
       ["A farm weighs all of its crops before it sells them", "“Scale” here means size."],
       ["The price of food rises when a farm grows larger", "It often falls."],
@@ -73,10 +73,10 @@ export const bank = build("5.7", [
     "medium",
     "What does the table show?",
     [
-      ["The total area of farmland grew quickly", "It fell a little, from 1,000 to 900."],
+      ["The total area of farmland grew quickly", "It fell slightly, from 1,000 to 900."],
       ["Small farms became more important over time", "The average size grew."],
       ["There are fewer farms, and they are much larger", null],
-      ["The number of farms stayed about the same", "It fell from 6.0 to 2.0 million."],
+      ["The number of farms remained about the same", "It fell from 6.0 to 2.0 million."],
     ],
     "A",
     "Dividing the land by the number of farms gives about 167 acres in 1945 and 450 in 2020.",
@@ -153,6 +153,6 @@ export const bank = build("5.7", [
     ],
     "C",
     "The same change can help shoppers everywhere and hurt a single town.",
-    "Which effect takes place in the smallest area?",
+    "Which effect occurs in the smallest area?",
   ),
 ]);

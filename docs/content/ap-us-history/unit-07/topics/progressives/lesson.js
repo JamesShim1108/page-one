@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.4", {
   summary:
-    "Spoiled meat, city bosses, and child workers: the Progressives thought that facts, experts, and laws could fix almost anything. They did not agree on much else.",
+    "How Progressives used investigation, expertise, and legislation to address social problems, and where they disagreed.",
   minutes: 11,
   goals: [
     "Describe what muckrakers and reformers wanted.",

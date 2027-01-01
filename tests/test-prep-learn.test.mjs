@@ -137,7 +137,7 @@ test("a random session keeps going, and a skipped problem is not counted", () =>
     repaint: () => {},
     progress: createProgressStore({ storage: fakeStorage() }),
   });
-  assert.match(session.page(), /Tap an answer/);
+  assert.match(session.page(), /Select an answer/);
   assert.doesNotMatch(session.page(), /Check answer/);
   const [first] = session.debug().ids;
   session.act("more");

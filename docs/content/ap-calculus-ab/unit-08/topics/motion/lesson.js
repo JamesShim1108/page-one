@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("8.2", {
   summary:
-    "Walk ten steps forward and ten steps back. Your displacement is zero, and your feet know better.",
+    "How to use integrals to find position, displacement, and total distance traveled.",
   minutes: 10,
   learningGoals: [
     "CHA-4.C Determine values for positions and rates of change using definite integrals in problems involving rectilinear motion.",

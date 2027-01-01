@@ -1,7 +1,8 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.3", {
-  summary: "Four men in a boat do not know the color of the sky. They are busy.",
+  summary:
+    "How a character’s relationship to setting shapes a story, examined in a work by Crane.",
   minutes: 10,
   learningGoals: [
     "2.B and 2.C (SET-1) Explain the function of setting, and describe the relationship between a character and a setting.",

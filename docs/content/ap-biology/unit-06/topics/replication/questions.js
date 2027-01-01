@@ -25,7 +25,7 @@ export const bank = build("6.2", [
       ["Only one of the two old strands is used as a template.", "Both are used."],
       [
         "The old strands join again after they are copied.",
-        "This was one early idea, called conservative replication. It turned out to be wrong.",
+        "This was one early idea, called conservative replication. It turned out to be incorrect.",
       ],
     ],
     "D",
@@ -101,10 +101,10 @@ export const bank = build("6.2", [
         "Its polymerase is a slower enzyme.",
         "The speed of the enzyme is not the reason.",
       ],
-      ["It has to be built away from the opening fork.", null],
+      ["It must be built away from the opening fork.", null],
     ],
     "B",
-    "Polymerase must work 5′ to 3′. On this strand, that means moving away from the fork, so it has to start again each time that more template is uncovered.",
+    "Polymerase must work 5′ to 3′. On this strand, that means moving away from the fork, so it must start again each time that more template is uncovered.",
     "Picture a zipper opening. On one side, you can follow it. On the other, you cannot.",
   ),
   question(
@@ -116,7 +116,7 @@ export const bank = build("6.2", [
       ["1", "There were two heavy strands, and they ended up in different molecules."],
       ["2", null],
       ["4", "After two rounds, some molecules are made only of new strands."],
-      ["0", "The heavy strands are kept and not destroyed."],
+      ["0", "The heavy strands are kept rather than destroyed."],
     ],
     "C",
     "The two old strands are never broken up. Each is in one of the four molecules.",
@@ -130,14 +130,17 @@ export const bank = build("6.2", [
     [
       [
         "The fragments on the lagging strand are not joined.",
-        "This is the job of ligase.",
+        "This is the function of ligase.",
       ],
       ["The hydrogen bonds between the bases cannot break.", "Helicase breaks them."],
       ["The DNA ahead of the fork becomes too tightly twisted.", null],
-      ["New nucleotides pair with the wrong bases.", "The drug does not act on pairing."],
+      [
+        "New nucleotides pair with the incorrect bases.",
+        "The drug does not act on pairing.",
+      ],
     ],
     "A",
-    "As the strands are pulled apart, the DNA in front winds up more tightly. Topoisomerase lets it relax.",
+    "As the strands are pulled apart, the DNA in front winds up more tightly. Topoisomerase allows it to relax.",
     "Pull apart two twisted strings, and watch what happens farther along.",
   ),
   question(
@@ -153,7 +156,7 @@ export const bank = build("6.2", [
       ],
       [
         "Both strands equally, because neither has a primer",
-        "The mutation is in ligase and not in the enzyme that makes primers.",
+        "The mutation is in ligase rather than in the enzyme that makes primers.",
       ],
       [
         "The leading strand, because it has the most fragments",
@@ -180,10 +183,7 @@ export const bank = build("6.2", [
         "All of the cells have some short fragments.",
         "This is true but does not show whether the ligase works.",
       ],
-      [
-        "Normal cells have few short fragments at 42 °C.",
-        "This tells you about normal cells.",
-      ],
+      ["Normal cells have few short fragments at 42 °C.", "This describes normal cells."],
     ],
     "C",
     "If the mutant had no working ligase at 30 °C, fragments would pile up, as they do at 42 °C. It has 6, and normal cells have 5.",

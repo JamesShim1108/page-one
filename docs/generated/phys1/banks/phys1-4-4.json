@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "description": "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
     "quizzes": [
       {
         "id": "phys1-4-practice",
@@ -161,7 +161,7 @@
       "title": "Linear Momentum",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Mass times velocity. One simple product that makes crashes easy."
+      "summary": "How to calculate the linear momentum of an object or a system."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "Elastic and Inelastic Collisions",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Momentum survives every crash. Kinetic energy usually does not."
+    "summary": "How elastic and inelastic collisions differ in the conservation of kinetic energy."
   },
   "framework": null,
-  "contentRevision": "708f7d80f14dd4a2",
+  "contentRevision": "f498def55e495128",
   "questions": [
     {
       "id": "phys1-4-4-q01",
@@ -216,7 +216,7 @@
         "Some kinetic energy turns into other forms when objects stick.",
         "This collision is perfectly inelastic. Momentum is conserved, and kinetic energy is not.",
         "No outside force acts, so the total momentum cannot change.",
-        "The kinetic energy falls. The momentum stays the same."
+        "The kinetic energy falls. The momentum remains the same."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Does an outside force act? Do the carts bounce?",
@@ -263,7 +263,7 @@
       "concept": "test",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A 2 kg ball at 3 m/s hits a 2 kg ball at rest. Afterward the first ball is at rest, and the second moves at 3 m/s. What kind of collision was it?",
+      "prompt": "A 2 kg ball at 3 m/s hits a 2 kg ball at rest. Afterward the first ball is at rest, and the second moves at 3 m/s. What type of collision was it?",
       "choices": [
         "Elastic, because the total kinetic energy did not change",
         "Perfectly inelastic, because one ball stopped",
@@ -276,7 +276,7 @@
         "Before and after, K = 9 J. One ball gave all of its kinetic energy to the other.",
         "In that case the two would move together.",
         "Equal masses can trade velocities.",
-        "Look at the total. The second ball has all of that energy."
+        "Consider the total. The second ball has all of that energy."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Add the kinetic energies of both balls, before and after.",
@@ -293,7 +293,7 @@
       "concept": "steps",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A bullet hits a wooden block that hangs from a cord, and it stays inside. Then the block swings up. Which law connects the speed of the bullet with the speed of the block just after the hit?",
+      "prompt": "A bullet hits a wooden block that hangs from a cord, and it remains inside. Then the block swings up. Which law connects the speed of the bullet with the speed of the block just after the hit?",
       "choices": [
         "Conservation of kinetic energy",
         "Conservation of mechanical energy for the bullet and the block",
@@ -304,7 +304,7 @@
       "explanation": "The hit is perfectly inelastic and very short. Momentum is conserved, and kinetic energy is not.",
       "choiceExplanations": [
         "Much of the kinetic energy turns into heat inside the wood.",
-        "This works for the swing that follows, not for the hit.",
+        "This applies to the swing that follows, not to the collision.",
         "The hit is perfectly inelastic and very short. Momentum is conserved, and kinetic energy is not.",
         "Gravity does almost no work during the short hit."
       ],
@@ -323,7 +323,7 @@
       "concept": "test",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "What do the data show about the collision?",
+      "prompt": "What do the data demonstrate about the collision?",
       "choices": [
         "Momentum is not conserved, and the collision is inelastic.",
         "Momentum is conserved, and the collision is inelastic.",
@@ -334,7 +334,7 @@
       "explanation": "p is 0.12 kg·m/s before and after. K is 0.036 J before, and 0.004 + 0.032 = 0.036 J after.",
       "choiceExplanations": [
         "Before: 0.12. After: −0.04 + 0.16 = 0.12.",
-        "The first part is right. Work out the kinetic energies: 0.036 J before.",
+        "The first part is correct. Work out the kinetic energies: 0.036 J before.",
         "Put the minus sign in for glider 1.",
         "p is 0.12 kg·m/s before and after. K is 0.036 J before, and 0.004 + 0.032 = 0.036 J after."
       ],
@@ -379,17 +379,17 @@
       "concept": "kinds",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "In an elastic collision between two balls, which statement is always true?",
+      "prompt": "In an elastic collision between two balls, which of the following statements is always true?",
       "choices": [
         "Each ball keeps its own kinetic energy.",
-        "The total kinetic energy of the two balls stays the same.",
+        "The total kinetic energy of the two balls remains the same.",
         "The balls stop moving after the collision.",
         "Each ball keeps its own momentum."
       ],
       "correctAnswer": 1,
       "explanation": "This is the definition of an elastic collision. Each ball’s share can change.",
       "choiceExplanations": [
-        "Only the total stays the same. Energy can pass from one to the other.",
+        "Only the total remains the same. Energy can pass from one to the other.",
         "This is the definition of an elastic collision. Each ball’s share can change.",
         "Then the kinetic energy would be gone.",
         "The balls exert impulses on each other."
@@ -409,7 +409,7 @@
       "concept": "kinds",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "Where does the “missing” kinetic energy go when two cars crash and crumple?",
+      "prompt": "What happens to the “missing” kinetic energy when two cars collide and crumple?",
       "choices": [
         "Into the momentum of the cars",
         "It is destroyed in the crash.",
@@ -451,7 +451,7 @@
       "choiceExplanations": [
         "The hit: 8 = 4v, so v = 2 m/s. The ramp: h = v²/(2g) = 4/20 = 0.20 m.",
         "This sets all the first kinetic energy, 32 J, equal to the energy at the top.",
-        "This leaves out the square on the speed.",
+        "This omits the square on the speed.",
         "This uses the clay’s first speed, as if nothing were lost in the hit."
       ],
       "nearMissIndex": 3,

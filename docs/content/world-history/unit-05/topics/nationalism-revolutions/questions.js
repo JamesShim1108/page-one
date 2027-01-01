@@ -236,7 +236,7 @@ export const bank = {
       choices: [
         "produced much of Europe's sugar and coffee",
         "had the largest French army in the Americas",
-        "was France's main source of silver",
+        "was France's primary source of silver",
         "produced much of Europe's cotton and tobacco",
       ],
       correctAnswer: 0,
@@ -505,7 +505,7 @@ export const bank = {
       sourceIds: ["ced-topic-5-2"],
       choiceExplanations: [
         "The revolution in France in 1789 spread ideas of liberty and equality that people in the colony applied to slavery and rights.",
-        "Napoleon's coronation took place in 1804, after the revolt began.",
+        "Napoleon's coronation occurred in 1804, after the revolt began.",
         "The Congress of Vienna met in 1814–1815, after Haitian independence.",
         "The Edict of Nantes was issued in 1598.",
       ],

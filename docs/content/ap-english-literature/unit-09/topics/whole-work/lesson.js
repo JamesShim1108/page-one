@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("9.5", {
   summary:
-    "The last essay, the last twenty minutes, and what to do when you cannot remember a name.",
+    "How to plan, write, and revise the literary argument essay within the time allowed.",
   minutes: 9,
   learningGoals: [
     "7.B, 7.C, and 7.D (LAN-1) Develop a thesis, commentary, and evidence in a literary argument about a whole work.",

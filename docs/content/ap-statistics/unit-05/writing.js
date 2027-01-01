@@ -5,10 +5,10 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Cold days, hot chocolate",
-    headline: "Read a regression printout, use the line, and judge it.",
+    headline: "Interpret regression output, apply the line, and evaluate its fit.",
     kind: "Practices 3 and 4",
     prompt:
-      "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are made up for practice.)",
+      "A café recorded the high temperature and the number of cups of hot chocolate that it sold on 30 days in winter and spring. Temperatures were from 24°F to 66°F. The scatterplot looks linear, and the residual plot shows no pattern. Computer output for the least-squares regression line is shown. (The data are hypothetical.)",
     blocks: [
       table(
         "Cups sold and temperature",
@@ -39,7 +39,7 @@ export const writingQuizzes = [
         points: [
           [
             "Slope",
-            "Earn the point for saying that the number goes down by 1.9 cups for each additional degree.",
+            "Earn the point for stating that the number decreases by 1.9 cups for each additional degree.",
           ],
           [
             "Prediction",
@@ -47,7 +47,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "For each additional degree Fahrenheit, the predicted number of cups sold goes down by 1.9.",
+          "For each additional degree Fahrenheit, the predicted number of cups sold decreases by 1.9.",
         review: ["5.5", "slope", "Slope and intercept in words"],
       },
       {
@@ -57,7 +57,7 @@ export const writingQuizzes = [
           ["Residual", "Earn the point for 79 − (148 − 1.9 × 40) = 79 − 72 = 7."],
           [
             "Interpretation",
-            "Earn the point for saying that the café sold 7 more cups than the model predicts for a day of 40°F.",
+            "Earn the point for stating that the café sold 7 more cups than the model predicts for a day of 40°F.",
           ],
         ],
         answer:
@@ -100,7 +100,7 @@ export const writingQuizzes = [
         points: [
           [
             "Appropriate",
-            "Earn the point for saying yes, because the residual plot shows no pattern.",
+            "Earn the point for stating yes, because the residual plot shows no pattern.",
           ],
         ],
         answer:
@@ -113,7 +113,7 @@ export const writingQuizzes = [
         points: [
           [
             "Extrapolation",
-            "Earn the point for saying that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups.",
+            "Earn the point for stating that 95°F is outside the range of 24°F to 66°F, or that the model gives a negative number of cups.",
           ],
         ],
         answer:
@@ -125,7 +125,7 @@ export const writingQuizzes = [
       "In (d), you could say “fairly strong.” The sign and the word “linear” matter more.",
     errors: [
       "Giving r = 0.9. The slope is negative, so r is negative.",
-      "Leaving out “predicted” in (b).",
+      "Omitting “predicted” in (b).",
       "Subtracting in the wrong order in (c). It is observed minus predicted.",
       "Using r or r² as the reason in (f). The residual plot is the evidence for the form.",
     ],
@@ -135,7 +135,7 @@ export const writingQuizzes = [
     headline: "Compare two studies of the same question.",
     kind: "Practices 1 to 4",
     prompt:
-      "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are made up for practice.)",
+      "A music teacher wants to know whether more practice leads to better scores on a playing test. In Study 1, she asks a random sample of 50 students from her large program how many minutes they practice each day, and she records their scores. The least-squares line is: predicted score = 58 + 0.45(minutes), with r = 0.62. Practice times were from 5 to 60 minutes. In Study 2, she assigns 60 volunteers at random to practice for 15 or for 45 minutes a day for a month. The mean score is higher in the 45-minute group, and a two-sample t-test gives a p-value of 0.003. (The data are hypothetical.)",
     parts: [
       {
         id: "a",
@@ -170,7 +170,7 @@ export const writingQuizzes = [
           ["Prediction", "Earn the point for 58 + 0.45(40) = 76."],
           [
             "Residual",
-            "Earn the point for saying that the model overestimated by 6 points (residual −6).",
+            "Earn the point for stating that the model overestimated by 6 points (residual −6).",
           ],
         ],
         answer:
@@ -214,7 +214,7 @@ export const writingQuizzes = [
           ],
           [
             "Cause",
-            "Earn the point for saying that the students were assigned to the two times at random.",
+            "Earn the point for stating that the students were assigned to the two times at random.",
           ],
         ],
         answer:
@@ -239,8 +239,8 @@ export const writingQuizzes = [
       "In (e), age, private lessons, or interest in music would work, as long as you link it to both variables.",
     errors: [
       "Calling r = 0.62 “62%.” Only r² can be read as a percent of variation.",
-      "Naming a lurking variable in (e) without saying how it affects both practice and scores.",
-      "Mixing up random assignment and random sampling. The first is about cause, and the second is about the population.",
+      "Naming a lurking variable in (e) without explaining how it affects both practice and scores.",
+      "Confusing random assignment and random sampling. The first is about cause, and the second is about the population.",
       "Writing “proves” in (f).",
     ],
   }),

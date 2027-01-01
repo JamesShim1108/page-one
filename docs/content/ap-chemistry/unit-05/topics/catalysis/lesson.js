@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.11", {
   summary:
-    "A catalyst does not push molecules over the hill. It shows them a lower pass.",
+    "How a catalyst increases reaction rate by providing a pathway with a lower activation energy.",
   minutes: 7,
   learningGoals: [
     "5.11.A Explain the relationship between the effect of a catalyst on a reaction and changes in the reaction mechanism.",

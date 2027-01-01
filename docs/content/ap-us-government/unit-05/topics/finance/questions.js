@@ -11,8 +11,8 @@ export const bank = build("5.11", [
         "The equal protection clause",
         "This is in the Fourteenth Amendment and was not the basis.",
       ],
-      ["The commerce clause", "The case is about speech."],
-      ["The free exercise clause", "This is about religion."],
+      ["The commerce clause", "The case concerns speech."],
+      ["The free exercise clause", "This concerns religion."],
       ["The free speech clause", null],
     ],
     "B",
@@ -32,7 +32,7 @@ export const bank = build("5.11", [
     ],
     "D",
     "Soft money had been given without limits for “party building.”",
-    "It was a kind of money that escaped the limits.",
+    "It was a type of money that escaped the limits.",
   ),
   question(
     "pacs",
@@ -56,7 +56,7 @@ export const bank = build("5.11", [
     "citizens-united",
     2,
     "medium",
-    "After Citizens United, which of these is still limited by federal law?",
+    "After Citizens United, which of the following is still limited by federal law?",
     [
       ["A union’s own spending on an ad about a candidate", "The ruling protects this."],
       ["The amount that a person may give to a candidate", null],
@@ -125,7 +125,7 @@ export const bank = build("5.11", [
       ],
       [
         "A limit on gifts to a candidate’s campaign",
-        "The passage is about speech by a speaker, and the case left these limits in place.",
+        "The passage concerns speech by a speaker, and the case left these limits in place.",
       ],
       [
         "A law that fines candidates for lying about their income",
@@ -133,7 +133,7 @@ export const bank = build("5.11", [
       ],
     ],
     "B",
-    "It would take the right to speak from one kind of speaker.",
+    "It would take the right to speak from one type of speaker.",
     "Who may not be silenced, according to the passage?",
     quote(
       "Government may not suppress political speech on the basis of the speaker’s corporate identity.",
@@ -148,7 +148,7 @@ export const bank = build("5.11", [
     [
       [
         "Congress created the Federal Election Commission in 1974.",
-        "This was an act of Congress and not of a court.",
+        "This was an act of Congress rather than of a court.",
       ],
       [
         "Super PACs appeared in the same year as Citizens United and soon spent hundreds of millions of dollars.",
@@ -156,7 +156,7 @@ export const bank = build("5.11", [
       ],
       [
         "Presidential campaigns now begin almost two years before the election.",
-        "This is about length.",
+        "This concerns length.",
       ],
       [
         "Most Americans say that money has too much influence in politics, whatever party they support.",
@@ -165,6 +165,6 @@ export const bank = build("5.11", [
     ],
     "D",
     "It links a ruling with a change in who spends and how much.",
-    "Look for a ruling and its effect.",
+    "Identify a ruling and its effect.",
   ),
 ]);

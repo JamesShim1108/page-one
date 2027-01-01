@@ -2,7 +2,7 @@ import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
   summary:
-    "Plowing, burning, and fertilizing all help this year’s crop. Each can hurt the land that next year’s crop needs.",
+    "How tilling, slash-and-burn farming, and fertilizer use affect the environment.",
   minutes: 6,
   learningGoals: [
     "EIN-2.D Describe agricultural practices that cause environmental damage.",

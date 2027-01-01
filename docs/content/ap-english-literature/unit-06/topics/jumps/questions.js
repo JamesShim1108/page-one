@@ -16,7 +16,7 @@ export const bank = build("6.2", [
       ["a scene that interrupts the story to show an earlier time", null],
       [
         "a bright light that makes a character afraid",
-        "The word has nothing to do with light here.",
+        "The word is unrelated to light here.",
       ],
       [
         "the last scene of a novel, in which all is explained",
@@ -61,7 +61,7 @@ export const bank = build("6.2", [
     ],
     "C",
     "“One autumn night, five years before,” opens the older scene. It closes with the kiss, and then we are with Nick, who is listening.",
-    "Find the words that tell you when the walk took place.",
+    "Find the words that indicate when the walk took place.",
     k,
   ),
   question(
@@ -217,7 +217,7 @@ export const bank = build("6.2", [
       ],
     ],
     "C",
-    "Gatsby thinks that the past is “just out of reach of his hand.” Nick, for a moment, tries to reach. The past stays where it is.",
+    "Gatsby thinks that the past is “just out of reach of his hand.” Nick, for a moment, tries to reach. The past remains where it is.",
     "What does Nick try to do, and does he succeed?",
     k,
   ),
@@ -233,7 +233,7 @@ export const bank = build("6.2", [
       ],
       [
         "The flashback takes place on an autumn night, five years before the rest of the story.",
-        "This says when and not why.",
+        "This says when rather than why.",
       ],
       [
         "The flashback interrupts the chronology of the plot, which builds tension and suspense.",

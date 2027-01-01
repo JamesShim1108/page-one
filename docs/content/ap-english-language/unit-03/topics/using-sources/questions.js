@@ -8,7 +8,7 @@ export const bank = build("3.3", [
     "credit",
     4,
     "easy",
-    "You put an idea from Source C into your own words. What should you do?",
+    "A writer paraphrases an idea from Source C. What must the writer do?",
     [
       ["Nothing, because the words are yours", "The idea still belongs to the source."],
       [
@@ -159,7 +159,7 @@ export const bank = build("3.3", [
     "conversation",
     3,
     "medium",
-    "Muir quotes the supporters of the dam. What does this let him do?",
+    "Muir quotes the supporters of the dam. What does this allow him to accomplish?",
     [
       ["Answer their claim about beauty directly", null],
       [

@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.6", {
-  summary: "Zoom in or out, and the same data can tell the opposite story.",
+  summary:
+    "How the scale of analysis affects the patterns and conclusions that data reveal.",
   minutes: 7,
   learningGoals: [
     "1.6 (PSO-1.C) Define scales of analysis used by geographers.",
@@ -72,7 +73,7 @@ export const lesson = build("1.6", {
       [
         "Suppose that a country has an average income of $40,000. At the national scale, it looks comfortable. Look at its states, and one may have $62,000 and another $24,000. Look at counties, and even the rich state has poor corners.",
         table(
-          "Unemployment in one country (made up for practice)",
+          "Unemployment in one country (hypothetical data)",
           ["Scale", "What you see"],
           [
             ["National", "5%"],

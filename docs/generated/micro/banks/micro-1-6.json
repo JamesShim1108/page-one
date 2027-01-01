@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Basic Economic Concepts",
     "period": "AP Exam weighting 12–15%",
     "status": "ready",
-    "description": "Start with scarcity, and learn to think in opportunity costs and in one more.",
+    "description": "Examine scarcity, opportunity cost, and marginal analysis as the foundations of economic decision-making.",
     "quizzes": [
       {
         "id": "micro-1-practice",
@@ -217,7 +217,7 @@
       "title": "Scarcity",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Every price in this course exists because there is not enough of something."
+      "summary": "How scarcity affects the allocation of resources."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Marginal Analysis and Consumer Choice",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "The third slice of pizza is not worth as much as the first. That small fact runs most of economics."
+    "summary": "How diminishing marginal utility and marginal analysis explain consumer choice."
   },
   "framework": null,
-  "contentRevision": "f927db196821976c",
+  "contentRevision": "f7be71bee67f4292",
   "questions": [
     {
       "id": "micro-1-6-q01",
@@ -275,7 +275,7 @@
         "Marginal does not mean minimum."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Think of “one more.”",
+      "distinguisher": "Consider “one more.”",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -389,11 +389,11 @@
         "3, because the best number does not depend on prices"
       ],
       "correctAnswer": 2,
-      "explanation": "With a marginal cost of $0, she goes on until the marginal benefit is $0.",
+      "explanation": "With a marginal cost of $0, she continues until the marginal benefit is $0.",
       "choiceExplanations": [
         "The $12 is sunk once she is inside.",
         "The gate fee does not change with the next ride.",
-        "With a marginal cost of $0, she goes on until the marginal benefit is $0.",
+        "With a marginal cost of $0, she continues until the marginal benefit is $0.",
         "It does. The price of a ride has fallen to zero."
       ],
       "nearMissIndex": 3,
@@ -443,7 +443,7 @@
       "concept": "budget",
       "difficulty": "medium",
       "skill": "interpretation",
-      "prompt": "Theo has $16. Which combination gives him the most utility?",
+      "prompt": "Theo has $16. Which combination maximizes his utility?",
       "choices": [
         "4 bagels and 2 smoothies",
         "1 bagel and 3 smoothies",
@@ -451,12 +451,12 @@
         "2 bagels and 3 smoothies"
       ],
       "correctAnswer": 3,
-      "explanation": "By utility per dollar, he picks 12, 10, 8, 8, and 6. These cost $16 in all.",
+      "explanation": "By utility per dollar, he chooses 12, 10, 8, 8, and 6. These cost $16 in all.",
       "choiceExplanations": [
         "The fourth bagel gives 3 utils per dollar, and a third smoothie gives 6.",
         "This leaves $2 that he could use.",
         "The first bagels give more per dollar than the fourth smoothie.",
-        "By utility per dollar, he picks 12, 10, 8, 8, and 6. These cost $16 in all."
+        "By utility per dollar, he chooses 12, 10, 8, 8, and 6. These cost $16 in all."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Divide each number by the price, and spend on the largest first.",
@@ -566,7 +566,7 @@
       "concept": "budget",
       "difficulty": "hard",
       "skill": "manipulation",
-      "prompt": "Theo has spent his $16 in the best way. The price of a smoothie falls to $3. What does the rule say about his next step?",
+      "prompt": "Theo has spent his $16 to maximize utility. The price of a smoothie then falls to $3. What does the utility-maximizing rule imply about his next step?",
       "choices": [
         "Look at smoothies first, because each dollar spent on them buys more",
         "Buy more bagels, because smoothies have lost value",

@@ -137,7 +137,7 @@ export const bank = build("9.10", [
     "Farmers in one country now raise only two breeds of cattle, chosen for their milk. Which is a likely long-term risk?",
     [
       ["One disease could harm most of the herd.", null],
-      ["The country will have too many kinds of cattle.", "It has fewer."],
+      ["The country will have too many types of cattle.", "It has fewer."],
       [
         "The farmers will produce no milk next year.",
         "These breeds give a great deal of milk.",

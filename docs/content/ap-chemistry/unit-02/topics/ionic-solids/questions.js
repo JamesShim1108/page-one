@@ -32,7 +32,7 @@ export const bank = build("2.3", [
     ],
     "A",
     "The lattice brings opposite charges close together and keeps like charges apart.",
-    "The formula NaCl gives the ratio of ions and not a molecule.",
+    "The formula NaCl gives the ratio of ions rather than a molecule.",
   ),
   question(
     "properties",
@@ -65,7 +65,7 @@ export const bank = build("2.3", [
     ],
     "D",
     "The charges are 2+ and 2− in MgO, so the attraction is about four times as strong.",
-    "Look at the charges first. The ions in the two compounds are of similar size.",
+    "Consider the charges first. The ions in the two compounds are of similar size.",
     melting,
   ),
   question(
@@ -95,7 +95,7 @@ export const bank = build("2.3", [
       ["6", "The formula shows two chloride ions for each calcium ion."],
       [
         "2",
-        "This is the subscript in the formula and not the number for six formula units.",
+        "This is the subscript in the formula rather than the number for six formula units.",
       ],
     ],
     "C",
@@ -145,7 +145,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "Br⁻ has four shells and Li⁺ has one, so Br⁻ is much larger. The alternating pattern and the ratio are correct.",
-    "Check pattern, ratio, and size. Two of the three are right in this drawing.",
+    "Check pattern, ratio, and size. Two of the three are correct in this drawing.",
   ),
   question(
     "properties",

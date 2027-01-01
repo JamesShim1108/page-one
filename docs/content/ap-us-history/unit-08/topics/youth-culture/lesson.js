@@ -3,7 +3,7 @@ import { image, order, section, sort, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("8.12", {
   summary:
-    "By 1968, about half of all Americans were under twenty-eight. Many of them did not like the country that they were about to inherit.",
+    "How young people challenged the political, social, and cultural norms of the 1960s.",
   minutes: 7,
   goals: [
     "Explain what the New Left wanted and why the antiwar movement grew.",

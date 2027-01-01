@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.10", {
   summary:
-    "Big companies needed clerks and managers, and the clerks needed something to do on Saturday. The rise of the office, the college, and the amusement park.",
+    "How the growth of large companies created a middle class, expanded higher education, and gave rise to a consumer culture.",
   minutes: 7,
   goals: [
     "Explain why a distinctive middle class grew in this period.",

@@ -115,7 +115,8 @@ export const bank = {
       concept: "road-to-war",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim about the causes of World War II is most defensible?",
+      prompt:
+        "Which of the following claims about the causes of World War II is most defensible?",
       choices: [
         "The war was caused only by events in Asia",
         "Unchecked aggression in Europe and Asia led to a global war",
@@ -127,7 +128,7 @@ export const bank = {
         "German, Italian, and Japanese expansion together produced global war.",
       sourceIds: ["ced-topic-7-6"],
       choiceExplanations: [
-        "European aggression mattered too.",
+        "European aggression mattered as well.",
         "German, Italian, and Japanese expansion together produced global war.",
         "Fighting in Asia began earlier.",
         "Appeasement failed.",
@@ -154,7 +155,7 @@ export const bank = {
       choiceExplanations: [
         "Fascists banned other parties.",
         "Fascists opposed communism.",
-        "The passage says fascism rejected democracy too.",
+        "The passage says fascism rejected democracy as well.",
         "Fascism rejected both democracy and communism.",
       ],
       nearMissIndex: 2,
@@ -320,7 +321,7 @@ export const bank = {
       explanation: "Japan decided to seize resource-rich colonies.",
       sourceIds: ["ced-topic-7-6"],
       choiceExplanations: [
-        "Japan stayed in China.",
+        "Japan remained in China.",
         "Japan attacked the US.",
         "The war continued.",
         "Japan decided to seize resource-rich colonies.",

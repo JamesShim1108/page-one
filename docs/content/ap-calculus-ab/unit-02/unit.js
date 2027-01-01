@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
   quizzes: [
     {
       id: "calcab-2-practice",

@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
-  summary:
-    "A cell that made every protein all of the time would starve. Here is how genes are turned on, turned off, and wrapped away.",
+  summary: "How prokaryotic and eukaryotic cells regulate gene expression.",
   minutes: 10,
   learningGoals: [
     "6.5.A Describe the types of interactions that regulate gene expression.",

@@ -116,7 +116,8 @@ export const bank = {
       concept: "state-responses",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim about responses to the Depression is most defensible?",
+      prompt:
+        "Which of the following claims about responses to the Depression is most defensible?",
       choices: [
         "Governments of many kinds expanded their economic role",
         "Every government returned to laissez-faire",

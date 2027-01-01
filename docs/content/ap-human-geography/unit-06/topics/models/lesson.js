@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.5", {
   summary:
-    "Rings, wedges, patches, and a highway loop. Each model is an argument about what shapes a city.",
+    "How models such as concentric zone, sector, multiple nuclei, and galactic city explain urban structure.",
   minutes: 11,
   learningGoals: [
     "PSO-6.D Explain the internal structure of cities using various models and theories.",

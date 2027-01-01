@@ -52,9 +52,9 @@ export const bank = build("3.4", [
     "medium",
     "What is the pressure, in atm, of 0.250 mol of gas in a 5.00 L container at 400 K? (R = 0.08206 L·atm/(mol·K))",
     [
-      ["0.103", "This leaves out the temperature by using a value near 25."],
+      ["0.103", "This omits the temperature by using a value near 25."],
       ["1.64", null],
-      ["6.56", "This leaves out n = 0.250, or uses 1 mol."],
+      ["6.56", "This omits n = 0.250, or uses 1 mol."],
       ["41.0", "This multiplies by the volume. Divide by it."],
     ],
     "C",
@@ -74,7 +74,7 @@ export const bank = build("3.4", [
     ],
     "B",
     "X = 3.0/10.0 = 0.30, and 0.30 × 5.0 = 1.5 atm.",
-    "A mole fraction compares one part with the whole and not with the other part.",
+    "A mole fraction compares one part with the whole rather than with the other part.",
   ),
   question(
     "relationships",
@@ -103,8 +103,8 @@ export const bank = build("3.4", [
     "hard",
     "A balloon holds 2.00 L of gas at 1.00 atm and 300 K. It rises to where the pressure is 0.500 atm and the temperature is 240 K. What is its new volume, in liters?",
     [
-      ["1.25", "This turns both ratios upside down."],
-      ["4.00", "This leaves out the change in temperature."],
+      ["1.25", "This inverts both ratios."],
+      ["4.00", "This omits the change in temperature."],
       [
         "5.00",
         "This uses 300/240. The gas is colder, so this ratio must be less than 1.",
@@ -119,7 +119,7 @@ export const bank = build("3.4", [
     "mixtures",
     6,
     "hard",
-    "Equal masses of He (4 g/mol) and CH₄ (16 g/mol) are in the same container. Which statement about their partial pressures is correct?",
+    "Equal masses of He (4 g/mol) and CH₄ (16 g/mol) are in the same container. Which of the following statements about their partial pressures is correct?",
     [
       [
         "They are equal, because the masses are equal.",

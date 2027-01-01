@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
   quizzes: [
     {
       id: "stats-2-practice",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 17–27%",
   status: "ready",
   description:
-    "Build the AD–AS model curve by curve, and use it to explain recessions, inflation, and what governments do about them.",
+    "Develop the AD–AS model, and use it to explain recessions, inflation, and fiscal policy responses.",
   quizzes: [
     {
       id: "macro-3-practice",

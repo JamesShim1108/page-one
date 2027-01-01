@@ -116,7 +116,8 @@ export const bank = {
       concept: "revolutions-1989",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about the end of the Cold War is most defensible?",
+      prompt:
+        "Which of the following claims about the end of the Cold War is most defensible?",
       choices: [
         "It resulted only from the US military buildup of the 1980s",
         "Soviet weakness and popular protest were major causes",
@@ -135,7 +136,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "US spending mattered, but historians stress internal Soviet weakness too.",
+        "US spending mattered, but historians stress internal Soviet weakness as well.",
     },
     {
       id: "world-8-8-t01",
@@ -286,7 +287,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "argumentation",
       prompt:
-        "The passage best supports which claim about the collapse of the Soviet Union?",
+        "The passage best supports which of the following claims about the collapse of the Soviet Union?",
       choices: [
         "The Soviet Union collapsed because of one event",
         "The Soviet Union grew stronger in the 1980s",

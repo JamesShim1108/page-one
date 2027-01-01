@@ -35,10 +35,10 @@ const again =
 
 function sortBody({ content, order, at, right, last }) {
   const note = last
-    ? `<p class="activity-note ${last.right ? "is-right" : "is-wrong"}"><strong>${last.right ? "Yes." : `It belongs with ${esc(last.bin)}.`}</strong> ${esc(last.why)}</p>`
+    ? `<p class="activity-note ${last.right ? "is-right" : "is-wrong"}"><strong>${last.right ? "Correct." : `It belongs with ${esc(last.bin)}.`}</strong> ${esc(last.why)}</p>`
     : "";
   if (at >= order.length)
-    return `<div aria-live="polite">${note}<p><strong>${right} of ${order.length} sorted on the first try.</strong></p></div>${again}`;
+    return `<div aria-live="polite">${note}<p><strong>${right} of ${order.length} sorted correctly on the first attempt.</strong></p></div>${again}`;
   return `<div aria-live="polite">${note}</div><p class="activity-count">${at + 1} of ${order.length}</p><p class="activity-item" tabindex="-1">${esc(content.items[order[at]].text)}</p>
     <div class="activity-choices">${content.bins.map((bin, index) => `<button type="button" class="tp-chip" data-activity-bin="${index}">${esc(bin)}</button>`).join("")}</div>`;
 }
@@ -50,8 +50,8 @@ function orderBody({ content, order, placed, miss }) {
     .map((step) => `<li>${esc(step)}</li>`)
     .join("")}</ol>`;
   if (done)
-    return `${list}<p aria-live="polite"><strong>That is the whole sequence.</strong> ${esc(content.why)}</p>${again}`;
-  return `${list}<p class="activity-count" aria-live="polite">${miss ? "Not yet. Something has to happen before that." : placed ? "What happens next?" : "What happens first?"}</p>
+    return `${list}<p aria-live="polite"><strong>The sequence is complete.</strong> ${esc(content.why)}</p>${again}`;
+  return `${list}<p class="activity-count" aria-live="polite">${miss ? "Not yet. Another step must occur before this one." : placed ? "What happens next?" : "What happens first?"}</p>
     <div class="activity-choices activity-choices--wide">${order
       .filter((index) => index >= placed)
       .map(

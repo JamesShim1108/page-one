@@ -1,7 +1,8 @@
 import { firm, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "Your favorite taco place has a monopoly on its own salsa and forty rivals.",
+  summary:
+    "How monopolistically competitive firms behave in the short run and the long run.",
   minutes: 10,
   learningGoals: [
     "PRD-3.B Explain equilibrium, profit, and efficiency in monopolistic competition in the short run and the long run.",

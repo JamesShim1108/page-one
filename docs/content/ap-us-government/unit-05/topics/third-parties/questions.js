@@ -47,7 +47,7 @@ export const bank = build("5.5", [
     ],
     "C",
     "A party with support that is spread out can win many votes and no seats.",
-    "Look for a rule about how votes become seats.",
+    "Identify a rule about how votes become seats.",
   ),
   question(
     "winner-take-all",
@@ -69,7 +69,7 @@ export const bank = build("5.5", [
     "absorbed",
     1,
     "medium",
-    "A new party wins 9% of the vote by calling for limits on imports. Four years later, a major party puts the same limits in its platform, and the new party gets 1%. What best explains this?",
+    "A new party wins 9% of the vote by calling for limits on imports. Four years later, a major party includes the same limits in its platform, and the new party receives 1%. What best explains this?",
     [
       [
         "The new party was banned from the ballot by the state.",
@@ -93,7 +93,7 @@ export const bank = build("5.5", [
     "other-barriers",
     1,
     "medium",
-    "A voter likes a third-party candidate best but votes for a major-party candidate. Which reason is linked to the winner-take-all rule?",
+    "A voter prefers a third-party candidate but votes for a major-party candidate. Which reason is linked to the winner-take-all rule?",
     [
       ["She has never heard of the third party.", "She likes its candidate best."],
       [
@@ -142,11 +142,11 @@ export const bank = build("5.5", [
     [
       [
         "Third parties choose more famous candidates.",
-        "This changes the candidate and not the structure.",
+        "This changes the candidate rather than the structure.",
       ],
       [
         "Major parties agree to run fewer ads.",
-        "This is a choice, and the rules stay the same.",
+        "This is a choice, and the rules remain the same.",
       ],
       [
         "Third parties raise more money from small donors.",

@@ -14,7 +14,7 @@ export const bank = build("8.8", [
     ],
     "C",
     "It is a weak acid with its conjugate base.",
-    "Look for a weak acid and its partner.",
+    "Identify a weak acid and its partner.",
   ),
   question(
     "work",
@@ -39,7 +39,7 @@ export const bank = build("8.8", [
     [
       ["NH₄⁺ + OH⁻ → NH₃ + H₂O", null],
       ["NH₃ + H₃O⁺ → NH₄⁺ + H₂O", "This is for added acid."],
-      ["OH⁻ + H₃O⁺ → 2 H₂O", "There is hardly any H₃O⁺ in this buffer."],
+      ["OH⁻ + H₃O⁺ → 2 H₂O", "There is almost no H₃O⁺ in this buffer."],
       ["NH₃ + OH⁻ → NH₂⁻ + H₂O", "NH₃ does not give up a proton here."],
     ],
     "D",

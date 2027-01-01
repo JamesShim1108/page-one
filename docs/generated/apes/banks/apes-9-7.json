@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -240,10 +240,10 @@
     "title": "Ocean Acidification",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "About a quarter of the carbon dioxide that we release ends up in the sea. There, it becomes an acid."
+    "summary": "How carbon dioxide causes ocean acidification, and how it affects marine organisms."
   },
   "framework": null,
-  "contentRevision": "2418c67f4faebc3c",
+  "contentRevision": "77a16f8bd34c8fc3",
   "questions": [
     {
       "id": "apes-9-7-q01",
@@ -251,7 +251,7 @@
       "concept": "chemistry",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which gas is the main cause of ocean acidification?",
+      "prompt": "Which gas is the primary cause of ocean acidification?",
       "choices": [
         "Sulfur dioxide",
         "Carbon dioxide",
@@ -261,7 +261,7 @@
       "correctAnswer": 1,
       "explanation": "It dissolves in seawater and forms carbonic acid.",
       "choiceExplanations": [
-        "It is a main cause of acid rain.",
+        "It is a primary cause of acid rain.",
         "It dissolves in seawater and forms carbonic acid.",
         "It traps heat but does not form this acid.",
         "It does not make water acidic."
@@ -281,10 +281,10 @@
       "concept": "chemistry",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "What happens to the pH of the ocean as it takes in more carbon dioxide?",
+      "prompt": "What happens to the pH of the ocean as it absorbs more carbon dioxide?",
       "choices": [
         "It rises.",
-        "It stays at 7.",
+        "It remains at 7.",
         "It goes up and down each hour.",
         "It falls."
       ],
@@ -357,7 +357,7 @@
         "This is photosynthesis."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for carbonic acid.",
+      "distinguisher": "Identify carbonic acid.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -371,7 +371,7 @@
       "concept": "effects",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement do the data support?",
+      "prompt": "Which of the following statements do the data support?",
       "choices": [
         "Oysters grow heavier shells at a lower pH.",
         "More oysters survive at a lower pH.",
@@ -446,7 +446,7 @@
       "choiceExplanations": [
         "This is what the scientists change.",
         "A warmer tank could also slow growth or kill oysters, so the scientists could not tell which factor was the cause.",
-        "This is measured too.",
+        "This is measured as well.",
         "This is what they measure."
       ],
       "nearMissIndex": 2,
@@ -539,7 +539,7 @@
       "choiceExplanations": [
         "Carbon dioxide traps heat and forms carbonic acid. Releasing less of it helps with both.",
         "This raises the pH in one place.",
-        "This cannot help the whole ocean.",
+        "This cannot help the entire ocean.",
         "This cools one place for a time."
       ],
       "nearMissIndex": 3,

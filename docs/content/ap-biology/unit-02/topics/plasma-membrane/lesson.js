@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary: "A wall two molecules thick that flows like oil and is studded with proteins.",
+  summary:
+    "The fluid mosaic model, and the roles of phospholipids, proteins, cholesterol, and carbohydrates.",
   minutes: 7,
   learningGoals: [
     "2.3.A Describe the roles of each of the components of the cell membrane in maintaining the internal environment of the cell.",

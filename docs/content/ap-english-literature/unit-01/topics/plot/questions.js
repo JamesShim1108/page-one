@@ -21,7 +21,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "One event leads to the other, and we begin to ask what he plans to do.",
-    "Look for a cause.",
+    "Identify a cause.",
   ),
   question(
     "order-matters",
@@ -39,7 +39,7 @@ export const bank = build("1.3", [
     ],
     "B",
     "The story returns to an earlier time.",
-    "Ask which way the story moves in time.",
+    "Determine which way the story moves in time.",
   ),
   question(
     "shape",
@@ -104,7 +104,7 @@ export const bank = build("1.3", [
     ],
     "C",
     "She is weak and tired, and she has been caring for everyone but herself.",
-    "Ask how the scene at the counter would differ if she had been rested.",
+    "Determine how the scene at the counter would differ if she had been rested.",
     counter,
   ),
   question(
@@ -164,7 +164,7 @@ export const bank = build("1.3", [
         "It shows that nothing has happened to her.",
         "The same act now has a different meaning.",
       ],
-      ["It shows that the fur was never important.", "It frames the whole story."],
+      ["It shows that the fur was never important.", "It frames the entire story."],
       [
         "It shows that she will wear the fur again on the next Sunday.",
         "The haste and the crying suggest otherwise.",

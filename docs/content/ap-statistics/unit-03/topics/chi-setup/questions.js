@@ -33,7 +33,7 @@ export const bank = build("3.14", [
         "This compares several samples or treatments.",
       ],
       ["A chi-square test for independence", null],
-      ["A one-sample z-test", "This is about a single proportion."],
+      ["A one-sample z-test", "This concerns a single proportion."],
       ["A two-sample z-interval", "This estimates one difference."],
     ],
     "A",
@@ -49,7 +49,7 @@ export const bank = build("3.14", [
       ["Every expected count is greater than 5.", null],
       [
         "Every observed count is greater than 5.",
-        "The condition is about expected counts.",
+        "The condition concerns expected counts.",
       ],
       ["The total is greater than 30.", "This is not the rule."],
       ["Every row has the same total.", "Row totals may differ."],
@@ -62,7 +62,7 @@ export const bank = build("3.14", [
     "which-test",
     2,
     "medium",
-    "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she gets to work. Which null hypothesis fits?",
+    "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she commutes to work. Which null hypothesis is appropriate?",
     [
       [
         "There is no association between age and way of getting to work.",
@@ -97,14 +97,14 @@ export const bank = build("3.14", [
       ],
     ],
     "C",
-    "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+    "χ² sums the gaps between observed and expected counts, so small gaps give a small value.",
     "What does χ² measure?",
   ),
   question(
     "set-up",
     2,
     "medium",
-    "A table has expected counts of 12.4, 7.6, 9.3, and 4.2. Which statement is correct?",
+    "A table has expected counts of 12.4, 7.6, 9.3, and 4.2. Which of the following statements is correct?",
     [
       [
         "The condition is met, because the total is greater than 30.",

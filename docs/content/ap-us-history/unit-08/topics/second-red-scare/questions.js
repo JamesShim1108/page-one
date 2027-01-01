@@ -18,7 +18,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "In the same year, Communists led by Mao Zedong won the civil war in China.",
-    "The Berlin Wall choice is close because Berlin was in the news in 1949, but this was because of the airlift.",
+    "The “Berlin Wall” choice is plausible because Berlin was in the news in 1949, but this was because of the airlift.",
   ),
   mc(
     "q02",
@@ -42,13 +42,13 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "He gave changing numbers and never proved his case.",
-    "The secrets choice is close because secrecy was part of the debate, but his subject was disloyalty.",
+    "The “secrets” choice is plausible because secrecy was part of the debate, but his subject was disloyalty.",
   ),
   mc(
     "q03",
     "hunting",
     "1.B",
-    "Which statement best describes the search for Communists in government before McCarthy?",
+    "Which of the following statements best describes the search for Communists in government before McCarthy?",
     0,
     "It had already begun, under a loyalty program set up by President Truman",
     [
@@ -60,7 +60,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "Truman’s program of 1947 checked millions of federal employees.",
-    "The not started choice is close because McCarthy is the best-known name, but he joined a search that was under way.",
+    "The “not started” choice is plausible because McCarthy is the best-known name, but he joined a search that was under way.",
   ),
   mc(
     "q04",
@@ -81,7 +81,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "Ten of them, called the Hollywood Ten, also went to prison.",
-    "The Soviet Union choice is close because critics told such people to “go back to Russia,” but this was an insult and not a policy.",
+    "The “Soviet Union” choice is plausible because critics told such people to “go back to Russia,” but this was an insult rather than a policy.",
     { r: "causation" },
   ),
   mc(
@@ -100,7 +100,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "The hearings on the army let the public see his methods, and the Senate then voted to condemn him.",
-    "The Republican choice is close because his own party’s leaders did turn against him, but the televised hearings made this possible.",
+    "The “Republican” choice is plausible because his own party’s leaders did turn against him, but the televised hearings made this possible.",
   ),
   mc(
     "q06",
@@ -116,12 +116,12 @@ export const bank = topicBank("8.3", [
         "Neither ended this way.",
       ],
       [
-        "took place while the United States and the Soviet Union were allies",
+        "occurred while the United States and the Soviet Union were allies",
         "This was the case in neither.",
       ],
     ],
     "Each came soon after a world war, and each used fear of a foreign enemy.",
-    "The Palmer choice is close because he is a key name for this topic, but only for the years 1919 and 1920.",
+    "The “Palmer” choice is plausible because he is a key name for this topic, but only for the years 1919 and 1920.",
     { r: "comparison" },
   ),
   mc(
@@ -146,7 +146,7 @@ export const bank = topicBank("8.3", [
       ],
     ],
     "The claim needs one example from each party.",
-    "The accused choice is close because it names both parties, but it shows one attacking the other.",
+    "The “accused” choice is plausible because it names both parties, but it shows one attacking the other.",
   ),
   mc(
     "q08",
@@ -154,22 +154,19 @@ export const bank = topicBank("8.3", [
     "4.B",
     "Some opponents of the civil rights movement called its leaders Communists. This shows that",
     2,
-    "the Red Scare could be used against other kinds of change",
+    "the Red Scare could be used against other types of change",
     [
       [
         "the movement was run by the Soviet government",
         "There was no evidence for this.",
       ],
-      [
-        "the two issues had nothing to do with each other",
-        "The charge itself links them.",
-      ],
+      ["the two issues were unrelated to each other", "The charge itself links them."],
       [
         "most Black Americans had joined the Communist Party in the 1930s",
         "Very few had.",
       ],
     ],
     "At a time of fear, the label could damage a cause without any proof.",
-    "The nothing to do choice is close because the causes were different, but opponents joined them on purpose.",
+    "The “unrelated” choice is plausible because the causes were different, but opponents joined them on purpose.",
   ),
 ]);

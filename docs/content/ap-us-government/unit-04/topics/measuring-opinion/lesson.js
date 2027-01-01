@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary:
-    "How can 1,000 people speak for more than 260 million adults? Only if they are chosen in the right way.",
+  summary: "How scientific polling methods measure public opinion.",
   minutes: 9,
   learningGoals: ["4.5.A Describe the elements of a scientific poll."],
   bigIdea:

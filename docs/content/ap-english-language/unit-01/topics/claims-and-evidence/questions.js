@@ -23,7 +23,7 @@ export const bank = build("1.2", [
     "kinds-of-evidence",
     3,
     "easy",
-    "“My grandmother planted a garden the year she turned eighty, and she says it kept her alive.” What kind of evidence is this?",
+    "“My grandmother planted a garden the year she turned eighty, and she says it kept her alive.” What type of evidence is this?",
     [
       ["Statistic", "There is no measured number about a group."],
       ["Anecdote", null],
@@ -47,7 +47,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "Reasoning is the link between what is shown and what is claimed.",
-    "Look for the sentence that answers “So what?”",
+    "Identify the sentence that answers “So what?”",
   ),
   question(
     "how-it-works",
@@ -89,8 +89,8 @@ export const bank = build("1.2", [
       ["His opponents cannot easily deny what they have written.", null],
     ],
     "A",
-    "An admission from the other side is hard to dismiss.",
-    "Ask who would object to the claim, and what they could say.",
+    "An admission from the other side is difficult to dismiss.",
+    "Determine who would object to the claim, and what they could say.",
     july,
   ),
   question(
@@ -103,7 +103,7 @@ export const bank = build("1.2", [
       ["No one forbids teaching a creature that is not able to learn.", null],
       [
         "Every person ought to obey the laws of the state.",
-        "He is using the laws as evidence and not defending them.",
+        "He is using the laws as evidence rather than defending them.",
       ],
       [
         "Reading and writing are useful skills for workers.",
@@ -128,7 +128,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "It reports that 71 percent of 412 students sleep less than seven hours.",
-    "Look for a number that summarizes a group.",
+    "Identify a number that summarizes a group.",
     sleep,
   ),
   question(
@@ -160,7 +160,7 @@ export const bank = build("1.2", [
       ["Data on sleep from a similar school that moved to a later start", null],
       [
         "The number of students who take a bus to school",
-        "This is about travel and not about sleep.",
+        "This concerns travel rather than sleep.",
       ],
       [
         "A doctor’s statement that teenagers need more sleep than adults",
@@ -176,7 +176,7 @@ export const bank = build("1.2", [
     "claim-or-fact",
     3,
     "hard",
-    "Which statement would be the weakest claim for an essay about public libraries?",
+    "Which of the following statements would be the weakest claim for an essay about public libraries?",
     [
       [
         "Libraries should stop charging fines for late books.",

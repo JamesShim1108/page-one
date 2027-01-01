@@ -20,7 +20,7 @@ export const bank = build("3.6", [
     ],
     "A",
     "It measures how surprising the data would be if nothing were going on.",
-    "Look for the word “if.”",
+    "Identify the word “if.”",
   ),
   question(
     "which-tail",
@@ -86,8 +86,8 @@ export const bank = build("3.6", [
         "The p-value is not an estimate of p.",
       ],
       [
-        "If more than 40% own a dog, the test will be wrong 12% of the time.",
-        "The p-value assumes the null and not the alternative.",
+        "If more than 40% own a dog, the test will be incorrect 12% of the time.",
+        "The p-value assumes the null rather than the alternative.",
       ],
     ],
     "D",
@@ -98,7 +98,7 @@ export const bank = build("3.6", [
     "say-it",
     4,
     "medium",
-    "A p-value is 0.74. What can you conclude?",
+    "A p-value is 0.74. What can be concluded?",
     [
       ["The null hypothesis is true.", "A test never proves the null."],
       [
@@ -128,11 +128,11 @@ export const bank = build("3.6", [
       ],
       [
         "61 or more heads, if the coin favors heads",
-        "The p-value assumes the null and not the alternative.",
+        "The p-value assumes the null rather than the alternative.",
       ],
       [
         "39 or fewer heads, or 61 or more, if the coin is fair",
-        "This would be right for a two-sided alternative.",
+        "This would be correct for a two-sided alternative.",
       ],
     ],
     "D",
@@ -145,7 +145,7 @@ export const bank = build("3.6", [
     "hard",
     "For the same data, a one-sided test gives a p-value of 0.04, and the sample proportion is on the side that Hₐ predicts. What would a two-sided test give?",
     [
-      ["0.02", "The two-sided p-value is larger and not smaller."],
+      ["0.02", "The two-sided p-value is larger rather than smaller."],
       ["0.04", "The two-sided test counts a second tail."],
       ["0.08", null],
       ["0.96", "This is one minus the one-sided p-value."],

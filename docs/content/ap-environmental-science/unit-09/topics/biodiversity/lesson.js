@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.10", {
-  summary: "Six letters hold nearly every reason that species disappear.",
+  summary:
+    "How habitat loss, invasive species, overexploitation, and other human activities reduce biodiversity.",
   minutes: 7,
   learningGoals: [
     "EIN-4.C Explain how human activities affect biodiversity and strategies to combat the problem.",

@@ -65,7 +65,7 @@ export const bank = {
       difficulty: "Core",
       skill: "argumentation",
       prompt:
-        "Which claim about the relationship between the Cold War and decolonization is most defensible?",
+        "Which of the following claims about the relationship between the Cold War and decolonization is most defensible?",
       choices: [
         "They were unrelated",
         "Decolonization ended before the Cold War began",
@@ -109,7 +109,7 @@ export const bank = {
         "Colonial powers were weakened.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Both took place in the second half of the twentieth century.",
+      distinguisher: "Both occurred in the second half of the twentieth century.",
       stimulusId: "original-cold-war-causation",
       stimulusBlocks: [excerpts.originalCausation8],
     },

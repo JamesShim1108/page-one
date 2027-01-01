@@ -5,7 +5,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(1, 1, {
     title: "An island with two goods",
-    headline: "Read a PPC, calculate a cost, and explain a shift.",
+    headline: "Interpret a PPC, calculate an opportunity cost, and explain a shift.",
     kind: "Short question",
     prompt:
       "The country of Tamar uses all of its resources to make only tractors and rice. The table shows some of the combinations that it can produce. (The country and the numbers are made up for practice.)",
@@ -51,11 +51,11 @@ export const writingQuizzes = [
       },
       {
         id: "c1",
-        ask: "Tamar is producing 10 tractors and 70 tons of rice. What does this say about its resources? Explain.",
+        ask: "Tamar is producing 10 tractors and 70 tons of rice. What does this indicate about its resources? Explain.",
         points: [
           [
             "Idle resources",
-            "Earn the point for saying that some resources are unused or used badly, because with 10 tractors it could make 90 tons of rice.",
+            "Earn the point for stating that some resources are unused or used badly, because with 10 tractors it could make 90 tons of rice.",
           ],
         ],
         answer:
@@ -68,7 +68,7 @@ export const writingQuizzes = [
         points: [
           [
             "Direction",
-            "Earn the point for saying that the PPC shifts outward by more, or faster.",
+            "Earn the point for stating that the PPC shifts outward by more, or faster.",
           ],
         ],
         answer: "Its PPC will shift outward by more.",
@@ -80,7 +80,7 @@ export const writingQuizzes = [
         points: [
           [
             "Reason",
-            "Earn the point for saying that tractors are capital, so Tamar will have more resources for later production.",
+            "Earn the point for stating that tractors are capital, so Tamar will have more resources for later production.",
           ],
         ],
         answer:
@@ -93,12 +93,12 @@ export const writingQuizzes = [
     errors: [
       "Giving 20 tons as the cost of one tractor in (a). That is the cost of ten.",
       "Writing in (c) that the PPC has shifted inward. The curve has not moved.",
-      "Saying in (d) that tractors are “worth more.” The point is that they help to produce other goods.",
+      "Stating in (d) that tractors are “worth more.” The point is that they help to produce other goods.",
     ],
   }),
   frq(1, 2, {
     title: "Two neighbors trade",
-    headline: "Find a comparative advantage, and then set a price.",
+    headline: "Determine a comparative advantage, and then identify terms of trade.",
     kind: "Short question",
     prompt:
       "In one day, with all of their resources, Orla can produce 24 boats or 8 houses, and Pell can produce 20 boats or 10 houses. (The countries and the numbers are made up for practice.)",
@@ -114,7 +114,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Orla. With all of its resources, it can make 24 boats, and Pell can make only 20.",
-        review: ["1.3", "advantage", "Two kinds of advantage"],
+        review: ["1.3", "advantage", "Two types of advantage"],
       },
       {
         id: "b1",
@@ -152,7 +152,7 @@ export const writingQuizzes = [
       },
       {
         id: "e1",
-        ask: "New tools double the number of houses that Orla can make in a day. The number of boats stays the same. Which country now has the comparative advantage in houses? Explain.",
+        ask: "New tools double the number of houses that Orla can make in a day. The number of boats remains the same. Which country now has the comparative advantage in houses? Explain.",
         points: [
           [
             "New comparison",

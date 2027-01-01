@@ -20,12 +20,12 @@ export const bank = build("8.3", [
     [
       [
         "A chemical that breaks the bones of an animal",
-        "The endocrine system is about hormones.",
+        "The endocrine system concerns hormones.",
       ],
       ["A chemical that interferes with hormones", null],
       [
         "A bacterium that lives in the stomachs of fish",
-        "It is a chemical and not an organism.",
+        "It is a chemical rather than an organism.",
       ],
       ["A sound that is too loud for animals to bear", "This is noise pollution."],
     ],
@@ -88,13 +88,13 @@ export const bank = build("8.3", [
     ],
     "D",
     "If males are few or cannot breed, fewer young are born.",
-    "What does a population need in order to stay the same size?",
+    "What does a population need in order to remain the same size?",
   ),
   question(
     "effects",
     5,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       ["The plant has no effect on the fish.", "The two places differ a great deal."],
       [
@@ -117,7 +117,7 @@ export const bank = build("8.3", [
     [
       ["9%", "This divides by all 200 fish. Divide by the males."],
       ["35%", null],
-      ["18%", "This is the number of fish and not the percent."],
+      ["18%", "This is the number of fish rather than the percent."],
       ["12%", "This divides by the number of females."],
     ],
     "A",
@@ -129,7 +129,7 @@ export const bank = build("8.3", [
     "signal",
     1,
     "medium",
-    "Which of these is a herbicide that can act as an endocrine disruptor?",
+    "Which of the following is a herbicide that can act as an endocrine disruptor?",
     [
       ["Radon", "It is a radioactive gas."],
       ["Chlorine", "It is used to disinfect water."],
@@ -147,7 +147,7 @@ export const bank = build("8.3", [
     "What is the purpose of studying the fish above the plant?",
     [
       ["To serve as a control", null],
-      ["To find out how many fish live in the river", "This needs another method."],
+      ["To determine how many fish live in the river", "This needs another method."],
       [
         "To make sure that the fish below the plant are fed",
         "The study did not feed them.",

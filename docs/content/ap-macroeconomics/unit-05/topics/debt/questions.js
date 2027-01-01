@@ -34,7 +34,7 @@ export const bank = build("5.4", [
     "easy",
     "What was Isla’s budget balance in year 1?",
     [
-      ["A surplus of $50 billion", "This leaves out the transfer payments."],
+      ["A surplus of $50 billion", "This omits the transfer payments."],
       ["A surplus of $30 billion", "Spending was greater than revenue."],
       ["A deficit of $80 billion", "This is the amount of the transfers."],
       ["A deficit of $30 billion", null],
@@ -55,7 +55,7 @@ export const bank = build("5.4", [
         "It raises GDP too quickly.",
         "Interest payments are not counted in GDP as purchases.",
       ],
-      ["It has to be paid in gold.", "It is paid in money."],
+      ["It must be paid in gold.", "It is paid in money."],
       ["It is paid only to people in other countries.", "Many bonds are held at home."],
     ],
     "D",
@@ -108,7 +108,7 @@ export const bank = build("5.4", [
       ["The government has a budget surplus.", null],
     ],
     "B",
-    "With a surplus, the government can pay back some of its bonds.",
+    "With a surplus, the government can repay some of its bonds.",
     "What fills the tub, and what empties it?",
   ),
   question(
@@ -133,7 +133,7 @@ export const bank = build("5.4", [
     "A government with a balanced budget, apart from interest, borrows each year to pay the interest on its debt. What happens to the debt?",
     [
       [
-        "It stays the same, because the money is used for the debt.",
+        "It remains the same, because the money is used for the debt.",
         "Paying interest does not repay the debt itself.",
       ],
       ["It falls, because the interest is paid.", "New borrowing is added."],

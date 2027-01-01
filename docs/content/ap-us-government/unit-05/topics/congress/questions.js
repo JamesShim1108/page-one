@@ -38,7 +38,7 @@ export const bank = build("5.9", [
     "midterms",
     3,
     "easy",
-    "Which statement is supported by the table?",
+    "Which of the following statements is supported by the table?",
     [
       [
         "The president’s party lost seats in every midterm shown.",
@@ -51,7 +51,7 @@ export const bank = build("5.9", [
       ["The president’s party lost seats in most of the midterms shown.", null],
       [
         "Losses have become larger in each and every midterm since 1994.",
-        "They go up and down.",
+        "They fluctuate.",
       ],
     ],
     "D",
@@ -65,7 +65,7 @@ export const bank = build("5.9", [
     "medium",
     "A representative’s staff helps a veteran fix a mistake in his benefits. How does this work help the representative?",
     [
-      ["It counts as a vote on a bill.", "It has nothing to do with bills."],
+      ["It counts as a vote on a bill.", "It is unrelated to bills."],
       ["It raises the limit on campaign gifts.", "The limits are the same."],
       ["It makes the district larger.", "Districts are set after the census."],
       ["It builds goodwill among constituents.", null],
@@ -97,7 +97,7 @@ export const bank = build("5.9", [
     [
       ["The coattail effect", null],
       ["The franking privilege", "This is free mail."],
-      ["Gerrymandering", "This is about drawing districts."],
+      ["Gerrymandering", "This concerns drawing districts."],
       ["Retrospective voting", "This is judging a past record."],
     ],
     "D",
@@ -129,11 +129,11 @@ export const bank = build("5.9", [
     "A student claims, “The president’s party loses seats in midterms only when a Democrat is president.” What does the table show?",
     [
       [
-        "The claim is right, because the largest loss came under a Democrat.",
+        "The claim is correct, because the largest loss came under a Democrat.",
         "The size of a loss does not prove “only.”",
       ],
       [
-        "The claim is right, because Republicans gained seats in 2002.",
+        "The claim is correct, because Republicans gained seats in 2002.",
         "This is one case, and three others go against it.",
       ],
       [
@@ -141,13 +141,13 @@ export const bank = build("5.9", [
         "The table gives the party and the change for each year.",
       ],
       [
-        "The claim is wrong, because Republican presidents’ party lost seats in 2006, 2018, and 2026.",
+        "The claim is incorrect, because Republican presidents’ party lost seats in 2006, 2018, and 2026.",
         null,
       ],
     ],
     "B",
     "One case against it is enough to disprove an “only” claim, and there are three.",
-    "Look for losses under a Republican president.",
+    "Identify losses under a Republican president.",
     seats,
   ),
   question(

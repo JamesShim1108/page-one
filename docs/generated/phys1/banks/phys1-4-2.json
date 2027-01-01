@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Linear Momentum",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use one conserved quantity to see through any crash, bounce, or push-off.",
+    "description": "Apply impulse and the conservation of momentum to collisions, explosions, and other interactions.",
     "quizzes": [
       {
         "id": "phys1-4-practice",
@@ -161,7 +161,7 @@
       "title": "Linear Momentum",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Mass times velocity. One simple product that makes crashes easy."
+      "summary": "How to calculate the linear momentum of an object or a system."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "Change in Momentum and Impulse",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "To stop, you have to lose all your momentum. You get to choose how long it takes."
+    "summary": "How impulse equals the change in momentum of an object."
   },
   "framework": null,
-  "contentRevision": "c61fe1f03f19e9d0",
+  "contentRevision": "96436fadcf0345c5",
   "questions": [
     {
       "id": "phys1-4-2-q01",
@@ -216,7 +216,7 @@
         "The mass is not needed. The impulse is force times time.",
         "Δp = FΔt = 20(3) = 60 kg·m/s.",
         "This divides the force by the time.",
-        "This is the change in velocity, 15 m/s, with the wrong unit."
+        "This is the change in velocity, 15 m/s, with the incorrect unit."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which quantity equals the change in momentum?",
@@ -233,7 +233,7 @@
       "concept": "theorem",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall give to the ball?",
+      "prompt": "Right is positive. A 0.50 kg ball hits a wall at +8 m/s and bounces back at −6 m/s. What impulse does the wall exert on the ball?",
       "choices": [
         "−1 N·s",
         "+7 N·s",
@@ -244,7 +244,7 @@
       "explanation": "J = Δp = 0.50(−6) − 0.50(8) = −3 − 4 = −7 N·s.",
       "choiceExplanations": [
         "This uses 8 − 6. The ball turned around, so the change is larger.",
-        "The size is right, but the wall pushes the ball to the left.",
+        "The size is correct, but the wall pushes the ball to the left.",
         "This only stops the ball. The wall also sends it back.",
         "J = Δp = 0.50(−6) − 0.50(8) = −3 − 4 = −7 N·s."
       ],
@@ -306,7 +306,7 @@
         "This is the impulse in N·s. Divide it by the mass.",
         "This uses 10 N for all 4 s. The force falls after 2 s.",
         "The area is 10(2) + ½(2)(10) = 30 N·s. v = 30/2 = 15 m/s.",
-        "This leaves out the triangle after 2 s."
+        "This omits the triangle after 2 s."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Find the area under the graph.",
@@ -380,7 +380,7 @@
       "concept": "theorem",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Two balls with the same mass and speed hit a wall. Ball 1 sticks, and ball 2 bounces straight back at the same speed. Which one gets the larger impulse from the wall?",
+      "prompt": "Two balls with the same mass and speed hit a wall. Ball 1 sticks, and ball 2 bounces straight back at the same speed. Which ball receives the larger impulse from the wall?",
       "choices": [
         "Ball 1, because it stops completely",
         "Neither, because their speeds were equal",
@@ -410,7 +410,7 @@
       "concept": "graphs",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "What does the slope of a graph of an object’s momentum against time tell you?",
+      "prompt": "What does the slope of a graph of an object’s momentum against time represent?",
       "choices": [
         "Its velocity",
         "The net force on it",
@@ -440,7 +440,7 @@
       "concept": "theorem",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "The same net force acts on a light cart and a heavy cart, both from rest, for the same time. Which statement is correct at the end?",
+      "prompt": "The same net force acts on a light cart and a heavy cart, both from rest, for the same time. Which of the following statements is correct at the end?",
       "choices": [
         "The heavy cart has more momentum, because it has more mass.",
         "Both have the same momentum and the same kinetic energy.",
@@ -450,7 +450,7 @@
       "correctAnswer": 2,
       "explanation": "Δp = FΔt is equal for both. K = p²/(2m) is larger for the smaller mass.",
       "choiceExplanations": [
-        "Both get the same impulse.",
+        "Both receive the same impulse.",
         "The momentum is equal. For equal p, the smaller mass has more kinetic energy.",
         "Δp = FΔt is equal for both. K = p²/(2m) is larger for the smaller mass.",
         "Its larger speed is balanced by its smaller mass."

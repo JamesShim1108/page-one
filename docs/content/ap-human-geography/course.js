@@ -7,11 +7,11 @@ export const course = {
   title: "AP Human Geography",
   shortTitle: "AP Human Geography",
   description:
-    "Ask why things are where they are: people, cities, farms, borders, and ideas.",
+    "Investigate the spatial patterns of populations, cities, agriculture, political boundaries, and culture.",
   status: "ready",
   period: "People, places, and patterns",
   subject: "Social sciences",
   order: 13,
   previewDescription:
-    "Read maps with care, spot patterns at every scale, and explain the “why of where.”",
+    "Interpret maps, identify patterns at multiple scales, and explain the “why of where.”",
 };

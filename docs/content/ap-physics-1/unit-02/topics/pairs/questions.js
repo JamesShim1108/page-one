@@ -44,7 +44,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "Swap the names in “the force of Earth on the cup.”",
-    "Name both objects, and then swap them.",
+    "Name both objects, and then interchange them.",
   ),
   question(
     "strings",
@@ -67,7 +67,7 @@ export const bank = build("2.3", [
       ],
     ],
     "C",
-    "A massless string and an ideal pulley pass the same tension along the whole string.",
+    "A massless string and an ideal pulley pass the same tension along the entire string.",
     "What does “ideal” say about the masses of the string and the pulley?",
   ),
   question(
@@ -79,7 +79,10 @@ export const bank = build("2.3", [
       ["3 m/s²", "The forces are equal, but the masses are not."],
       ["6 m/s²", "The heavier skater accelerates less, not more."],
       ["1.5 m/s²", null],
-      ["0 m/s²", "The lighter skater pushes back, so the heavier one accelerates too."],
+      [
+        "0 m/s²",
+        "The lighter skater pushes back, so the heavier one accelerates as well.",
+      ],
     ],
     "A",
     "The force is 40 × 3 = 120 N on each skater. For the heavier one, 120 ÷ 80 = 1.5 m/s².",
@@ -89,7 +92,7 @@ export const bank = build("2.3", [
     "find",
     3,
     "medium",
-    "A person stands in an elevator that speeds up as it moves up. Which statement is correct?",
+    "A person stands in an elevator that speeds up as it moves up. Which of the following statements is correct?",
     [
       [
         "The floor pushes the person harder than the person pushes the floor.",
@@ -119,7 +122,7 @@ export const bank = build("2.3", [
         "At the bottom, because the weight collects there",
         "The bottom link has no chain below it to hold up.",
       ],
-      ["At the top, because it holds the whole chain", null],
+      ["At the top, because it holds the entire chain", null],
       [
         "Nowhere, because it is the same all along the chain",
         "That is true only for a string with almost no mass.",
@@ -147,7 +150,7 @@ export const bank = build("2.3", [
       ["The exhaust gas, which pushes back on the rocket", null],
       [
         "Nothing, because a rocket needs no force in space",
-        "Its velocity changes, so there has to be a net force.",
+        "Its velocity changes, so there must be a net force.",
       ],
     ],
     "B",
@@ -158,7 +161,7 @@ export const bank = build("2.3", [
     "twins",
     2,
     "hard",
-    "A 2 kg book falls toward Earth, whose mass is 6 × 10²⁴ kg. What is the size of the gravitational force of the book on Earth?",
+    "A 2 kg book falls toward Earth, whose mass is 6 × 10²⁴ kg. What is the magnitude of the gravitational force of the book on Earth?",
     [
       ["20 N, because the two forces are partners", null],
       [

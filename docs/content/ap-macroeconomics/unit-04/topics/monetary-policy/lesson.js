@@ -9,8 +9,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary:
-    "A central bank cannot build a road. It can change the price of borrowing for everyone at once.",
+  summary: "How monetary policy affects interest rates, aggregate demand, and output.",
   minutes: 13,
   learningGoals: [
     "POL-1.D Define monetary policy and its tools, and explain and calculate its short-run effects.",

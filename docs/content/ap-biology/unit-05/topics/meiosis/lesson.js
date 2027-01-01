@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("5.1", {
   summary:
-    "Every body cell has two sets of chromosomes. An egg or a sperm can have only one. Meiosis gets from two to one.",
+    "How meiosis produces haploid gametes from diploid cells, and how it compares with mitosis.",
   minutes: 10,
   learningGoals: [
     "5.1.A Explain how meiosis results in the transmission of chromosomes from one generation to the next.",

@@ -18,7 +18,7 @@ export const bank = build("4.6", [
     "famous-misses",
     1,
     "easy",
-    "In 1936, a magazine heard from more than two million people and named the wrong winner. What does this show?",
+    "In 1936, a magazine heard from more than two million people and named the wrong winner. What does this demonstrate?",
     [
       [
         "A poll needs more than two million people.",
@@ -33,13 +33,13 @@ export const bank = build("4.6", [
     ],
     "D",
     "It drew names from lists of car and phone owners, who were richer than most voters in the Depression.",
-    "The number was huge. Ask who the people were.",
+    "The number was huge. Determine who the people were.",
   ),
   question(
     "claims",
     3,
     "medium",
-    "Which claim does the poll support?",
+    "Which of the following claims does the poll support?",
     [
       ["Most adults in the state want more spending on parks.", null],
       ["Most Americans want to spend more on parks.", "The sample is from one state."],
@@ -61,11 +61,11 @@ export const bank = build("4.6", [
     "claims",
     3,
     "medium",
-    "Which statement describes a trend in the table?",
+    "Which of the following statements describes a trend in the table?",
     [
       ["Support is the same in every age group.", "It runs from 66% to 48%."],
       [
-        "People become less sure of their views as they get older.",
+        "People become less sure of their views as they become older.",
         "“Not sure” falls slightly with age.",
       ],
       ["Support is lower in the older groups.", null],
@@ -113,7 +113,7 @@ export const bank = build("4.6", [
     ],
     "D",
     "These voters favored Trump by a wide margin, and many polls did not weight for education.",
-    "Ask which group was missing from the samples.",
+    "Determine which group was missing from the samples.",
   ),
   question(
     "claims",
@@ -159,13 +159,13 @@ export const bank = build("4.6", [
     ],
     "B",
     "If the answer depends on the wording, it is a weak guide to a hard decision.",
-    "Look for a weakness in what the poll measures.",
+    "Identify a weakness in what the poll measures.",
   ),
   question(
     "claims",
     3,
     "hard",
-    "Two polls on the same bill came out on the same day. One found 61% in favor, and the other found 44%. Both used random samples of 1,000 adults. What should you check first?",
+    "Two polls on the same bill came out on the same day. One found 61% in favor, and the other found 44%. Both used random samples of 1,000 adults. What should be examined first?",
     [
       ["The exact words of each question", null],
       ["The number of adults in the country", "It is the same for both polls."],

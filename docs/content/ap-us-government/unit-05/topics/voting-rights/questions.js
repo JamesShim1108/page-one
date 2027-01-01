@@ -7,10 +7,10 @@ export const bank = build("5.1", [
     "easy",
     "Which amendment lowered the voting age to 18?",
     [
-      ["The Nineteenth Amendment", "This one is about sex."],
-      ["The Twenty-fourth Amendment", "This one is about poll taxes."],
+      ["The Nineteenth Amendment", "This one concerns sex."],
+      ["The Twenty-fourth Amendment", "This one concerns poll taxes."],
       ["The Twenty-sixth Amendment", null],
-      ["The Seventeenth Amendment", "This one is about electing senators."],
+      ["The Seventeenth Amendment", "This one concerns electing senators."],
     ],
     "B",
     "It was ratified in 1971, during the Vietnam War.",
@@ -23,7 +23,7 @@ export const bank = build("5.1", [
     "A voter says, “Unemployment has fallen since she took office, so I will vote for her again.” Which model does this fit?",
     [
       ["Retrospective voting", null],
-      ["Prospective voting", "This looks at what a candidate may do later."],
+      ["Prospective voting", "This examines what a candidate may do later."],
       ["Straight-ticket voting", "The voter does not mention a party."],
       [
         "Rational choice voting",
@@ -45,7 +45,7 @@ export const bank = build("5.1", [
         "It bars denial by race, and the fee applied to everyone.",
       ],
       ["The Fourteenth Amendment", "The amendment that names poll taxes came later."],
-      ["The Nineteenth Amendment", "This one is about sex."],
+      ["The Nineteenth Amendment", "This one concerns sex."],
       ["The Twenty-fourth Amendment", null],
     ],
     "A",
@@ -71,7 +71,7 @@ export const bank = build("5.1", [
     ],
     "C",
     "The law gave the national government tools to enforce the amendment.",
-    "Think of the difference between a promise and its enforcement.",
+    "Consider the difference between a promise and its enforcement.",
   ),
   question(
     "vra",
@@ -153,7 +153,7 @@ export const bank = build("5.1", [
     [
       [
         "The Twenty-sixth Amendment was ratified in about three months.",
-        "This is about speed, and not about whether it worked.",
+        "This concerns speed, not whether it worked.",
       ],
       [
         "Women voted in some Western states before 1920.",

@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary: "Why we do what we do, from getting a glass of water to climbing a mountain.",
+  summary: "How biological needs, incentives, and other factors motivate behavior.",
   minutes: 12,
   learningGoals: [
     "4.6.A Explain how theories about motivation apply to behavior and mental processes.",

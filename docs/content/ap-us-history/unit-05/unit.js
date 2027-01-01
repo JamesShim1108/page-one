@@ -17,7 +17,7 @@ export const unit = {
   period: "1844–1877",
   status: "ready",
   description:
-    "Follow Manifest Destiny and the Mexican–American War, the sectional conflict over slavery, the election of 1860 and secession, the Civil War, and Reconstruction and its failure from 1844 to 1877.",
+    "Trace Manifest Destiny and the Mexican–American War, the sectional conflict over slavery, the election of 1860 and secession, the Civil War, and Reconstruction and its failure from 1844 to 1877.",
   quizzes: [
     {
       id: "apush-5-practice",

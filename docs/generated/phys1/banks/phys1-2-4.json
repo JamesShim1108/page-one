@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Newton’s First Law",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Nothing needs a push to keep moving. It needs a push to change."
+    "summary": "How Newton’s first law describes motion when the net force is zero."
   },
   "framework": null,
-  "contentRevision": "b30279e86ef05135",
+  "contentRevision": "dcebc90a7809d65e",
   "questions": [
     {
       "id": "phys1-2-4-q01",
@@ -297,10 +297,10 @@
         "A force equal to the weight of the puck"
       ],
       "correctAnswer": 1,
-      "explanation": "With zero net force, the velocity stays constant. Motion does not need a force. A change of motion does.",
+      "explanation": "With zero net force, the velocity remains constant. Motion does not need a force. A change of motion does.",
       "choiceExplanations": [
         "This force would speed the puck up.",
-        "With zero net force, the velocity stays constant. Motion does not need a force. A change of motion does.",
+        "With zero net force, the velocity remains constant. Motion does not need a force. A change of motion does.",
         "Any net force would change the velocity.",
         "The ice already balances the weight."
       ],
@@ -319,7 +319,7 @@
       "concept": "first",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "You push a 30 kg box across a level floor at a constant 1.5 m/s with a horizontal force of 90 N. How large is the friction on the box?",
+      "prompt": "A worker pushes a 30 kg box across a level floor at a constant 1.5 m/s with a horizontal force of 90 N. What is the magnitude of the friction force on the box?",
       "choices": [
         "45 N",
         "300 N",
@@ -331,7 +331,7 @@
       "choiceExplanations": [
         "This multiplies mass and velocity. That is not a force.",
         "This is the weight of the box.",
-        "Then the box would speed up under your push.",
+        "Then the box would speed up under the worker’s push.",
         "The velocity is constant, so the net force is zero. Friction balances the push."
       ],
       "nearMissIndex": 1,
@@ -361,8 +361,8 @@
       "choiceExplanations": [
         "2F_T sin 30° = 40 N, and sin 30° = 0.50, so F_T = 40 N.",
         "This uses cos 30° in place of sin 30°.",
-        "This leaves out that there are two cords.",
-        "This would be right for two vertical cords. Here only part of each tension points up."
+        "This omits that there are two cords.",
+        "This would be correct for two vertical cords. Here only part of each tension points up."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Only the vertical parts of the tensions hold the picture up.",
@@ -379,7 +379,7 @@
       "concept": "one",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A ball is thrown at an angle. Ignore air resistance. Which statement about the forces on it is correct?",
+      "prompt": "A ball is thrown at an angle. Air resistance is negligible. Which of the following statements about the forces on it is correct?",
       "choices": [
         "They balance in both directions, because the ball moves freely.",
         "They balance in the vertical direction only.",
@@ -395,7 +395,7 @@
         "With no horizontal force, the horizontal sum is zero."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look at one axis at a time.",
+      "distinguisher": "Consider one axis at a time.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -511,7 +511,7 @@
       "choiceExplanations": [
         "Along the ramp: F_T = 50(0.60) = 30 N. At a right angle to it: F_N = 50(0.80) = 40 N.",
         "The sine and the cosine are switched.",
-        "The tension is right. The ramp balances only the part of the weight into it.",
+        "The tension is correct. The ramp balances only the part of the weight into it.",
         "Each of the two balances only a part of the weight."
       ],
       "nearMissIndex": 2,

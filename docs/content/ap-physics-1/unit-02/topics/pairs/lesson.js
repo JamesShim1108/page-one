@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
   summary:
-    "You cannot touch without being touched. Every force has a twin, and the twin acts on something else.",
+    "How Newton’s third law describes the forces that two objects exert on each other.",
   minutes: 7,
   learningGoals: [
     "2.3.A Describe the interaction of two objects with paired forces, and describe tension in strings.",

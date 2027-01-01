@@ -1,7 +1,8 @@
 import { lesson as build, market, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
-  summary: "The invisible hand works well. This unit is about when it misses.",
+  summary:
+    "How to distinguish socially efficient outcomes from inefficient ones, and what causes market failure.",
   minutes: 8,
   learningGoals: [
     "POL-2.A Define social efficiency, and explain why competitive markets can reach it.",

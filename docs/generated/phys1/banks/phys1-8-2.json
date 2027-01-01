@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Fluids",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Find out what floats, what sinks, and why water speeds up when the pipe gets narrow.",
+    "description": "Examine density, pressure, buoyancy, and the conservation laws that govern moving fluids.",
     "quizzes": [
       {
         "id": "phys1-8-practice",
@@ -161,7 +161,7 @@
       "title": "Internal Structure and Density",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Water, honey, and air have something in common: they flow, and they take the shape of whatever holds them."
+      "summary": "How density describes a fluid, and how fluids differ from solids."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "Pressure",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Dive one meter down, and the water pushes harder. How much water is in the pool does not matter."
+    "summary": "How pressure in a fluid depends on depth and density."
   },
   "framework": null,
-  "contentRevision": "0beeb822d03f1e24",
+  "contentRevision": "59130fdcb182cd33",
   "questions": [
     {
       "id": "phys1-8-2-q01",
@@ -216,7 +216,7 @@
         "This multiplies the weight by the area.",
         "P = F/A = 200/0.50 = 400 Pa.",
         "This multiplies by 10 as well. The weight is given already.",
-        "This would be right for an area of 1 m²."
+        "This would be correct for an area of 1 m²."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Divide the force by the area.",
@@ -249,7 +249,7 @@
         "ρgh = 1,000(10)(5) = 50,000 Pa."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Gauge pressure leaves out the pressure of the air.",
+      "distinguisher": "Gauge pressure omits the pressure of the air.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -334,7 +334,7 @@
       "explanation": "P = F/A. The same force on a smaller area gives a larger pressure.",
       "choiceExplanations": [
         "The push is the same.",
-        "The mass does not matter here.",
+        "The mass is not relevant here.",
         "A smaller area makes the pressure larger.",
         "P = F/A. The same force on a smaller area gives a larger pressure."
       ],
@@ -353,7 +353,7 @@
       "concept": "define",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Which statement about pressure in a fluid at rest is correct?",
+      "prompt": "Which of the following statements about pressure in a fluid at rest is correct?",
       "choices": [
         "It is a vector that always points down.",
         "It is a scalar that grows with depth.",
@@ -426,7 +426,7 @@
         "800(10)(0.50) + 1,000(10)(1.0) = 4,000 + 10,000 = 14,000 Pa.",
         "This uses the density of water for both layers.",
         "This uses the density of oil for both layers.",
-        "This leaves out the oil."
+        "This omits the oil."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Add the pressure of each layer.",

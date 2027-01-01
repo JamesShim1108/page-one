@@ -42,7 +42,7 @@ export const bank = build("1.4", [
     ],
     "C",
     "Animals store glucose as glycogen, mostly in the liver and the muscles.",
-    "Starch and glycogen do the same job in different organisms.",
+    "Starch and glycogen perform the same function in different organisms.",
   ),
   question(
     "three-polymers",
@@ -55,7 +55,7 @@ export const bank = build("1.4", [
         "To store energy in the cells of a muscle",
         "This is glycogen, which has many branches.",
       ],
-      ["To carry genetic information", "This is the job of nucleic acids."],
+      ["To carry genetic information", "This is the function of nucleic acids."],
       ["To store energy in a seed", "This is starch, which is coiled."],
     ],
     "D",
@@ -66,7 +66,7 @@ export const bank = build("1.4", [
     "shape-and-function",
     6,
     "medium",
-    "People can digest starch but not cellulose. Which statement best explains why?",
+    "People can digest starch but not cellulose. Which of the following statements best explains why?",
     [
       [
         "Cellulose is made of amino acids and not of glucose.",
@@ -84,7 +84,7 @@ export const bank = build("1.4", [
     ],
     "D",
     "The glucose units are the same, but they are linked in different ways, and enzymes fit specific shapes.",
-    "The difference is in the link and not in the monomer.",
+    "The difference is in the link rather than in the monomer.",
   ),
   question(
     "shape-and-function",
@@ -94,8 +94,8 @@ export const bank = build("1.4", [
     [
       ["About 2 times", "This would be 48 mg from polymer P."],
       ["About 3 times", null],
-      ["About 24 times", "This is the mass from Q and not a ratio."],
-      ["About 51 times", "This is the difference, 75 − 24, and not a ratio."],
+      ["About 24 times", "This is the mass from Q rather than a ratio."],
+      ["About 51 times", "This is the difference, 75 − 24, not a ratio."],
     ],
     "D",
     "75 ÷ 24 is about 3.1.",
@@ -106,7 +106,7 @@ export const bank = build("1.4", [
     "shape-and-function",
     6,
     "medium",
-    "The enzyme removes glucose only from the ends of chains. Which claim about the two polymers do the data best support?",
+    "The enzyme removes glucose only from the ends of chains. Which of the following claims about the two polymers do the data best support?",
     [
       ["Polymer P has more branches, so it has more ends.", null],
       [
@@ -145,7 +145,7 @@ export const bank = build("1.4", [
       ["They have the same monomer but different functions.", null],
     ],
     "C",
-    "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ too.",
+    "Both are glucose polymers. The links between the units differ, so their shapes and their jobs differ as well.",
     "Check the monomer first, and then the links, and then the job.",
   ),
   question(

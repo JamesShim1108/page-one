@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.7", {
   summary:
-    "What an emotion is made of, what it does to thinking, and how culture shapes its expression.",
+    "The components of emotion, its effects on thinking, and the influence of culture on its expression.",
   minutes: 10,
   learningGoals: [
     "4.7.A Explain how theories of emotion apply to behavior and mental processes.",

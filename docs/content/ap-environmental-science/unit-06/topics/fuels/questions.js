@@ -17,7 +17,7 @@ export const bank = build("6.3", [
     "solid",
     1,
     "easy",
-    "Which kind of coal has the most carbon and energy?",
+    "Which type of coal has the most carbon and energy?",
     [
       ["Lignite", "It has the least of the three."],
       ["Anthracite", null],
@@ -62,7 +62,7 @@ export const bank = build("6.3", [
     "liquid",
     1,
     "medium",
-    "Why does it take a great deal of energy to get oil from tar sands?",
+    "Why does extracting oil from tar sands require a great deal of energy?",
     [
       ["The oil is far out at sea.", "Tar sands are on land."],
       ["The sand must first be turned into coal.", "Sand cannot become coal."],
@@ -84,7 +84,7 @@ export const bank = build("6.3", [
     [
       [
         "The burning of two fuels in the same furnace",
-        "The word refers to two products and not two fuels.",
+        "The word refers to two products rather than two fuels.",
       ],
       ["The use of coal to make natural gas", "No fuel is changed into another."],
       [
@@ -110,14 +110,14 @@ export const bank = build("6.3", [
     ],
     "A",
     "Lignite is soft, young coal. It has a great deal of water and little carbon and energy.",
-    "Look for the least carbon and the most water.",
+    "Identify the least carbon and the most water.",
     coals,
   ),
   question(
     "solid",
     6,
     "medium",
-    "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 would it burn?",
+    "A stove needs 540 MJ of heat. How much more of sample 1 than of sample 2 is required?",
     [
       ["20 kg", "This is the mass of sample 2 that is needed."],
       ["36 kg", "This is the mass of sample 1 that is needed."],

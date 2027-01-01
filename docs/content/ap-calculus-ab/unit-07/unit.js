@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 5–10%",
   status: "ready",
   description:
-    "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
   quizzes: [
     {
       id: "calcab-7-practice",

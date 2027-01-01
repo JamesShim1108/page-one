@@ -3,7 +3,7 @@ import { order, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.3", {
   summary:
-    "A war of four months over Cuba ended with American rule in the Philippines, on the other side of the world. How did that happen?",
+    "How the Spanish–American War led to American rule in the Philippines and a larger role in world affairs.",
   minutes: 8,
   goals: [
     "Explain why the United States went to war with Spain.",

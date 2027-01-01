@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "In the 1960s, experts expected famines across Asia. New seeds, water, and fertilizer changed the story, and sent a bill of their own.",
+  summary: "The benefits and environmental costs of the Green Revolution.",
   minutes: 7,
   learningGoals: ["EIN-2.C Describe changes in agricultural practices."],
   bigIdea:

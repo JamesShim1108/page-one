@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
   summary:
-    "New Orleans is built on a swamp, below sea level, in the path of hurricanes. So why is there a city there at all?",
+    "How site, situation, transportation, and economic change influence the origin and growth of cities.",
   minutes: 6,
   learningGoals: [
     "PSO-6.A Explain the processes that initiate and drive urbanization and suburbanization.",

@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "Momentum survives every crash. Kinetic energy usually does not.",
+  summary:
+    "How elastic and inelastic collisions differ in the conservation of kinetic energy.",
   minutes: 8,
   learningGoals: ["4.4.A Describe whether an interaction is elastic or inelastic."],
   bigIdea:

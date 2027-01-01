@@ -105,14 +105,14 @@ export const bank = build("1.8", [
       ],
       [
         "The rides from 12 to 20 minutes were measured less carefully.",
-        "The graph says nothing about this.",
+        "The graph does not address this.",
       ],
       ["The mean is in the left part of the box.", "A boxplot does not show the mean."],
       ["The rides from 12 to 20 minutes are more spread out.", null],
     ],
     "A",
     "Both parts hold about 20 rides, and those in the right part cover more minutes.",
-    "Length shows spread and not how many.",
+    "Length shows spread rather than how many.",
     rides,
   ),
   question(
@@ -128,7 +128,7 @@ export const bank = build("1.8", [
     ],
     "D",
     "A boxplot shows five numbers and hides peaks, gaps, and clusters.",
-    "Think about which details are lost when the data become five numbers.",
+    "Consider which details are lost when the data become five numbers.",
   ),
   question(
     "mean-and-median",
@@ -152,7 +152,7 @@ export const bank = build("1.8", [
     "five-numbers",
     3,
     "hard",
-    "The five-number summary of a data set is 10, 24, 30, 36, 60. Which statement is correct?",
+    "The five-number summary of a data set is 10, 24, 30, 36, 60. Which of the following statements is correct?",
     [
       [
         "There are no outliers, because 10 and 60 are the minimum and maximum.",
@@ -164,7 +164,7 @@ export const bank = build("1.8", [
         "The lower fence is 24 − 18 = 6, and 10 is above it.",
       ],
       [
-        "Outliers cannot be found without the whole data set.",
+        "Outliers cannot be found without the entire data set.",
         "The fences need only Q1 and Q3, and the extremes can be checked.",
       ],
     ],

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks.",
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam.",
     "readyTopicCount": 111,
     "questionCount": 890,
     "unitStates": [
@@ -84,7 +84,7 @@
       "title": "Limits and Continuity",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+      "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
       "quizzes": [
         {
           "id": "calcbc-1-practice",
@@ -308,7 +308,7 @@
       "title": "Differentiation: Definition and Fundamental Properties",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+      "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
       "quizzes": [
         {
           "id": "calcbc-2-practice",
@@ -508,7 +508,7 @@
       "title": "Differentiation: Composite, Implicit, and Inverse Functions",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+      "description": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
       "quizzes": [
         {
           "id": "calcbc-3-practice",
@@ -658,7 +658,7 @@
         "title": "The Chain Rule",
         "period": "Unit 3",
         "status": "ready",
-        "summary": "How to differentiate a function inside another function."
+        "summary": "How to differentiate composite functions with the chain rule."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -680,7 +680,7 @@
       "title": "Contextual Applications of Differentiation",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+      "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
       "quizzes": [
         {
           "id": "calcbc-4-practice",
@@ -834,7 +834,7 @@
         "title": "Interpreting the Meaning of the Derivative in Context",
         "period": "Unit 4",
         "status": "ready",
-        "summary": "How to say what a derivative means in a real situation, with units."
+        "summary": "How to interpret the meaning of a derivative in context, with units."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -864,7 +864,7 @@
       "title": "Analytical Applications of Differentiation",
       "period": "AP Exam weighting 10–15%",
       "status": "ready",
-      "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+      "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
       "quizzes": [
         {
           "id": "calcbc-5-practice",
@@ -1050,7 +1050,7 @@
         "title": "Using the Mean Value Theorem",
         "period": "Unit 5",
         "status": "ready",
-        "summary": "How an average rate of change guarantees an instantaneous one."
+        "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -1080,7 +1080,7 @@
       "title": "Integration and Accumulation of Change",
       "period": "AP Exam weighting 15–20%",
       "status": "ready",
-      "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+      "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
       "quizzes": [
         {
           "id": "calcbc-6-practice",
@@ -1310,7 +1310,7 @@
         "title": "Exploring Accumulations of Change",
         "period": "Unit 6",
         "status": "ready",
-        "summary": "Why the area under a rate graph tells you how much something changed."
+        "summary": "How the area under a rate graph represents accumulated change."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -1348,7 +1348,7 @@
       "title": "Differential Equations",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+      "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
       "quizzes": [
         {
           "id": "calcbc-7-practice",
@@ -1564,7 +1564,7 @@
         "title": "Modeling Situations with Differential Equations",
         "period": "Unit 7",
         "status": "ready",
-        "summary": "An equation that does not tell you where something is, but only how it is changing."
+        "summary": "How to write a differential equation that models a described relationship."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -1602,7 +1602,7 @@
       "title": "Applications of Integration",
       "period": "AP Exam weighting 5–10%",
       "status": "ready",
-      "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+      "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
       "quizzes": [
         {
           "id": "calcbc-8-practice",
@@ -1816,7 +1816,7 @@
         "title": "Finding the Average Value of a Function on an Interval",
         "period": "Unit 8",
         "status": "ready",
-        "summary": "How do you average infinitely many numbers? Level out the area."
+        "summary": "How to find the average value of a function on an interval."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -1854,7 +1854,7 @@
       "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
       "period": "AP Exam weighting 10–15%",
       "status": "ready",
-      "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+      "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
       "quizzes": [
         {
           "id": "calcbc-9-practice",
@@ -2082,7 +2082,7 @@
         "title": "Defining and Differentiating Parametric Equations",
         "period": "Unit 9",
         "status": "ready",
-        "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+        "summary": "How to define a curve parametrically and find the slope of its tangent line."
       },
       "hasGuide": false,
       "writingQuizzes": [
@@ -2112,7 +2112,7 @@
       "title": "Infinite Sequences and Series",
       "period": "AP Exam weighting 15–20%",
       "status": "ready",
-      "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+      "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
       "quizzes": [
         {
           "id": "calcbc-10-practice",
@@ -2340,7 +2340,7 @@
         "title": "Defining Convergent and Divergent Infinite Series",
         "period": "Unit 10",
         "status": "ready",
-        "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+        "summary": "How the limit of the partial sums determines whether an infinite series converges."
       },
       "hasGuide": false,
       "writingQuizzes": [

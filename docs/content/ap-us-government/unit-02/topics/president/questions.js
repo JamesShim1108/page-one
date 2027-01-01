@@ -65,7 +65,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "It directs the branch that the president leads.",
-    "Ask who has to follow it.",
+    "Determine who has to follow it.",
   ),
   question(
     "formal-informal",
@@ -84,7 +84,7 @@ export const bank = build("2.4", [
       ],
       [
         "Executive agreements have no legal force today.",
-        "The table says nothing about this, and they do have force.",
+        "The table does not address this, and they do have force.",
       ],
     ],
     "C",
@@ -100,11 +100,11 @@ export const bank = build("2.4", [
     [
       [
         "It becomes law without a signature.",
-        "This happens only if Congress stays in session.",
+        "This occurs only if Congress remains in session.",
       ],
       [
         "It returns to Congress, which can override.",
-        "This happens after a regular veto.",
+        "This occurs after a regular veto.",
       ],
       ["It dies, and Congress cannot override.", null],
       ["It goes to the Supreme Court for a decision.", "Courts have no part in this."],
@@ -117,12 +117,12 @@ export const bank = build("2.4", [
     "orders",
     1,
     "medium",
-    "On her first day, a new president cancels 12 executive orders of the president before her. What does this show about executive orders?",
+    "On her first day, a new president cancels 12 executive orders of the president before her. What does this demonstrate about executive orders?",
     [
       ["They cannot be canceled without a vote in Congress.", "She has just done it."],
       [
         "They apply only to the president who signed them.",
-        "They stay in force until someone cancels them.",
+        "They remain in force until someone cancels them.",
       ],
       ["They are always struck down by the courts.", "Most are not."],
       ["They are easier to make than laws, and easier to undo.", null],
@@ -156,7 +156,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "An agreement avoids the two-thirds vote, but it has weaker support behind it.",
-    "Look for a tool that needs no Senate vote, with a real drawback.",
+    "Identify a tool that needs no Senate vote, with a real drawback.",
   ),
   question(
     "orders",
@@ -169,7 +169,7 @@ export const bank = build("2.4", [
         "It had not. Slavery there ended with state action and the Thirteenth Amendment.",
       ],
       [
-        "The Supreme Court had ordered Lincoln to leave out the border states.",
+        "The Supreme Court had ordered Lincoln to omit the border states.",
         "There was no such order.",
       ],
       ["He based it on his war powers as commander in chief.", null],
@@ -180,6 +180,6 @@ export const bank = build("2.4", [
     ],
     "A",
     "As a war measure, it could reach only places that were at war with the United States.",
-    "Ask which power he was using, and how far it reached.",
+    "Determine which power he was using, and how far it reached.",
   ),
 ]);

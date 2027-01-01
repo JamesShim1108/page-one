@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("5.5", {
   summary:
-    "Two statues, two poems. One says, “Look on my works.” The other says, “Give me your tired, your poor.”",
+    "How allusion adds meaning to a poem, examined in works by Shelley and Lazarus.",
   minutes: 9,
   learningGoals: [
     "6.D (FIG-1) Identify and explain the function of an allusion.",

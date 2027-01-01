@@ -4,7 +4,8 @@ import { frq } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "AAQ: What the neighbors do",
-    headline: "Read a study of social norms, and decide what it does and does not show.",
+    headline:
+      "Analyze a study of social norms, and determine which conclusions it supports.",
     kind: "Article Analysis Question",
     prompt:
       "Read the summary of a study, and answer all six parts. This study was invented for practice. It is not a real publication.",
@@ -54,7 +55,7 @@ export const writingQuizzes = [
         points: [
           [
             "Meaning of the statistic",
-            "Earn the point for saying that households in the “neighbors” group recycled more on average, 4.1 compared with 2.9 kilograms per week, and that this difference is unlikely to be due to chance.",
+            "Earn the point for stating that households in the “neighbors” group recycled more on average, 4.1 compared with 2.9 kilograms per week, and that this difference is unlikely to be due to chance.",
           ],
         ],
         answer:
@@ -108,9 +109,9 @@ export const writingQuizzes = [
     alternate:
       "In (f), you can also argue that the result does not settle the question. Households might have copied their neighbors because they thought that the neighbors knew best, which would be informational influence.",
     errors: [
-      "Writing “recycling” in part (b) without saying how it was measured.",
+      "Writing “recycling” in part (b) without explaining how it was measured.",
       "Naming random assignment as an ethical guideline in part (d). It is part of the design.",
-      "Saying in part (e) only that the sample was small. Use a detail about who the participants were.",
+      "Stating in part (e) only that the sample was small. Use a detail about who the participants were.",
       "Defining normative influence in part (f) without using a number or a comparison from the results.",
     ],
   }),

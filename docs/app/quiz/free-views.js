@@ -108,7 +108,7 @@ function feedbackView(question, ctx) {
     const retry = ctx.tries > 0;
     return `<div class="answer-feedback" id="answer-feedback" tabindex="-1" role="status">
       <h4>✓ Correct</h4>
-      ${retry ? `<p>You found it after ${ctx.tries} wrong ${ctx.tries === 1 ? "check" : "checks"}. Practice scores the first check, so this question is counted as missed.</p>` : ""}
+      ${retry ? `<p>Answered correctly after ${ctx.tries} wrong ${ctx.tries === 1 ? "check" : "checks"}. Practice scores the first check, so this question is counted as missed.</p>` : ""}
       ${solutionView(question)}
     </div>`;
   }
@@ -122,7 +122,7 @@ function feedbackView(question, ctx) {
     const offer = ctx.tries >= TRIES_BEFORE_SOLUTION_OFFER;
     return `<div class="answer-feedback wrong" id="answer-feedback" role="status">
       <h4>✗ Not yet</h4>
-      <p>${ctx.fieldCount > 1 ? "Look at the boxes marked ✗ and check again. Boxes marked ✓ are done." : "That is not correct yet. Look over your answer and check again."}</p>
+      <p>${ctx.fieldCount > 1 ? "Revise the answers marked ✗ and check again. Answers marked ✓ are complete." : "This answer is not yet correct. Review your work and check again."}</p>
       ${offer ? `<p>Still stuck? You can see the worked solution. That counts this question as missed.</p><button type="button" class="btn secondary" data-action="reveal-solution" data-quiz="${esc(ctx.quizId)}" data-question="${esc(ctx.id)}">Show solution</button>` : ""}
     </div>`;
   }
@@ -199,9 +199,9 @@ export function freeReviewView(question, response) {
   const tries = response?.tries || 0;
   const note =
     response?.solved && tries > 0
-      ? `<p class="muted">You got this after ${tries} wrong ${tries === 1 ? "check" : "checks"}. Practice scores the first check only.</p>`
+      ? `<p class="muted">Answered correctly after ${tries} wrong ${tries === 1 ? "check" : "checks"}. Practice scores the first check only.</p>`
       : response?.revealed
-        ? '<p class="muted">You looked at the solution, so this question counts as missed.</p>'
+        ? '<p class="muted">The solution was viewed, so this question is counted as missed.</p>'
         : "";
   return `${rows}${note}${solutionView(question)}`;
 }

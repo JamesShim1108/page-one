@@ -20,7 +20,7 @@ export const bank = build("3.9", [
     "mean-sd",
     3,
     "easy",
-    "What do you do with the two variances to find the standard deviation of p̂₁ − p̂₂?",
+    "How are the two variances combined to find the standard deviation of p̂₁ − p̂₂?",
     [
       [
         "Subtract them, and take the square root",
@@ -88,7 +88,7 @@ export const bank = build("3.9", [
       ["At least 10 failures in each group", "The large counts condition still applies."],
     ],
     "D",
-    "Nobody was sampled from a larger population, so the 10% condition does not apply.",
+    "No one was sampled from a larger population, so the 10% condition does not apply.",
     "Which condition is about sampling without replacement?",
   ),
   question(
@@ -128,7 +128,7 @@ export const bank = build("3.9", [
     "mean-sd",
     2,
     "hard",
-    "You can afford to survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
+    "A researcher can survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
     [
       [
         "300 from the first and 100 from the second",
@@ -146,6 +146,6 @@ export const bank = build("3.9", [
     ],
     "B",
     "The variance is p(1 − p)(1/n₁ + 1/n₂), and 1/200 + 1/200 is smaller than 1/300 + 1/100.",
-    "Try 1/n₁ + 1/n₂ for each plan.",
+    "Test 1/n₁ + 1/n₂ for each plan.",
   ),
 ]);

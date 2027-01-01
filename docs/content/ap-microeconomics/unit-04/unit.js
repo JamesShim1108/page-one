@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–22%",
   status: "ready",
   description:
-    "Meet firms that choose their own prices, and the rivals who make it hard.",
+    "Analyze firms with market power, including monopoly, monopolistic competition, and oligopoly.",
   quizzes: [
     {
       id: "micro-4-practice",

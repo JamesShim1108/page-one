@@ -60,7 +60,7 @@ export const bank = build("7.6", [
     [
       [
         "y = e^(4x) + C",
-        "The constant is added right after you integrate, and it becomes a factor.",
+        "The constant is added immediately after you integrate, and it becomes a factor.",
       ],
       ["y = 4eˣ + C", "The 4 belongs in the exponent."],
       ["y = Ce^(4x)", null],
@@ -70,7 +70,7 @@ export const bank = build("7.6", [
       ],
     ],
     "A",
-    "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. So |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
+    "(1/y) dy = 4 dx gives ln|y| = 4x + C₁. Therefore, |y| = e^(C₁)e^(4x), and y = Ce^(4x).",
     "Where does the constant go when you raise e to both sides?",
   ),
   question(
@@ -79,13 +79,13 @@ export const bank = build("7.6", [
     "medium",
     "What is the general solution to dy/dx = y² cos x, for y ≠ 0?",
     [
-      ["y = sin x + C", "This leaves out the y²."],
+      ["y = sin x + C", "This omits the y²."],
       ["y = −1/(cos x + C)", "The integral of cos x is sin x."],
       ["1/y = sin x + C", "The integral of y⁻² is −1/y."],
       ["y = −1/(sin x + C)", null],
     ],
     "C",
-    "y⁻² dy = cos x dx gives −1/y = sin x + C. So y = −1/(sin x + C).",
+    "y⁻² dy = cos x dx gives −1/y = sin x + C. Therefore, y = −1/(sin x + C).",
     "What is the integral of y⁻²? Watch the sign.",
   ),
   question(
@@ -130,10 +130,10 @@ export const bank = build("7.6", [
       ["y = tan(ln x + C)", null],
       ["y = tan(ln x) + C", "The constant is added before you take the tangent."],
       ["y = tan(1/x + C)", "The integral of 1/x is ln x."],
-      ["y = ln x + C", "This leaves out the 1 + y²."],
+      ["y = ln x + C", "This omits the 1 + y²."],
     ],
     "C",
-    "dy/(1 + y²) = dx/x gives arctan y = ln x + C. So y = tan(ln x + C).",
+    "dy/(1 + y²) = dx/x gives arctan y = ln x + C. Therefore, y = tan(ln x + C).",
     "Which function has the derivative 1/(1 + y²)?",
   ),
 ]);

@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Thermochemistry",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Follow energy into and out of a system, measure it in a cup, and calculate it from bonds, tables, and other reactions.",
+    "description": "Trace energy into and out of a system, measure it by calorimetry, and calculate enthalpy changes from bond energies, enthalpies of formation, and Hess’s law.",
     "quizzes": [
       {
         "id": "chem-6-practice",
@@ -247,7 +247,7 @@
       "title": "Endothermic and Exothermic Processes",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "A hand warmer gets hot. A cold pack gets cold. In both, energy moves, and the direction is what matters."
+      "summary": "How to classify processes as endothermic or exothermic from the direction of energy transfer."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Energy Diagrams",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Two horizontal lines are enough to show whether a process releases or absorbs energy."
+    "summary": "How energy diagrams represent endothermic and exothermic processes."
   },
   "framework": null,
-  "contentRevision": "6238f2f0231509d3",
+  "contentRevision": "6ed33234d50e6299",
   "questions": [
     {
       "id": "chem-6-2-q01",
@@ -359,7 +359,7 @@
         "P is 45 kJ/mol higher than Q."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Which one goes up?",
+      "distinguisher": "Which one increases?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -409,7 +409,7 @@
       "choiceExplanations": [
         "The energy goes to the surroundings.",
         "They have gained it.",
-        "The sign says nothing about speed.",
+        "The sign does not address speed.",
         "Then the sign would be positive."
       ],
       "nearMissIndex": 2,
@@ -440,7 +440,7 @@
         "This is freezing.",
         "Melting takes energy in.",
         "The molecules of the liquid have more potential energy.",
-        "The arrow has to go from the solid to the liquid."
+        "The arrow must go from the solid to the liquid."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Does ice take energy in or give it out when it melts?",
@@ -469,7 +469,7 @@
       "choiceExplanations": [
         "This is for R → P.",
         "This is for P → Q.",
-        "The system loses energy, and it has to go somewhere.",
+        "The system loses energy, and it must go somewhere.",
         "110 − 40 = 70 kJ/mol leaves the system."
       ],
       "nearMissIndex": 0,
@@ -511,7 +511,7 @@
       "concept": "signs",
       "difficulty": "medium",
       "skill": "model-analysis",
-      "prompt": "What can you NOT learn from a diagram that shows only the levels of reactants and products?",
+      "prompt": "What can NOT be determined from a diagram that shows only the levels of reactants and products?",
       "choices": [
         "Whether energy is released",
         "How fast the reaction goes at first",
@@ -527,7 +527,7 @@
         "Subtract the two levels."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What does the hill in the middle tell you?",
+      "distinguisher": "What does the hill in the middle indicate?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -606,9 +606,9 @@
       "explanation": "The reverse change is +30 kJ/mol, and 2.0 × 30 = 60 kJ.",
       "choiceExplanations": [
         "The reverse change is +30 kJ/mol, and 2.0 × 30 = 60 kJ.",
-        "This would be right for half as much reaction.",
+        "This would be correct for half as much reaction.",
         "Multiply by the number of moles.",
-        "The reverse reaction goes up, so it takes energy in."
+        "The reverse reaction increases, so it takes energy in."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Reverse the arrow, and then multiply.",

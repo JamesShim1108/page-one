@@ -63,7 +63,7 @@ export const bank = {
       reasoning: "comparison",
       prompt: "The genocides in Rwanda and Cambodia were similar in that both",
       choices: [
-        "took place during World War I",
+        "occurred during World War I",
         "were carried out by the Nazi regime",
         "were stopped by foreign troops before any deaths occurred",
         "involved propaganda against groups labeled as enemies",
@@ -78,7 +78,7 @@ export const bank = {
         "Both used propaganda against groups defined as enemies.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Both took place long after World War I.",
+      distinguisher: "Both occurred long after World War I.",
     },
     {
       id: "world-7-8-q04",
@@ -152,7 +152,7 @@ export const bank = {
       sourceIds: ["ced-topic-7-8"],
       choiceExplanations: [
         "Persecution intensified.",
-        "The invasion of Poland took place in 1939, years before.",
+        "The invasion of Poland occurred in 1939, years before.",
         "Officials met to coordinate the genocide.",
         "It was not a peace meeting.",
       ],
@@ -222,7 +222,7 @@ export const bank = {
       concept: "other-genocides",
       difficulty: "Apply",
       skill: "claims-evidence",
-      prompt: "According to the passage, the Rwandan genocide took place in",
+      prompt: "According to the passage, the Rwandan genocide occurred in",
       choices: ["1945", "1994", "1915", "1975"],
       correctAnswer: 1,
       explanation: "The passage dates it to 1994.",
@@ -244,7 +244,8 @@ export const bank = {
       concept: "other-genocides",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim is best supported by the last sentence of the passage?",
+      prompt:
+        "Which of the following claims is best supported by the last sentence of the passage?",
       choices: [
         "Propaganda played no role in these genocides or in the planning behind them",
         "These genocides shared propaganda that cast victims as enemies",
@@ -333,7 +334,7 @@ export const bank = {
       concept: "holocaust",
       difficulty: "Apply",
       skill: "contextualization",
-      prompt: "The Holocaust took place in the context of",
+      prompt: "The Holocaust occurred in the context of",
       choices: [
         "a long decline in the power of the German state",
         "a war in which racial ideology guided state policy",
@@ -352,7 +353,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "Economic hardship helped the Nazis win support, but the Holocaust took place during the war.",
+        "Economic hardship helped the Nazis win support, but the Holocaust occurred during the war.",
       stimulusId: "mock3-holocaust-escalation",
       stimulusBlocks: [excerpts.m3Holocaust],
     },

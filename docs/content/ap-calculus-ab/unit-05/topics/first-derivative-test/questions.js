@@ -28,7 +28,7 @@ export const bank = build("5.4", [
     "The function f is differentiable, and f′ changes from positive to negative at x = 3. What does f have at x = 3?",
     [
       ["A relative minimum", "That needs a change from negative to positive."],
-      ["A zero", "The sign of f′ says nothing about where f is 0."],
+      ["A zero", "The sign of f′ does not address where f is 0."],
       ["A relative maximum", null],
       ["A point of inflection", "That needs a change in the sign of f″."],
     ],
@@ -75,7 +75,7 @@ export const bank = build("5.4", [
     [
       ["x = 2", "f′ changes from negative to positive at 2."],
       ["x = 0", "f′(0) = −12, so 0 is not a critical point."],
-      ["x = 17", "This is the maximum value, f(−2), and not where it occurs."],
+      ["x = 17", "This is the maximum value, f(−2), not where it occurs."],
       ["x = −2", null],
     ],
     "A",
@@ -112,14 +112,14 @@ export const bank = build("5.4", [
       ],
       [
         "Near x = −0.8, where the graph has its peak",
-        "This is a relative maximum of f′ and not of f.",
+        "This is a relative maximum of f′ rather than of f.",
       ],
       ["x = 1", null],
       ["x = 3", "f′ changes from negative to positive here."],
     ],
     "B",
     "f has a relative maximum where f′ crosses the x-axis from above to below, which is at x = 1.",
-    "The graph is of f′. Look for crossings and not for peaks.",
+    "The graph is of f′. Look for crossings rather than for peaks.",
     primeGraph,
   ),
   question(
@@ -161,7 +161,7 @@ export const bank = build("5.4", [
       ],
     ],
     "D",
-    "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. So f has a relative maximum at 0, where the graph has a cusp.",
+    "For x < 0, x − 2 and ∛x are both negative, so f′ > 0. For 0 < x < 2, f′ < 0. Therefore, f has a relative maximum at 0, where the graph has a cusp.",
     "Critical points include places where f′ does not exist.",
   ),
 ]);

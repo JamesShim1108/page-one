@@ -87,7 +87,7 @@ export const bank = {
       difficulty: "Quick check",
       skill: "identify-information",
       prompt:
-        "For the exponential function f(x) = 4(1.25)ˣ, which statement gives the initial value and the base?",
+        "For the exponential function f(x) = 4(1.25)ˣ, which of the following statements gives the initial value and the base?",
       choices: [
         "The initial value is 1.25 and the base is 4.",
         "The initial value is 5 and the base is 1.25.",
@@ -153,7 +153,7 @@ export const bank = {
       choices: ["g(x) = 6(1.5)ˣ", "g(x) = 6 + (7/6)ˣ", "g(x) = 6 + 2x", "g(x) = 2ˣ + 5"],
       correctAnswer: 3,
       explanation:
-        "Subtracting 5 gives 1, 2, 4, 8, which are proportional with ratio 2. So g(x) = 2ˣ + 5. Check: g(3) = 8 + 5 = 13.",
+        "Subtracting 5 gives 1, 2, 4, 8, which are proportional with ratio 2. Therefore, g(x) = 2ˣ + 5. Check: g(3) = 8 + 5 = 13.",
       sourceIds: ["ced", "ced-topic-2-3"],
       choiceExplanations: [
         "6(1.5)ˣ gives 6, 9, 13.5, 20.25.",

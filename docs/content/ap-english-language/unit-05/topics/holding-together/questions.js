@@ -12,7 +12,7 @@ export const bank = build("5.2", [
     [
       ["“Bible”", "This comes later."],
       ["“war”", null],
-      ["“triumph”", "This comes later too."],
+      ["“triumph”", "This comes later as well."],
       ["“nation”", "It appears once."],
     ],
     "A",
@@ -32,7 +32,7 @@ export const bank = build("5.2", [
       ["The North and the South", null],
     ],
     "A",
-    "“Both” and “each” keep the two sides in view through the whole passage.",
+    "“Both” and “each” keep the two sides in view through the entire passage.",
     "Go back to the first use of “both,” in “Both parties deprecated war.”",
     war,
   ),
@@ -40,7 +40,7 @@ export const bank = build("5.2", [
     "levels",
     6,
     "easy",
-    "Which of these is most likely to make a paragraph feel broken?",
+    "Which of the following is most likely to make a paragraph feel broken?",
     [
       ["A new idea that has no link to the sentence before it", null],
       ["Repeating an important word", "This can hold a paragraph together."],
@@ -61,7 +61,7 @@ export const bank = build("5.2", [
     "ties",
     5,
     "medium",
-    "Lincoln writes, “one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish.” What does the parallel structure do?",
+    "Lincoln writes, “one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish.” What does the parallel structure accomplish?",
     [
       [
         "It shows that both sides wanted the war and were equally to blame for it.",
@@ -101,7 +101,7 @@ export const bank = build("5.2", [
     ],
     "A",
     "After long clauses about what each side would do, the war itself becomes the subject, and it simply “came.”",
-    "Ask who is acting in the last four words.",
+    "Determine who is acting in the last four words.",
     war,
   ),
   question(
@@ -126,7 +126,7 @@ export const bank = build("5.2", [
     ],
     "D",
     "The same opening word tells the listener that another example of the same mistake is on its way.",
-    "Look at the first word of each sentence and at what follows it.",
+    "Consider the first word of each sentence and what follows it.",
     war,
   ),
   question(
@@ -145,7 +145,7 @@ export const bank = build("5.2", [
     ],
     "A",
     "Sentence 4 explains why the streetlights matter to the writer’s neighbors. The reader needs to know this before the numbers.",
-    "Ask which fact the reader would like to have first.",
+    "Determine which fact the reader would like to have first.",
     d,
   ),
   question(
@@ -175,7 +175,7 @@ export const bank = build("5.2", [
     [
       [
         "“nation,” “conflict,” “duration”",
-        "These name what was at stake, and not the two sides.",
+        "These name what was at stake, not the two sides.",
       ],
       ["“both,” “neither,” “each,” “the same”", null],
       ["“make,” “accept,” “expected”", "These are actions."],
@@ -190,7 +190,7 @@ export const bank = build("5.2", [
     "levels",
     6,
     "hard",
-    "The writer wants the last sentence to make the whole draft feel complete. Which is best?",
+    "The writer wants the last sentence to make the entire draft feel complete. Which is best?",
     [
       [
         "In conclusion, streetlights are important.",
@@ -205,7 +205,7 @@ export const bank = build("5.2", [
     ],
     "A",
     "It brings back the person from the draft and the number from the evidence, and so the ends of the paragraph meet.",
-    "Look for a sentence that picks up something that the reader has already met.",
+    "Identify a sentence that picks up something that the reader has already met.",
     d,
   ),
 ]);

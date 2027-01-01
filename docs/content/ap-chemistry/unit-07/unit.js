@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "See how reactions settle between reactants and products, put a number on it, and predict what happens when you disturb it.",
+    "Examine how reactions reach equilibrium, calculate equilibrium constants, and predict the response of a system to a disturbance.",
   quizzes: [
     {
       id: "chem-7-practice",

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -273,10 +273,10 @@
     "title": "The Arc Length of a Smooth, Planar Curve and Distance Traveled",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "How long is a curve? Cut it into pieces so short that each one is nearly a line, and use the Pythagorean theorem."
+    "summary": "How to find the arc length of a planar curve with a definite integral."
   },
   "framework": null,
-  "contentRevision": "068ea574979f99d0",
+  "contentRevision": "ffbb3ac9059bf1d8",
   "questions": [
     {
       "id": "calcbc-8-13-q01",
@@ -294,13 +294,13 @@
       "correctAnswer": 1,
       "explanation": "A small piece of the curve has length √(dx² + dy²) = √(1 + (dy/dx)²) dx.",
       "choiceExplanations": [
-        "The derivative has to be squared.",
+        "The derivative must be squared.",
         "A small piece of the curve has length √(dx² + dy²) = √(1 + (dy/dx)²) dx.",
-        "This uses the function and not its derivative.",
+        "This uses the function rather than its derivative.",
         "Without the square root, this is not a length."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of the Pythagorean theorem on a tiny piece.",
+      "distinguisher": "Consider the Pythagorean theorem on a very small piece.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -324,8 +324,8 @@
       "correctAnswer": 3,
       "explanation": "dy/dx = 3x², and its square is 9x⁴.",
       "choiceExplanations": [
-        "This squares x³ and not its derivative.",
-        "The derivative, 3x², has to be squared.",
+        "This squares x³ rather than its derivative.",
+        "The derivative, 3x², must be squared.",
         "(3x²)² = 9x⁴.",
         "dy/dx = 3x², and its square is 9x⁴."
       ],
@@ -357,7 +357,7 @@
         "dy/dx = 2, so the length is the integral of √5 from 0 to 3. You can check it with the distance from (0, 1) to (3, 7).",
         "This is only the change in y.",
         "This is the area under the line.",
-        "The slope has to be squared: 1 + 4 = 5."
+        "The slope must be squared: 1 + 4 = 5."
       ],
       "nearMissIndex": 2,
       "distinguisher": "It is a line. You could also use the distance formula.",
@@ -434,7 +434,7 @@
       "concept": "setup",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Which statement about the length L of a smooth curve from (0, 0) to (3, 4) must be true?",
+      "prompt": "Which of the following statements about the length L of a smooth curve from (0, 0) to (3, 4) must be true?",
       "choices": [
         "L = 7",
         "L ≥ 5",
@@ -477,10 +477,10 @@
         "This is the height of the curve at x = 1.",
         "This is the change in height.",
         "dy/dx = (eˣ − e^(−x))/2, and 1 + (dy/dx)² = ((eˣ + e^(−x))/2)². The length is the integral of (eˣ + e^(−x))/2, which is (e − 1/e)/2.",
-        "This leaves out the factor of 1/2."
+        "This omits the factor of 1/2."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Expand 1 + (dy/dx)². It turns out to be a perfect square.",
+      "distinguisher": "Expand 1 + (dy/dx)². It is in fact a perfect square.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -505,7 +505,7 @@
       "explanation": "By the Fundamental Theorem, L′(2) = √(1 + (f′(2))²) = √(1 + 3) = 2.",
       "choiceExplanations": [
         "By the Fundamental Theorem, L′(2) = √(1 + (f′(2))²) = √(1 + 3) = 2.",
-        "The derivative has to be squared.",
+        "The derivative must be squared.",
         "Take the square root of 1 + 3.",
         "A length can only grow as x grows."
       ],

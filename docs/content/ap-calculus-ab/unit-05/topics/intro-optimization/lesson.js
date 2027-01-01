@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.10", {
-  summary:
-    "How to turn a “greatest” or “least” question into a function of one variable.",
+  summary: "How to express an optimization problem as a function of one variable.",
   minutes: 10,
   learningGoals: [
     "FUN-4.B Calculate minimum and maximum values in applied contexts or analysis of functions.",

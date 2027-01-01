@@ -26,7 +26,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Webster wanted American schools to teach an American form of English and to instill civic virtue.",
-    d: "The British-spelling choice is close because the spelling book was about spelling, but its purpose was to promote an American standard.",
+    d: "The “British-spelling” choice is plausible because the spelling book was about spelling, but its purpose was to promote an American standard.",
   },
   {
     id: "q02",
@@ -52,7 +52,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Thomas Jefferson's designs for the Virginia state capitol and Monticello used classical forms to express the ideals of the republic.",
-    d: "The Gothic choice is close because it was an important European style, but American leaders chose classical models for a republic.",
+    d: "The “Gothic” choice is plausible because it was an important European style, but American leaders chose classical models for a republic.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Leaders believed that a republic needed a shared culture, and they wished to show that America had its own character.",
-    d: "The Constitution choice is close because the new government mattered to culture, but the Constitution did not require art.",
+    d: "The “Constitution” choice is plausible because the new government mattered to culture, but the Constitution did not require art.",
   },
   {
     id: "q04",
@@ -97,7 +97,7 @@ export const bank = topicBank("3.11", [
       ],
       [
         "described the rules of the Constitutional Convention and the compromises that delegates reached",
-        "The play was a comedy and not a record of the Convention.",
+        "The play was a comedy rather than a record of the Convention.",
       ],
       [
         "argued for an end to slavery by describing the suffering of enslaved people on southern plantations",
@@ -105,7 +105,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Writers in the early republic used American themes and characters to build a national literature.",
-    d: "The British-customs choice is close because the play contained a British-style character, but it favored American simplicity.",
+    d: "The “British-customs” choice is plausible because the play contained a British-style character, but it favored American simplicity.",
   },
   {
     id: "q05",
@@ -132,7 +132,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "The Revolution encouraged ideas of religious liberty, and some states ended the official support that churches had received in the colonial period.",
-    d: "The Church of England choice is close because it was established in some colonies, but the Revolution weakened it.",
+    d: "The “Church of England” choice is plausible because it was established in some colonies, but the Revolution weakened it.",
   },
   {
     id: "q06",
@@ -159,7 +159,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Regional economies and societies remained different even as a national culture was developing.",
-    d: "The reversed-economy choice is close because it uses the same regions, but it swaps their economic patterns.",
+    d: "The “reversed-economy” choice is plausible because it uses the same regions, but it interchanges their economic patterns.",
   },
   {
     id: "q07",
@@ -185,7 +185,7 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Art about the founders and the Revolution helped Americans see themselves as a nation with a common past.",
-    d: "The criticism choice is close because artists could disagree with leaders, but these works were commemorative.",
+    d: "The “criticism” choice is plausible because artists could disagree with leaders, but these works were commemorative.",
   },
   {
     id: "q08",
@@ -212,6 +212,6 @@ export const bank = topicBank("3.11", [
       ],
     ],
     why: "Leaders believed that a republic needed educated, virtuous citizens, which gave education a civic purpose.",
-    d: "The Constitution choice is close because the nation was new, but education remained a matter for the states and families.",
+    d: "The “Constitution” choice is plausible because the nation was new, but education remained a matter for the states and families.",
   },
 ]);

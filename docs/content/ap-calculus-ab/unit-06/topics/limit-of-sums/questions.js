@@ -10,7 +10,7 @@ export const bank = build("6.3", [
       ["7", "This is only the last term, from k = 3."],
       ["13", "This doubles 1 + 2 + 3 but adds 1 only once."],
       ["15", null],
-      ["10", "This leaves out the last term. The top number, 3, is included."],
+      ["10", "This omits the last term. The top number, 3, is included."],
     ],
     "B",
     "The terms are 3, 5, and 7, and their sum is 15.",
@@ -37,7 +37,7 @@ export const bank = build("6.3", [
       ],
     ],
     "C",
-    "The definite integral is defined as this limit. For a continuous function, every kind of Riemann sum approaches it.",
+    "The definite integral is defined as this limit. For a continuous function, every type of Riemann sum approaches it.",
     "A single sum is an estimate, and the integral is what the estimates approach.",
   ),
   question(
@@ -63,7 +63,7 @@ export const bank = build("6.3", [
     [
       ["∫[2, 5] x³ dx", "The 5 is the length of the interval, so b = 2 + 5."],
       ["∫[2, 7] x³ dx", null],
-      ["∫[0, 5] x³ dx", "If the interval starts at 0, the function has to be (2 + x)³."],
+      ["∫[0, 5] x³ dx", "If the interval starts at 0, the function must be (2 + x)³."],
       ["∫[2, 7] 5x³ dx", "The 5 in 5/n is already used up by the width."],
     ],
     "A",
@@ -102,7 +102,7 @@ export const bank = build("6.3", [
     [
       ["20", null],
       ["46", "This is the sum with n = 1."],
-      ["50", "30/n goes to 0 as n grows. It does not become 30."],
+      ["50", "30/n approaches 0 as n grows. It does not become 30."],
       ["120", "The sum already includes the widths, so do not multiply by 6."],
     ],
     "B",
@@ -115,7 +115,7 @@ export const bank = build("6.3", [
     "hard",
     "Which definite integral equals lim[n → ∞] Σ[k = 1, n] 1/(3 + 2k/n) · 2/n?",
     [
-      ["∫[0, 2] 1/x dx", "With x from 0 to 2, the function has to be 1/(3 + x)."],
+      ["∫[0, 2] 1/x dx", "With x from 0 to 2, the function must be 1/(3 + x)."],
       ["∫[3, 2] 1/x dx", "The right endpoint is 3 + 2, not 2."],
       [
         "∫[3, 5] 1/(3 + x) dx",

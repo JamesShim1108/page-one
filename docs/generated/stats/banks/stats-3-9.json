@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -241,7 +241,7 @@
       "title": "Estimators",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      "summary": "How to use an estimator, and how to evaluate its bias and variability."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -272,10 +272,10 @@
     "title": "Sampling Distributions for the Difference Between Sample Proportions",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Now there are two groups, and the thing that varies is the gap between them."
+    "summary": "How to describe the sampling distribution of a difference in sample proportions."
   },
   "framework": null,
-  "contentRevision": "7cb01d18d61b4c76",
+  "contentRevision": "72f0f21232002935",
   "questions": [
     {
       "id": "stats-3-9-q01",
@@ -313,7 +313,7 @@
       "concept": "mean-sd",
       "difficulty": "easy",
       "skill": "analyze-data",
-      "prompt": "What do you do with the two variances to find the standard deviation of p̂₁ − p̂₂?",
+      "prompt": "How are the two variances combined to find the standard deviation of p̂₁ − p̂₂?",
       "choices": [
         "Subtract them, and take the square root",
         "Multiply them, and take the square root",
@@ -411,10 +411,10 @@
         "At least 10 failures in each group"
       ],
       "correctAnswer": 1,
-      "explanation": "Nobody was sampled from a larger population, so the 10% condition does not apply.",
+      "explanation": "No one was sampled from a larger population, so the 10% condition does not apply.",
       "choiceExplanations": [
         "This is needed in an experiment.",
-        "Nobody was sampled from a larger population, so the 10% condition does not apply.",
+        "No one was sampled from a larger population, so the 10% condition does not apply.",
         "The large counts condition still applies.",
         "The large counts condition still applies."
       ],
@@ -493,7 +493,7 @@
       "concept": "mean-sd",
       "difficulty": "hard",
       "skill": "collect-data",
-      "prompt": "You can afford to survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
+      "prompt": "A researcher can survey 400 people from two large populations in which p is about the same. Which plan makes p̂₁ − p̂₂ vary the least?",
       "choices": [
         "300 from the first and 100 from the second",
         "100 from the first and 300 from the second",
@@ -509,7 +509,7 @@
         "The very small sample would vary greatly."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Try 1/n₁ + 1/n₂ for each plan.",
+      "distinguisher": "Test 1/n₁ + 1/n₂ for each plan.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

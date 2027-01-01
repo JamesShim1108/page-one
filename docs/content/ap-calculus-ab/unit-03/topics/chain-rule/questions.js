@@ -9,7 +9,7 @@ export const bank = build("3.1", [
     [
       ["5(3x + 1)⁴", "The derivative of the inside, 3, is missing."],
       ["15(3x + 1)⁴", null],
-      ["15x⁴", "The inside, 3x + 1, stays in the outside derivative."],
+      ["15x⁴", "The inside, 3x + 1, remains in the outside derivative."],
       ["5(3)⁴", "Differentiate the outside first and keep the inside as it is."],
     ],
     "A",
@@ -23,7 +23,7 @@ export const bank = build("3.1", [
     "If f(x) = sin(4x), what is f′(x)?",
     [
       ["cos(4x)", "Multiply by 4, the derivative of the inside."],
-      ["4 cos x", "The inside stays 4x."],
+      ["4 cos x", "The inside remains 4x."],
       ["−4 cos(4x)", "The derivative of sine is positive cosine."],
       ["4 cos(4x)", null],
     ],
@@ -63,9 +63,9 @@ export const bank = build("3.1", [
     "If f(x) = e^(x²), what is f′(1)?",
     [
       ["2e", null],
-      ["e", "This is f(1), and it is also what you get if you leave out the factor 2x."],
+      ["e", "This is f(1), and it is also what you get if you omit the factor 2x."],
       ["2", "This is the derivative of x² alone at x = 1."],
-      ["2 + e", "The two derivatives are multiplied and not added."],
+      ["2 + e", "The two derivatives are multiplied rather than added."],
     ],
     "B",
     "f′(x) = e^(x²) · 2x, so f′(1) = 2e.",
@@ -84,7 +84,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "f′(x) = 2x/(x² + 1), so f′(3) = 6/10 = 3/5.",
-    "The derivative of ln u is u′/u and not 1/u.",
+    "The derivative of ln u is u′/u rather than 1/u.",
   ),
   question(
     "the-rule",
@@ -129,6 +129,6 @@ export const bank = build("3.1", [
     ],
     "B",
     "h′(x) = f′(x²) · 2x, so h′(3) = f′(9) · 6 = 12 and f′(9) = 2.",
-    "Use the derivative of the inside, 2x, and not the input x.",
+    "Use the derivative of the inside, 2x, not the input x.",
   ),
 ]);

@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
-  summary: "Something happens in the world. Which curve hears about it first?",
+  summary:
+    "How changes in supply and demand affect equilibrium price, quantity, and surplus.",
   minutes: 11,
   learningGoals: [
     "MKT-4.B Explain and calculate how changes in market conditions affect price, quantity, and surplus.",

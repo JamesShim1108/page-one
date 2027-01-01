@@ -36,7 +36,7 @@ export const bank = build("2.2", [
       ["180 pm", "This is the bond length of Q."],
       [
         "About 100 pm",
-        "This is where the curve crosses zero energy and not where it is lowest.",
+        "This is where the curve crosses zero energy rather than where it is lowest.",
       ],
       ["130 pm", null],
       ["600 pm", "The number 600 is the bond energy in kJ/mol."],
@@ -50,7 +50,7 @@ export const bank = build("2.2", [
     "the-curve",
     3,
     "easy",
-    "Which statement about the bond energies of P and Q is correct?",
+    "Which of the following statements about the bond energies of P and Q is correct?",
     [
       [
         "The bond energy of P is about 600 kJ/mol, and that of Q is about 300 kJ/mol.",
@@ -144,13 +144,13 @@ export const bank = build("2.2", [
     ],
     "C",
     "The product of the charges is 4 for MgO and 1 for the others, and Mg²⁺ and O²⁻ are fairly small.",
-    "Compare charge before size. Small ions cannot make up for a charge that is four times as great.",
+    "Compare charge before size. Small ions cannot compensate for a charge that is four times as great.",
   ),
   question(
     "covalent-bonds",
     5,
     "hard",
-    "Based on the table, which statement is supported?",
+    "Based on the table, which of the following statements is supported?",
     [
       [
         "Doubling the bond order doubles the bond energy.",

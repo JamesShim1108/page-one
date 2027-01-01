@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary: "Three guards ask the same question: are you sure?",
+  summary:
+    "How checkpoints, cyclins, and kinases regulate the cell cycle, and what occurs when regulation fails.",
   minutes: 9,
   learningGoals: [
     "4.6.A Describe the role of checkpoints in regulating the cell cycle.",

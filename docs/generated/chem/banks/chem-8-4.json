@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Acids and Bases",
     "period": "AP Exam weighting 11–15%",
     "status": "ready",
-    "description": "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+    "description": "Calculate pH, analyze titrations and buffers, and relate acid strength to molecular structure.",
     "quizzes": [
       {
         "id": "chem-8-practice",
@@ -225,7 +225,7 @@
       "title": "Introduction to Acids and Bases",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "The numbers are tiny, so chemists use a logarithm. That is all that pH is."
+      "summary": "How to calculate pH and pOH, and how they relate to the autoionization of water."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "Acid-Base Reactions and Buffers",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Mix an acid and a base, and first ask what is left when the reaction is over."
+    "summary": "How to determine the pH and composition of a mixture of acids and bases."
   },
   "framework": null,
-  "contentRevision": "4b61d3a01eed3331",
+  "contentRevision": "04560bca8571825b",
   "questions": [
     {
       "id": "chem-8-4-q01",
@@ -283,7 +283,7 @@
         "These are spectator ions."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Leave out the spectators.",
+      "distinguisher": "Omit the spectators.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -307,9 +307,9 @@
       "correctAnswer": 3,
       "explanation": "A weak acid is written as a molecule.",
       "choiceExplanations": [
-        "HF is weak, so it stays whole.",
+        "HF is weak, so it remains whole.",
         "Na⁺ is a spectator.",
-        "HF is a reactant and not a product.",
+        "HF is a reactant rather than a product.",
         "A weak acid is written as a molecule."
       ],
       "nearMissIndex": 0,
@@ -367,7 +367,7 @@
       "correctAnswer": 2,
       "explanation": "Only A⁻ is left, and it is a weak base: A⁻ + H₂O ⇌ HA + OH⁻.",
       "choiceExplanations": [
-        "A⁻ reacts a little with water.",
+        "A⁻ reacts slightly with water.",
         "No HA is left to make it acidic.",
         "Only A⁻ is left, and it is a weak base: A⁻ + H₂O ⇌ HA + OH⁻.",
         "This is so at the halfway point."
@@ -450,7 +450,7 @@
       "prompt": "CH₃COOH (pKa = 4.7) is mixed with NH₃ (NH₄⁺ has pKa = 9.3). Which side of CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺ is favored?",
       "choices": [
         "The left, because both acids are weak",
-        "Neither, because K has to be 1",
+        "Neither, because K must be 1",
         "The right, because NH₄⁺ is the weaker acid",
         "The left, because NH₃ is a gas"
       ],
@@ -477,7 +477,7 @@
       "concept": "strong-strong",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "How many milliliters of 0.10 M NaOH must be added to 40.0 mL of 0.10 M HCl to give a solution with pH 12.00?",
+      "prompt": "How many milliliters of 0.10 M NaOH must be added to 40.0 mL of 0.10 M HCl to produce a solution with a pH of 12.00?",
       "choices": [
         "48.9 mL",
         "44.0 mL",

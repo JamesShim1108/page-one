@@ -384,7 +384,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "NATO was a regional organization too, but it concerned security and not trade.",
+        "NATO was a regional organization too, but it concerned security rather than trade.",
       stimulusId: "mock3-zapatistas",
       stimulusBlocks: [excerpts.m3Zapatistas],
     },

@@ -78,7 +78,7 @@ export const bank = build("5.8", [
         "Fishing removes animals and does not add them.",
       ],
       ["It makes the water too warm for sea plants.", "Fishing does not warm the sea."],
-      ["Species that depend on it decline too.", null],
+      ["Species that depend on it decline as well.", null],
       [
         "It increases the number of fish of every species.",
         "Some species may increase, but others lose their food.",
@@ -95,8 +95,8 @@ export const bank = build("5.8", [
     "How many adult fish should there be at the start of year 5?",
     [
       ["336 thousand tons", "This subtracts the growth and adds nothing."],
-      ["436 thousand tons", "This adds the growth and leaves out the catch."],
-      ["256 thousand tons", "This subtracts the catch and leaves out the growth."],
+      ["436 thousand tons", "This adds the growth and omits the catch."],
+      ["256 thousand tons", "This subtracts the catch and omits the growth."],
       ["306 thousand tons", null],
     ],
     "A",
@@ -116,8 +116,8 @@ export const bank = build("5.8", [
       ["Year 4", "This was the largest catch, and the growth was only 50."],
     ],
     "A",
-    "In year 1, the catch equaled the growth, 60 thousand tons, so the population stayed at 500.",
-    "Look for a year when the catch was not greater than the growth.",
+    "In year 1, the catch equaled the growth, 60 thousand tons, so the population remained at 500.",
+    "Identify a year when the catch was not greater than the growth.",
     cod,
   ),
   question(
@@ -139,13 +139,13 @@ export const bank = build("5.8", [
     ],
     "A",
     "A crowded population is near its carrying capacity, so competition slows its growth.",
-    "Think about carrying capacity from Unit 3.",
+    "Consider carrying capacity from Unit 3.",
   ),
   question(
     "harm",
     7,
     "medium",
-    "Which policy would allow fishing to go on and also help a depleted population to recover?",
+    "Which policy would allow fishing to continue while helping a depleted population recover?",
     [
       ["Limit the catch, and close the breeding areas", null],
       [

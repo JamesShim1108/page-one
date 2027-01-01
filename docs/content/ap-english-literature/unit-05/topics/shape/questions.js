@@ -21,12 +21,12 @@ export const bank = build("5.1", [
       ],
       [
         "A closed form is serious, and an open form is funny.",
-        "Tone has nothing to do with it.",
+        "Tone is unrelated to it.",
       ],
     ],
     "A",
-    "A sonnet has fourteen lines and a pattern that the poet did not invent. In an open form, the poet has to decide where everything goes.",
-    "Think of a dance with set steps and a dance without them.",
+    "A sonnet has fourteen lines and a pattern that the poet did not invent. In an open form, the poet must decide where everything goes.",
+    "Consider a dance with set steps and a dance without them.",
   ),
   question(
     "closed",
@@ -50,7 +50,7 @@ export const bank = build("5.1", [
     ],
     "A",
     "We hear the king through the stone, through the traveler, and through the speaker. By the time his boast reaches us, it has come a very long way.",
-    "Look at the line just before the quotation.",
+    "Consider the line just before the quotation.",
     oz,
   ),
   question(
@@ -93,7 +93,7 @@ export const bank = build("5.1", [
       ],
     ],
     "A",
-    "The king has just told us to look on his works. The next words tell us what there is to look at.",
+    "The king has just told us to look on his works. The next words indicate what there is to look at.",
     "Which short sentence changes how you hear the one before it?",
     oz,
   ),
@@ -155,7 +155,7 @@ export const bank = build("5.1", [
     [
       [
         "for the spider to come back and finish its web",
-        "The second stanza is about the soul.",
+        "The second stanza concerns the soul.",
       ],
       [
         "for the reader to give the speaker some good advice",

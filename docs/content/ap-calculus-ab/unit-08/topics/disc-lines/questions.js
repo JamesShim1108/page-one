@@ -11,7 +11,7 @@ export const bank = build("8.10", [
       ["f(x) − 3", null],
       [
         "f(x) + 3",
-        "The line is above the x-axis, so the distance is smaller and not larger.",
+        "The line is above the x-axis, so the distance is smaller rather than larger.",
       ],
       ["3 − f(x)", "This is negative, since f(x) > 3."],
     ],
@@ -27,7 +27,7 @@ export const bank = build("8.10", [
     [
       ["f(x) − 2", "The line is below the x-axis, so the distance is larger than f(x)."],
       ["f(x)", "This is the distance to the x-axis."],
-      ["2f(x)", "The 2 is added and not multiplied."],
+      ["2f(x)", "The 2 is added rather than multiplied."],
       ["f(x) + 2", null],
     ],
     "B",
@@ -42,10 +42,10 @@ export const bank = build("8.10", [
     [
       ["π ∫[0, 2] x⁴ dx", null],
       ["π ∫[0, 2] ((x² + 1)² − 1) dx", "This revolves around the x-axis."],
-      ["π ∫[0, 2] x² dx", "The radius is x², and it has to be squared."],
+      ["π ∫[0, 2] x² dx", "The radius is x², and it must be squared."],
       [
         "π ∫[0, 2] (x² + 1)² dx",
-        "The radius is measured from y = 1 and not from the x-axis.",
+        "The radius is measured from y = 1 rather than from the x-axis.",
       ],
     ],
     "C",
@@ -60,11 +60,11 @@ export const bank = build("8.10", [
     [
       [
         "8π/3",
-        "This is π times the integral of x², and the radius, x², has to be squared.",
+        "This is π times the integral of x², and the radius, x², must be squared.",
       ],
       ["256π/15", "This revolves the region under the curve around the x-axis."],
       ["32π/5", null],
-      ["32/5", "This adds up x⁴ but leaves out the π from the area of a circle."],
+      ["32/5", "This sums x⁴ but omits the π from the area of a circle."],
     ],
     "A",
     "The radius is 4 − (4 − x²) = x². The integral of πx⁴ from 0 to 2 is 32π/5.",
@@ -78,7 +78,7 @@ export const bank = build("8.10", [
     [
       ["y²", "This is the distance from the y-axis to the curve."],
       ["y² − 4", "This is negative, since the curve is to the left of the line."],
-      ["4 − y", "The curve is x = y² and not x = y."],
+      ["4 − y", "The curve is x = y² rather than x = y."],
       ["4 − y²", null],
     ],
     "C",
@@ -94,7 +94,7 @@ export const bank = build("8.10", [
       ["π ∫[0, 4] (4 − y²)² dy", "The curve meets the line at y = −2 and y = 2."],
       ["π ∫[−2, 2] (4 − y²)² dy", null],
       ["π ∫[−2, 2] (16 − y⁴) dy", "This is for revolving around the y-axis."],
-      ["π ∫[−2, 2] (4 − y²) dy", "The radius has to be squared."],
+      ["π ∫[−2, 2] (4 − y²) dy", "The radius must be squared."],
     ],
     "D",
     "The radius is 4 − y², and y goes from −2 to 2.",

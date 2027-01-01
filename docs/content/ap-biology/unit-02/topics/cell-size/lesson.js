@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
-  summary: "Why are cells small? Because a big one could not feed its own middle.",
+  summary: "How the ratio of surface area to volume limits the size of cells.",
   minutes: 7,
   learningGoals: [
     "2.2.A Explain the effect of surface area-to-volume ratios on the exchange of materials between cells or organisms and the environment.",

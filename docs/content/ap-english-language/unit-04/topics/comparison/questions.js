@@ -23,7 +23,7 @@ export const bank = build("4.3", [
     ],
     "C",
     "If both subjects answer the same questions, the reader can set the answers side by side.",
-    "Think about the questions that are asked and not about the space that is given.",
+    "Think about the questions that are asked rather than about the space that is given.",
   ),
   question(
     "same-questions",
@@ -57,7 +57,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "Each paragraph takes one category and covers both subjects in it.",
-    "Look at what each paragraph is about: a subject, or a category?",
+    "Consider what each paragraph is about: a subject, or a category?",
   ),
   question(
     "same-questions",
@@ -80,8 +80,8 @@ export const bank = build("4.3", [
       ],
     ],
     "A",
-    "Because the details stay the same, the only thing that can explain the difference is the person who looks at them.",
-    "Ask what stays the same between the halves and what does not.",
+    "Because the details remain the same, the only thing that can explain the difference is the person who looks at them.",
+    "Determine what remains the same between the halves and what does not.",
     river,
   ),
   question(
@@ -97,7 +97,7 @@ export const bank = build("4.3", [
     ],
     "D",
     "We learn the fuel cost of one bus and the noise of the other, the smoke of one and the charging of the other. No two facts can be set side by side.",
-    "Make a table with two columns. Look for the empty boxes.",
+    "Make a table with two columns. Identify the empty boxes.",
     buses,
   ),
   question(
@@ -118,7 +118,7 @@ export const bank = build("4.3", [
       ],
     ],
     "D",
-    "Sentence 2 gives the cost of one kind of bus. The reader now needs the cost of the other.",
+    "Sentence 2 gives the cost of one type of bus. The reader now needs the cost of the other.",
     "Fill the empty box next to “90 cents a mile.”",
     buses,
   ),
@@ -197,7 +197,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "It uses one difference, how much readers remember, to support a claim about what a school should do.",
-    "Look for the word that joins the difference to a decision.",
+    "Identify the word that joins the difference to a decision.",
   ),
   question(
     "so-what",
@@ -224,7 +224,7 @@ export const bank = build("4.3", [
     ],
     "B",
     "It names a choice, says exactly how it works, and explains what it makes the reader feel.",
-    "Ask which sentence could be the first line of a whole paragraph.",
+    "Determine which sentence could be the first line of a whole paragraph.",
     river,
   ),
 ]);

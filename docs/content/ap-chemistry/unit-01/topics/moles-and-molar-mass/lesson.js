@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.1", {
   summary:
-    "Why chemists count by weighing, and how to move among grams, moles, and particles.",
+    "How the mole relates mass to number of particles, and how to convert among grams, moles, and particles.",
   minutes: 9,
   learningGoals: [
     "1.1.A Calculate quantities of a substance or its relative number of particles using dimensional analysis and the mole concept.",

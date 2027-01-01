@@ -5,13 +5,14 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(4, 1, {
     title: "What keeps soil on a hillside?",
-    headline: "Read an experiment on erosion, improve it, and connect it to a river.",
+    headline:
+      "Interpret an experiment on erosion, improve its design, and relate it to a river.",
     kind: "Design an investigation",
     prompt:
       "Students want to know how ground cover affects erosion. They fill three identical trays with 5.0 kg of the same soil and set each at a slope of 15°. One tray is left bare, one is covered with dead leaves, and one has living grass. The students pour 2.0 L of water on each tray at the same speed, collect the water that runs off, and measure the mass of the soil in it.",
     blocks: [
       table(
-        "Results of one trial (data made up for practice)",
+        "Results of one trial (hypothetical data)",
         ["Cover", "Runoff (L)", "Soil lost (g)"],
         [
           ["Bare soil", "1.5", "240"],
@@ -25,9 +26,9 @@ export const writingQuizzes = [
         id: "a1",
         ask: "Identify the independent variable in the experiment.",
         points: [
-          ["Independent variable", "Earn the point for the kind of ground cover."],
+          ["Independent variable", "Earn the point for the type of ground cover."],
         ],
-        answer: "The independent variable is the kind of ground cover.",
+        answer: "The independent variable is the type of ground cover.",
         review: ["4.2", "erosion", "Erosion"],
       },
       {
@@ -36,7 +37,7 @@ export const writingQuizzes = [
         points: [
           [
             "Constant",
-            "Earn the point for the slope, the mass or kind of soil, the volume of water, the speed of pouring, or the kind of tray.",
+            "Earn the point for the slope, the mass or type of soil, the volume of water, the speed of pouring, or the type of tray.",
           ],
         ],
         answer: "The students kept the slope constant at 15° for each tray.",
@@ -52,7 +53,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The students could test five trays with each kind of cover and find the mean, because a single trial could be affected by chance.",
+          "The students could test five trays with each type of cover and find the mean, because a single trial could be affected by chance.",
         review: ["4.2", "erosion", "Erosion"],
       },
       {
@@ -78,7 +79,7 @@ export const writingQuizzes = [
         points: [
           [
             "Relationship",
-            "Earn the point for saying that the trays with more runoff lost more soil, with a reference to the data.",
+            "Earn the point for stating that the trays with more runoff lost more soil, with a reference to the data.",
           ],
         ],
         answer:
@@ -113,7 +114,7 @@ export const writingQuizzes = [
       },
       {
         id: "d2",
-        ask: "Propose one practice that a farmer on this hillside could use to reduce erosion, other than planting grass on the whole field.",
+        ask: "Propose one practice that a farmer on this hillside could use to reduce erosion, other than planting grass on the entire field.",
         points: [
           [
             "Solution",
@@ -130,7 +131,7 @@ export const writingQuizzes = [
     errors: [
       "Naming the soil lost as the independent variable. It is what the students measured, so it is the dependent variable.",
       "Dividing by 12 in part (b) (i). A percent decrease uses the starting value.",
-      "Writing only “the roots help” in part (c). Say what the roots do.",
+      "Writing only “the roots help” in part (c). Explain what the roots do.",
       "Answering part (d) (i) with an effect on the hillside and not on the river.",
     ],
   }),

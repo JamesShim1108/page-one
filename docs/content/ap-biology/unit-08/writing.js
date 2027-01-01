@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(8, 1, {
     title: "Fewer frogs in the pond",
     headline:
-      "Read an experiment on crowding, calculate a rate of growth, and follow a change through a food web.",
+      "Interpret an experiment on crowding, calculate a growth rate, and trace a change through a food web.",
     kind: "Long question",
     prompt:
       "Researchers placed 10, 40, or 80 tadpoles in outdoor tanks of the same size. Each density had eight tanks. Every tadpole was given the same amount of food each day. After six weeks, the researchers measured the mean mass of the tadpoles and the percent that had survived. In a pond nearby, tadpoles eat algae, and herons eat tadpoles and frogs. (The study and the data are made up for practice.)",
@@ -28,7 +28,7 @@ export const writingQuizzes = [
         points: [
           [
             "Difference",
-            "Earn the point for saying that the effect of a density-dependent factor changes with how crowded the population is, and that the effect of a density-independent factor does not.",
+            "Earn the point for stating that the effect of a density-dependent factor changes with how crowded the population is, and that the effect of a density-independent factor does not.",
           ],
         ],
         answer:
@@ -45,7 +45,7 @@ export const writingQuizzes = [
           ],
           [
             "Reason",
-            "Earn the point for saying that otherwise the crowded tadpoles would also have had less food, so hunger and not crowding might explain the results.",
+            "Earn the point for stating that otherwise the crowded tadpoles would also have had less food, so hunger and not crowding might explain the results.",
           ],
         ],
         answer:
@@ -58,7 +58,7 @@ export const writingQuizzes = [
         points: [
           [
             "Effect",
-            "Earn the point for saying that mean mass falls as density rises, from 4.1 g to 1.6 g, and that none of the ranges overlap.",
+            "Earn the point for stating that mean mass falls as density rises, from 4.1 g to 1.6 g, and that none of the ranges overlap.",
           ],
         ],
         answer:
@@ -95,11 +95,11 @@ export const writingQuizzes = [
         points: [
           [
             "Algae",
-            "Earn the point for saying that algae will increase, because fewer tadpoles eat them.",
+            "Earn the point for stating that algae will increase, because fewer tadpoles eat them.",
           ],
           [
             "Herons",
-            "Earn the point for saying that herons will decrease or leave, because they have less food.",
+            "Earn the point for stating that herons will decrease or leave, because they have less food.",
           ],
         ],
         answer:
@@ -108,12 +108,12 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (d), you can argue that the herons will not change much if you say that they eat other animals too. The question does not say that they do, so you have to state it.",
+      "In (d), you can argue that the herons will not change much if you say that they eat other animals as well. The question does not say that they do, so you have to state it.",
     errors: [
-      "Leaving out the units in part (c1). The answer is a rate.",
+      "Omitting the units in part (c1). The answer is a rate.",
       "Writing that growth is fastest at K. It is zero there.",
-      "Saying that the algae will decrease because the food web is broken. Follow one link at a time.",
-      "Repeating the numbers in part (b2) without saying whether the ranges overlap.",
+      "Stating that the algae will decrease because the food web is broken. Follow one link at a time.",
+      "Repeating the numbers in part (b2) without stating whether the ranges overlap.",
     ],
   }),
   frq(8, 2, {
@@ -121,7 +121,7 @@ export const writingQuizzes = [
     headline: "Compare the diversity of two meadows, and predict which one will recover.",
     kind: "Short question",
     prompt:
-      "Students count the flowering plants in two meadows of the same size. (The data are made up for practice.)",
+      "Students count the flowering plants in two meadows of the same size. (The data are hypothetical.)",
     blocks: [
       table(
         "Plants counted",
@@ -173,18 +173,18 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that clover makes up 80% of meadow 2 and only 20% of meadow 1, so meadow 1 keeps most of its plants, and other species can fill the space.",
+            "Earn the point for stating that clover constitutes 80% of meadow 2 and only 20% of meadow 1, so meadow 1 keeps most of its plants, and other species can fill the space.",
           ],
         ],
         answer:
-          "Clover makes up 80% of the plants in meadow 2 and only 20% in meadow 1. If the clover dies, meadow 1 still has four species that can fill the space. Meadow 2 has only two species, and few plants of each.",
+          "Clover constitutes 80% of the plants in meadow 2 and only 20% in meadow 1. If the clover dies, meadow 1 still has four species that can fill the space. Meadow 2 has only two species, and few plants of each.",
         review: ["8.6", "resilience", "Many ways to get by"],
       },
     ],
     alternate:
-      "In (d), you may use the index as evidence, but you still have to say what it means for the plants that are left.",
+      "In (d), you may use the index as evidence, but you still have to explain what it means for the plants that are left.",
     errors: [
-      "Adding the shares before you square them. They always add up to 1.",
+      "Adding the shares before you square them. They always total 1.",
       "Forgetting to subtract from 1. An index of 0.20 for meadow 1 would say that it is the less diverse one.",
       "Writing that diversity protects a meadow from the fungus. The clover dies in both.",
     ],

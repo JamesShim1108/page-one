@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.6", {
-  summary: "Warm soda goes flat. Warm rivers do too, and fish need the gas.",
+  summary: "How heated water affects aquatic ecosystems by reducing dissolved oxygen.",
   minutes: 4,
   learningGoals: [
     "STB-3.G Describe the effects of thermal pollution on aquatic ecosystems.",

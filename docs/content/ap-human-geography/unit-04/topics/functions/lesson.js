@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary: "Define, delimit, demarcate, administer, and then argue about the fish.",
+  summary:
+    "How boundaries are established and administered, including maritime boundaries.",
   minutes: 9,
   learningGoals: [
     "IMP-4.B Explain the nature and function of international and internal boundaries.",

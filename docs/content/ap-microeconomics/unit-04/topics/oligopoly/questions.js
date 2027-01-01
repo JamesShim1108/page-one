@@ -34,8 +34,8 @@ export const bank = build("4.5", [
       ["Each firm sells at marginal cost.", "Its price is usually higher."],
     ],
     "A",
-    "A few interdependent firms have to think about each other.",
-    "Think of two gas stations on one corner.",
+    "A few interdependent firms must think about each other.",
+    "Consider two gas stations on one corner.",
   ),
   question(
     "nash",
@@ -65,7 +65,7 @@ export const bank = build("4.5", [
     "Which shop has a dominant strategy?",
     [
       ["Both shops, and it is to open late", null],
-      ["Only Bento’s, which is to open late", "Aria’s has one too."],
+      ["Only Bento’s, which is to open late", "Aria’s has one as well."],
       ["Neither shop", "Compare each shop’s own numbers once more."],
       ["Only Aria’s, which is to close early", "Compare 400 with 200 and 700 with 500."],
     ],
@@ -124,7 +124,7 @@ export const bank = build("4.5", [
       ],
     ],
     "A",
-    "Funland gets 7 and not 5, and Rideworld gets 10 and not 9.",
+    "Funland receives 7 rather than 5, and Rideworld receives 10 rather than 9.",
     "Test each cell. Does either player want to move?",
     parks,
   ),
@@ -136,7 +136,7 @@ export const bank = build("4.5", [
     [
       [
         "Their members earn no economic profit.",
-        "They earn a lot, as long as they hold together.",
+        "They earn a great deal, as long as they hold together.",
       ],
       ["Their price is below marginal cost.", "It is far above it."],
       ["Each member can gain by selling more than it promised.", null],

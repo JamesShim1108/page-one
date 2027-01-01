@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.9", {
   summary:
-    "To get the copper for one car, a mine may have to move many tons of rock. Most of it has to go somewhere.",
+    "How surface and subsurface mining extract resources and affect the environment.",
   minutes: 7,
   learningGoals: [
     "EIN-2.K Describe natural resource extraction through mining.",

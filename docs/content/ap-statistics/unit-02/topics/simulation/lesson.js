@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("2.3", {
-  summary: "Do not know the probability? Act it out a few thousand times.",
+  summary: "How to estimate probabilities with simulation.",
   minutes: 6,
   learningGoals: ["2.3.A Estimate probabilities using simulation."],
   bigIdea:
@@ -56,7 +56,7 @@ export const lesson = build("2.3", {
       "Read the results.",
       [
         table(
-          "Free throws made in 10 tries by a player who makes 70%, in 500 simulated games (made up for practice)",
+          "Free throws made in 10 tries by a player who makes 70%, in 500 simulated games (hypothetical data)",
           ["Made", "Games", "Relative frequency"],
           [
             ["4 or fewer", "24", "0.048"],

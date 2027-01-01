@@ -60,7 +60,7 @@ export const bank = build("3.11", [
     [
       [
         "95% of the adults in Ohio own 3 to 11 more boats than the adults in Utah.",
-        "The interval is about proportions and not about numbers of boats.",
+        "The interval concerns proportions rather than numbers of boats.",
       ],
       [
         "We are 95% confident that the interval contains the difference in the proportions of all adults in Ohio and in Utah who own a boat.",
@@ -68,7 +68,7 @@ export const bank = build("3.11", [
       ],
       [
         "We are 95% confident that between 3% and 11% of all the adults in the two states taken together own a boat.",
-        "This is one proportion and not a difference.",
+        "This is one proportion rather than a difference.",
       ],
       [
         "There is a 95% chance that the difference in the two samples is between 0.03 and 0.11.",
@@ -77,7 +77,7 @@ export const bank = build("3.11", [
     ],
     "C",
     "It names the parameter, both populations, and the variable.",
-    "Look for “difference,” “all adults,” and both states.",
+    "Identify “difference,” “all adults,” and both states.",
   ),
   question(
     "zero",
@@ -91,7 +91,7 @@ export const bank = build("3.11", [
       ],
       [
         "The claim is supported, because 0.05 is in the interval.",
-        "Smaller values, such as 0.02, are plausible too.",
+        "Smaller values, such as 0.02, are plausible as well.",
       ],
       [
         "The claim is not supported, because most of the plausible increases are smaller than 5 points.",
@@ -117,22 +117,22 @@ export const bank = build("3.11", [
       ["Report that the treatment works.", "Zero is still plausible."],
       [
         "Change the confidence level until 0 is left out.",
-        "Choosing the level to get an answer is not honest.",
+        "Choosing the level to obtain an answer is not honest.",
       ],
     ],
     "D",
-    "A larger sample gives a narrower interval, which may leave out zero or show that any effect is small.",
+    "A larger sample gives a narrower interval, which may omit zero or show that any effect is small.",
     "What makes an interval narrower?",
   ),
   question(
     "zero",
     4,
     "hard",
-    "A 90% interval for p₁ − p₂ is (0.01, 0.13). What can you say about the 99% interval from the same data?",
+    "A 90% interval for p₁ − p₂ is (0.01, 0.13). What can be concluded about the 99% interval from the same data?",
     [
-      ["It must also leave out 0.", "It is wider, so it may reach 0."],
+      ["It must also omit 0.", "It is wider, so it may reach 0."],
       ["It must contain 0.13 but not 0.01.", "It contains the whole 90% interval."],
-      ["It must have a larger center.", "The center stays at 0.07."],
+      ["It must have a larger center.", "The center remains at 0.07."],
       ["It is wider, and it contains 0.", null],
     ],
     "A",
@@ -143,7 +143,7 @@ export const bank = build("3.11", [
     "say-it",
     4,
     "hard",
-    "Patients who volunteered were assigned at random to two groups. The interval for the difference leaves out 0. Which conclusion is justified?",
+    "Patients who volunteered were assigned at random to two groups. The interval for the difference omits 0. Which of the following conclusions is justified?",
     [
       [
         "The treatment caused a difference for all patients in the country.",

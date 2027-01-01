@@ -67,7 +67,7 @@ export const bank = build("8.1", [
     "medium",
     "The average value of f(x) = 2x + 1 on [0, k] is 7. What is k?",
     [
-      ["3", "At x = 3, f is 7, but 7 has to be the average over the interval."],
+      ["3", "At x = 3, f is 7, but 7 must be the average over the interval."],
       ["7", "The average for k = 7 would be 8."],
       ["13", "This finds where f(k) would be 27."],
       ["6", null],
@@ -93,7 +93,7 @@ export const bank = build("8.1", [
       ],
       [
         "The average amount of water in the tank during the first 10 minutes",
-        "R is a rate and not an amount.",
+        "R is a rate rather than an amount.",
       ],
     ],
     "D",
@@ -104,7 +104,7 @@ export const bank = build("8.1", [
     "theorem",
     3,
     "hard",
-    "f is continuous on [1, 5], and ∫[1, 5] f(x) dx = 20. Which statement must be true?",
+    "f is continuous on [1, 5], and ∫[1, 5] f(x) dx = 20. Which of the following statements must be true?",
     [
       [
         "f(3) = 5",
@@ -126,7 +126,7 @@ export const bank = build("8.1", [
     [
       ["1", null],
       ["−3", "This is v at the halfway time, t = 2."],
-      ["4", "This is the displacement and has to be divided by 4."],
+      ["4", "This is the displacement and must be divided by 4."],
       ["9", "This is v(0) and also v(4)."],
     ],
     "B",

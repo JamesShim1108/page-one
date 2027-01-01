@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -221,7 +221,7 @@
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "What a statistical study is, and what makes a question worth asking of data."
+      "summary": "How statistical questions guide the collection and analysis of data."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Experimental Design",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Build an experiment that can say “caused,” and choose the right design for it."
+    "summary": "How to design an experiment that supports conclusions about cause and effect."
   },
   "framework": null,
-  "contentRevision": "9cada45dd1dc71b7",
+  "contentRevision": "30afc0b48908bdf1",
   "questions": [
     {
       "id": "stats-1-13-q01",
@@ -263,7 +263,7 @@
       "concept": "four-principles",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "What is the main purpose of random assignment in an experiment?",
+      "prompt": "What is the primary purpose of random assignment in an experiment?",
       "choices": [
         "To choose a sample that represents the population",
         "To make sure that the subjects do not know their treatment",
@@ -293,7 +293,7 @@
       "concept": "blinding",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "In a study of a headache pill, neither the patients nor the nurses who record the pain know who got the real pill. What is this called?",
+      "prompt": "In a study of a headache pill, neither the patients nor the nurses who record the pain know who received the active medication. What is this called?",
       "choices": [
         "Double-blind",
         "Single-blind",
@@ -323,7 +323,7 @@
       "concept": "designs",
       "difficulty": "easy",
       "skill": "collect-data",
-      "prompt": "Each of 25 people tastes two kinds of juice, in an order chosen by a coin flip, and rates both. Which design is this?",
+      "prompt": "Each of 25 people tastes two types of juice, in an order chosen by a coin flip, and rates both. Which design is this?",
       "choices": [
         "Completely randomized",
         "Stratified random sampling",
@@ -339,7 +339,7 @@
         "The researcher assigns the order of the treatments."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask how many treatments one unit gets.",
+      "distinguisher": "Determine how many treatments one unit gets.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -383,7 +383,7 @@
       "concept": "blinding",
       "difficulty": "medium",
       "skill": "collect-data",
-      "prompt": "Fifty people with colds took a new syrup, and 41 felt better in five days. Why does this not show that the syrup works?",
+      "prompt": "Fifty people with colds took a new syrup, and 41 felt better within five days. Why does this result not demonstrate that the syrup is effective?",
       "choices": [
         "There was no group to compare with.",
         "Fifty people are too few for any experiment.",
@@ -391,15 +391,15 @@
         "The people should have been healthy at the start."
       ],
       "correctAnswer": 0,
-      "explanation": "Many colds get better in five days with no treatment, and people may feel better simply because they were treated.",
+      "explanation": "Many colds improve in five days with no treatment, and people may feel better simply because they were treated.",
       "choiceExplanations": [
-        "Many colds get better in five days with no treatment, and people may feel better simply because they were treated.",
+        "Many colds improve in five days with no treatment, and people may feel better simply because they were treated.",
         "The size is not the main problem.",
         "It could easily be changed into one.",
         "The syrup is meant for people with colds."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask what would have happened without the syrup.",
+      "distinguisher": "Determine what would have happened without the syrup.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -424,7 +424,7 @@
       "explanation": "Students may do better in the morning whatever the method, and the two classes may differ in other ways.",
       "choiceExplanations": [
         "This could help, but it is not the main flaw.",
-        "The question is about the design.",
+        "The question concerns the design.",
         "There were two groups and two methods.",
         "Students may do better in the morning whatever the method, and the two classes may differ in other ways."
       ],
@@ -443,7 +443,7 @@
       "concept": "why-block",
       "difficulty": "hard",
       "skill": "collect-data",
-      "prompt": "Which statement about blocking is correct?",
+      "prompt": "Which of the following statements about blocking is correct?",
       "choices": [
         "Blocking replaces random assignment.",
         "Blocking lets results apply to a larger population.",

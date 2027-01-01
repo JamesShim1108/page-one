@@ -48,7 +48,7 @@ function lessonRow(test, skill, number, lessons, progress) {
 
 function strategySection(test, strategy, lessons) {
   if (!strategy.length) return "";
-  return `<section class="tp-learn-section" aria-labelledby="learn-strategy"><h2 id="learn-strategy">Taking the test</h2>
+  return `<section class="tp-learn-section" aria-labelledby="learn-strategy"><h2 id="learn-strategy">Test-taking strategy</h2>
     <ul class="link-rows tp-strategy">${strategy
       .map((lesson) => {
         const state = strategyStatus(lessons, lesson);
@@ -84,13 +84,13 @@ export function learnPage({ test, testPrep, lessons, progress }) {
   return `<div class="container tp-page tp-learn">
     ${breadcrumbs([["Home", "/"], ["PSAT / SAT", "/test-prep"], [test.title, `/test-prep/${test.id}`], ["Lessons"]])}
     <div class="page-intro"><h1>${esc(test.title)} lessons</h1>
-      <p>One for each of the ${skills.length} skills, and a few on taking the test. Each has short parts with a question after every one.</p></div>
+      <p>One for each of the ${skills.length} skills, and several on test-taking strategy. Each lesson is divided into short parts, and each part ends with a question.</p></div>
     <section class="tp-learn-next" aria-labelledby="learn-next"><div>
-      <p class="eyebrow">${next ? (done || lessonStatus(lessons, next).state === "started" ? "Continue" : "Start here") : "All done"}</p>
+      <p class="eyebrow">${next ? (done || lessonStatus(lessons, next).state === "started" ? "Continue" : "Start here") : "All lessons complete"}</p>
       <h2 id="learn-next">${next ? esc(next.title) : "You finished every lesson"}</h2>
       <div class="tp-learn-bar" role="img" aria-label="${done} of ${skills.length} lessons finished"><i style="width:${Math.round((done / skills.length) * 100)}%"></i></div>
       <p>${done} of ${skills.length} lessons finished</p></div>
-      <div class="actions">${next ? link(lessonPath(test, next), `Open the lesson ${arrow}`, "btn") : link(`/test-practice/${test.id}?mode=smart`, `Do a mixed set ${arrow}`, "btn")}${link(`/test-practice/${test.id}?mode=random`, "Random problem", "btn secondary")}</div>
+      <div class="actions">${next ? link(lessonPath(test, next), `Open the lesson ${arrow}`, "btn") : link(`/test-practice/${test.id}?mode=smart`, `Start a mixed set ${arrow}`, "btn")}${link(`/test-practice/${test.id}?mode=random`, "Random problem", "btn secondary")}</div>
     </section>
     ${units}
     ${strategySection(test, testPrep?.strategy || [], lessons)}

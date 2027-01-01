@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.8", {
-  summary: "Three sodium out, two potassium in, one ATP gone. Repeat, all your life.",
+  summary:
+    "How the sodium-potassium pump and other proteins use ATP to move solutes against their gradients.",
   minutes: 6,
   learningGoals: [
     "2.8.A Describe the processes that allow ions and other molecules to move across membranes.",

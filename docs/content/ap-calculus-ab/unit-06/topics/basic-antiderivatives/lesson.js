@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.8", {
-  summary: "How to run the derivative rules backward, and why + C is there.",
+  summary:
+    "How to find antiderivatives by reversing the derivative rules, and why the constant of integration is required.",
   minutes: 12,
   learningGoals: [
     "FUN-6.C Determine antiderivatives of functions and indefinite integrals, using knowledge of derivatives.",

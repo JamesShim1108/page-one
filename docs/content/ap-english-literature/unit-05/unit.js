@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 36–45% with Units 2 and 8",
   status: "ready",
   description:
-    "Read Shelley, Whitman, Burns, Hardy, Keats, Dickinson, and Lazarus. See what a form promises, how a metaphor grows, and what an old story does inside a new poem.",
+    "Read Shelley, Whitman, Burns, Hardy, Keats, Dickinson, and Lazarus. Examine the expectations created by form, the development of extended metaphors, and the function of allusion.",
   quizzes: [
     {
       id: "lit-5-practice",

@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.7", {
   summary:
-    "Some religions want you to join. Others you are usually born into. The map shows the difference.",
+    "How universalizing and ethnic religions, and languages, diffuse across space.",
   minutes: 8,
   learningGoals: [
     "IMP-3.B Explain what factors lead to the diffusion of universalizing and ethnic religions.",

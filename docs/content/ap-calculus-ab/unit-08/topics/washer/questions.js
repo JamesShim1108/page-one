@@ -9,7 +9,7 @@ export const bank = build("8.11", [
     [
       ["π(R − r)²", "This squares the difference. Take one circle away from another."],
       ["π(R² − r²)", null],
-      ["π(R² + r²)", "The hole is taken away and not added."],
+      ["π(R² + r²)", "The hole is taken away rather than added."],
       ["2π(R − r)", "This is a difference of distances around circles."],
     ],
     "A",
@@ -41,7 +41,7 @@ export const bank = build("8.11", [
     "ring",
     2,
     "easy",
-    "When do you need washers and not discs?",
+    "When is the washer method required instead of the disc method?",
     [
       ["When there is a gap between the region and the axis", null],
       ["When the axis is the y-axis", "Discs work there too, if there is no gap."],
@@ -61,7 +61,7 @@ export const bank = build("8.11", [
       ["π/30", "This squares the difference, x − x²."],
       ["π/6", "This does not square the radii."],
       ["2π/15", null],
-      ["8π/15", "Subtract: 1/3 − 1/5 and not 1/3 + 1/5."],
+      ["8π/15", "Subtract: 1/3 − 1/5 rather than 1/3 + 1/5."],
     ],
     "A",
     "The outer radius is x, and the inner is x². The integral of π(x² − x⁴) from 0 to 1 is π(1/3 − 1/5) = 2π/15.",
@@ -73,7 +73,7 @@ export const bank = build("8.11", [
     "medium",
     "The region between y = x² and y = 2x is revolved around the y-axis. Which are the outer and inner radii at height y?",
     [
-      ["Outer 2x, inner x²", "These are heights and not distances from the y-axis."],
+      ["Outer 2x, inner x²", "These are heights rather than distances from the y-axis."],
       ["Outer y/2, inner √y", "For 0 < y < 4, √y is larger."],
       ["Outer y², inner 2y", "Solve each equation for x."],
       ["Outer √y, inner y/2", null],
@@ -106,7 +106,7 @@ export const bank = build("8.11", [
       ["π ∫[1, 3] (1/x² − 1) dx", "y = 1 is above 1/x for x > 1, so this is negative."],
       ["π ∫[1, 3] (1 − 1/x)² dx", "The two radii are squared one at a time."],
       ["π ∫[1, 3] (1 − 1/x²) dx", null],
-      ["π ∫[1, 3] (1 − 1/x) dx", "Both radii have to be squared."],
+      ["π ∫[1, 3] (1 − 1/x) dx", "Both radii must be squared."],
     ],
     "A",
     "The line gives the outer radius, 1, and the curve gives the inner radius, 1/x.",
@@ -120,7 +120,7 @@ export const bank = build("8.11", [
     [
       ["192π", null],
       ["24π", "This does not square the radii."],
-      ["300π", "This is the whole cylinder."],
+      ["300π", "This is the entire cylinder."],
       ["48π", "This squares the difference of the radii."],
     ],
     "C",

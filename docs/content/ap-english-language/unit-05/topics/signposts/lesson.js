@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "Transitions are promises about what comes next. Here is how to make true ones.",
+  summary: "How transitions indicate the relationships among ideas.",
   minutes: 8,
   learningGoals: [
     "5.B (REO-1) Explain how transitions create coherence and show relationships among ideas.",

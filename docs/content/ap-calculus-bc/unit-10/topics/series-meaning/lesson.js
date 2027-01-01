@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("10.1", {
   summary:
-    "Can you add forever and still get a finite number? Sometimes. Watch the running total.",
+    "How the limit of the partial sums determines whether an infinite series converges.",
   minutes: 7,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea: "A series converges to S when its partial sums have the limit S.",

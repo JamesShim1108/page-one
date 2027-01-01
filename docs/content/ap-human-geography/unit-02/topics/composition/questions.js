@@ -47,13 +47,13 @@ export const bank = build("2.3", [
     ],
     "C",
     "A ratio above 100 means that there are more males than females.",
-    "Look for the choice that compares two sexes.",
+    "Identify the choice that compares two sexes.",
   ),
   question(
     "use-it",
     3,
     "easy",
-    "A country’s pyramid has a wide base. Which need will probably grow first?",
+    "A country’s pyramid has a wide base. Which need is most likely to increase first?",
     [
       ["Nursing homes", "These are for a country with many older people."],
       ["Pensions for retired workers", "Few people are old enough to retire."],
@@ -142,7 +142,7 @@ export const bank = build("2.3", [
     "how-to-read",
     3,
     "hard",
-    "A student sees one pyramid with a wide base and writes, “This country’s birth rate is rising.” What is wrong with the claim?",
+    "A student sees one pyramid with a wide base and writes, “This country’s birth rate is rising.” What is the error in the claim?",
     [
       ["One pyramid shows a single moment and not a change over time.", null],
       [
@@ -183,7 +183,7 @@ export const bank = build("2.3", [
       ],
     ],
     "B",
-    "When young adults leave, they take their future children with them, and older people make up more of those who remain.",
+    "When young adults leave, they take their future children with them, and older people constitute more of those who remain.",
     "Local composition is shaped by who moves in and out.",
   ),
 ]);

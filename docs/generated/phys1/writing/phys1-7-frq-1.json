@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Oscillations",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Study motion that repeats: springs, pendulums, and the graphs and energy behind them.",
+    "description": "Analyze simple harmonic motion in springs and pendulums through graphs, equations, and energy.",
     "quizzes": [
       {
         "id": "phys1-7-practice",
@@ -161,7 +161,7 @@
       "title": "Defining Simple Harmonic Motion (SHM)",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "A swing, a guitar string, and a car on its springs all repeat for the same reason: something always pulls them back to the middle."
+      "summary": "How a restoring force produces simple harmonic motion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -371,32 +371,32 @@
         "field": "d1",
         "label": "(d) (i) Height",
         "points": 1,
-        "guidance": "Earn the point for saying that the peaks are twice as high."
+        "guidance": "Earn the point for stating that the peaks are twice as high."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Period",
         "points": 1,
-        "guidance": "Earn the point for saying that the peaks are just as far apart."
+        "guidance": "Earn the point for stating that the peaks are just as far apart."
       },
       {
         "id": "e1-p1",
         "field": "e1",
         "label": "(e) (i) Twice as steep",
         "points": 1,
-        "guidance": "Earn the point for saying that the slope is larger, in fact twice as large, because the slope is the velocity and the greatest speed is proportional to A."
+        "guidance": "Earn the point for stating that the slope is larger, in fact twice as large, because the slope is the velocity and the greatest speed is proportional to A."
       }
     ],
-    "modelResponse": "(a) (i) The graph is a cosine curve. It starts at +A, crosses zero at T/4, reaches −A at T/2, crosses zero again at 3T/4, and is back at +A at T.\n\n(a) (ii) The velocity starts at zero, reaches its lowest (most negative) value at T/4, is zero at T/2, reaches its highest value at 3T/4, and is zero again at T.\n\n(b) (i) The force is largest at the ends of the motion: at t = 0 and T it points in the negative direction, and at T/2 it points in the positive direction.\n\n(c) (i) The mechanical energy is conserved. At the end it is ½kA², and in the middle it is ½mv². So v = A√(k/m).\n\n(d) (i) The peaks and the low points are twice as far from the time axis. The time between two peaks is the same, because the period does not depend on the amplitude.\n\n(e) (i) It is twice as large in size. The slope at T/4 is the greatest speed, A√(k/m), which is proportional to the amplitude.",
+    "modelResponse": "(a) (i) The graph is a cosine curve. It starts at +A, crosses zero at T/4, reaches −A at T/2, crosses zero again at 3T/4, and is back at +A at T.\n\n(a) (ii) The velocity starts at zero, reaches its lowest (most negative) value at T/4, is zero at T/2, reaches its highest value at 3T/4, and is zero again at T.\n\n(b) (i) The force is largest at the ends of the motion: at t = 0 and T it points in the negative direction, and at T/2 it points in the positive direction.\n\n(c) (i) The mechanical energy is conserved. At the end it is ½kA², and in the middle it is ½mv². Therefore, v = A√(k/m).\n\n(d) (i) The peaks and the low points are twice as far from the time axis. The time between two peaks is the same, because the period does not depend on the amplitude.\n\n(e) (i) It is twice as large in size. The slope at T/4 is the greatest speed, A√(k/m), which is proportional to the amplitude.",
     "alternateModel": "In (c), you may also use the force: the largest acceleration is kA/m, and for a cosine curve the greatest speed is A(2π/T).",
     "commonErrors": [
       "Drawing straight lines between the peaks.",
-      "Saying that the force is zero at the ends because the block stops there.",
+      "Stating that the force is zero at the ends because the block stops there.",
       "Stretching the graph sideways when the amplitude grows."
     ],
     "title": "Graphs of a block on a spring",
-    "headline": "Move between a story, three graphs, and an equation.",
-    "prompt": "A block of mass m is attached to a horizontal spring with the spring constant k on a smooth table. At t = 0 the block is let go from rest at x = +A. Its period is T."
+    "headline": "Translate among a description, three graphs, and an equation.",
+    "prompt": "A block of mass m is attached to a horizontal spring with the spring constant k on a smooth table. At t = 0 the block is released from rest at x = +A. Its period is T."
   }
 }

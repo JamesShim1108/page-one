@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcbc-4-practice",
@@ -174,7 +174,7 @@
       "title": "Interpreting the Meaning of the Derivative in Context",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How to say what a derivative means in a real situation, with units."
+      "summary": "How to interpret the meaning of a derivative in context, with units."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -232,7 +232,7 @@
         "The power rule must be applied to r²."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
+      "distinguisher": "Determine what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -256,9 +256,9 @@
       "correctAnswer": 3,
       "explanation": "A rate of change of r with respect to time is dr/dt, and shrinking makes it negative.",
       "choiceExplanations": [
-        "This gives a radius and not a rate.",
+        "This gives a radius rather than a rate.",
         "This says that the radius is growing.",
-        "The changing quantity goes on top and time goes on the bottom.",
+        "The changing quantity belongs in the numerator and time belongs in the denominator.",
         "A rate of change of r with respect to time is dr/dt, and shrinking makes it negative."
       ],
       "nearMissIndex": 1,
@@ -284,10 +284,10 @@
         "2x + 2y = 0"
       ],
       "correctAnswer": 0,
-      "explanation": "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
+      "explanation": "Both x and y depend on t, so each term has its own rate. The constant 25 becomes 0.",
       "choiceExplanations": [
-        "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
-        "This would be right for d/dx. Here x also depends on t.",
+        "Both x and y depend on t, so each term has its own rate. The constant 25 becomes 0.",
+        "This would be correct for d/dx. Here x also depends on t.",
         "The derivative of the constant 25 is 0.",
         "Both terms need the chain rule."
       ],
@@ -408,7 +408,7 @@
       "choiceExplanations": [
         "When V = 5, P = 20. (dP/dt)V + P(dV/dt) = 0 gives 5 · dP/dt + 20(1) = 0, so dP/dt = −4.",
         "As the volume grows, the pressure must fall to keep the product at 100.",
-        "This leaves out the division by V.",
+        "This omits the division by V.",
         "The derivative of the constant 100 is 0."
       ],
       "nearMissIndex": 1,
@@ -439,10 +439,10 @@
         "That rule is for quantities that are changing. This radius is constant.",
         "The radius does not change, so dr/dt = 0 and the term disappears.",
         "The radius is the same at every moment, so it is a constant and can be put in at the start.",
-        "This would be wrong for a balloon, whose radius changes."
+        "This would be incorrect for a balloon, whose radius changes."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask whether the quantity changes. A value that holds for only one moment must wait.",
+      "distinguisher": "Determine whether the quantity changes. A value that holds for only one moment must wait.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

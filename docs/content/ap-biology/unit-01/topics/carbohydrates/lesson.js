@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
   summary:
-    "One sugar, three very different materials: how links and branches decide the job.",
+    "How monosaccharides and the linkages between them determine the structure and function of carbohydrates.",
   minutes: 7,
   learningGoals: ["1.4.A Describe the structure and function of carbohydrates."],
   bigIdea:

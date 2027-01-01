@@ -1,7 +1,7 @@
 import { lesson as build, order, section, slopeField, sort } from "../../../kit.js";
 
 export const lesson = build("7.4", {
-  summary: "Drop a cork in a river and watch where it goes. A slope field is the river.",
+  summary: "How to use a slope field to describe and sketch solution curves.",
   minutes: 9,
   learningGoals: ["FUN-7.C Estimate solutions to differential equations."],
   bigIdea:

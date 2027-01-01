@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.5", {
-  summary:
-    "One point on each essay is for a more complex understanding. You cannot buy it with a fancy word.",
+  summary: "How to demonstrate a complex understanding of a literary work in an essay.",
   minutes: 9,
   learningGoals: [
     "7.B, 7.C, and 7.D (LAN-1) Develop a thesis, commentary, and evidence that show a complex understanding of a text.",

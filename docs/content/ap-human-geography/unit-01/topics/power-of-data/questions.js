@@ -32,25 +32,25 @@ export const bank = build("1.3", [
     ],
     "A",
     "Seats in the House are divided among the states by population.",
-    "Think about what has to match the number of people.",
+    "Consider what has to match the number of people.",
   ),
   question(
     "who-uses-it",
     1,
     "easy",
-    "A sandwich company studies where office workers walk at noon before it chooses a site. Which kind of decision is this?",
+    "A sandwich company studies where office workers walk at noon before it chooses a site. Which type of decision is this?",
     [
       ["A government decision about public land", "No public body is involved."],
       [
         "A personal decision by one worker",
         "The company is choosing and not one person for himself or herself.",
       ],
-      ["A military decision about defense", "It has nothing to do with defense."],
+      ["A military decision about defense", "It is unrelated to defense."],
       ["A business decision", null],
     ],
     "B",
     "The company uses the data to find customers.",
-    "Ask who gains from the choice.",
+    "Determine who gains from the choice.",
   ),
   question(
     "limits",
@@ -71,7 +71,7 @@ export const bank = build("1.3", [
     ],
     "C",
     "Money and seats follow the official count.",
-    "Think about what the count is used for.",
+    "Consider what the count is used for.",
   ),
   question(
     "effects",
@@ -97,7 +97,7 @@ export const bank = build("1.3", [
       ],
     ],
     "A",
-    "Its share of the total population went up, so its share of the seats goes up too.",
+    "Its share of the total population increased, so its share of the seats increases as well.",
     "Compare how each state changed.",
     states,
   ),
@@ -109,10 +109,10 @@ export const bank = build("1.3", [
     [
       [
         "The chain’s maps become more accurate.",
-        "This is about the data and not the place.",
+        "This concerns the data rather than the place.",
       ],
       [
-        "The chain needs to collect more data on income.",
+        "The chain needs to collect additional data on income.",
         "This is not an effect on a place.",
       ],
       [
@@ -123,7 +123,7 @@ export const bank = build("1.3", [
     ],
     "C",
     "The decision changed what is near people’s homes.",
-    "An effect on a place tells you what is different for the people there.",
+    "An effect on a place indicates what is different for the people there.",
   ),
   question(
     "limits",
@@ -132,7 +132,7 @@ export const bank = build("1.3", [
     "In the 1930s, maps graded neighborhoods for home loans, and many areas with Black residents were marked as the worst risk. What was a long-term effect?",
     [
       [
-        "Families in those areas found it hard to borrow money to buy or repair homes.",
+        "Families in those areas found it difficult to borrow money to buy or repair homes.",
         null,
       ],
       [
@@ -171,7 +171,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "The people with the greatest need may live too far away to appear in the data.",
-    "Ask who is not in the data, and why.",
+    "Determine who is not in the data, and why.",
   ),
   question(
     "effects",
@@ -193,7 +193,7 @@ export const bank = build("1.3", [
       ],
       [
         "The city has many bus riders, and most of them live in the eastern part, near the river.",
-        "This is a pattern and not an effect.",
+        "This is a pattern rather than an effect.",
       ],
     ],
     "C",

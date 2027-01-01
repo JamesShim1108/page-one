@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differentiation: Composite, Implicit, and Inverse Functions",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Differentiate functions inside functions, curves that are not solved for y, and inverses, and learn to choose the right rule.",
+    "description": "Differentiate composite, implicit, and inverse functions, and select the appropriate rule for each.",
     "quizzes": [
       {
         "id": "calcab-3-practice",
@@ -169,7 +169,7 @@
       "title": "The Chain Rule",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "How to differentiate a function inside another function."
+      "summary": "How to differentiate composite functions with the chain rule."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -192,10 +192,10 @@
     "title": "The Chain Rule",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "How to differentiate a function inside another function."
+    "summary": "How to differentiate composite functions with the chain rule."
   },
   "framework": null,
-  "contentRevision": "8e7ee0608d172508",
+  "contentRevision": "475efc6d9303d6b4",
   "questions": [
     {
       "id": "calcab-3-1-q01",
@@ -215,7 +215,7 @@
       "choiceExplanations": [
         "The derivative of the inside, 3, is missing.",
         "Outside: 5(3x + 1)⁴. Inside: 3. The product is 15(3x + 1)⁴.",
-        "The inside, 3x + 1, stays in the outside derivative.",
+        "The inside, 3x + 1, remains in the outside derivative.",
         "Differentiate the outside first and keep the inside as it is."
       ],
       "nearMissIndex": 0,
@@ -244,7 +244,7 @@
       "explanation": "The outside gives cos(4x), and the inside gives 4.",
       "choiceExplanations": [
         "Multiply by 4, the derivative of the inside.",
-        "The inside stays 4x.",
+        "The inside remains 4x.",
         "The derivative of sine is positive cosine.",
         "The outside gives cos(4x), and the inside gives 4."
       ],
@@ -330,9 +330,9 @@
       "explanation": "f′(x) = e^(x²) · 2x, so f′(1) = 2e.",
       "choiceExplanations": [
         "f′(x) = e^(x²) · 2x, so f′(1) = 2e.",
-        "This is f(1), and it is also what you get if you leave out the factor 2x.",
+        "This is f(1), and it is also what you get if you omit the factor 2x.",
         "This is the derivative of x² alone at x = 1.",
-        "The two derivatives are multiplied and not added."
+        "The two derivatives are multiplied rather than added."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The exponential repeats itself, and then the chain rule adds a factor of 2x.",
@@ -365,7 +365,7 @@
         "f′(x) = 2x/(x² + 1), so f′(3) = 6/10 = 3/5."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The derivative of ln u is u′/u and not 1/u.",
+      "distinguisher": "The derivative of ln u is u′/u rather than 1/u.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -455,7 +455,7 @@
         "h′(3) also includes the factor 2x."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Use the derivative of the inside, 2x, and not the input x.",
+      "distinguisher": "Use the derivative of the inside, 2x, not the input x.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Applications of Integration",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use one idea, adding up thin slices, to find averages, distances, areas, volumes, and the length of a curve.",
+    "description": "Apply definite integrals to average value, distance, area, volume, and arc length.",
     "quizzes": [
       {
         "id": "calcbc-8-practice",
@@ -234,7 +234,7 @@
       "title": "Finding the Average Value of a Function on an Interval",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "How do you average infinitely many numbers? Level out the area."
+      "summary": "How to find the average value of a function on an interval."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -273,10 +273,10 @@
     "title": "Finding the Area Between Curves Expressed as Functions of x",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Slice the region into thin strips. Each strip is as tall as the top curve minus the bottom one."
+    "summary": "How to find the area between two curves by integrating with respect to x."
   },
   "framework": null,
-  "contentRevision": "e0fe3c446bd3b05a",
+  "contentRevision": "9c05100dad0d8e97",
   "questions": [
     {
       "id": "calcbc-8-4-q01",
@@ -296,8 +296,8 @@
       "choiceExplanations": [
         "This gives the negative of the area.",
         "At each x, the height of the region is top minus bottom.",
-        "g has to be inside an integral as well.",
-        "The height of the region is a difference and not a product."
+        "g must be inside an integral as well.",
+        "The height of the region is a difference rather than a product."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What is the height of a thin strip at x?",
@@ -510,7 +510,7 @@
         "Check the limits, which are −1 and 2.",
         "The curves meet at −1 and 2. The integral of x + 2 − x² from −1 to 2 is 10/3 − (−7/6) = 9/2.",
         "This is only the part from 0 to 2.",
-        "Half of this would be right. Check the arithmetic."
+        "Half of this would be correct. Check the arithmetic."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Solve x² = x + 2 for the limits. The line is on top.",
@@ -540,7 +540,7 @@
         "This is negative, since g is below f.",
         "This adds two negative values.",
         "The distance between two graphs is top minus bottom, wherever the x-axis is. The integral of f − g can be split into two.",
-        "The height of the region is a difference and not a product."
+        "The height of the region is a difference rather than a product."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Does moving both graphs up by 100 change the area between them?",
@@ -570,7 +570,7 @@
         "The curves meet at 0 and k. The area is k³/2 − k³/3 = k³/6. Setting this equal to 36 gives k³ = 216, and k = 6.",
         "The area is k³/6, and 12³/6 is 288.",
         "The area would be 27/6 = 4.5.",
-        "This is the area and not k."
+        "This is the area rather than k."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Find the area in terms of k first.",

@@ -22,7 +22,7 @@ export const bank = build("2.7", [
     [
       ["There is a shortage of 40 kites.", "Sellers offer more than buyers want."],
       ["There is a surplus of 40 kites.", null],
-      ["The market is in equilibrium.", "This happens at $7."],
+      ["The market is in equilibrium.", "This occurs at $7."],
       ["There is a surplus of 140 kites.", "Subtract, and do not add."],
     ],
     "A",
@@ -91,7 +91,7 @@ export const bank = build("2.7", [
     "both",
     3,
     "medium",
-    "In a market, demand rises, and at the same time supply falls. What can you say for certain?",
+    "In a market, demand increases while supply decreases. What can be determined with certainty?",
     [
       [
         "The quantity rises, and the price is indeterminate.",
@@ -106,7 +106,7 @@ export const bank = build("2.7", [
     ],
     "C",
     "More demand and less supply both raise the price, but they push the quantity in opposite directions.",
-    "Look at each shift alone, and then see where they agree.",
+    "Consider each shift alone, and then see where they agree.",
   ),
   question(
     "both",
@@ -118,7 +118,7 @@ export const bank = build("2.7", [
       ["It rises, because the price is lower and more are sold.", null],
       ["It falls, because more posters are sold.", "More sales add to it."],
       [
-        "It stays the same, because demand has not shifted.",
+        "It remains the same, because demand has not shifted.",
         "Consumer surplus depends on the price as well.",
       ],
     ],
@@ -137,7 +137,7 @@ export const bank = build("2.7", [
         "Many buyers and few kites push it the other way.",
       ],
       [
-        "The price stays at $4, because sellers offer 40.",
+        "The price remains at $4, because sellers offer 40.",
         "Sixty wanted kites are missing.",
       ],
       ["The price rises to $7 as buyers compete for the missing 60 kites.", null],

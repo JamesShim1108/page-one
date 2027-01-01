@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Torque and Rotational Dynamics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Take the rules of motion and force, and use them on things that spin, balance, and tip.",
+    "description": "Extend kinematics and Newton’s laws to rotating objects and systems in rotational equilibrium.",
     "quizzes": [
       {
         "id": "phys1-5-practice",
@@ -217,7 +217,7 @@
       "title": "Rotational Kinematics",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Everything you know about motion works again for spinning, with angles in place of meters."
+      "summary": "How to describe rotation with angular displacement, velocity, and acceleration."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Rotational Equilibrium and Newton’s First Law in Rotational Form",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "For a ladder, a bridge, or a mobile to stay still, the torques have to cancel, not only the forces."
+    "summary": "How to analyze systems in rotational equilibrium."
   },
   "framework": null,
-  "contentRevision": "969260620684e811",
+  "contentRevision": "1e273fb4f1202f9a",
   "questions": [
     {
       "id": "phys1-5-5-q01",
@@ -267,10 +267,10 @@
         "It must be at rest already."
       ],
       "correctAnswer": 1,
-      "explanation": "Zero net torque means zero angular acceleration, so ω stays constant.",
+      "explanation": "Zero net torque means zero angular acceleration, so ω remains constant.",
       "choiceExplanations": [
         "Slowing down needs a torque against the spin.",
-        "Zero net torque means zero angular acceleration, so ω stays constant.",
+        "Zero net torque means zero angular acceleration, so ω remains constant.",
         "A change in the angular velocity needs a net torque.",
         "Zero net torque allows a steady spin as well."
       ],
@@ -299,7 +299,7 @@
       "correctAnswer": 3,
       "explanation": "500(1.2) = 400d, so d = 1.5 m.",
       "choiceExplanations": [
-        "The lighter person has to sit farther away.",
+        "The lighter person must sit farther away.",
         "Equal distances need equal weights.",
         "This doubles the distance. Balance the torques.",
         "500(1.2) = 400d, so d = 1.5 m."
@@ -321,8 +321,8 @@
       "skill": "questioning-and-argument",
       "prompt": "Two forces of the same size act on a level rod that lies on smooth ice. One pushes the left end north, and the other pushes the right end south. What does the rod do?",
       "choices": [
-        "It turns, and its center stays at rest.",
-        "It stays at rest, because the forces cancel.",
+        "It turns, and its center remains at rest.",
+        "It remains at rest, because the forces cancel.",
         "It moves east without turning.",
         "It moves north without turning."
       ],
@@ -360,9 +360,9 @@
       "explanation": "About the left end: 6F = 300(3) + 120(2) = 1,140, so F = 190 N.",
       "choiceExplanations": [
         "This gives each support half of the total weight.",
-        "This leaves out the box.",
+        "This omits the box.",
         "About the left end: 6F = 300(3) + 120(2) = 1,140, so F = 190 N.",
-        "This leaves out the weight of the beam."
+        "This omits the weight of the beam."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Take torques about the left end. Where does the weight of the beam act?",
@@ -379,7 +379,7 @@
       "concept": "solve",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "You want to find the force of a cable that holds up a hinged beam. Why is it useful to take torques about the hinge?",
+      "prompt": "A student wants to determine the force exerted by a cable that supports a hinged beam. Why is it useful to calculate torques about the hinge?",
       "choices": [
         "The hinge is always the center of mass.",
         "The net torque is zero only about the hinge.",
@@ -443,7 +443,7 @@
       "choices": [
         "A wheel that spins faster and faster in place",
         "A satellite that moves in a circle around Earth",
-        "A shelf that holds books and stays level on its brackets",
+        "A shelf that holds books and remains level on its brackets",
         "A yo-yo that speeds up as it unwinds"
       ],
       "correctAnswer": 2,
@@ -455,7 +455,7 @@
         "It moves and spins faster and faster."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for the object whose velocity and spin do not change.",
+      "distinguisher": "Identify the object whose velocity and spin do not change.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -480,7 +480,7 @@
       "explanation": "About the hinge: 4F_T = 100(2) + 200(3) = 800, so F_T = 200 N.",
       "choiceExplanations": [
         "About the hinge: 4F_T = 100(2) + 200(3) = 800, so F_T = 200 N.",
-        "This leaves out the weight of the beam.",
+        "This omits the weight of the beam.",
         "This puts the weight of the beam at its end.",
         "This makes the rope carry everything. The hinge carries a part."
       ],

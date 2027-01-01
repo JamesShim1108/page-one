@@ -31,7 +31,7 @@ export const bank = build("3.6", [
     ],
     "D",
     "Then sales do not even cover the costs that it could avoid by closing.",
-    "Which costs disappear if the firm closes for a while?",
+    "Which costs disappear if the firm closes for a time?",
   ),
   question(
     "tonight",
@@ -53,7 +53,7 @@ export const bank = build("3.6", [
     "exit",
     3,
     "medium",
-    "The price stays at $10. What happens in the long run?",
+    "The price remains at $10. What happens in the long run?",
     [
       ["The firm exits, because the price does not cover its average total cost.", null],
       [
@@ -109,18 +109,18 @@ export const bank = build("3.6", [
     [
       ["Fixed costs are small compared with variable costs.", "They can be very large."],
       ["It must pay the fixed cost in either case.", null],
-      ["Fixed costs fall to zero when the firm closes.", "They stay the same."],
+      ["Fixed costs fall to zero when the firm closes.", "They remain the same."],
       ["Fixed costs are not a part of total cost.", "They are."],
     ],
     "A",
     "A cost that is the same in both cases cannot change the choice.",
-    "Think of a sunk cost.",
+    "Consider a sunk cost.",
   ),
   question(
     "exit",
     3,
     "medium",
-    "A movie theater stays open in September, although it loses money every day. In May, when its lease ends, it closes for good. What is the best explanation?",
+    "A movie theater remains open in September, although it loses money every day. In May, when its lease ends, it closes permanently. What is the best explanation?",
     [
       [
         "It made a mistake in September.",
@@ -144,7 +144,7 @@ export const bank = build("3.6", [
     "At a price of $15, a firm produces 100 units. Its ATC there is $18, and its AVC is $12. By how much is it better off than if it shut down?",
     [
       ["$300", null],
-      ["−$300", "This is its profit and not the difference."],
+      ["−$300", "This is its profit rather than the difference."],
       ["$0", "Compare the two losses."],
       ["$600", "This is its fixed cost."],
     ],

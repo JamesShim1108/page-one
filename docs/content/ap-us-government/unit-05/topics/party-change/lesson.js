@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.4", {
   summary:
-    "Party leaders once chose the candidates in private. Now candidates run on their own, and parties run to keep up.",
+    "How political parties have adapted to candidate-centered campaigns and changes in the electorate.",
   minutes: 7,
   learningGoals: ["5.4.A Explain why and how political parties change and adapt."],
   bigIdea:

@@ -1,7 +1,8 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.3", {
-  summary: "A bakery with one oven can teach you the whole graph.",
+  summary:
+    "How the production possibilities curve represents opportunity cost, efficiency, and growth.",
   minutes: 11,
   learningGoals: [
     "MKT-1.C Define the production possibilities curve, use it to show trade-offs, efficiency, and growth, and calculate opportunity cost from it.",

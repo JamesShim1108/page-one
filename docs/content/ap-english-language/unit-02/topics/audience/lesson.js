@@ -1,7 +1,8 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary: "Find out what your readers already care about, and begin there.",
+  summary:
+    "How a writer’s understanding of an audience’s beliefs, values, and needs shapes an argument.",
   minutes: 8,
   learningGoals: [
     "1.B (RHS-1) Explain how an argument demonstrates understanding of an audience’s beliefs, values, or needs.",

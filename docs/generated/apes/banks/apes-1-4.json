@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -295,7 +295,7 @@
       "choiceExplanations": [
         "Carbon stored over millions of years is released within decades, faster than forests and oceans take it up.",
         "Matter is conserved. The atoms were already there, underground.",
-        "Plants still take in CO₂, but not fast enough to keep up.",
+        "Plants still absorb CO₂, but not fast enough to keep up.",
         "Combustion combines the two elements and does not change one into the other."
       ],
       "nearMissIndex": 2,
@@ -313,7 +313,7 @@
       "concept": "biological-exchange",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement about plants and carbon is correct?",
+      "prompt": "Which of the following statements about plants and carbon is correct?",
       "choices": [
         "Plants carry out photosynthesis but not respiration.",
         "Plants respire only at night, when there is no light.",
@@ -343,7 +343,7 @@
       "concept": "fast-and-slow",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "In one year a forest takes in 900 kg of carbon by photosynthesis and releases 820 kg by respiration and decomposition. Which statement is correct?",
+      "prompt": "In one year a forest takes in 900 kg of carbon by photosynthesis and releases 820 kg by respiration and decomposition. Which of the following statements is correct?",
       "choices": [
         "The forest is a source of 80 kg of carbon.",
         "The forest is a sink for 1,720 kg of carbon.",
@@ -351,12 +351,12 @@
         "The forest is a sink for 80 kg of carbon."
       ],
       "correctAnswer": 3,
-      "explanation": "900 − 820 = 80 kg more was taken in than released, so the forest is a sink.",
+      "explanation": "900 − 820 = 80 kg more was absorbed than released, so the forest is a sink.",
       "choiceExplanations": [
-        "A source releases more than it takes in.",
+        "A source releases more than it absorbs.",
         "This adds the two flows instead of subtracting them.",
         "The two flows are not equal.",
-        "900 − 820 = 80 kg more was taken in than released, so the forest is a sink."
+        "900 − 820 = 80 kg more was absorbed than released, so the forest is a sink."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Compare what goes in with what comes out. More in means a sink.",
@@ -389,7 +389,7 @@
         "Fire returns the carbon to the air as CO₂."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Oxygen helps decomposers. To store carbon, their work has to be stopped.",
+      "distinguisher": "Oxygen helps decomposers. To store carbon, their work must be stopped.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -406,8 +406,8 @@
       "prompt": "A company plans to plant trees to make up for the CO₂ from burning coal. Which is the strongest limitation of this plan?",
       "choices": [
         "Trees store the carbon only while they are alive and standing, and fire or decay can release it again.",
-        "Trees do not take in any CO₂ until they are fully grown, which can take a hundred years or even more.",
-        "Trees release more CO₂ than they take in during their whole lives.",
+        "Trees do not absorb any CO₂ until they are fully grown, which can take a hundred years or even more.",
+        "Trees release more CO₂ than they absorb during their whole lives.",
         "Trees can absorb only the CO₂ that comes from other plants."
       ],
       "correctAnswer": 0,
@@ -415,7 +415,7 @@
       "choiceExplanations": [
         "Coal was a long-term reservoir. Trees are a much shorter one, so the carbon may return to the air.",
         "Young trees also carry out photosynthesis.",
-        "A growing tree takes in more than it releases, which is how it gains mass.",
+        "A growing tree absorbs more than it releases, which is how it gains mass.",
         "All CO₂ molecules are the same to a tree."
       ],
       "nearMissIndex": 2,
@@ -441,11 +441,11 @@
         "Decomposers are active only in the summer, and they stop working for the rest of the year."
       ],
       "correctAnswer": 2,
-      "explanation": "Plants take in a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
+      "explanation": "Plants absorb a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
       "choiceExplanations": [
         "That would raise CO₂ in summer, and the data show a fall.",
         "Most of the ocean does not freeze, and it does not release all of its CO₂.",
-        "Plants take in a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
+        "Plants absorb a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
         "They would add CO₂ in summer, when it is falling."
       ],
       "nearMissIndex": 3,

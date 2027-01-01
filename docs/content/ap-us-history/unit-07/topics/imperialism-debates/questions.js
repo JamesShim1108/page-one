@@ -19,7 +19,7 @@ export const bank = topicBank("7.2", [
       ["the advice in Washington’s Farewell Address", "Opponents used that speech."],
     ],
     "Leaders feared that factories would close if they could not sell their goods abroad.",
-    "The Asia choice is close because Asia was at the center of the debate, but supporters wanted more trade there.",
+    "The “Asia” choice is plausible because Asia was at the center of the debate, but supporters wanted more trade there.",
   ),
   mc(
     "q02",
@@ -40,7 +40,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "If open land at home had shaped the nation, some readers thought, it would now need new frontiers.",
-    "The navy choice is close because naval power was part of the case, but Mahan argued that the navy was too small.",
+    "The “navy” choice is plausible because naval power was part of the case, but Mahan argued that the navy was too small.",
   ),
   mc(
     "q03",
@@ -58,7 +58,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "His book of 1890 was read by leaders such as Theodore Roosevelt.",
-    "The large army choice is close because it is also about military strength, but Mahan wrote about the sea.",
+    "The “large army” choice is plausible because it is also about military strength, but Mahan wrote about the sea.",
   ),
   mc(
     "q04",
@@ -73,10 +73,10 @@ export const bank = topicBank("7.2", [
         "bring too few new markets to pay for the navy’s growing fleet of steel ships",
         "Cost was mentioned, but principle came first.",
       ],
-      ["give Spain a reason to stay in Cuba", "Spain had already lost Cuba."],
+      ["give Spain a reason to remain in Cuba", "Spain had already lost Cuba."],
     ],
     "They pointed out that the United States itself had been born in a revolt against an empire.",
-    "The markets choice is close because some opponents did doubt the profit, but their main argument was about liberty.",
+    "The “markets” choice is plausible because some opponents did doubt the profit, but their main argument was about liberty.",
     { kc: ["KC-7.3.I.B"] },
   ),
   mc(
@@ -91,14 +91,14 @@ export const bank = topicBank("7.2", [
         "Some gave money to the American Anti-Imperialist League",
         "This shows only that they opposed empire.",
       ],
-      ["Some were writers, such as Mark Twain", "This says nothing about race."],
+      ["Some were writers, such as Mark Twain", "This does not address race."],
       [
         "Some quoted the Declaration of Independence in their speeches",
         "This would point to a belief in equality.",
       ],
     ],
     "Racial ideas were used on both sides of the debate, a point that the CED makes directly.",
-    "The quoted the Declaration choice is close because it is a common argument of the group, but it supports the opposite claim.",
+    "The “quoted the Declaration” choice is plausible because it is a common argument of the group, but it supports the opposite claim.",
     { kc: ["KC-7.3.I.B"] },
   ),
   mc(
@@ -117,7 +117,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "One side spoke of a duty to “civilize” others, and part of the other side feared letting them in.",
-    "The Washington choice is close because it is a real argument from the debate, but it belonged to one side.",
+    "The “Washington” choice is plausible because it is a real argument from the debate, but it belonged to one side.",
     { r: "comparison", kc: ["KC-7.3.I.A", "KC-7.3.I.B"] },
   ),
   mc(
@@ -136,7 +136,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "Both claimed that Americans were meant to spread their culture and institutions.",
-    "The popular sovereignty choice is close because it also dealt with new territory, but it was about who would decide on slavery there.",
+    "The “popular sovereignty” choice is plausible because it also dealt with new territory, but it was about who would decide on slavery there.",
     { r: "continuity" },
   ),
   mc(
@@ -158,7 +158,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "His interest in markets gives a reason for his argument.",
-    "The chosen by legislatures choice is close because it is true of him, but it was just as true of the senators who disagreed.",
+    "The “chosen by legislatures” choice is plausible because it is true of him, but it was just as true of the senators who disagreed.",
   ),
   mc(
     "t01",
@@ -170,7 +170,7 @@ export const bank = topicBank("7.2", [
     [
       [
         "The war in the Philippines costs more than the islands are worth",
-        "The platform speaks of principle and not of cost.",
+        "The platform speaks of principle rather than of cost.",
       ],
       [
         "The Philippines should be returned to Spain, which had governed the islands well",
@@ -181,8 +181,8 @@ export const bank = topicBank("7.2", [
         "It wants the war to stop.",
       ],
     ],
-    "The platform returns again and again to “the consent of the governed.”",
-    "The costs choice is close because the authors do regret the deaths of soldiers, but their argument is about liberty.",
+    "The platform returns repeatedly to “the consent of the governed.”",
+    "The “costs” choice is plausible because the authors do regret the deaths of soldiers, but their argument is about liberty.",
     { ...T, kc: ["KC-7.3.I.B"] },
   ),
   mc(
@@ -206,8 +206,8 @@ export const bank = topicBank("7.2", [
         "This is not the subject of the platform.",
       ],
     ],
-    "The phrase comes from the nation’s own founding document, which made it hard to answer.",
-    "The voted choice is close because consent can mean a vote, but the authors say that the Filipinos were being ruled by force.",
+    "The phrase comes from the nation’s own founding document, which made it difficult to answer.",
+    "The “voted” choice is plausible because consent can mean a vote, but the authors say that the Filipinos were being ruled by force.",
     { ...T, kc: ["KC-7.3.I.B"] },
   ),
   mc(
@@ -232,7 +232,7 @@ export const bank = topicBank("7.2", [
       ],
     ],
     "Leaders such as Albert Beveridge argued that self-government was only for peoples who were “capable” of it.",
-    "The Senate choice is close because the Senate did debate the treaty, but giving up the land was the other side’s aim.",
+    "The “Senate” choice is plausible because the Senate did debate the treaty, but giving up the land was the other side’s aim.",
     { ...T, r: "comparison", kc: ["KC-7.3.I.A", "KC-7.3.I.B"] },
   ),
 ]);

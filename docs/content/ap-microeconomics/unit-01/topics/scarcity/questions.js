@@ -17,13 +17,13 @@ export const bank = build("1.1", [
     ],
     "D",
     "Scarcity is a gap between limited resources and unlimited wants.",
-    "Think of a city with one empty lot and three plans for it.",
+    "Consider a city with one empty lot and three plans for it.",
   ),
   question(
     "factors",
     1,
     "easy",
-    "Which of these is capital for a bakery?",
+    "Which of the following is capital for a bakery?",
     [
       [
         "The money in its bank account",
@@ -44,7 +44,7 @@ export const bank = build("1.1", [
     "factors",
     1,
     "easy",
-    "Which payment goes to the owners of land when others use it?",
+    "Which payment do the owners of land receive when others use it?",
     [
       ["Rent", null],
       ["Interest", "This pays for capital."],
@@ -102,7 +102,7 @@ export const bank = build("1.1", [
     [
       [
         "There was no trade-off, because the hospital wing was the better choice.",
-        "The best choice has a cost too.",
+        "The best choice has a cost as well.",
       ],
       ["The trade-off was the museum that was not built.", null],
       [

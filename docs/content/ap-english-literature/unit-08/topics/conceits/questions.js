@@ -43,7 +43,7 @@ export const bank = build("8.4", [
       ["the two legs of a compass for drawing circles", null],
     ],
     "A",
-    "“As stiffe twin compasses are two.” One foot stays in the center, and the other goes around it.",
+    "“As stiffe twin compasses are two.” One foot remains in the center, and the other goes around it.",
     "The note explains what a compass is.",
     c,
   ),
@@ -143,7 +143,7 @@ export const bank = build("8.4", [
     [
       [
         "It follows close behind, so that the two are never apart.",
-        "It stays in the center.",
+        "It remains in the center.",
       ],
       ["It forgets the other foot until it has come back.", "It “hearkens after it.”"],
       ["It stays where it is and leans toward the one that has gone.", null],
@@ -161,7 +161,7 @@ export const bank = build("8.4", [
     "fit",
     6,
     "medium",
-    "“Thy firmnes makes my circle just, / And makes me end, where I begunne.” What does the comparison finally say about the one who stays at home?",
+    "“Thy firmnes makes my circle just, / And makes me end, where I begunne.” What does the comparison finally say about the one who remains at home?",
     [
       ["that his whole journey depends on her staying true", null],
       [
@@ -204,7 +204,7 @@ export const bank = build("8.4", [
     ],
     "A",
     "The foe has eaten the apple. The speaker has been eating the anger for much longer, and now a death makes him happy.",
-    "Who has been living with the tree the whole time?",
+    "Who has been living with the tree the entire time?",
     p,
   ),
   question(
@@ -232,7 +232,7 @@ export const bank = build("8.4", [
     ],
     "A",
     "It asks why he picked this object. Roses and fires are the usual choices. A compass is cool, precise, and made of metal.",
-    "Which one tells you something about love that a rose could not?",
+    "Which one indicates something about love that a rose could not?",
     c,
   ),
 ]);

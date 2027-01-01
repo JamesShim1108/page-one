@@ -95,7 +95,7 @@ test("choices and meanings stay hidden until the reader has thought of a word", 
     seed: "e",
   });
   const html = gym.page();
-  assert.match(html, /Think of your own word first/);
+  assert.match(html, /Predict a word before viewing/);
   assert.doesNotMatch(html, /data-tp-word="/);
   assert.doesNotMatch(html, /tp-clue/);
 });

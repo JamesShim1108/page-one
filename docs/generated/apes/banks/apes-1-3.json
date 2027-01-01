@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -269,7 +269,7 @@
         "The plants cannot grow there in the first place."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "What changes most with depth is light and not salt.",
+      "distinguisher": "What changes most with depth is light rather than salt.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -357,7 +357,7 @@
         "As water warms, it can hold less dissolved oxygen, which fish need."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Gases dissolve better in cold water. Think of a warm soda going flat.",
+      "distinguisher": "Gases dissolve better in cold water. Consider a warm soda going flat.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -371,7 +371,7 @@
       "concept": "fresh-and-salt",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement about marine algae is correct?",
+      "prompt": "Which of the following statements about marine algae is correct?",
       "choices": [
         "They produce much of Earth’s oxygen and absorb carbon dioxide.",
         "They live mainly in the deep, dark parts of the ocean.",
@@ -379,12 +379,12 @@
         "They matter little to the atmosphere, because they are so small."
       ],
       "correctAnswer": 0,
-      "explanation": "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and takes in CO₂.",
+      "explanation": "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and absorbs CO₂.",
       "choiceExplanations": [
-        "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and takes in CO₂.",
+        "Photosynthesis by marine algae supplies a large share of the oxygen in the atmosphere and absorbs CO₂.",
         "They need light, so they live near the surface.",
-        "Photosynthesis takes in carbon dioxide and releases oxygen.",
-        "Each one is tiny, but there are enormous numbers across a huge area."
+        "Photosynthesis absorbs carbon dioxide and releases oxygen.",
+        "Each one is very small, but there are enormous numbers across a huge area."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Small organisms can have a global effect when there are enough of them.",
@@ -401,7 +401,7 @@
       "concept": "what-controls-life",
       "difficulty": "medium",
       "skill": "environmental-solutions",
-      "prompt": "A town wants to protect a nearby coral reef. Which action would most directly keep the water clear?",
+      "prompt": "A town wants to protect a nearby coral reef. Which action would most directly maintain water clarity?",
       "choices": [
         "Limiting the number of boats that can carry passengers",
         "Adding fertilizer to help the algae that live inside the corals",
@@ -409,11 +409,11 @@
         "Raising the temperature of the water near the reef"
       ],
       "correctAnswer": 2,
-      "explanation": "Roots reduce erosion, so less sediment reaches the reef and turbidity stays low.",
+      "explanation": "Roots reduce erosion, so less sediment reaches the reef and turbidity remains low.",
       "choiceExplanations": [
         "This may reduce damage from anchors but does little about sediment.",
         "Extra nutrients can cause algae blooms that cloud the water.",
-        "Roots reduce erosion, so less sediment reaches the reef and turbidity stays low.",
+        "Roots reduce erosion, so less sediment reaches the reef and turbidity remains low.",
         "Heat stresses corals, and it does not clear the water."
       ],
       "nearMissIndex": 1,

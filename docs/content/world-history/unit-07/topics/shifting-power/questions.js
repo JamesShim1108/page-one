@@ -116,10 +116,11 @@ export const bank = {
       concept: "revolutions",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim about revolutions after 1900 is most defensible?",
+      prompt:
+        "Which of the following claims about revolutions after 1900 is most defensible?",
       choices: [
         "They promised land and social change but produced unstable aftermaths",
-        "They ended inequality immediately in every country where they took place",
+        "They ended inequality immediately in every country where they occurred",
         "They restored traditional monarchies",
         "They were led by foreign colonial powers",
       ],

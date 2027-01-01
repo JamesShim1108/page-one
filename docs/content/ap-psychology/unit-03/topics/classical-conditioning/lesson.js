@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.7", {
-  summary: "How one event comes to signal another, and why a song can make you hungry.",
+  summary: "How classical conditioning produces associations between stimuli.",
   minutes: 12,
   learningGoals: [
     "3.7.A Explain how classical conditioning applies to behavior and mental processes.",
@@ -82,8 +82,7 @@ export const lesson = build("3.7", {
         "Acquisition is the first stage, when the signal and the UCS are paired and the response grows. If the signal then appears again and again without the UCS, the response fades. This is extinction.",
         {
           type: "graph",
-          caption:
-            "Strength of a conditioned response over time (invented data for practice)",
+          caption: "Strength of a conditioned response over time (hypothetical data)",
           alt: "Three curves. During acquisition the response rises from 0 to about 90. During extinction it falls to about 5. After a rest it returns at about 45 and falls again.",
           window: { x: [0, 30], y: [0, 100] },
           axisLabels: { x: "trials", y: "strength" },

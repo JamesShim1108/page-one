@@ -86,7 +86,7 @@ export const items = [
     acceptedAnswers: ["5"],
     compute: "3 + 2",
     explanation:
-      "The solution is the point where the lines cross, (3, 2). So x + y = 3 + 2 = 5.",
+      "The solution is the point where the lines cross, (3, 2). Therefore, x + y = 3 + 2 = 5.",
   }),
   choice("003", "linear-equations-two", "medium", {
     stem: "Line m is shown in the xy-plane. Which equation defines line m?",
@@ -187,7 +187,7 @@ export const items = [
     options: [
       ["2", "This is the value of x at the lowest point of the graph, where f(x) = −3."],
       ["4", null],
-      ["−3", "This is the minimum value of f(x) and not a value of x with f(x) = 1."],
+      ["−3", "This is the minimum value of f(x) rather than a value of x with f(x) = 1."],
       ["5", "The graph is at a height of 6 when x = 5."],
     ],
     near: "A",
@@ -318,7 +318,7 @@ export const items = [
       ["140%", "April’s sales were 140% of March’s, so the increase was 40%."],
       [
         "About 29%",
-        "This divides the increase by April’s sales and not by March’s, the starting amount.",
+        "This divides the increase by April’s sales rather than by March’s, the starting amount.",
       ],
     ],
     near: "D",
@@ -485,7 +485,7 @@ export const items = [
     options: [
       ["15/17", "This is cos A, the side next to A divided by the hypotenuse."],
       ["8/15", "This is tan A."],
-      ["17/8", "This turns the ratio upside down."],
+      ["17/8", "This inverts the ratio."],
       ["8/17", null],
     ],
     near: "A",
@@ -539,7 +539,7 @@ export const items = [
     acceptedAnswers: ["12"],
     compute: "(15 * 20) / Math.sqrt(15 * 15 + 20 * 20)",
     explanation:
-      "AC = √(15² + 20²) = 25. The area of triangle ABC is (1/2)(15)(20) = 150, and it is also (1/2)(25)(BD). So BD = 300/25 = 12.",
+      "AC = √(15² + 20²) = 25. The area of triangle ABC is (1/2)(15)(20) = 150, and it is also (1/2)(25)(BD). Therefore, BD = 300/25 = 12.",
   }),
 
   // ---------- Circles ----------
@@ -673,8 +673,8 @@ export const items = [
     ),
     options: [
       ["112 − 64π", "This uses the diameter, 8, as the radius."],
-      ["112 − 8π", "This uses the circumference and not the area of the circle."],
-      ["44 − 16π", "This uses the perimeter of the rectangle and not its area."],
+      ["112 − 8π", "This uses the circumference rather than the area of the circle."],
+      ["44 − 16π", "This uses the perimeter of the rectangle rather than its area."],
       ["112 − 16π", null],
     ],
     near: "A",

@@ -10,10 +10,10 @@ export const bank = build("1.6", [
     "two-ideas",
     1,
     "easy",
-    "The president vetoes a bill. Which principle does this show?",
+    "The president vetoes a bill. Which principle does this illustrate?",
     [
       ["Federalism", "This divides power between the nation and the states."],
-      ["Popular sovereignty", "This is about power coming from the people."],
+      ["Popular sovereignty", "This concerns power coming from the people."],
       ["Checks and balances", null],
       ["Judicial review", "This is a power of the courts."],
     ],
@@ -68,7 +68,7 @@ export const bank = build("1.6", [
     [
       [
         "Voters choose a new president after four years.",
-        "This is a check by voters and not by one official’s ambition against another’s.",
+        "This is a check by voters rather than by one official’s ambition against another’s.",
       ],
       ["Senators reject a nominee because the president has ignored the Senate.", null],
       [
@@ -82,14 +82,14 @@ export const bank = build("1.6", [
     ],
     "A",
     "The senators are guarding the power of their own office, just as Madison expected.",
-    "Look for officials who defend their own branch against another.",
+    "Identify officials who defend their own branch against another.",
     ambition,
   ),
   question(
     "effects",
     1,
     "medium",
-    "An environmental group fails to get a bill through Congress. It then sues in federal court and asks its state to pass a law. What does this show?",
+    "An environmental group’s bill fails to pass Congress. It then sues in federal court and asks its state to pass a law. What does this demonstrate?",
     [
       ["The system gives groups many access points to influence policy.", null],
       [
@@ -123,9 +123,12 @@ export const bank = build("1.6", [
         "The official is removed, because impeachment by the House removes from office.",
         "Impeachment is only the charge.",
       ],
-      ["The official stays in office, because conviction needs a two-thirds vote.", null],
       [
-        "The official stays in office until the Supreme Court reviews the case.",
+        "The official remains in office, because conviction needs a two-thirds vote.",
+        null,
+      ],
+      [
+        "The official remains in office until the Supreme Court reviews the case.",
         "The Senate has the only power to try impeachments.",
       ],
     ],
@@ -152,13 +155,13 @@ export const bank = build("1.6", [
     ],
     "B",
     "Neither branch can complete a treaty by itself.",
-    "Look for one job that needs two branches.",
+    "Identify one job that needs two branches.",
   ),
   question(
     "federalist-51",
     4,
     "hard",
-    "Madison wrote that a government must first be able to control the governed, “and in the next place oblige it to control itself.” Which feature is meant to do the second job?",
+    "Madison wrote that a government must first be able to control the governed, “and in the next place oblige it to control itself.” Which feature is intended to accomplish the second task?",
     [
       ["The power of Congress to tax the people", "This helps to govern the people."],
       ["The division of Congress into two houses", null],

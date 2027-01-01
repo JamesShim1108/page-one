@@ -4,7 +4,7 @@
     "id": "precalculus",
     "title": "AP Precalculus",
     "shortTitle": "AP Precalculus",
-    "description": "Build the function toolkit that calculus depends on: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
+    "description": "Develop the understanding of functions that calculus requires: how quantities change together, polynomial and rational functions, exponential and logarithmic models, and trigonometric and polar functions.",
     "status": "ready",
     "period": "Functions and modeling",
     "subject": "Math",
@@ -538,7 +538,7 @@
         "f(−1) = f(1) = 2."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for two inputs with the same output.",
+      "distinguisher": "Identify two inputs with the same output.",
       "skillLabel": "Describe function characteristics",
       "skillCode": "3.A"
     },
@@ -675,12 +675,12 @@
       ],
       "choiceExplanations": [
         "Reflecting over the x-axis gives the graph of −f(x).",
-        "Reflecting over y = x swaps the coordinates.",
+        "Reflecting over y = x interchanges the coordinates.",
         "Reflecting over the y-axis gives the graph of f(−x).",
         "A rotation about the origin gives the graph of −f(−x)."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Inverse means swapped coordinates, which is a reflection over y = x.",
+      "distinguisher": "Inverse means interchanged coordinates, which is a reflection over y = x.",
       "skillLabel": "Describe function characteristics",
       "skillCode": "3.A"
     },
@@ -720,7 +720,7 @@
       "concept": "finding-inverses",
       "difficulty": "Core",
       "skill": "support-conclusions",
-      "prompt": "A taxi fare is F(m) = 3.50 + 2.25m dollars for m miles, where 0 ≤ m ≤ 40. The inverse F⁻¹ gives the number of miles for a fare. Which statement about F⁻¹ is true?",
+      "prompt": "A taxi fare is F(m) = 3.50 + 2.25m dollars for m miles, where 0 ≤ m ≤ 40. The inverse F⁻¹ gives the number of miles for a fare. Which of the following statements about F⁻¹ is true?",
       "choices": [
         "F⁻¹(f) = (f − 3.50)/2.25, and it applies only for fares 3.50 ≤ f ≤ 93.50.",
         "F⁻¹(f) = (f − 3.50)/2.25, and it applies for every real fare f.",
@@ -735,7 +735,7 @@
       ],
       "choiceExplanations": [
         "Correct formula, and the domain of F⁻¹ is the range of F.",
-        "The formula is right, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
+        "The formula is correct, but contextual restrictions limit the inverse to fares from 3.50 to 93.50.",
         "This is F itself, and 0 ≤ f ≤ 40 is the domain of F, not of F⁻¹.",
         "Subtract 3.50 before dividing by 2.25."
       ],

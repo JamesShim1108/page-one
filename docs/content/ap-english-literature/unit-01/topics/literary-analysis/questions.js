@@ -17,8 +17,8 @@ export const bank = build("1.5", [
       ["The boy enjoys his secret more than he wants the girl.", null],
     ],
     "C",
-    "Another reader could disagree, so it has to be defended.",
-    "Look for an explanation and not an event.",
+    "Another reader could disagree, so it must be defended.",
+    "Identify an explanation rather than an event.",
   ),
   question(
     "evidence",
@@ -33,7 +33,7 @@ export const bank = build("1.5", [
       ],
       [
         "Quote the first and the last line of the passage.",
-        "Choose words for what they show and not for where they are.",
+        "Choose words for what they show rather than for where they are.",
       ],
       [
         "Quote several lines, and let them speak for themselves.",
@@ -42,7 +42,7 @@ export const bank = build("1.5", [
     ],
     "B",
     "Short quotations leave room for your own thinking.",
-    "Ask where the writer’s own ideas would be.",
+    "Determine where the writer’s own ideas would be.",
   ),
   question(
     "claim",
@@ -74,7 +74,7 @@ export const bank = build("1.5", [
       ],
       ["“given it a good brush”", "This is ordinary care."],
       ["“‘What has been happening to me?’ said the sad little eyes”", null],
-      ["“by her left ear”", "This tells us where the fur sits."],
+      ["“by her left ear”", "This indicates where the fur sits."],
     ],
     "A",
     "In her mind, it speaks and has feelings.",
@@ -89,18 +89,18 @@ export const bank = build("1.5", [
     [
       [
         "“something very soothing, very pleasant to touch”",
-        "This shows pleasure and not relief from deciding.",
+        "This shows pleasure rather than relief from deciding.",
       ],
       ["“holding them up to see them glisten”", "This shows her delight in the silk."],
       [
         "“the ultimate view of purchasing it”",
-        "This is about pretending to buy a tiara.",
+        "This concerns pretending to buy a tiara.",
       ],
       ["“freed her of responsibility”", null],
     ],
     "A",
     "“Freed” makes responsibility sound like a prison that she has left.",
-    "Look for words about duty and freedom, and not about touch.",
+    "Identify words about duty and freedom, not about touch.",
     counter,
   ),
   question(
@@ -111,7 +111,7 @@ export const bank = build("1.5", [
     [
       [
         "The word “serpent-like” is a simile about the stockings.",
-        "This names the device and says nothing about its effect.",
+        "This names the device and does not address its effect.",
       ],
       [
         "A serpent suggests temptation, so the silk seems to lead her toward something forbidden.",
@@ -142,7 +142,7 @@ export const bank = build("1.5", [
         null,
       ],
       ["The boy later goes to a bazaar to buy a gift.", "This moves away from the home."],
-      ["James Joyce was born in Dublin in 1882.", "This is about the author’s life."],
+      ["James Joyce was born in Dublin in 1882.", "This concerns the author’s life."],
       [
         "In conclusion, setting is very important in this story, as it is in most stories.",
         "This ends a paragraph that has not begun.",
@@ -175,7 +175,7 @@ export const bank = build("1.5", [
     ],
     "A",
     "It interprets the act, and another reader could argue against it.",
-    "Ask which one could be defended, and is worth defending.",
+    "Determine which one could be defended, and is worth defending.",
     counter,
   ),
   question(
@@ -186,7 +186,7 @@ export const bank = build("1.5", [
     [
       [
         "Add that personification gives human qualities to things.",
-        "This defines the term and still says nothing about the story.",
+        "This defines the term and still does not address the story.",
       ],
       [
         "Quote the rest of the paragraph after it as well, so that nothing is lost.",

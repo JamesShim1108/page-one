@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.3", {
-  summary:
-    "A steel ship floats, and a steel nail sinks. The difference is how much water each one pushes aside.",
+  summary: "How buoyant force and Newton’s laws explain floating and sinking.",
   minutes: 11,
   learningGoals: [
     "8.3.A Use Newton’s laws to describe a fluid.",

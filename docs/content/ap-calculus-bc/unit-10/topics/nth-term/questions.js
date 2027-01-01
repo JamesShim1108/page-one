@@ -5,7 +5,7 @@ export const bank = build("10.3", [
     "test",
     3,
     "easy",
-    "If lim[n → ∞] aₙ = 2, what can you say about Σ aₙ?",
+    "If lim[n → ∞] aₙ = 2, what can be concluded about Σ aₙ?",
     [
       ["It converges to 2.", "The terms go to 2, and the totals grow without limit."],
       ["It diverges.", null],
@@ -23,7 +23,7 @@ export const bank = build("10.3", [
     "trap",
     3,
     "easy",
-    "If lim[n → ∞] aₙ = 0, what does the nth term test tell you about Σ aₙ?",
+    "If lim[n → ∞] aₙ = 0, what does the nth term test indicate about Σ aₙ?",
     [
       ["The series converges.", "Σ 1/n is a counterexample."],
       ["The series converges to 0.", "The limit of the terms is not the sum."],
@@ -38,7 +38,7 @@ export const bank = build("10.3", [
     "test",
     3,
     "easy",
-    "Which series can you show to diverge with the nth term test?",
+    "Which series can be shown to diverge by the nth term test?",
     [
       ["Σ n/(n + 1)", null],
       ["Σ 1/n²", "Its terms go to 0, and it converges."],
@@ -46,7 +46,7 @@ export const bank = build("10.3", [
       ["Σ 1/n", "It diverges, but its terms go to 0."],
     ],
     "D",
-    "The terms go to 1 and not to 0.",
+    "The terms go to 1 rather than to 0.",
     "Find the one whose terms do not go to 0.",
   ),
   question(
@@ -57,8 +57,8 @@ export const bank = build("10.3", [
     [
       ["It converges to 2/5.", "This is the limit of the terms."],
       [
-        "It converges, because the terms get smaller.",
-        "They get closer to 2/5 and not to 0.",
+        "It converges, because the terms become smaller.",
+        "They get closer to 2/5 rather than to 0.",
       ],
       ["It diverges, because its terms go to 2/5.", null],
       ["It diverges, because the terms grow without limit.", "They go to 2/5."],
@@ -71,7 +71,7 @@ export const bank = build("10.3", [
     "test",
     1,
     "medium",
-    "Which statement about Σ[n = 1, ∞] cos(1/n) is true?",
+    "Which of the following statements about Σ[n = 1, ∞] cos(1/n) is true?",
     [
       [
         "It converges, because 1/n goes to 0.",
@@ -112,7 +112,10 @@ export const bank = build("10.3", [
     "medium",
     "Suppose that Σ aₙ converges. What is true of Σ (aₙ + 3)?",
     [
-      ["It converges to the first sum plus 3.", "You add 3 to every term and not once."],
+      [
+        "It converges to the first sum plus 3.",
+        "You add 3 to every term rather than once.",
+      ],
       ["It may converge or diverge.", "The limit of its terms settles the question."],
       ["It diverges, because its terms go to 3.", null],
       ["It converges to 3.", "This is the limit of its terms."],
@@ -129,8 +132,8 @@ export const bank = build("10.3", [
     [
       ["It diverges, because its terms go to e.", null],
       ["It converges to e.", "The terms go to e, and the totals do not."],
-      ["It diverges, because its terms go to 1.", "This limit is e and not 1."],
-      ["It converges, because 1/n goes to 0.", "The power n matters too."],
+      ["It diverges, because its terms go to 1.", "This limit is e rather than 1."],
+      ["It converges, because 1/n goes to 0.", "The power n matters as well."],
     ],
     "D",
     "lim[n → ∞] (1 + 1/n)ⁿ = e, which is not 0.",

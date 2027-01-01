@@ -67,7 +67,7 @@ export const bank = build("6.8", [
       ["They have too few places to walk", "Walking is one of their main goals."],
       ["They use more land than suburbs do", "They usually use less."],
       ["Their homes often cost more than many can afford", null],
-      ["They do not allow any kind of shop", "Shops are a part of the plan."],
+      ["They do not allow any type of shop", "Shops are a part of the plan."],
     ],
     "A",
     "If only wealthier people can move in, the result can be segregation in fact, though no law requires it.",
@@ -101,7 +101,7 @@ export const bank = build("6.8", [
     ],
     "D",
     "Shops are 0.2 miles away, and a train comes every 6 minutes.",
-    "Look for short distances and frequent service.",
+    "Identify short distances and frequent service.",
     areas,
   ),
   question(
@@ -113,13 +113,13 @@ export const bank = build("6.8", [
       ["They required homes to be built above shops", "This would have reduced it."],
       [
         "They set a limit on how far a city could grow",
-        "This would have reduced it too.",
+        "This would have reduced it as well.",
       ],
       ["They kept homes, shops, and offices apart", null],
       ["They made it illegal to own more than one car", "No such laws existed."],
     ],
     "A",
-    "When every errand needs a drive, streets get wider, and towns spread out.",
+    "When every errand needs a drive, streets become wider, and towns spread out.",
     "If homes and shops may not be near each other, how do people get to the shops?",
   ),
   question(

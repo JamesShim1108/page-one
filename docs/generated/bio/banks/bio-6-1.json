@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -225,7 +225,7 @@
       "title": "DNA and RNA Structure",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+      "summary": "The structure of DNA and RNA, and how genetic material is organized in cells."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "DNA and RNA Structure",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+    "summary": "The structure of DNA and RNA, and how genetic material is organized in cells."
   },
   "framework": null,
-  "contentRevision": "396b8dc5e199e2a0",
+  "contentRevision": "39b1823518cc06c2",
   "questions": [
     {
       "id": "bio-6-1-q01",
@@ -399,7 +399,7 @@
       "choiceExplanations": [
         "This describes a histone.",
         "This is the centromere.",
-        "A plasmid is a molecule and not an organelle.",
+        "A plasmid is a molecule rather than an organelle.",
         "Plasmids are common in bacteria and are also found in some eukaryotes, such as yeast."
       ],
       "nearMissIndex": 0,
@@ -417,7 +417,7 @@
       "concept": "why",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "What kind of nucleic acid does virus 2 most likely have?",
+      "prompt": "What type of nucleic acid does virus 2 most likely have?",
       "choices": [
         "Double-stranded DNA",
         "Single-stranded RNA",
@@ -429,7 +429,7 @@
       "choiceExplanations": [
         "It has uracil, so it is not DNA.",
         "Uracil shows that it is RNA. The amounts of A and U are not equal, so the bases are not paired.",
-        "DNA has thymine and not uracil.",
+        "DNA has thymine rather than uracil.",
         "A and U would then be equal, and so would G and C."
       ],
       "nearMissIndex": 2,
@@ -482,17 +482,17 @@
       "prompt": "Which feature of virus 1 suggests that its DNA is double-stranded?",
       "choices": [
         "It has no uracil.",
-        "It has four kinds of bases.",
+        "It has four types of bases.",
         "It has equal amounts of A and T, and of G and C.",
         "It has more A than G, and more T than C, by a wide margin."
       ],
       "correctAnswer": 2,
-      "explanation": "If every A is across from a T, and every G is across from a C, their amounts have to match.",
+      "explanation": "If every A is across from a T, and every G is across from a C, their amounts must match.",
       "choiceExplanations": [
         "This shows that it is DNA, but single-stranded DNA has no uracil either.",
         "So do all of the others.",
-        "If every A is across from a T, and every G is across from a C, their amounts have to match.",
-        "The ratio of A to G can vary in any kind of DNA."
+        "If every A is across from a T, and every G is across from a C, their amounts must match.",
+        "The ratio of A to G can vary in any type of DNA."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What does pairing do to the numbers?",
@@ -552,7 +552,7 @@
       "explanation": "A purine with a pyrimidine is always three rings across. Two purines would bulge, and two pyrimidines would not reach.",
       "choiceExplanations": [
         "A purine with a pyrimidine is always three rings across. Two purines would bulge, and two pyrimidines would not reach.",
-        "DNA in a eukaryote stays in the nucleus.",
+        "DNA in a eukaryote remains in the nucleus.",
         "The charge comes from the phosphate groups.",
         "The strands are complementary, so each fixes what is on the other."
       ],
@@ -601,7 +601,7 @@
       "concept": "pairing",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "DNA from two species is heated until the strands separate. The DNA of species 1 separates at 85 °C, and that of species 2 separates at 92 °C. Which claim is best supported?",
+      "prompt": "DNA from two species is heated until the strands separate. The DNA of species 1 separates at 85 °C, and that of species 2 separates at 92 °C. Which of the following claims is best supported?",
       "choices": [
         "Species 2 has more genes.",
         "Species 1 has RNA in place of some of its DNA.",

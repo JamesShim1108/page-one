@@ -10,7 +10,7 @@ export const bank = build("4.9", [
       ["Ag⁺ + e⁻ → Ag", "The electron is gained."],
       ["Br₂ + 2e⁻ → 2Br⁻", "The electrons are gained."],
       ["Ni → Ni²⁺ + 2e⁻", null],
-      ["Sn⁴⁺ + 2e⁻ → Sn²⁺", "The charge goes down, so this is a reduction."],
+      ["Sn⁴⁺ + 2e⁻ → Sn²⁺", "The charge decreases, so this is a reduction."],
     ],
     "D",
     "Nickel loses two electrons. They appear on the right side.",

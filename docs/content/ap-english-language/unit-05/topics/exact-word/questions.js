@@ -20,7 +20,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "The facts are the same. The connotation, the feeling that the word carries, is different.",
-    "Ask which one you would like to be called.",
+    "Determine which one you would like to be called.",
   ),
   question(
     "describe",
@@ -34,7 +34,7 @@ export const bank = build("5.4", [
       ["“joyous” and “lovable”", null],
     ],
     "A",
-    "Adjectives can do more than describe. These two tell us that he is fond of the bird before we know what color it is.",
+    "Adjectives can do more than describe. These two indicate that he is fond of the bird before we know what color it is.",
     "Which words could not be checked with a ruler or a camera?",
     bird,
   ),
@@ -78,7 +78,7 @@ export const bank = build("5.4", [
     ],
     "D",
     "A suit belongs to a human being. “Plain” and “waterproof” make it a working suit, just right for a life in waterfalls.",
-    "Ask who wears a suit, and why this one is waterproof.",
+    "Determine who wears a suit, and why this one is waterproof.",
     bird,
   ),
   question(
@@ -91,7 +91,7 @@ export const bank = build("5.4", [
       ["“stream” in place of “river”", "This changes the size of the water."],
       [
         "“deep and quiet” in place of “foaming”",
-        "This changes the water and not the bird.",
+        "This changes the water rather than the bird.",
       ],
       ["“specimen” in place of “little fellow”", null],
     ],
@@ -147,7 +147,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "The detail lets the reader decide that the crew was admirable, and so the reader believes it.",
-    "Do not look for the sentence that praises the crew. Look for the one that makes you want to.",
+    "Do not look for the sentence that praises the crew. Identify the one that makes you want to.",
     d,
   ),
   question(
@@ -158,7 +158,10 @@ export const bank = build("5.4", [
     [
       ["The reader would no longer be told to distrust the plan.", null],
       ["The sentence would become harder to read.", "“Proposal” is a common word."],
-      ["The sentence would no longer be about the mayor.", "The subject stays the same."],
+      [
+        "The sentence would no longer be about the mayor.",
+        "The subject remains the same.",
+      ],
       [
         "Nothing would change, since the two words mean exactly the same thing.",
         "Their connotations differ.",
@@ -166,7 +169,7 @@ export const bank = build("5.4", [
     ],
     "C",
     "“Scheme” suggests a trick. If the writer has not yet shown that there is one, “proposal” is fairer.",
-    "Ask what each word makes you think about the mayor.",
+    "Determine what each word makes you think about the mayor.",
     d,
   ),
   question(
@@ -191,7 +194,7 @@ export const bank = build("5.4", [
     ],
     "A",
     "A pet would seek company, and a wild thing would shun it. This bird does neither. It has its own life, and we are guests.",
-    "Compare this phrase with “joyous and lovable.” What does it add that they leave out?",
+    "Compare this phrase with “joyous and lovable.” What does it add that they omit?",
     bird,
   ),
   question(
@@ -206,7 +209,7 @@ export const bank = build("5.4", [
       ],
       [
         "Replace every adjective in the draft with a stronger one, such as “horrific.”",
-        "This would add noise and not sense.",
+        "This would add noise rather than sense.",
       ],
       [
         "Take out all words that carry any feeling at all.",
@@ -216,7 +219,7 @@ export const bank = build("5.4", [
     ],
     "B",
     "The draft is weak in two places: “very bad” shows nothing, and “scheme” judges without evidence.",
-    "Look at the two weakest words in the draft. What is wrong with each?",
+    "Consider the two weakest words in the draft. What is wrong with each?",
     d,
   ),
 ]);

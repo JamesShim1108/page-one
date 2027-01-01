@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Where political beliefs come from, how pollsters measure them, and how they turn into policy.",
+    "Examine the sources of political beliefs, the measurement of public opinion, and the influence of ideology on policy.",
   quizzes: [
     {
       id: "gov-4-practice",

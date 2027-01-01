@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary:
-    "A poor woman, a borrowed jewel, a ball. You think you know this story. Maupassant is counting on it.",
+  summary: "How a plot uses, or departs from, familiar patterns and archetypes.",
   minutes: 10,
   learningGoals: [
     "3.A (STR-1) Identify and describe how plot orders events in a narrative.",

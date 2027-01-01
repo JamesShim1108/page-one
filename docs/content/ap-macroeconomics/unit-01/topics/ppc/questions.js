@@ -44,22 +44,22 @@ export const bank = build("1.2", [
     "cost",
     1,
     "easy",
-    "You have a free evening. You could work and earn $60, go to a concert that you value at $45, or stay at home, which you value at $20. You go to the concert. What is its opportunity cost?",
+    "Dana has a free evening and could work and earn $60, attend a concert valued at $45, or remain at home, which is valued at $20. Dana attends the concert. What is its opportunity cost?",
     [
-      ["$45", "This is the value of what you chose."],
+      ["$45", "This is the value of what Dana chose."],
       ["$60", null],
-      ["$20", "This is the third best choice. Take the best one that you gave up."],
-      ["$80", "You could do only one of the other two, so do not add them."],
+      ["$20", "This is the third best choice. Use the best option that was given up."],
+      ["$80", "Only one of the other two was possible, so do not add them."],
     ],
     "D",
     "The opportunity cost is the value of the next best choice, which was to work.",
-    "Which choice would you have made if there were no concert?",
+    "Which option would Dana have chosen if there were no concert?",
   ),
   question(
     "points",
     4,
     "easy",
-    "An economy is at a point inside its production possibilities curve. What does this show?",
+    "An economy is at a point inside its production possibilities curve. What does this demonstrate?",
     [
       [
         "It has too few resources to grow.",
@@ -120,8 +120,8 @@ export const bank = build("1.2", [
     "What do the numbers show about the opportunity cost of corn?",
     [
       [
-        "It is constant, because corn goes up by 10 each time.",
-        "The corn gained is constant. Look at the beans that are lost.",
+        "It is constant, because corn increases by 10 each time.",
+        "The corn gained is constant. Consider the beans that are lost.",
       ],
       [
         "It decreases, because fewer beans are left each time.",
@@ -158,9 +158,9 @@ export const bank = build("1.2", [
     "points",
     3,
     "medium",
-    "Lumen moves from point H to point G. Which statement is correct?",
+    "Lumen moves from point H to point G. Which of the following statements is correct?",
     [
-      ["It gives up 20 cars to gain 20 computers.", "Cars stay at 20."],
+      ["It gives up 20 cars to gain 20 computers.", "Cars remain at 20."],
       [
         "Its curve has shifted outward.",
         "Both points are on the same graph with the same curve.",
@@ -180,7 +180,7 @@ export const bank = build("1.2", [
     "shifts",
     2,
     "hard",
-    "Two countries are alike today. Country X makes mostly machines and tools. Country Y makes mostly food and clothes to use right away. What is likely to be true in 20 years?",
+    "Two countries are identical today. Country X makes mostly machines and tools. Country Y makes mostly food and clothes to use immediately. What is likely to be true in 20 years?",
     [
       ["X’s curve will have shifted outward more, because it has more capital.", null],
       [

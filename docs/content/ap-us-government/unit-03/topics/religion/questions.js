@@ -15,7 +15,7 @@ export const bank = build("3.2", [
       ["It keeps the government from favoring a religion.", null],
       [
         "It lets each state choose an official church for its people.",
-        "States are bound by the clause too.",
+        "States are bound by the clause as well.",
       ],
       [
         "It protects people who practice their religion.",
@@ -81,7 +81,7 @@ export const bank = build("3.2", [
       ],
       [
         "Only a church may decide who can pray.",
-        "He speaks of government and not of churches.",
+        "He speaks of government rather than of churches.",
       ],
       [
         "The government should write better prayers.",
@@ -91,7 +91,7 @@ export const bank = build("3.2", [
     ],
     "A",
     "“No part of the business of government” means that the state may not do this at all.",
-    "Look at the words “business of government.”",
+    "Consider the words “business of government.”",
     blackEngel,
   ),
   question(
@@ -122,7 +122,7 @@ export const bank = build("3.2", [
     "two-clauses",
     1,
     "medium",
-    "A public school lets every club use a room after class except a Bible club. The club sues. Which claim is strongest?",
+    "A public school lets every club use a room after class except a Bible club. The club sues. Which of the following claims is strongest?",
     [
       [
         "The school is establishing a religion by letting clubs meet.",
@@ -131,7 +131,7 @@ export const bank = build("3.2", [
       ["The school is burdening the students’ exercise of religion.", null],
       [
         "The school is violating the students’ right to bear arms.",
-        "This has nothing to do with the case.",
+        "This is unrelated to the case.",
       ],
       [
         "The school has broken the ruling in Engel by allowing prayer.",
@@ -170,11 +170,11 @@ export const bank = build("3.2", [
     "limits",
     5,
     "hard",
-    "Which statement best shows the tension between the two religion clauses?",
+    "Which of the following statements best shows the tension between the two religion clauses?",
     [
       [
         "Religion has no place in public life, so both clauses limit churches.",
-        "The clauses limit the government and not churches.",
+        "The clauses limit the government rather than churches.",
       ],
       [
         "One clause protects belief in God, and the other protects people who have no religion.",
@@ -191,6 +191,6 @@ export const bank = build("3.2", [
     ],
     "B",
     "A step that satisfies one clause can raise a question under the other.",
-    "Think of a coach who prays on a public school’s field.",
+    "Consider a coach who prays on a public school’s field.",
   ),
 ]);

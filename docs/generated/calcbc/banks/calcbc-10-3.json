@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "The nth Term Test for Divergence",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges."
+    "summary": "How to apply the nth term test for divergence, and why it cannot establish convergence."
   },
   "framework": null,
-  "contentRevision": "9499f9171493b92e",
+  "contentRevision": "f299bc0f42549a63",
   "questions": [
     {
       "id": "calcbc-10-3-q01",
@@ -290,7 +290,7 @@
       "concept": "test",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "If lim[n → ∞] aₙ = 2, what can you say about Σ aₙ?",
+      "prompt": "If lim[n → ∞] aₙ = 2, what can be concluded about Σ aₙ?",
       "choices": [
         "It converges to 2.",
         "It diverges.",
@@ -320,7 +320,7 @@
       "concept": "trap",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "If lim[n → ∞] aₙ = 0, what does the nth term test tell you about Σ aₙ?",
+      "prompt": "If lim[n → ∞] aₙ = 0, what does the nth term test indicate about Σ aₙ?",
       "choices": [
         "The series converges.",
         "The series converges to 0.",
@@ -350,7 +350,7 @@
       "concept": "test",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "Which series can you show to diverge with the nth term test?",
+      "prompt": "Which series can be shown to diverge by the nth term test?",
       "choices": [
         "Σ n/(n + 1)",
         "Σ 1/n²",
@@ -358,9 +358,9 @@
         "Σ 1/n"
       ],
       "correctAnswer": 0,
-      "explanation": "The terms go to 1 and not to 0.",
+      "explanation": "The terms go to 1 rather than to 0.",
       "choiceExplanations": [
-        "The terms go to 1 and not to 0.",
+        "The terms go to 1 rather than to 0.",
         "Its terms go to 0, and it converges.",
         "Its terms go to 0, and it converges.",
         "It diverges, but its terms go to 0."
@@ -383,7 +383,7 @@
       "prompt": "What is true of Σ (2n² + 1)/(5n² − 3)?",
       "choices": [
         "It converges to 2/5.",
-        "It converges, because the terms get smaller.",
+        "It converges, because the terms become smaller.",
         "It diverges, because its terms go to 2/5.",
         "It diverges, because the terms grow without limit."
       ],
@@ -391,7 +391,7 @@
       "explanation": "A limit of 2/5 is not 0.",
       "choiceExplanations": [
         "This is the limit of the terms.",
-        "They get closer to 2/5 and not to 0.",
+        "They get closer to 2/5 rather than to 0.",
         "A limit of 2/5 is not 0.",
         "They go to 2/5."
       ],
@@ -410,7 +410,7 @@
       "concept": "test",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "Which statement about Σ[n = 1, ∞] cos(1/n) is true?",
+      "prompt": "Which of the following statements about Σ[n = 1, ∞] cos(1/n) is true?",
       "choices": [
         "It converges, because 1/n goes to 0.",
         "It converges, because cosine is between −1 and 1.",
@@ -480,7 +480,7 @@
       "correctAnswer": 2,
       "explanation": "aₙ → 0, so aₙ + 3 → 3, which is not 0.",
       "choiceExplanations": [
-        "You add 3 to every term and not once.",
+        "You add 3 to every term rather than once.",
         "The limit of its terms settles the question.",
         "aₙ → 0, so aₙ + 3 → 3, which is not 0.",
         "This is the limit of its terms."
@@ -512,8 +512,8 @@
       "choiceExplanations": [
         "lim[n → ∞] (1 + 1/n)ⁿ = e, which is not 0.",
         "The terms go to e, and the totals do not.",
-        "This limit is e and not 1.",
-        "The power n matters too."
+        "This limit is e rather than 1.",
+        "The power n matters as well."
       ],
       "nearMissIndex": 3,
       "distinguisher": "This is a famous limit.",

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -165,7 +165,7 @@
       "title": "Enzymes",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Your cells do in a thousandth of a second what would take years without help."
+      "summary": "How enzymes lower activation energy and speed up biological reactions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -196,10 +196,10 @@
     "title": "Photosynthesis",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Light goes in one side, sugar comes out the other, and two small molecules carry the energy between."
+    "summary": "How the light reactions and the Calvin cycle convert light energy into chemical energy."
   },
   "framework": null,
-  "contentRevision": "820614939d240e73",
+  "contentRevision": "a115caa08a3bfe5e",
   "questions": [
     {
       "id": "bio-3-4-q01",
@@ -207,7 +207,7 @@
       "concept": "two-parts",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Where in the chloroplast do the light reactions take place?",
+      "prompt": "Where in the chloroplast do the light reactions occur?",
       "choices": [
         "In the stroma",
         "In the thylakoids",
@@ -217,7 +217,7 @@
       "correctAnswer": 1,
       "explanation": "The membranes hold the pigments, the electron carriers, and ATP synthase.",
       "choiceExplanations": [
-        "The Calvin cycle takes place there.",
+        "The Calvin cycle occurs there.",
         "The membranes hold the pigments, the electron carriers, and ATP synthase.",
         "This separates the chloroplast from the cytosol.",
         "This is another organelle."
@@ -245,12 +245,12 @@
         "From water"
       ],
       "correctAnswer": 3,
-      "explanation": "Water is split in the light reactions to replace electrons, and oxygen is left over.",
+      "explanation": "Water is split in the light reactions to replace electrons, and oxygen remains.",
       "choiceExplanations": [
         "Its oxygen atoms go into sugar and water.",
         "This is a product of photosynthesis.",
         "Roots take in minerals and water.",
-        "Water is split in the light reactions to replace electrons, and oxygen is left over."
+        "Water is split in the light reactions to replace electrons, and oxygen remains."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which molecule is split when light is captured?",
@@ -297,7 +297,7 @@
       "concept": "light",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "In a chloroplast, which way do protons flow as ATP synthase makes ATP?",
+      "prompt": "In a chloroplast, in which direction do protons flow as ATP synthase makes ATP?",
       "choices": [
         "From the stroma into the thylakoid",
         "From the cytosol into the stroma",
@@ -327,7 +327,7 @@
       "concept": "calvin",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement do the data best support?",
+      "prompt": "Which of the following statements do the data best support?",
       "choices": [
         "The Calvin cycle runs faster in the dark.",
         "The Calvin cycle uses light directly.",
@@ -338,8 +338,8 @@
       "explanation": "Ten seconds after the light is off, it is still at 85. When ATP and NADPH fall to 6, it falls to 12.",
       "choiceExplanations": [
         "The use of CO₂ falls almost to zero.",
-        "It goes on for a short time after the light is off.",
-        "It slows as they run out.",
+        "It continues for a short time after the light is off.",
+        "It slows as they are depleted.",
         "Ten seconds after the light is off, it is still at 85. When ATP and NADPH fall to 6, it falls to 12."
       ],
       "nearMissIndex": 1,
@@ -401,7 +401,7 @@
       "explanation": "The gradient is what drives ATP synthase. If protons leak across, there is no flow through it.",
       "choiceExplanations": [
         "The gradient is what drives ATP synthase. If protons leak across, there is no flow through it.",
-        "They pass through the leaks and not through ATP synthase.",
+        "They pass through the leaks rather than through ATP synthase.",
         "The electron chain still works, so water is still split.",
         "It uses the flow of protons."
       ],

@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Contextual Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Put derivatives to work: moving particles, filling tanks, sliding ladders, quick estimates, and limits that substitution cannot settle.",
+    "description": "Apply derivatives to motion, related rates, linear approximation, and limits in indeterminate form.",
     "quizzes": [
       {
         "id": "calcab-4-practice",
@@ -173,7 +173,7 @@
       "title": "Interpreting the Meaning of the Derivative in Context",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How to say what a derivative means in a real situation, with units."
+      "summary": "How to interpret the meaning of a derivative in context, with units."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,7 +228,7 @@
         "This is dA/dr. Multiply it by dr/dt = 3.",
         "The derivative of r² is 2r.",
         "dA/dt = 2πr · dr/dt = 2π(10)(3) = 60π.",
-        "This is the area at that moment and not its rate."
+        "This is the area at that moment rather than its rate."
       ],
       "nearMissIndex": 0,
       "distinguisher": "2πr is only part of the answer. The chain rule also brings in the rate of the radius.",
@@ -377,8 +377,8 @@
       "choiceExplanations": [
         "This is dV/dh at h = 4. Divide dV/dt by it.",
         "dV/dt = (π/4)h² · dh/dt. At h = 4, 8 = 4π · dh/dt, so dh/dt = 2/π.",
-        "This leaves out the 8 cubic feet per minute at the end: 8/(4π).",
-        "This divides by the wrong number. Solve 8 = 4π · dh/dt."
+        "This omits the 8 cubic feet per minute at the end: 8/(4π).",
+        "This divides by the incorrect number. Solve 8 = 4π · dh/dt."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Reduce 8/(4π) carefully. The 8 is on top.",
@@ -395,7 +395,7 @@
       "concept": "finding-the-equation",
       "difficulty": "hard",
       "skill": "procedures",
-      "prompt": "A person 6 feet tall walks away from a 15-foot lamppost at 5 feet per second. How fast is the person’s shadow getting longer, in feet per second?",
+      "prompt": "A person 6 feet tall walks away from a 15-foot lamppost at 5 feet per second. How fast is the person’s shadow becoming longer, in feet per second?",
       "choices": [
         "25/3",
         "2",
@@ -411,7 +411,7 @@
         "Similar triangles give s/6 = (x + s)/15, so 15s = 6x + 6s and s = (2/3)x. Then ds/dt = (2/3)(5) = 10/3."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "The length of the shadow is measured from the person’s feet, and not from the lamppost.",
+      "distinguisher": "The length of the shadow is measured from the person’s feet, not from the lamppost.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -436,9 +436,9 @@
       "explanation": "tan θ = h/100, so sec²θ · dθ/dt = (1/100)(5). At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 1/40.",
       "choiceExplanations": [
         "tan θ = h/100, so sec²θ · dθ/dt = (1/100)(5). At h = 100, θ = π/4 and sec²θ = 2, so dθ/dt = 1/40.",
-        "This leaves out sec²θ, which is 2 when θ = π/4.",
+        "This omits sec²θ, which is 2 when θ = π/4.",
         "Divide by sec²θ = 2 and do not multiply by it.",
-        "This is the angle at that moment, in radians, and not its rate."
+        "This is the angle at that moment, in radians, not its rate."
       ],
       "nearMissIndex": 1,
       "distinguisher": "The derivative of tan θ with respect to t is sec²θ · dθ/dt.",

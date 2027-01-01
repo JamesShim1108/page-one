@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 8–11%",
   status: "ready",
   description:
-    "Start with water, and end with a folded protein. See how the bonds in a molecule decide what it can do in a cell.",
+    "Examine the properties of water, the major biological macromolecules, and how chemical bonds determine molecular function in a cell.",
   quizzes: [
     {
       id: "bio-1-practice",

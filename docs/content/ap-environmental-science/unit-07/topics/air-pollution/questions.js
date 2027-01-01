@@ -50,7 +50,7 @@ export const bank = build("7.1", [
       ["Ozone near the ground", null],
     ],
     "A",
-    "No source gives off ozone. It forms when NOₓ and VOCs react in sunlight.",
+    "No source releases ozone. It forms when NOₓ and VOCs react in sunlight.",
     "Which one does nothing emit directly?",
   ),
   question(
@@ -111,7 +111,7 @@ export const bank = build("7.1", [
       ["5%", "This is the share that was left."],
       ["95%", null],
       ["80%", "This is the decrease from 1985 to 1995."],
-      ["1.52%", "This is the difference in µg/m³ and not a percent."],
+      ["1.52%", "This is the difference in µg/m³ rather than a percent."],
     ],
     "A",
     "(1.60 − 0.08) ÷ 1.60 × 100 = 95%.",
@@ -122,7 +122,7 @@ export const bank = build("7.1", [
     "law",
     1,
     "medium",
-    "What did the Clean Air Act let the EPA do?",
+    "What did the Clean Air Act authorize the EPA to do?",
     [
       ["Close every coal mine in the country", "The law does not do this."],
       ["Sell clean air to other countries", "No law does this."],
@@ -130,7 +130,7 @@ export const bank = build("7.1", [
       ["Pay people to buy larger cars", "This is not part of the law."],
     ],
     "A",
-    "The EPA sets limits, and states and companies have to meet them.",
+    "The EPA sets limits, and states and companies must meet them.",
     "What does a regulator do?",
   ),
   question(
@@ -146,7 +146,7 @@ export const bank = build("7.1", [
       ],
       [
         "Plant trees along its main street",
-        "Trees take in a little pollution but do not stop the source.",
+        "Trees absorb a little pollution but do not stop the source.",
       ],
       [
         "Replace gasoline cars with bicycles in the town center",
@@ -154,7 +154,7 @@ export const bank = build("7.1", [
       ],
     ],
     "C",
-    "Coal is the main source of sulfur dioxide. Wind turbines release none.",
-    "What is the main source of this gas?",
+    "Coal is the primary source of sulfur dioxide. Wind turbines release none.",
+    "What is the primary source of this gas?",
   ),
 ]);

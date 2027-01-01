@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
   summary:
-    "A good test can still be wrong, and in two ways. Decide in advance which one you fear more.",
+    "How Type I and Type II errors differ, and which factors affect the power of a test.",
   minutes: 7,
   learningGoals: [
     "3.8.A Identify Type I and Type II errors, and power.",

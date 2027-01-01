@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.6", {
-  summary:
-    "Why does a strawberry field near Los Angeles look like a factory, while a ranch in Wyoming looks like the sky?",
+  summary: "How bid-rent theory and economic forces influence agricultural land use.",
   minutes: 7,
   learningGoals: [
     "PSO-5.C Explain how economic forces influence agricultural practices.",
@@ -62,7 +61,7 @@ export const lesson = build("5.6", {
       [
         "Bid-rent theory says that people pay more for land that is closer to a market. Near a city, builders, shops, and vegetable growers all want the same acre, so its price goes up.",
         table(
-          "The most that each farmer would pay for an acre (made up for practice)",
+          "The most that each farmer would pay for an acre (hypothetical data)",
           ["Distance from the city", "Vegetables", "Grain", "Ranching"],
           [
             ["2 miles", "$900", "$300", "$120"],

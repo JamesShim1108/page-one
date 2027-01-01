@@ -82,7 +82,7 @@ test("the line beside the start button says what will start", () => {
   assert.equal(summary({ topicIds: ["a"], count: 1 }).title, "1 question from 1 topic");
   assert.match(
     summary({ topicIds: ["a"], count: 5 }).detail,
-    /all that these topics have/,
+    /contain no additional questions/,
   );
   assert.equal(summary({ topicIds: [], count: 5 }).title, "No topics chosen");
   assert.equal(unitCount(0, 9), "9 topics");

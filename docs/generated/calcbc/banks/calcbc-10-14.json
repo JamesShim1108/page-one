@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Finding Taylor or Maclaurin Series for a Function",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "Four series to know by heart. With them, you can build almost everything else."
+    "summary": "The Taylor and Maclaurin series to memorize, and how to construct others from them."
   },
   "framework": null,
-  "contentRevision": "79f46fd582b8e059",
+  "contentRevision": "4a7359b5029cd25b",
   "questions": [
     {
       "id": "calcbc-10-14-q01",
@@ -390,7 +390,7 @@
       "correctAnswer": 2,
       "explanation": "It is Σ xⁿ/n! with x = 2.",
       "choiceExplanations": [
-        "The 2 is in the place of x, so it goes in the exponent.",
+        "The 2 is in the place of x, so it belongs in the exponent.",
         "This is not a geometric series. It has factorials.",
         "It is Σ xⁿ/n! with x = 2.",
         "The series for eˣ converges for every x."
@@ -421,8 +421,8 @@
       "explanation": "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1).",
       "choiceExplanations": [
         "Divide each derivative by n!.",
-        "(n + 1)!/n! is n + 1 and not 1.",
-        "The ratio is upside down.",
+        "(n + 1)!/n! is n + 1 rather than 1.",
+        "The ratio is inverted.",
         "The coefficient is f⁽ⁿ⁾(0)/n! = (−1)ⁿ(n + 1)."
       ],
       "nearMissIndex": 0,
@@ -450,7 +450,7 @@
       "correctAnswer": 1,
       "explanation": "f⁽ⁿ⁾(1) = e for every n.",
       "choiceExplanations": [
-        "Every derivative at 1 is e and not 1.",
+        "Every derivative at 1 is e rather than 1.",
         "f⁽ⁿ⁾(1) = e for every n.",
         "The derivative at 1 is e¹ each time.",
         "The powers are of (x − 1)."
@@ -470,7 +470,7 @@
       "concept": "sums",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "A student puts x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and gets −1/2 = 1 + 3 + 9 + ⋯. What went wrong?",
+      "prompt": "A student substitutes x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and obtains −1/2 = 1 + 3 + 9 + ⋯. What is the error?",
       "choices": [
         "1/(1 − 3) is not −1/2.",
         "The series should alternate.",
@@ -480,7 +480,7 @@
       "correctAnswer": 2,
       "explanation": "At x = 3, the series diverges, although the function is defined.",
       "choiceExplanations": [
-        "This part is right.",
+        "This part is correct.",
         "Its terms are all powers of x.",
         "At x = 3, the series diverges, although the function is defined.",
         "This series has none."

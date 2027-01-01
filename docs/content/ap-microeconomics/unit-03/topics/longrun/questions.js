@@ -39,7 +39,7 @@ export const bank = build("3.3", [
     [
       ["Rent only", "A lease can end, and a firm can move."],
       ["Machines and buildings", "The firm can sell or replace them."],
-      ["All costs", "It is the other way around."],
+      ["All costs", "It is the reverse."],
       ["No costs", null],
     ],
     "B",
@@ -54,7 +54,7 @@ export const bank = build("3.3", [
     [
       ["From 100 to 300 barrels", null],
       ["From 500 to 600 barrels", "The average cost rises there."],
-      ["At every output in the table", "Look at the last row."],
+      ["At every output in the table", "Consider the last row."],
       ["From 300 to 500 barrels", "The average cost is constant there."],
     ],
     "C",
@@ -85,7 +85,7 @@ export const bank = build("3.3", [
     "scale",
     3,
     "medium",
-    "A company grows until its managers spend most of their day passing on messages, and its average cost goes up. What does this show?",
+    "A company grows until its managers spend most of their day passing on messages, and its average cost increases. What does this demonstrate?",
     [
       [
         "Diminishing marginal returns, because one input is fixed",
@@ -94,13 +94,13 @@ export const bank = build("3.3", [
       ["Economies of scale, because the company is larger", "Average cost would fall."],
       [
         "Constant returns to scale, because the managers do the same work",
-        "Average cost would stay the same.",
+        "Average cost would remain the same.",
       ],
-      ["Diseconomies of scale, because a large firm is hard to run", null],
+      ["Diseconomies of scale, because a large firm is difficult to coordinate", null],
     ],
     "B",
     "Problems of coordination raise the long-run average cost.",
-    "Is the whole firm changing, or only one input?",
+    "Is the entire firm changing, or only one input?",
   ),
   question(
     "mes",
@@ -152,7 +152,7 @@ export const bank = build("3.3", [
     [
       ["It rises, because output has risen by less than the inputs.", null],
       [
-        "It stays the same, because the mix of inputs is the same.",
+        "It remains the same, because the mix of inputs is the same.",
         "The mix is the same, but output grew more slowly.",
       ],
       [

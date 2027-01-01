@@ -68,7 +68,7 @@ export const bank = build("3.10", [
     "groups",
     1,
     "medium",
-    "A group that wants stricter limits on abortion and a group that wants fewer both work to elect judges and lawmakers. What does this show?",
+    "A group that wants stricter limits on abortion and a group that wants fewer both work to elect judges and lawmakers. What does this demonstrate?",
     [
       ["Movements on opposite sides can use the same methods.", null],
       [
@@ -81,18 +81,18 @@ export const bank = build("3.10", [
       ],
       [
         "The Constitution takes the side of both groups.",
-        "The example is about methods and not about what the Constitution says.",
+        "The example concerns methods rather than what the Constitution says.",
       ],
     ],
     "D",
     "Both the pro-life and the pro-choice movements have used elections, laws, and lawsuits.",
-    "Compare what they do, and not what they want.",
+    "Compare what they do, not what they want.",
   ),
   question(
     "letter",
     5,
     "medium",
-    "Which claim would the letter best support in an Argument Essay?",
+    "Which of the following claims would the letter best support in an Argument Essay?",
     [
       [
         "Voting is the only fair way to bring about change.",
@@ -120,7 +120,7 @@ export const bank = build("3.10", [
     [
       ["The state had favored a religion over others.", "No religion is involved."],
       [
-        "The state had treated people differently for a reason that had nothing to do with ability.",
+        "The state had treated people differently for a reason unrelated to ability.",
         null,
       ],
       [
@@ -152,7 +152,7 @@ export const bank = build("3.10", [
       ],
       [
         "A leader is elected, a party grows, and a new state joins the Union.",
-        "Nothing here is about a promise of rights.",
+        "Nothing here concerns a promise of rights.",
       ],
       ["The text promises equality, people see it denied, and they organize.", null],
     ],

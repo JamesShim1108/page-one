@@ -26,7 +26,7 @@ export const bank = build("10.15", [
       ["1 − x + x²/2! − x³/3! + ⋯", "This is e^(−x)."],
       [
         "−1 − x − x² − x³ − ⋯",
-        "Replace x with −x. Do not change the sign of the whole series.",
+        "Replace x with −x. Do not change the sign of the entire series.",
       ],
       ["1 − x + x² − x³ + ⋯", null],
     ],
@@ -71,7 +71,7 @@ export const bank = build("10.15", [
     "Differentiating 1/(1 − x) = Σ[n = 0, ∞] xⁿ term by term gives which equation?",
     [
       ["1/(1 − x)² = Σ[n = 0, ∞] xⁿ⁻¹", "The power n comes down in front."],
-      ["ln(1 − x) = Σ[n = 1, ∞] nxⁿ⁻¹", "Differentiate the left side too."],
+      ["ln(1 − x) = Σ[n = 1, ∞] nxⁿ⁻¹", "Differentiate the left side as well."],
       ["−1/(1 − x)² = Σ[n = 1, ∞] nxⁿ⁻¹", "The chain rule gives another minus sign."],
       ["1/(1 − x)² = Σ[n = 1, ∞] nxⁿ⁻¹", null],
     ],
@@ -91,7 +91,7 @@ export const bank = build("10.15", [
       ["x − x³ + x⁵/2", "Divide by the new power each time."],
     ],
     "A",
-    "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+    "Integrate 1 − t² + t⁴/2 to obtain x − x³/3 + x⁵/10.",
     "Find the series for e^(−t²) first.",
   ),
   question(

@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Work, Energy, and Power",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "description": "Trace energy as it is transferred and transformed among its forms, and calculate power.",
     "quizzes": [
       {
         "id": "phys1-3-practice",
@@ -189,7 +189,7 @@
       "title": "Translational Kinetic Energy",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+      "summary": "How kinetic energy depends on mass and speed."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Potential Energy",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "Lift a book, and the energy does not vanish. It is stored in the arrangement of the book and Earth."
+    "summary": "How energy is stored in the configuration of a system."
   },
   "framework": null,
-  "contentRevision": "81b0ec542918fe4c",
+  "contentRevision": "e0b7e97a70fc69ec",
   "questions": [
     {
       "id": "phys1-3-3-q01",
@@ -231,7 +231,7 @@
       "concept": "height",
       "difficulty": "easy",
       "skill": "mathematical-routines",
-      "prompt": "You lift a 2 kg bag by 1.5 m. By how much does the potential energy of the bag–Earth system grow?",
+      "prompt": "A 2 kg bag is lifted 1.5 m. By how much does the potential energy of the bag–Earth system increase?",
       "choices": [
         "3 J",
         "30 J",
@@ -241,7 +241,7 @@
       "correctAnswer": 1,
       "explanation": "ΔU_g = mgΔh = 2(10)(1.5) = 30 J.",
       "choiceExplanations": [
-        "This leaves out g.",
+        "This omits g.",
         "ΔU_g = mgΔh = 2(10)(1.5) = 30 J.",
         "This divides the weight by the height.",
         "This is the weight of the bag in newtons."
@@ -272,8 +272,8 @@
       "explanation": "U_s = ½(400)(0.10²) = 2 J.",
       "choiceExplanations": [
         "This is the force, kx = 40 N.",
-        "This leaves out the ½.",
-        "This leaves out the square on x.",
+        "This omits the ½.",
+        "This omits the square on x.",
         "U_s = ½(400)(0.10²) = 2 J."
       ],
       "nearMissIndex": 1,
@@ -304,7 +304,7 @@
         "Potential energy depends on the positions of objects that exert forces on each other. One object alone has none.",
         "A ball in the air has more of it.",
         "It belongs to the arrangement, not to one of the two.",
-        "The ball has nearly all of it, and the question is about potential energy."
+        "The ball has nearly all of it, and the question concerns potential energy."
       ],
       "nearMissIndex": 3,
       "distinguisher": "What would the ball’s potential energy be if Earth were not there?",
@@ -321,7 +321,7 @@
       "concept": "store",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "Which force has a potential energy that goes with it?",
+      "prompt": "Which force has an associated potential energy?",
       "choices": [
         "Friction between a box and a floor",
         "Air resistance on a falling leaf",
@@ -329,15 +329,15 @@
         "The push of your hand on a door"
       ],
       "correctAnswer": 2,
-      "explanation": "Only conservative forces have a potential energy. An ideal spring gives back all the energy that it stores.",
+      "explanation": "Only conservative forces have a potential energy. An ideal spring returns all the energy that it stores.",
       "choiceExplanations": [
         "Its work depends on the path, and the energy cannot be recovered.",
         "It is nonconservative.",
-        "Only conservative forces have a potential energy. An ideal spring gives back all the energy that it stores.",
+        "Only conservative forces have a potential energy. An ideal spring returns all the energy that it stores.",
         "Your push does not depend only on the door’s position."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Which of these forces gives back the energy that is put in?",
+      "distinguisher": "Which of the following forces returns the energy that is put in?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -359,12 +359,12 @@
         "27 J"
       ],
       "correctAnswer": 3,
-      "explanation": "6 cm is 3 times 2 cm, and 3² = 9. So the energy is 9 × 3 = 27 J.",
+      "explanation": "6 cm is 3 times 2 cm, and 3² = 9. Therefore, the energy is 9 × 3 = 27 J.",
       "choiceExplanations": [
         "The energy depends on the square of the compression.",
         "This doubles 9 J. Square the factor of 3.",
         "A larger compression stores more, not less.",
-        "6 cm is 3 times 2 cm, and 3² = 9. So the energy is 9 × 3 = 27 J."
+        "6 cm is 3 times 2 cm, and 3² = 9. Therefore, the energy is 9 × 3 = 27 J."
       ],
       "nearMissIndex": 0,
       "distinguisher": "By what factor does x² grow?",
@@ -381,7 +381,7 @@
       "concept": "height",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Student 1 takes the floor as the zero of height, and student 2 takes the tabletop. A ball falls from the table to the floor. What do the two agree on?",
+      "prompt": "Student 1 takes the floor as the zero of height, and student 2 takes the tabletop. A ball falls from the table to the floor. On which quantity do the two students agree?",
       "choices": [
         "The potential energy when the ball is on the table",
         "The change in potential energy during the fall",
@@ -419,11 +419,11 @@
         "It is always zero in empty space."
       ],
       "correctAnswer": 2,
-      "explanation": "U = −Gm₁m₂/r. As r grows, the fraction gets smaller, so U comes closer to zero from below.",
+      "explanation": "U = −Gm₁m₂/r. As r grows, the fraction becomes smaller, so U comes closer to zero from below.",
       "choiceExplanations": [
         "With this zero, the energy of two masses that attract is negative.",
-        "That happens when the two come closer.",
-        "U = −Gm₁m₂/r. As r grows, the fraction gets smaller, so U comes closer to zero from below.",
+        "That occurs when the two come closer.",
+        "U = −Gm₁m₂/r. As r grows, the fraction becomes smaller, so U comes closer to zero from below.",
         "Gravity still acts, so the energy is zero only at an infinite distance."
       ],
       "nearMissIndex": 0,

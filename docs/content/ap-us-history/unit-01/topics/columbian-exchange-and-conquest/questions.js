@@ -81,7 +81,7 @@ export const bank = topicBank("1.4", [
       ],
     ],
     why: "Because these diseases were new to the Americas, Native peoples had little immunity, and epidemics spread quickly.",
-    d: "Deliberate spread did occur in rare cases, but the main cause was unintentional contact with a population that had no immunity.",
+    d: "Deliberate spread did occur in rare cases, but the primary cause was unintentional contact with a population that had no immunity.",
   },
   {
     id: "q04",
@@ -125,7 +125,7 @@ export const bank = topicBank("1.4", [
         "Silver enriched monarchs and merchants, and Europe moved away from feudalism rather than back toward it.",
       ],
       [
-        "replacing farming as the main source of food in Spain by supporting imports of grain from Asia",
+        "replacing farming as the primary source of food in Spain by supporting imports of grain from Asia",
         "Agriculture remained the base of European food supplies.",
       ],
       [
@@ -201,7 +201,7 @@ export const bank = topicBank("1.4", [
     wrong: [
       [
         "Potatoes and maize gave European farmers more food from the same land that they already worked",
-        "This detail shows an effect on Europe and not the speed of change in the Americas.",
+        "This detail shows an effect on Europe rather than the speed of change in the Americas.",
       ],
       [
         "Some historians emphasize Indigenous allies who opposed Aztec rule and rivalries among Native peoples",

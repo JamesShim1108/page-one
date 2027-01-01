@@ -23,8 +23,8 @@ export const bank = build("2.6", [
     "A planet has twice Earth’s mass and twice Earth’s radius. What is the gravitational field at its surface? (Earth: 10 N/kg)",
     [
       ["10 N/kg", "The radius is squared, so the two changes do not cancel."],
-      ["20 N/kg", "This leaves out the larger radius."],
-      ["2.5 N/kg", "This leaves out the larger mass."],
+      ["20 N/kg", "This omits the larger radius."],
+      ["2.5 N/kg", "This omits the larger mass."],
       ["5 N/kg", null],
     ],
     "A",
@@ -38,7 +38,7 @@ export const bank = build("2.6", [
     "A 60 kg person stands on a scale in an elevator that accelerates upward at 2 m/s². What does the scale read?",
     [
       ["720 N", null],
-      ["480 N", "This would be right for an acceleration of 2 m/s² downward."],
+      ["480 N", "This would be correct for an acceleration of 2 m/s² downward."],
       ["120 N", "This is the net force on the person."],
       ["600 N", "This is the weight. The scale also has to accelerate the person."],
     ],
@@ -126,7 +126,7 @@ export const bank = build("2.6", [
       ["1/9 as large", null],
       [
         "1/3 as large",
-        "The distance from the center is 3 radii, but it has to be squared.",
+        "The distance from the center is 3 radii, but it must be squared.",
       ],
     ],
     "D",
@@ -137,12 +137,12 @@ export const bank = build("2.6", [
     "apparent",
     3,
     "hard",
-    "You stand on a scale in an elevator that is moving down. The scale reads more than your weight. What is the elevator doing?",
+    "A person stands on a scale in an elevator that is moving downward. The scale reading is greater than the person’s weight. Which statement describes the motion of the elevator?",
     [
       ["Slowing down as it moves down", null],
       [
         "Moving down at a constant speed",
-        "Then the scale would read exactly your weight.",
+        "Then the scale would read exactly the person’s weight.",
       ],
       ["Falling freely", "Then the scale would read zero."],
       [
@@ -152,6 +152,6 @@ export const bank = build("2.6", [
     ],
     "B",
     "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
-    "The reading tells you the direction of the acceleration.",
+    "The reading indicates the direction of the acceleration.",
   ),
 ]);

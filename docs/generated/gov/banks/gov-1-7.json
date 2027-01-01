@@ -4,12 +4,12 @@
     "id": "gov",
     "title": "AP U.S. Government and Politics",
     "shortTitle": "AP U.S. Government",
-    "description": "See how the Constitution divides power, and why people still argue about where the lines are.",
+    "description": "Examine how the Constitution divides power and why the limits of that power remain contested.",
     "status": "ready",
     "period": "Power, rights, and participation",
     "subject": "Social sciences",
     "order": 11,
-    "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for."
+    "previewDescription": "Analyze the foundational documents, compare Supreme Court cases, and practice the arguments required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Foundations of American Democracy",
     "period": "AP Exam weighting 15–22%",
     "status": "ready",
-    "description": "Meet the ideals, the bargains, and the arguments behind the Constitution, and see how power is divided between the nation and the states.",
+    "description": "Examine the ideals, compromises, and debates behind the Constitution, and the division of power between the national government and the states.",
     "quizzes": [
       {
         "id": "gov-1-practice",
@@ -193,7 +193,7 @@
       "title": "Ideals of Democracy",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Four ideas under the whole system, and the documents that state them."
+      "summary": "The democratic ideals of the U.S. system, as expressed in the Declaration of Independence and the Constitution."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -224,10 +224,10 @@
     "title": "Relationship Between the States and National Government",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Who holds which power, and how money moves the line."
+    "summary": "How the Constitution allocates power between the national and state governments, and how federal funding affects that balance."
   },
   "framework": null,
-  "contentRevision": "31bf5e8e908019c3",
+  "contentRevision": "e742f81ada731d95",
   "questions": [
     {
       "id": "gov-1-7-q01",
@@ -235,7 +235,7 @@
       "concept": "kinds-of-power",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "The Constitution does not mention driver’s licenses, so the states issue them. What kind of power is this?",
+      "prompt": "The Constitution does not mention driver’s licenses, so the states issue them. What type of power is this?",
       "choices": [
         "Enumerated",
         "Reserved",
@@ -265,7 +265,7 @@
       "concept": "money",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Which kind of national aid gives a state the most freedom among these choices?",
+      "prompt": "Which type of national aid gives a state the most freedom among these choices?",
       "choices": [
         "A categorical grant",
         "An unfunded mandate",
@@ -325,10 +325,10 @@
       "concept": "money",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data best support?",
+      "prompt": "Which of the following conclusions do the data best support?",
       "choices": [
         "The national government gave the state less money each year.",
-        "The state asked for the change in the kinds of grants.",
+        "The state asked for the change in the types of grants.",
         "Categorical grants were larger than block grants in every year.",
         "The state gained more freedom over how to spend national money."
       ],
@@ -341,7 +341,7 @@
         "Block grants grew from 20 to 85 while categorical grants fell, and block grants have fewer rules."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Use what you know about each kind of grant to explain the trend.",
+      "distinguisher": "Use what you know about each type of grant to explain the trend.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -404,7 +404,7 @@
         "This is not why the condition was attached."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Ask who holds the power, and what Congress can offer or take away.",
+      "distinguisher": "Determine who holds the power, and what Congress can offer or take away.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -448,7 +448,7 @@
       "concept": "kinds-of-power",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "Congress has the listed power to raise and support armies. It passes a law that creates a military college. Which kind of power best describes the law?",
+      "prompt": "Congress has the listed power to raise and support armies. It passes a law that creates a military college. Which type of power best describes the law?",
       "choices": [
         "Reserved, because colleges are usually run by states",
         "Concurrent, because states also run colleges",
@@ -482,7 +482,7 @@
       "choices": [
         "Revenue sharing that can be used for any purpose",
         "A block grant for community development",
-        "A categorical grant that pays only for one kind of reading test",
+        "A categorical grant that pays only for one type of reading test",
         "A state tax that pays for local parks"
       ],
       "correctAnswer": 2,

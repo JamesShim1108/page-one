@@ -5,7 +5,7 @@ export const bank = build("2.4", [
     "differentiable-implies-continuous",
     3,
     "easy",
-    "f is differentiable at x = 3. Which statement must be true?",
+    "f is differentiable at x = 3. Which of the following statements must be true?",
     [
       [
         "f′(3) = 0, so the graph is level at x = 3",
@@ -23,7 +23,7 @@ export const bank = build("2.4", [
     ],
     "D",
     "Differentiability at a point implies continuity at that point.",
-    "Knowing about x = 3 tells you nothing about other inputs.",
+    "Knowing about x = 3 indicates nothing about other inputs.",
   ),
   question(
     "where-derivatives-fail",
@@ -74,7 +74,7 @@ export const bank = build("2.4", [
     [
       [
         "Differentiable, with f′(0) = 0 and a horizontal tangent line there",
-        "The graph is steep at 0 and not level.",
+        "The graph is steep at 0 rather than level.",
       ],
       [
         "Not continuous, so not differentiable, because of a break at x = 0",
@@ -94,7 +94,7 @@ export const bank = build("2.4", [
     "differentiable-implies-continuous",
     3,
     "medium",
-    "Let f(x) = x² for x ≤ 1 and f(x) = 2x for x > 1. Which statement is true at x = 1?",
+    "Let f(x) = x² for x ≤ 1 and f(x) = 2x for x > 1. Which of the following statements is true at x = 1?",
     [
       ["f is neither continuous nor differentiable", null],
       [
@@ -130,7 +130,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "Match the slopes: a = 2(3) = 6. Match the heights: 10 = 6(3) + b, so b = −8.",
-    "Meeting at the same height makes f continuous. The slopes must match too.",
+    "Meeting at the same height makes f continuous. The slopes must match as well.",
   ),
   question(
     "where-derivatives-fail",
@@ -200,10 +200,13 @@ export const bank = build("2.4", [
       ],
       ["f(5) = 2", "The derivative does not give the function’s value."],
       ["lim x→5 f(x) = f(5)", null],
-      ["lim x→5 f′(x) = 0", "Nothing here says that the derivative approaches 0."],
+      [
+        "lim x→5 f′(x) = 0",
+        "The information provided does not indicate that the derivative approaches 0.",
+      ],
     ],
     "A",
     "f′(5) exists, so f is continuous at 5. That is exactly what lim x→5 f(x) = f(5) says.",
-    "The number 2 belongs to the difference quotient and not to f(x).",
+    "The number 2 belongs to the difference quotient rather than to f(x).",
   ),
 ]);

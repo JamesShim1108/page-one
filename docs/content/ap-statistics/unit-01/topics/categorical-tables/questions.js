@@ -59,7 +59,7 @@ export const bank = build("1.3", [
     "same-information",
     4,
     "easy",
-    "In a sample of 40 phones, 14 had a cracked screen. Which statement describes this correctly?",
+    "In a sample of 40 phones, 14 had a cracked screen. Which of the following statements describes this correctly?",
     [
       ["35% of the phones in the sample had a cracked screen.", null],
       ["14% of the phones in the sample had a cracked screen.", "14 is the count."],
@@ -77,7 +77,7 @@ export const bank = build("1.3", [
     "comparing",
     4,
     "medium",
-    "Which statement about the two schools is correct?",
+    "Which of the following statements about the two schools is correct?",
     [
       [
         "Clubs are more common at South, because 210 is greater than 180.",
@@ -92,7 +92,7 @@ export const bank = build("1.3", [
     ],
     "A",
     "180 ÷ 600 = 0.30, and 210 ÷ 1,000 = 0.21.",
-    "“More common” is about the share and not the count.",
+    "“More common” is about the share rather than the count.",
     clubs,
   ),
   question(
@@ -118,7 +118,7 @@ export const bank = build("1.3", [
     [
       [
         "The proportion of students who ride at each school",
-        "A proportion does not tell you how many seats are needed.",
+        "A proportion does not indicate how many seats are needed.",
       ],
       ["The ratio of the two schools’ sizes", "This does not say who rides."],
       ["The proportion of students who do not ride", "Seats are needed for riders."],

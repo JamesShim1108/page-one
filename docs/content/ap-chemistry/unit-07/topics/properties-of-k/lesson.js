@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.6", {
-  summary: "Change the equation, and K changes with it, by three simple rules.",
+  summary:
+    "How K changes when an equation is reversed, multiplied, or combined with another.",
   minutes: 6,
   learningGoals: [
     "7.6.A Represent a multistep process with an overall equilibrium expression, using the constituent K expressions for each individual reaction.",

@@ -3,7 +3,7 @@ import { image, section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.6", {
   summary:
-    "Carnegie owned the mines, the ships, and the mills. Rockefeller owned the competition. How a few companies came to control whole industries.",
+    "How business leaders such as Carnegie and Rockefeller consolidated industries, and how the public and government responded.",
   minutes: 10,
   goals: [
     "Explain vertical and horizontal integration, trusts, and holding companies.",

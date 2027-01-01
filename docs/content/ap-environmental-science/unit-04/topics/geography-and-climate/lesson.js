@@ -1,7 +1,7 @@
 import { image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.8", {
-  summary: "How mountains and oceans give neighbors very different weather.",
+  summary: "How mountains and oceans affect regional climate.",
   minutes: 8,
   learningGoals: [
     "ENG-2.B Describe how the Earth’s geography affects weather and climate.",

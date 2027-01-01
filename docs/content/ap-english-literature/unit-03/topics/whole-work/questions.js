@@ -5,7 +5,7 @@ export const bank = build("3.5", [
     "prompt",
     7,
     "easy",
-    "What does “the work as a whole” ask you to do in the third essay?",
+    "What does the phrase “the work as a whole” require in the literary argument essay?",
     [
       [
         "Summarize the plot in order from the beginning to the end",
@@ -38,19 +38,16 @@ export const bank = build("3.5", [
     ],
     "C",
     "It names a person, an object, and an action, and it could come only from A Doll’s House.",
-    "Ask whether someone who had not read the work could have written the sentence.",
+    "Determine whether someone who had not read the work could have written the sentence.",
   ),
   question(
     "reasoning",
     7,
     "easy",
-    "How can you tell that an essay has a line of reasoning?",
+    "What indicates that an essay has a line of reasoning?",
     [
       ["Its paragraphs could not trade places without a loss.", null],
-      [
-        "Each of its paragraphs has the same length.",
-        "Length has nothing to do with it.",
-      ],
+      ["Each of its paragraphs has the same length.", "Length is unrelated to it."],
       [
         "It names at least one literary device in every paragraph.",
         "Naming devices is not reasoning.",
@@ -107,7 +104,7 @@ export const bank = build("3.5", [
     ],
     "A",
     "It says what the dress means. The other sentences give facts from the plot.",
-    "Commentary is the part that you could not look up in the book.",
+    "Commentary is the part that cannot be found in the book itself.",
   ),
   question(
     "reasoning",
@@ -128,7 +125,7 @@ export const bank = build("3.5", [
     ],
     "A",
     "“Because” ties the new point to the last one, so the argument moves forward.",
-    "Look for the sentence that needs the paragraph before it.",
+    "Identify the sentence that needs the paragraph before it.",
   ),
   question(
     "evidence",
@@ -171,7 +168,7 @@ export const bank = build("3.5", [
       ],
       [
         "Mary Shelley wrote Frankenstein when she was very young, and this explains the strong feelings in it.",
-        "This is about the author and not about the meaning of the novel.",
+        "This concerns the author rather than the meaning of the novel.",
       ],
     ],
     "B",

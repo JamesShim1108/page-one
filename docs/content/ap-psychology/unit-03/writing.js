@@ -4,14 +4,14 @@ import { frq } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "AAQ: Praise and hard puzzles",
-    headline: "Read a study of praise, and decide what it does and does not show.",
+    headline: "Analyze a study of praise, and determine which conclusions it supports.",
     kind: "Article Analysis Question",
     prompt:
       "Read the summary of a study, and answer all six parts. This study was invented for practice. It is not a real publication.",
     blocks: [
       [
         "Introduction",
-        "Teachers often praise children who do well. The researchers wanted to know whether the kind of praise affects how long children keep trying when a task becomes difficult.",
+        "Teachers often praise children who do well. The researchers wanted to know whether the type of praise affects how long children keep trying when a task becomes difficult.",
       ],
       [
         "Participants",
@@ -32,7 +32,7 @@ export const writingQuizzes = [
         ask: "Identify the research method used in the study.",
         points: [["Research method", "Earn the point for an experiment."]],
         answer:
-          "The study is an experiment. The researchers controlled the kind of praise and assigned the children to groups at random.",
+          "The study is an experiment. The researchers controlled the type of praise and assigned the children to groups at random.",
         review: ["3.1", "two-designs", "Research designs"],
       },
       {
@@ -54,7 +54,7 @@ export const writingQuizzes = [
         points: [
           [
             "Meaning of the statistic",
-            "Earn the point for saying that the difference in mean time, 9.8 and 6.1 minutes, is unlikely to be due to chance alone.",
+            "Earn the point for stating that the difference in mean time, 9.8 and 6.1 minutes, is unlikely to be due to chance alone.",
           ],
         ],
         answer:
@@ -109,8 +109,8 @@ export const writingQuizzes = [
       "In (f), you can also argue that one finding refutes a simple view of praise as a reinforcer. Children who were told that they were smart did not work longer than those who were told only that they had finished.",
     errors: [
       "Calling the study a correlational study in part (a). Random assignment makes it an experiment.",
-      "Writing “effort” as the operational definition in part (b) without saying how it was measured.",
-      "Saying that “significant” means large or important in part (c).",
+      "Writing “effort” as the operational definition in part (b) without explaining how it was measured.",
+      "Stating that “significant” means large or important in part (c).",
       "Defining positive reinforcement in part (f) without using a result.",
     ],
   }),

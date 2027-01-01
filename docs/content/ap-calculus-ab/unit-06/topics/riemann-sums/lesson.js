@@ -16,7 +16,8 @@ const pieces = {
 };
 
 export const lesson = build("6.2", {
-  summary: "How to estimate the area under a curve with rectangles and trapezoids.",
+  summary:
+    "How to approximate the area under a curve with Riemann sums and trapezoidal sums.",
   minutes: 13,
   learningGoals: [
     "LIM-5.A Approximate a definite integral using geometric and numerical methods.",
@@ -53,7 +54,7 @@ export const lesson = build("6.2", {
         "The exact area is 9. Move the slider and watch the sum climb toward it. With 3 rectangles, the heights are 0, 1, and 4, so the sum is 1 · 0 + 1 · 1 + 1 · 4 = 5. With 30, it is already above 8.5.",
         "The strips do not need the same width. When you work from a table, find each width by subtracting, and multiply each width by its own height.",
         table(
-          "Speed of a runner (made up for practice)",
+          "Speed of a runner (hypothetical data)",
           ["t (seconds)", "0", "2", "5", "6"],
           [["v(t) (meters per second)", "4", "6", "7", "5"]],
         ),

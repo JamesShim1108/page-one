@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Infinite Sequences and Series",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up infinitely many terms: find out which series converge, how close a partial sum is, and how to write functions as power series.",
+    "description": "Determine whether infinite series converge, bound the error of partial sums, and represent functions as power series.",
     "quizzes": [
       {
         "id": "calcbc-10-practice",
@@ -248,7 +248,7 @@
       "title": "Defining Convergent and Divergent Infinite Series",
       "period": "Unit 10",
       "status": "ready",
-      "summary": "Can you add forever and still get a finite number? Sometimes. Watch the running total."
+      "summary": "How the limit of the partial sums determines whether an infinite series converges."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Representing Functions as Power Series",
     "period": "Unit 10",
     "status": "ready",
-    "summary": "Do not start from zero. Take a series that you know, and change it."
+    "summary": "How to derive new power series from known series."
   },
   "framework": null,
-  "contentRevision": "d4a3041d74689740",
+  "contentRevision": "f5408d3a4fa7254d",
   "questions": [
     {
       "id": "calcbc-10-15-q01",
@@ -332,7 +332,7 @@
       "choiceExplanations": [
         "This is 1/(1 − x).",
         "This is e^(−x).",
-        "Replace x with −x. Do not change the sign of the whole series.",
+        "Replace x with −x. Do not change the sign of the entire series.",
         "Put −x in for x in 1/(1 − x)."
       ],
       "nearMissIndex": 0,
@@ -421,7 +421,7 @@
       "explanation": "The derivative of (1 − x)^(−1) is (1 − x)^(−2), and the derivative of xⁿ is nxⁿ⁻¹.",
       "choiceExplanations": [
         "The power n comes down in front.",
-        "Differentiate the left side too.",
+        "Differentiate the left side as well.",
         "The chain rule gives another minus sign.",
         "The derivative of (1 − x)^(−1) is (1 − x)^(−2), and the derivative of xⁿ is nxⁿ⁻¹."
       ],
@@ -448,10 +448,10 @@
         "x − x³ + x⁵/2"
       ],
       "correctAnswer": 1,
-      "explanation": "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+      "explanation": "Integrate 1 − t² + t⁴/2 to obtain x − x³/3 + x⁵/10.",
       "choiceExplanations": [
         "This is e^(−x²). Integrate it.",
-        "Integrate 1 − t² + t⁴/2 to get x − x³/3 + x⁵/10.",
+        "Integrate 1 − t² + t⁴/2 to obtain x − x³/3 + x⁵/10.",
         "This is the integral of e^(−t).",
         "Divide by the new power each time."
       ],

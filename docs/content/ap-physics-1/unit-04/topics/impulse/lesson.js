@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary:
-    "To stop, you have to lose all your momentum. You get to choose how long it takes.",
+  summary: "How impulse equals the change in momentum of an object.",
   minutes: 9,
   learningGoals: [
     "4.2.A Describe the impulse delivered to an object or system.",

@@ -440,7 +440,7 @@ export const bank = {
       choiceExplanations: [
         "Keynes predicted trouble, and Germany instead suffered inflation and depression.",
         "Hyperinflation in 1923 and the Great Depression helped the Nazis gain support, as Keynes had warned that economic ruin could breed extremism.",
-        "The Russian Revolution took place two years before Keynes wrote, so it cannot confirm his prediction.",
+        "The Russian Revolution occurred two years before Keynes wrote, so it cannot confirm his prediction.",
         "The mandates governed former Ottoman and German colonial lands and do not bear on Keynes's warning.",
       ],
       nearMissIndex: 2,

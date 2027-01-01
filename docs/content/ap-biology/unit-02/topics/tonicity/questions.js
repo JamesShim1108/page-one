@@ -21,7 +21,7 @@ export const bank = build("2.7", [
     "easy",
     "A red blood cell is placed in a hypertonic solution. What happens?",
     [
-      ["Water enters, and the cell bursts.", "This happens in a hypotonic solution."],
+      ["Water enters, and the cell bursts.", "This occurs in a hypotonic solution."],
       ["Water leaves, and the cell shrinks.", null],
       ["Nothing happens to the cell.", "This is what an isotonic solution does."],
       ["Salt leaves, and the cell swells.", "Water moves, and the cell shrinks."],
@@ -34,7 +34,7 @@ export const bank = build("2.7", [
     "water-potential",
     5,
     "easy",
-    "Cell A has a water potential of −4 bars, and cell B, beside it, has −9 bars. Which way does water move?",
+    "Cell A has a water potential of −4 bars, and cell B, beside it, has −9 bars. In which direction does water move?",
     [
       ["From B to A", "−9 is lower than −4, and water moves to the lower one."],
       ["It does not move.", "There is a difference, so there is net movement."],
@@ -73,7 +73,7 @@ export const bank = build("2.7", [
     ],
     "B",
     "There was no change in mass, so there was no net movement of water.",
-    "Look for zero.",
+    "Identify zero.",
     potato,
   ),
   question(
@@ -100,7 +100,7 @@ export const bank = build("2.7", [
     [
       ["−11 bars", "This subtracts the pressure. It should be added."],
       ["+5 bars", "The sum of −8 and +3 is negative."],
-      ["−24 bars", "The two are added and not multiplied."],
+      ["−24 bars", "The two are added rather than multiplied."],
       ["−5 bars", null],
     ],
     "A",
@@ -126,7 +126,7 @@ export const bank = build("2.7", [
     "tonicity",
     6,
     "hard",
-    "A wilted plant is watered, and an hour later it stands up. Which explanation is best?",
+    "A wilted plant is watered, and an hour later it stands up. Which explanation is most accurate?",
     [
       [
         "Water dissolved the cell walls, so the stems became softer and could bend up.",

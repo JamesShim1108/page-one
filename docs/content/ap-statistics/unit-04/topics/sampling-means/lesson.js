@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary:
-    "One apple may weigh anything. The mean of 36 apples is much easier to predict.",
+  summary: "How to describe the sampling distribution of a sample mean.",
   minutes: 8,
   learningGoals: [
     "4.1.A Calculate the mean and standard deviation of a sampling distribution of a sample mean.",

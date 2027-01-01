@@ -47,7 +47,7 @@ export const bank = build("2.10", [
     ],
     "B",
     "Every cell must make proteins.",
-    "Look for the one with no membrane.",
+    "Identify the one with no membrane.",
   ),
   question(
     "evidence",
@@ -59,13 +59,13 @@ export const bank = build("2.10", [
       ["They are found in animal cells.", "This does not show where they came from."],
       [
         "They make ATP for the cell.",
-        "This is what they do and not where they came from.",
+        "This is what they do rather than where they came from.",
       ],
       ["They are surrounded by cytosol.", "So is every organelle."],
     ],
     "C",
     "Bacteria also have circular DNA.",
-    "Look for a trait that bacteria share.",
+    "Identify a trait that bacteria share.",
   ),
   question(
     "evidence",
@@ -93,14 +93,14 @@ export const bank = build("2.10", [
     "evidence",
     6,
     "medium",
-    "Which claim about mitochondria and chloroplasts do the data support?",
+    "Which of the following claims about mitochondria and chloroplasts do the data support?",
     [
       [
         "They came from the same bacterium at the same time.",
         "Their closest matches are different.",
       ],
       ["They share no genes with any bacteria.", "Each is a close match to one kind."],
-      ["They came from two different kinds of bacteria.", null],
+      ["They came from two different types of bacteria.", null],
       [
         "They were made by the plant when it needed energy.",
         "The genes point outside of the plant.",
@@ -160,7 +160,7 @@ export const bank = build("2.10", [
     "evidence",
     6,
     "hard",
-    "Some antibiotics stop bacterial ribosomes and do not affect the ribosomes in human cytosol. In high doses, they can harm human mitochondria. Why does this support endosymbiosis?",
+    "Some antibiotics inhibit bacterial ribosomes but do not affect the ribosomes in human cytosol. In high doses, these antibiotics can harm human mitochondria. Why does this support endosymbiosis?",
     [
       ["Mitochondria have no ribosomes, as bacteria do not.", "Both have ribosomes."],
       ["The ribosomes of mitochondria are like those of bacteria.", null],

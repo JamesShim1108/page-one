@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.8", {
   summary:
-    "When girls stay in school and women can earn, families change, and so does the whole population.",
+    "How changes in the education, employment, and status of women affect population patterns.",
   minutes: 6,
   learningGoals: [
     "2.8 (SPS-2.B) Explain how the changing role of females has demographic consequences in different parts of the world.",

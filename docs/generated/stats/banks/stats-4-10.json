@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Quantitative Data: Means",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Estimate and test means: one group, matched pairs, and two groups.",
+    "description": "Estimate and test means for one sample, matched pairs, and two independent samples.",
     "quizzes": [
       {
         "id": "stats-4-practice",
@@ -269,7 +269,7 @@
       "title": "Sampling Distributions for Sample Means",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "One apple may weigh anything. The mean of 36 apples is much easier to predict."
+      "summary": "How to describe the sampling distribution of a sample mean."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -300,10 +300,10 @@
     "title": "Carrying Out a Test for the Difference Between Two Population Means",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "This is the last test for means. If you can do this one, you can do the others."
+    "summary": "How to carry out a test for a difference in means."
   },
   "framework": null,
-  "contentRevision": "de567c21d227f175",
+  "contentRevision": "108d4d1f09088735",
   "questions": [
     {
       "id": "stats-4-10-q01",
@@ -321,7 +321,7 @@
       "correctAnswer": 1,
       "explanation": "t = (6 − 0)/2.4 = 2.5.",
       "choiceExplanations": [
-        "This divides the wrong way.",
+        "This inverts the division.",
         "t = (6 − 0)/2.4 = 2.5.",
         "This subtracts.",
         "This multiplies."
@@ -384,7 +384,7 @@
         "The p-value is computed as if the population means were equal.",
         "It may be small if the samples are large.",
         "It is evidence against H₀.",
-        "The p-value says nothing about this."
+        "The p-value does not address this."
       ],
       "nearMissIndex": 1,
       "distinguisher": "Start with “If the means were equal…”",
@@ -412,7 +412,7 @@
       "explanation": "SE = √(100/50 + 100/50) = √4 = 2, so t = 5/2 = 2.5.",
       "choiceExplanations": [
         "This divides 5 by 10.",
-        "This leaves out the sample sizes.",
+        "This omits the sample sizes.",
         "SE = √(100/50 + 100/50) = √4 = 2, so t = 5/2 = 2.5.",
         "This uses the standard error of only one group."
       ],
@@ -549,11 +549,11 @@
         "It is exactly 0.02 wide"
       ],
       "correctAnswer": 2,
-      "explanation": "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that leaves out 0.",
+      "explanation": "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that omits 0.",
       "choiceExplanations": [
-        "This would go with a p-value above 0.05.",
+        "This would correspond to a p-value above 0.05.",
         "The center is x̄₁ − x̄₂.",
-        "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that leaves out 0.",
+        "For a two-sided test with α = 0.05, rejecting H₀ matches a 95% interval that omits 0.",
         "The p-value does not give the width."
       ],
       "nearMissIndex": 0,
@@ -571,7 +571,7 @@
       "concept": "output",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "In an experiment, 70 students are assigned at random to study with or without music. The p-value is 0.004, and the mean score is lower with music. Which conclusion is justified?",
+      "prompt": "In an experiment, 70 students are assigned at random to study with or without music. The p-value is 0.004, and the mean score is lower with music. Which of the following conclusions is justified?",
       "choices": [
         "There is convincing evidence that music lowered the mean score",
         "Music is linked to lower scores, but nothing can be said about cause",
@@ -584,7 +584,7 @@
         "The p-value is small, and the random assignment makes music the likely cause for students like these.",
         "Random assignment allows a claim about cause.",
         "Liking music was not measured.",
-        "The result is about means."
+        "The result concerns means."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What does random assignment allow you to say?",

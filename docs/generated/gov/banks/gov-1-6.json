@@ -4,12 +4,12 @@
     "id": "gov",
     "title": "AP U.S. Government and Politics",
     "shortTitle": "AP U.S. Government",
-    "description": "See how the Constitution divides power, and why people still argue about where the lines are.",
+    "description": "Examine how the Constitution divides power and why the limits of that power remain contested.",
     "status": "ready",
     "period": "Power, rights, and participation",
     "subject": "Social sciences",
     "order": 11,
-    "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for."
+    "previewDescription": "Analyze the foundational documents, compare Supreme Court cases, and practice the arguments required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Foundations of American Democracy",
     "period": "AP Exam weighting 15–22%",
     "status": "ready",
-    "description": "Meet the ideals, the bargains, and the arguments behind the Constitution, and see how power is divided between the nation and the states.",
+    "description": "Examine the ideals, compromises, and debates behind the Constitution, and the division of power between the national government and the states.",
     "quizzes": [
       {
         "id": "gov-1-practice",
@@ -193,7 +193,7 @@
       "title": "Ideals of Democracy",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Four ideas under the whole system, and the documents that state them."
+      "summary": "The democratic ideals of the U.S. system, as expressed in the Declaration of Independence and the Constitution."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -224,10 +224,10 @@
     "title": "Principles of American Government",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Three branches that need one another and can stop one another."
+    "summary": "How separation of powers and checks and balances limit each branch of government."
   },
   "framework": null,
-  "contentRevision": "15ae05dd0c04bbc7",
+  "contentRevision": "90ccfcdf84f63f09",
   "questions": [
     {
       "id": "gov-1-6-q01",
@@ -235,7 +235,7 @@
       "concept": "two-ideas",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "The president vetoes a bill. Which principle does this show?",
+      "prompt": "The president vetoes a bill. Which principle does this illustrate?",
       "choices": [
         "Federalism",
         "Popular sovereignty",
@@ -246,7 +246,7 @@
       "explanation": "One branch is limiting the action of another.",
       "choiceExplanations": [
         "This divides power between the nation and the states.",
-        "This is about power coming from the people.",
+        "This concerns power coming from the people.",
         "One branch is limiting the action of another.",
         "This is a power of the courts."
       ],
@@ -335,13 +335,13 @@
       "correctAnswer": 1,
       "explanation": "The senators are guarding the power of their own office, just as Madison expected.",
       "choiceExplanations": [
-        "This is a check by voters and not by one official’s ambition against another’s.",
+        "This is a check by voters rather than by one official’s ambition against another’s.",
         "The senators are guarding the power of their own office, just as Madison expected.",
         "This is a reserved power and does not involve two branches.",
         "Here, no ambition is being set against another."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for officials who defend their own branch against another.",
+      "distinguisher": "Identify officials who defend their own branch against another.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -362,7 +362,7 @@
       "concept": "effects",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "An environmental group fails to get a bill through Congress. It then sues in federal court and asks its state to pass a law. What does this show?",
+      "prompt": "An environmental group’s bill fails to pass Congress. It then sues in federal court and asks its state to pass a law. What does this demonstrate?",
       "choices": [
         "The system gives groups many access points to influence policy.",
         "The system lets groups pass laws without elected officials.",
@@ -396,8 +396,8 @@
       "choices": [
         "The official is removed, because a majority of senators voted to convict.",
         "The official is removed, because impeachment by the House removes from office.",
-        "The official stays in office, because conviction needs a two-thirds vote.",
-        "The official stays in office until the Supreme Court reviews the case."
+        "The official remains in office, because conviction needs a two-thirds vote.",
+        "The official remains in office until the Supreme Court reviews the case."
       ],
       "correctAnswer": 2,
       "explanation": "Two-thirds of 100 is at least 67 votes.",
@@ -438,7 +438,7 @@
         "Neither branch can complete a treaty by itself."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for one job that needs two branches.",
+      "distinguisher": "Identify one job that needs two branches.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -452,7 +452,7 @@
       "concept": "federalist-51",
       "difficulty": "hard",
       "skill": "source-analysis",
-      "prompt": "Madison wrote that a government must first be able to control the governed, “and in the next place oblige it to control itself.” Which feature is meant to do the second job?",
+      "prompt": "Madison wrote that a government must first be able to control the governed, “and in the next place oblige it to control itself.” Which feature is intended to accomplish the second task?",
       "choices": [
         "The power of Congress to tax the people",
         "The division of Congress into two houses",

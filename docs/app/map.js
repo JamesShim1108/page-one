@@ -13,10 +13,10 @@ const markers = (block) =>
 export function renderMap(block) {
   const kinds = [...new Set(block.routes.map((route) => route.sea))];
   return `<figure class="route-map" data-route-map='${esc(JSON.stringify(block.places.map(({ name, clue }) => ({ name, clue }))))}'>
-    <div class="route-map-head"><p>${esc(block.title)}</p><button type="button" class="btn secondary" data-map-quiz>Quiz me</button></div>
+    <div class="route-map-head"><p>${esc(block.title)}</p><button type="button" class="btn secondary" data-map-quiz>Start map quiz</button></div>
     <svg viewBox="0 0 ${block.width} ${block.height}" role="group" aria-label="${esc(block.alt)}"><path class="map-land" d="${esc(block.land)}"/>${block.routes.map((route) => `<path class="map-route ${route.sea ? "is-sea" : ""}" d="${esc(route.path)}"><title>${esc(route.label)}</title></path>`).join("")}${markers(block)}</svg>
     <p class="route-map-key">${kinds.map((sea) => `<span class="${sea ? "is-sea" : ""}">${sea ? "Sea route" : "Overland route"}</span>`).join("")}</p>
-    <div class="route-map-panel" data-map-panel aria-live="polite"><p>Tap a place to see why it mattered.</p></div>
+    <div class="route-map-panel" data-map-panel aria-live="polite"><p>Select a place to see its significance.</p></div>
     <figcaption>${esc(block.caption)}</figcaption>
   </figure>`;
 }
@@ -48,8 +48,8 @@ function ask(map) {
   if (index === undefined) {
     map.classList.remove("is-quiz");
     mark(map, -1);
-    panel.innerHTML = `<p><strong>${game.right} of ${game.order.length} on the first try.</strong> ${game.right === game.order.length ? "You know this map." : "Tap the places you missed, then try once more."}</p>`;
-    map.querySelector("[data-map-quiz]").textContent = "Quiz me again";
+    panel.innerHTML = `<p><strong>${game.right} of ${game.order.length} on the first try.</strong> ${game.right === game.order.length ? "You identified every place on this map." : "Review the places you missed, and then try again."}</p>`;
+    map.querySelector("[data-map-quiz]").textContent = "Repeat the quiz";
     return;
   }
   const others = shuffled(

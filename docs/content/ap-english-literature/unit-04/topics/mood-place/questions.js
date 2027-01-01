@@ -40,7 +40,7 @@ export const bank = build("4.2", [
     ],
     "C",
     "Each of these adjectives takes something away: brightness, light, sound, and hope.",
-    "Which words would you leave out if you wanted a happy scene?",
+    "Which words would you omit if you wanted a happy scene?",
     u,
   ),
   question(
@@ -59,7 +59,7 @@ export const bank = build("4.2", [
     ],
     "D",
     "“With the first glimpse of the building, a sense of insufferable gloom pervaded my spirit.” The place acts on him at once.",
-    "Look at the words just before “insufferable gloom.”",
+    "Consider the words just before “insufferable gloom.”",
     u,
   ),
   question(
@@ -92,7 +92,7 @@ export const bank = build("4.2", [
     [
       [
         "It shows that he is bored by the empty country and would much prefer to be living in a city.",
-        "He is disturbed and not bored.",
+        "He is disturbed rather than bored.",
       ],
       [
         "It proves that he has made the whole journey up in his mind, together with the house and its owner.",
@@ -185,11 +185,11 @@ export const bank = build("4.2", [
       ],
       [
         "That the story will turn out to be about cooking",
-        "The kitchen tells us about her and not about the subject.",
+        "The kitchen tells us about her rather than about the subject.",
       ],
     ],
     "C",
-    "The place a character lives in is a kind of evidence. Here, two details pull against each other, and the gap between them is the character.",
+    "The place a character lives in is a type of evidence. Here, two details pull against each other, and the gap between them is the character.",
     "What do the clean floor and the closed letters have in common?",
   ),
   question(
@@ -245,7 +245,7 @@ export const bank = build("4.2", [
     ],
     "A",
     "It picks one word, “unrelieved,” and thinks about what is missing. We often like a gloomy scene. This one refuses to be liked.",
-    "Which sentence tells you something that you had not noticed?",
+    "Which sentence indicates something that you had not noticed?",
     u,
   ),
 ]);

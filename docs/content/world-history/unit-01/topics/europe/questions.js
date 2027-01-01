@@ -102,7 +102,7 @@ export const bank = {
         "Landholding, education, and political influence show economic and social roles beyond worship.",
       ],
       nearMissIndex: 1,
-      distinguisher: "Look for economic, educational, or political roles.",
+      distinguisher: "Identify economic, educational, or political roles.",
     },
     {
       id: "world-1-6-q4",
@@ -110,7 +110,8 @@ export const bank = {
       concept: "europe-faith",
       difficulty: "Apply",
       skill: "developments",
-      prompt: "Which statement best describes religious life in medieval Europe?",
+      prompt:
+        "Which of the following statements best describes religious life in medieval Europe?",
       choices: [
         "Christianity dominated, and Jewish and Muslim communities enjoyed fully equal legal rights everywhere",
         "Christianity dominated, while Jewish and Muslim communities faced both exchange and persecution",
@@ -128,7 +129,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Christianity's dominance is right, but minorities faced legal restrictions and expulsions.",
+        "The reference to Christianity's dominance is accurate, but minorities faced legal restrictions and expulsions.",
         "Christian institutions were central, and minority communities contributed to trade and learning while facing restrictions and violence.",
         "Christianity remained the majority religion; Muslim rule existed in parts of Iberia.",
         "Christian beliefs shaped work, holidays, law, and family life.",
@@ -248,7 +249,8 @@ export const bank = {
       difficulty: "Apply",
       skill: "connections",
       reasoning: "continuity",
-      prompt: "Which statement best describes early Renaissance humanism?",
+      prompt:
+        "Which of the following statements best describes early Renaissance humanism?",
       choices: [
         "Humanism began in the monasteries of Ethiopia and spread to Italy",
         "Humanism ended the influence of universities across Europe",
@@ -684,7 +686,7 @@ export const bank = {
       skill: "connections",
       reasoning: "comparison",
       prompt:
-        "Which statement best explains the passage's claim that European kings were weaker than Chinese or Islamic rulers?",
+        "Which of the following statements best explains the passage's claim that European kings were weaker than Chinese or Islamic rulers?",
       choices: [
         "European kings commanded no armies of their own and relied on mercenaries",
         "Europe produced no agricultural surplus that rulers could tax",

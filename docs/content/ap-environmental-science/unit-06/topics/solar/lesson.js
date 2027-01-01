@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.8", {
   summary:
-    "The sun can warm a floor, heat a tank, or push electrons through a wire. These are three different systems.",
+    "How passive solar, active solar, and photovoltaic systems use energy from the sun.",
   minutes: 6,
   learningGoals: [
     "ENG-3.J Describe the use of solar energy in power generation.",

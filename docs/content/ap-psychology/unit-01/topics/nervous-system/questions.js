@@ -63,7 +63,7 @@ export const bank = build("1.2", [
     ],
     "B",
     "Voluntary movement of skeletal muscles is the job of the somatic nervous system.",
-    "Ask whether the person chose the action. Chosen movements are somatic.",
+    "Determine whether the person chose the action. Chosen movements are somatic.",
   ),
   question(
     "sympathetic-and-parasympathetic",
@@ -108,7 +108,7 @@ export const bank = build("1.2", [
     ],
     "A",
     "The parasympathetic branch slows the heart as the body recovers from arousal.",
-    "Look for the drop back toward resting level, not the climb.",
+    "Identify the drop back toward resting level, not the climb.",
     heartTable,
   ),
   question(
@@ -136,7 +136,7 @@ export const bank = build("1.2", [
     "sympathetic-and-parasympathetic",
     1,
     "medium",
-    "Coach Ruiz tells players not to eat a large meal right before a championship game. Which fact best supports this advice?",
+    "Coach Ruiz tells players not to eat a large meal immediately before a championship game. Which fact best supports this advice?",
     [
       [
         "Parasympathetic activity widens the pupils",

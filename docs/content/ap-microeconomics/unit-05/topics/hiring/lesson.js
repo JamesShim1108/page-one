@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sketch, table } from "../../../
 
 export const lesson = build("5.3", {
   summary:
-    "Hire one more? Compare two numbers. Buy a machine or hire a person? Compare two fractions.",
+    "How firms choose the profit-maximizing and cost-minimizing quantities of inputs.",
   minutes: 11,
   learningGoals: [
     "PRD-4.C Define a perfectly competitive factor market, and explain and calculate how many units of a factor a firm uses and in which combination.",

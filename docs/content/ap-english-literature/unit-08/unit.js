@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 36–45% with Units 2 and 5",
   status: "ready",
   description:
-    "Read Frost, McKay, Blake, and Donne. Find where a pattern breaks, follow a strange comparison to its end, and leave room for a second reading.",
+    "Read Frost, McKay, Blake, and Donne. Identify breaks in a pattern, analyze conceits, and develop interpretations that account for ambiguity.",
   quizzes: [
     {
       id: "lit-8-practice",

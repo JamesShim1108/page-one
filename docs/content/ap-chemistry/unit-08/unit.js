@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 11–15%",
   status: "ready",
   description:
-    "Put a number on acidity, titrate, build buffers, and explain why one proton leaves easily and another does not.",
+    "Calculate pH, analyze titrations and buffers, and relate acid strength to molecular structure.",
   quizzes: [
     {
       id: "chem-8-practice",

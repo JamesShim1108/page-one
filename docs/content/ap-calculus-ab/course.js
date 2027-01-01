@@ -7,11 +7,11 @@ export const course = {
   title: "AP Calculus AB",
   shortTitle: "AP Calculus AB",
   description:
-    "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
   status: "ready",
   period: "Limits, derivatives, and integrals",
   subject: "Math",
   order: 5,
   previewDescription:
-    "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks.",
+    "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam.",
 };

@@ -20,11 +20,14 @@ export const bank = build("4.5", [
     "easy",
     "Before a race, Imani thinks, “I have trained for this, and I can finish it.” What does her thought show?",
     [
-      ["High self-esteem", "This is a judgment of overall worth and not of one task."],
-      ["High agreeableness", "This is about being kind and cooperative."],
+      [
+        "High self-esteem",
+        "This is a judgment of overall worth rather than of one task.",
+      ],
+      ["High agreeableness", "This concerns being kind and cooperative."],
       [
         "Reciprocal determinism",
-        "This is about how thoughts, behavior, and environment affect each other.",
+        "This concerns how thoughts, behavior, and environment affect each other.",
       ],
       ["High self-efficacy", null],
     ],
@@ -38,10 +41,10 @@ export const bank = build("4.5", [
     "easy",
     "Chloe plans her week in advance, turns in work early, and keeps her promises. On which Big Five trait would she most likely score high?",
     [
-      ["Openness to experience", "This is about curiosity and new ideas."],
+      ["Openness to experience", "This concerns curiosity and new ideas."],
       ["Conscientiousness", null],
-      ["Extraversion", "This is about energy around other people."],
-      ["Emotional stability", "This is about being calm and secure."],
+      ["Extraversion", "This concerns energy around other people."],
+      ["Emotional stability", "This concerns being calm and secure."],
     ],
     "A",
     "She is organized and dependable.",
@@ -72,13 +75,13 @@ export const bank = build("4.5", [
     ],
     "D",
     "His thoughts affect his behavior, his behavior changes his environment, and the environment affects his thoughts.",
-    "Look for influence that comes back to where it started.",
+    "Identify influence that comes back to where it started.",
   ),
   question(
     "big-five",
     3,
     "medium",
-    "A psychologist uses factor analysis on answers to a questionnaire. Based on the table, which conclusion fits best?",
+    "A psychologist uses factor analysis on answers to a questionnaire. Based on the table, which of the following conclusions fits best?",
     [
       [
         "All four items measure one trait.",
@@ -108,7 +111,10 @@ export const bank = build("4.5", [
       ["His self-concept", null],
       ["His self-efficacy", "He is not saying that he can succeed at a task."],
       ["His locus of control", "He is not saying who controls what happens to him."],
-      ["His self-actualizing tendency", "This is a push to grow and not a description."],
+      [
+        "His self-actualizing tendency",
+        "This is a push to grow rather than a description.",
+      ],
     ],
     "B",
     "Self-concept is how a person sees himself or herself.",
@@ -142,7 +148,7 @@ export const bank = build("4.5", [
     "reciprocal",
     1,
     "medium",
-    "A shy teenager avoids parties. As a result, she gets little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
+    "A shy teenager avoids parties. As a result, she has little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
     [
       [
         "Trait theory",
@@ -152,7 +158,7 @@ export const bank = build("4.5", [
       ["Social-cognitive theory", null],
       [
         "Humanistic theory",
-        "It would look at whether she is accepted without conditions.",
+        "It would examine whether she is accepted without conditions.",
       ],
     ],
     "A",
@@ -163,7 +169,7 @@ export const bank = build("4.5", [
     "big-five",
     3,
     "medium",
-    "In a study, extraversion scores at age 20 and at age 50 have a correlation of +0.60. Which statement is best supported?",
+    "In a study, extraversion scores at age 20 and at age 50 have a correlation of +0.60. Which of the following statements is best supported?",
     [
       [
         "A person’s level of extraversion does not change at all after age 20.",
@@ -187,7 +193,7 @@ export const bank = build("4.5", [
     "the-self",
     2,
     "hard",
-    "A researcher wants to raise self-efficacy for math. Students are randomly assigned to solve either problems that slowly get harder or problems that are very hard from the start. What should she measure to test her idea most directly?",
+    "A researcher wants to raise self-efficacy for math. Students are randomly assigned to solve either problems that slowly become harder or problems that are very difficult from the start. What should she measure to test her idea most directly?",
     [
       ["How much the students like themselves as people", "This is self-esteem."],
       ["How sure the students are that they can solve new math problems", null],

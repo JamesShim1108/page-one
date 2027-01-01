@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -189,7 +189,7 @@
       "title": "Perception",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -212,10 +212,10 @@
     "title": "Retrieving Memories",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "How memories are brought back, why matching conditions help, and why testing yourself works."
+    "summary": "How memories are retrieved, and how context, state, and self-testing improve recall."
   },
   "framework": null,
-  "contentRevision": "35b6a0e8e98a0c62",
+  "contentRevision": "0d8cc1a849e528b6",
   "questions": [
     {
       "id": "psych-2-6-q01",
@@ -265,8 +265,8 @@
       "choiceExplanations": [
         "The place where she learned the speech serves as a retrieval cue.",
         "Her mood is not mentioned.",
-        "This is about her physical state and not the place.",
-        "This is about the benefit of practicing retrieval."
+        "This concerns her physical state rather than the place.",
+        "This concerns the benefit of practicing retrieval."
       ],
       "nearMissIndex": 2,
       "distinguisher": "A place is outside the body, so it is context. A state is inside.",
@@ -299,7 +299,7 @@
         "Copying does not require you to bring anything to mind."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Ask whether the information is in front of you. If it is, you are not retrieving.",
+      "distinguisher": "Determine whether the information is in front of you. If it is, you are not retrieving.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -343,7 +343,7 @@
       "concept": "matching-conditions",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Which statement is best supported by the table?",
+      "prompt": "Which of the following statements is best supported by the table?",
       "choices": [
         "Divers always recalled more words on land than underwater.",
         "Learning underwater led to better recall overall than learning on land did.",
@@ -398,7 +398,7 @@
       "skill": "research-methods",
       "prompt": "Researchers want to repeat the diving study but worry that switching places is tiring and could itself lower recall. Which change would best address this?",
       "choices": [
-        "Have divers who stay in one place briefly leave it and return before the test",
+        "Have divers who remain in one place briefly leave it and return before the test",
         "Test only the divers who both learned and recalled the words while on dry land",
         "Let each diver choose where to be tested",
         "Use a longer list of words for the divers who switch places"
@@ -462,7 +462,7 @@
         "Her mood is not involved.",
         "Metacognition is awareness of your own thinking, including what you know and do not know.",
         "She is not identifying an item that is in front of her.",
-        "This is about the last items in a list."
+        "This concerns the last items in a list."
       ],
       "nearMissIndex": 2,
       "distinguisher": "The quiz used retrieval. The judgment about her own knowledge is metacognition.",
@@ -495,7 +495,7 @@
         "Caffeine changes the body’s physical state, and the state matches at learning and at retrieval."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for something that changes the body itself.",
+      "distinguisher": "Identify something that changes the body itself.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -539,7 +539,7 @@
       "concept": "recall-and-recognition",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "Owen rereads his notes, finds that everything looks familiar, and feels ready. On a free-response test he can write very little. Which explanation is best?",
+      "prompt": "Owen rereads his notes, finds that everything looks familiar, and feels ready. On a free-response test he can write very little. Which explanation is most accurate?",
       "choices": [
         "He relied on recognition while studying, but the test required recall.",
         "He relied on recall while studying, but the test required recognition.",
@@ -552,7 +552,7 @@
         "Notes in view act as cues, so material feels known. A free-response question gives no such cues.",
         "This is the reverse. Seeing familiar notes is recognition.",
         "Reading and understanding notes requires more than sensory memory.",
-        "A room is a context, and the bigger problem is how he studied."
+        "A room is a context, and the larger problem is how he studied."
       ],
       "nearMissIndex": 3,
       "distinguisher": "A familiar feeling is evidence of recognition only.",

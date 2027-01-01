@@ -66,7 +66,10 @@ export const items = [
   choice("004", "inference", "medium", {
     stem: "A random sample of 250 of the 6,000 light bulbs made in one day at a factory includes 5 that are defective. Based on the sample, which is the best estimate of the number of defective bulbs made that day?",
     options: [
-      ["5", "This is the number in the sample and not in the whole day’s production."],
+      [
+        "5",
+        "This is the number in the sample rather than in the entire day’s production.",
+      ],
       ["24", "This is how many times as large the day’s production is as the sample."],
       ["300", "This uses 5% where the sample shows 5 out of 250, or 2%."],
       ["120", null],
@@ -84,12 +87,12 @@ export const items = [
       ],
       [
         "The trees that Researcher B measured were half as tall.",
-        "The margin of error depends on variation and sample size and not on the mean itself.",
+        "The margin of error depends on variation and sample size rather than on the mean itself.",
       ],
       ["Researcher B measured more trees than Researcher A did.", null],
       [
         "Researcher A made mistakes when measuring the trees.",
-        "Margin of error comes from sampling and not from mistakes in measuring.",
+        "Margin of error comes from sampling rather than from mistakes in measuring.",
       ],
     ],
     near: "A",
@@ -122,12 +125,12 @@ export const items = [
       ],
       [
         "The new warm-up caused every volunteer in the group to improve.",
-        "The result describes an average and not each swimmer.",
+        "The result describes an average rather than each swimmer.",
       ],
     ],
     near: "C",
     explanation:
-      "Random assignment supports a conclusion about cause. Because the swimmers were volunteers and not a random sample, the conclusion applies to swimmers like them.",
+      "Random assignment supports a conclusion about cause. Because the swimmers were volunteers rather than a random sample, the conclusion applies to swimmers like them.",
     verification: {
       kind: "study",
       design: { randomSample: false, randomAssignment: true },
@@ -147,10 +150,7 @@ export const items = [
       ["3x² + 9x − 10", null],
       ["3x² + 13x − 10", "This expands the product but does not subtract 4x."],
       ["3x² + 17x − 10", "This adds 4x, but the expression subtracts it."],
-      [
-        "3x² − 4x − 10",
-        "This leaves out the two middle terms of the product, 15x and −2x.",
-      ],
+      ["3x² − 4x − 10", "This omits the two middle terms of the product, 15x and −2x."],
     ],
     near: "B",
     explanation:
@@ -206,7 +206,7 @@ export const items = [
     near: "A",
     values: ["-(3 * 12) / 4", ["-3", "-1", "-9", "9"]],
     explanation:
-      "Three more roses cost 3 × $12 = $36. To make up for it, the gardener must buy 36/4 = 9 fewer tulips.",
+      "Three more roses cost 3 × $12 = $36. To compensate for it, the gardener must buy 36/4 = 9 fewer tulips.",
   }),
 
   // ---------- Right triangles and trigonometry ----------

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "The Living World: Ecosystems",
     "period": "AP Exam weighting 6–8%",
     "status": "ready",
-    "description": "See how species share resources, how matter cycles, and why energy runs out at the top of the food chain.",
+    "description": "Examine how species partition resources, how matter cycles through ecosystems, and why available energy decreases at higher trophic levels.",
     "quizzes": [
       {
         "id": "apes-1-practice",
@@ -236,7 +236,7 @@
         "Arrows show the direction of energy flow, from food to feeder.",
         "The arrow points toward the organism that is eating.",
         "This reverses the arrow.",
-        "The arrow shows feeding and not a benefit."
+        "The arrow shows feeding rather than a benefit."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Do not read the arrow as “eats.” Read it as “is eaten by.”",
@@ -264,9 +264,9 @@
       "explanation": "The increase in mice leads to more owls, which brings the number of mice back down.",
       "choiceExplanations": [
         "The change increases itself, so this is positive feedback.",
-        "The change increases itself, so this is positive feedback too.",
+        "The change increases itself, so this is positive feedback as well.",
         "The increase in mice leads to more owls, which brings the number of mice back down.",
-        "This is a disaster and a response, and not a feedback loop within the ecosystem."
+        "This is a disaster and a response, not a feedback loop within the ecosystem."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Negative feedback works against the original change.",
@@ -420,7 +420,7 @@
         "The effect passes down two levels: predators reduce herbivores, and producers recover.",
         "Wolves do not eat willows.",
         "Predation would lower the number of elk or keep them away.",
-        "Wolves are predators of elk and not competitors."
+        "Wolves are predators of elk rather than competitors."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Check that each arrow is a real feeding link and that the direction of change makes sense.",
@@ -437,7 +437,7 @@
       "concept": "chains-and-webs",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which statement explains why a food web with many links is often more stable than one with few?",
+      "prompt": "Which of the following statements explains why a food web with many links is often more stable than one with few?",
       "choices": [
         "Energy is recycled in a web with many links.",
         "No species can go extinct if there are enough links.",
@@ -467,7 +467,7 @@
       "concept": "feedback-loops",
       "difficulty": "hard",
       "skill": "concept-explanation",
-      "prompt": "As Arctic tundra warms, permafrost thaws and releases methane, a greenhouse gas that causes more warming. Which statement is correct?",
+      "prompt": "As Arctic tundra warms, permafrost thaws and releases methane, a greenhouse gas that causes more warming. Which of the following statements is correct?",
       "choices": [
         "This is negative feedback, because it harms the environment.",
         "This is negative feedback, because the area of permafrost shrinks.",
@@ -477,13 +477,13 @@
       "correctAnswer": 3,
       "explanation": "The result adds to the original change, so the loop is positive.",
       "choiceExplanations": [
-        "“Negative” describes a change that is reduced, and not a change that is bad.",
+        "“Negative” describes a change that is reduced, not a change that is bad.",
         "What matters is whether the warming itself is reduced or increased.",
         "Feedback loops can include nonliving parts.",
         "The result adds to the original change, so the loop is positive."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Judge the loop by its effect on the first change and not by whether it is good or bad.",
+      "distinguisher": "Judge the loop by its effect on the first change rather than by whether it is good or bad.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

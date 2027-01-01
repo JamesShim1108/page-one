@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary:
-    "Cash, bonds, and stocks are three ways to hold wealth. Each one gives you something and takes something away.",
+  summary: "How cash, bonds, and stocks differ in liquidity, return, and risk.",
   minutes: 9,
   learningGoals: [
     "MEA-3.A Define liquidity, rate of return, and risk, and explain how the price of existing bonds is related to interest rates.",

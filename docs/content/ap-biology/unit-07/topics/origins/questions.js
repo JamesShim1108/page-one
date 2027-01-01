@@ -26,7 +26,7 @@ export const bank = build("7.12", [
         "46 billion years",
         "This is ten times too long, and longer than the age of the universe.",
       ],
-      ["65 million years", "This is about when the large dinosaurs died out."],
+      ["65 million years", "This concerns when the large dinosaurs died out."],
     ],
     "D",
     "Rocks and meteorites both point to about 4.6 billion years.",
@@ -60,7 +60,7 @@ export const bank = build("7.12", [
     ],
     "C",
     "RNA may have stored information before DNA did.",
-    "The name of the idea tells you which molecule came first.",
+    "The name of the idea indicates which molecule came first.",
   ),
   question(
     "rna",
@@ -74,7 +74,7 @@ export const bank = build("7.12", [
       ["It contains thymine.", "It has uracil in its place."],
     ],
     "A",
-    "Some RNA molecules act as catalysts. One kind of molecule could have done both jobs before there were proteins.",
+    "Some RNA molecules act as catalysts. One type of molecule could have done both jobs before there were proteins.",
     "Before proteins, what could have done the work of enzymes?",
   ),
   question(
@@ -118,7 +118,7 @@ export const bank = build("7.12", [
     "test",
     3,
     "medium",
-    "In 1953, researchers put water, methane, ammonia, and hydrogen in a sealed glass system and passed sparks through it. After a week, they found amino acids. What did this test?",
+    "In 1953, researchers placed water, methane, ammonia, and hydrogen in a sealed glass system and passed sparks through it. After a week, they found amino acids. What did this test?",
     [
       ["Whether life can come from nothing", "No living thing was made."],
       [
@@ -161,11 +161,11 @@ export const bank = build("7.12", [
     [
       [
         "It shows that proteins came before RNA.",
-        "It would then be odd for RNA to do this job.",
+        "It would then be unusual for RNA to perform this function.",
       ],
       ["It supports the idea, since RNA can act as a catalyst.", null],
       [
-        "It has nothing to do with the hypothesis, which is about DNA.",
+        "It is unrelated to the hypothesis, which is about DNA.",
         "It bears directly on what RNA can do.",
       ],
       ["It shows that ribosomes are no longer needed.", "All cells need them."],
@@ -195,7 +195,7 @@ export const bank = build("7.12", [
       ["Living things had begun to release much more oxygen.", null],
     ],
     "A",
-    "Photosynthetic bacteria gave off oxygen. It reacted with iron, and in time it built up in the air.",
+    "Photosynthetic bacteria released oxygen. It reacted with iron, and in time it built up in the air.",
     "What gas is needed for rust, and what could have made it?",
   ),
 ]);

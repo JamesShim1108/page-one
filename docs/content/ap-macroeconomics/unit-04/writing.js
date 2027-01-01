@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(4, 1, {
     title: "A central bank and a small bank",
     headline:
-      "Read a balance sheet, calculate the expansion, and follow a policy to the price level.",
+      "Interpret a balance sheet, calculate the monetary expansion, and trace a policy to the price level.",
     kind: "Long question",
     prompt:
       "The country of Tessin has limited reserves and a required reserve ratio of 10%. Its economy has a recessionary gap. The table shows the balance sheet of Alder Bank. (The country, the bank, and the numbers are made up for practice.)",
@@ -89,12 +89,12 @@ export const writingQuizzes = [
         points: [
           [
             "Investment",
-            "Earn the point for saying that a lower rate raises investment, or other spending that people borrow for.",
+            "Earn the point for stating that a lower rate raises investment, or other spending that people borrow for.",
           ],
-          ["Aggregate demand", "Earn the point for saying that AD shifts right."],
+          ["Aggregate demand", "Earn the point for stating that AD shifts right."],
           [
             "Results",
-            "Earn the point for saying that real GDP and the price level both rise.",
+            "Earn the point for stating that real GDP and the price level both rise.",
           ],
         ],
         answer:
@@ -126,7 +126,7 @@ export const writingQuizzes = [
   }),
   frq(4, 2, {
     title: "Ample reserves in Norden",
-    headline: "Choose the right tool, and find a real interest rate.",
+    headline: "Select the appropriate policy tool, and calculate a real interest rate.",
     kind: "Short question",
     prompt:
       "The banking system of Norden has ample reserves. Inflation is higher than the central bank wants. Lenders and borrowers expect inflation of 4% next year, and lenders want a real return of 2%. (The country is made up for practice.)",

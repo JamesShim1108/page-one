@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, estimate one step at a time, and find the function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, approximate solutions with Euler’s method, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcbc-7-practice",
@@ -236,7 +236,7 @@
       "title": "Modeling Situations with Differential Equations",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "An equation that does not tell you where something is, but only how it is changing."
+      "summary": "How to write a differential equation that models a described relationship."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -275,10 +275,10 @@
     "title": "Logistic Models with Differential Equations",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Growth that starts out like an explosion and ends like a ceiling. You can read nearly everything about it without solving it."
+    "summary": "How to interpret logistic growth from its differential equation without solving it."
   },
   "framework": null,
-  "contentRevision": "8e8f82df88b7a8df",
+  "contentRevision": "a503710033f89e02",
   "questions": [
     {
       "id": "calcbc-7-9-q01",
@@ -327,7 +327,7 @@
       "explanation": "kP(a − P) is a parabola in P that opens downward, with zeros at 0 and a. Its highest point is halfway between them.",
       "choiceExplanations": [
         "The rate is zero there.",
-        "The rate is zero there too.",
+        "The rate is zero there as well.",
         "k does not affect where the rate is greatest.",
         "kP(a − P) is a parabola in P that opens downward, with zeros at 0 and a. Its highest point is halfway between them."
       ],
@@ -476,7 +476,7 @@
       "correctAnswer": 2,
       "explanation": "16 = k(20)(40) = 800k, so k = 0.02.",
       "choiceExplanations": [
-        "This divides 16 by 20 and leaves out 60 − 20.",
+        "This divides 16 by 20 and omits 60 − 20.",
         "This is 1/k.",
         "16 = k(20)(40) = 800k, so k = 0.02.",
         "This uses 20 · 60 and does not subtract."
@@ -508,11 +508,11 @@
       "choiceExplanations": [
         "The rate is greatest at N = 500: 0.004(500)(500) = 1,000.",
         "This is k times 1,000.",
-        "When N is 500, the other factor is 500 and not 1,000.",
+        "When N is 500, the other factor is 500 rather than 1,000.",
         "This is the value of N at which the rate is greatest."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Find the N that gives the fastest growth, and put it back into the equation.",
+      "distinguisher": "Find the N that gives the fastest growth, and substitute it into the equation.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

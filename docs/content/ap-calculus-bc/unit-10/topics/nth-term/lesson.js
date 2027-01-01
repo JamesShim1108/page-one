@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("10.3", {
   summary:
-    "The quickest test there is. It can catch a series that diverges, but it can never prove that one converges.",
+    "How to apply the nth term test for divergence, and why it cannot establish convergence.",
   minutes: 5,
   learningGoals: ["LIM-7.A Determine whether a series converges or diverges."],
   bigIdea:

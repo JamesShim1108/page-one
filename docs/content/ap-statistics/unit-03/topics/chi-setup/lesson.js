@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.14", {
-  summary:
-    "What if there are more than two groups, or more than two answers? One number can take in the whole table.",
+  summary: "How to set up a chi-square test for a two-way table.",
   minutes: 8,
   learningGoals: [
     "3.14.A Describe chi-square distributions.",

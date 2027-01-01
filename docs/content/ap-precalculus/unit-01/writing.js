@@ -201,7 +201,7 @@ export const writingQuizzes = [
     commonErrors: [
       "Listing only the positive zeros 1 and 2.",
       "Reporting x ≈ 1.58 or a value rounded to fewer than three decimal places.",
-      "Writing 'g goes down' instead of lim x→∞ g(x) = −∞.",
+      "Writing 'g decreases' instead of lim x→∞ g(x) = −∞.",
       "Saying g is even because 'the graph looks symmetric' without showing g(−x) = g(x).",
       "Choosing quadratic because the output values grow faster and faster, without checking the 2nd differences.",
     ],
@@ -405,9 +405,9 @@ export const writingQuizzes = [
       "In B (ii) you may instead compare consecutive changes in the table, 41 and then 29, as long as you say they are average rates of change over equal-length intervals and that they are decreasing. In C (i) any correct equation equivalent to V(t) = 250, such as t³ − 12t² + 230 = 0, earns the point with the value of t.",
     commonErrors: [
       "Reporting 135 gallons, the change in V, instead of dividing by 3 hours.",
-      "Interpreting 45 as the amount of water at some time, or leaving out 'on average' or the interval.",
+      "Interpreting 45 as the amount of water at some time, or omitting 'on average' or the interval.",
       "Using V(4) = 148 as the rate of change at t = 4.",
-      "Saying the amount is decreasing on 5 < t < 7 because the rates are getting smaller.",
+      "Stating the amount is decreasing on 5 < t < 7 because the rates are becoming smaller.",
       "Rounding V(3.9) and V(4.1) before dividing, which can change the third decimal place.",
     ],
   },
@@ -609,7 +609,7 @@ export const writingQuizzes = [
       },
     ],
     modelResponse:
-      "A (i). r(x) = (x − 3)(x + 2)/((x − 2)(x + 2)). The factor x + 2 has multiplicity 1 in both the numerator and the denominator, so the graph has a hole at x = −2. For x ≠ −2, r(x) = (x − 3)/(x − 2), so lim x→−2 r(x) = (−5)/(−4) = 5/4. The hole is at (−2, 5/4).\n\nA (ii). Near x = 2, the numerator x − 3 is about −1. For x < 2 the denominator x − 2 is a small negative number, and for x > 2 it is a small positive number. Therefore lim x→2⁻ r(x) = ∞ and lim x→2⁺ r(x) = −∞.\n\nB (i). The degrees of the numerator and denominator are equal, and the quotient of the leading terms is x²/x² = 1. Therefore lim x→∞ r(x) = 1 and lim x→−∞ r(x) = 1.\n\nB (ii). For x ≠ −2, r(x) = (x − 3)/(x − 2). The real zero x = 3 and the vertical asymptote x = 2 are the endpoints, and x = −2 is excluded because r is undefined there. The quotient is positive for x < 2 (both factors negative) and for x > 3, and it is 0 at x = 3. So r(x) ≥ 0 for x < −2, for −2 < x < 2, and for x ≥ 3.\n\nC (i). h is best modeled by a quadratic function.\n\nC (ii). The 1st differences in h(x)-values are 4 − 7 = −3, 3 − 4 = −1, 4 − 3 = 1, and 7 − 4 = 3. The 2nd differences are −1 − (−3) = 2, 1 − (−1) = 2, and 3 − 1 = 2. Because the 2nd differences are a constant 2 over consecutive equal-length input-value intervals, a quadratic model is best.",
+      "A (i). r(x) = (x − 3)(x + 2)/((x − 2)(x + 2)). The factor x + 2 has multiplicity 1 in both the numerator and the denominator, so the graph has a hole at x = −2. For x ≠ −2, r(x) = (x − 3)/(x − 2), so lim x→−2 r(x) = (−5)/(−4) = 5/4. The hole is at (−2, 5/4).\n\nA (ii). Near x = 2, the numerator x − 3 is about −1. For x < 2 the denominator x − 2 is a small negative number, and for x > 2 it is a small positive number. Therefore lim x→2⁻ r(x) = ∞ and lim x→2⁺ r(x) = −∞.\n\nB (i). The degrees of the numerator and denominator are equal, and the quotient of the leading terms is x²/x² = 1. Therefore lim x→∞ r(x) = 1 and lim x→−∞ r(x) = 1.\n\nB (ii). For x ≠ −2, r(x) = (x − 3)/(x − 2). The real zero x = 3 and the vertical asymptote x = 2 are the endpoints, and x = −2 is excluded because r is undefined there. The quotient is positive for x < 2 (both factors negative) and for x > 3, and it is 0 at x = 3. Therefore, r(x) ≥ 0 for x < −2, for −2 < x < 2, and for x ≥ 3.\n\nC (i). h is best modeled by a quadratic function.\n\nC (ii). The 1st differences in h(x)-values are 4 − 7 = −3, 3 − 4 = −1, 4 − 3 = 1, and 7 − 4 = 3. The 2nd differences are −1 − (−3) = 2, 1 − (−1) = 2, and 3 − 1 = 2. Because the 2nd differences are a constant 2 over consecutive equal-length input-value intervals, a quadratic model is best.",
     alternateModel:
       "In C (ii) it is also correct to note that the data are symmetric about x = 2 with a unique minimum of 3, which is consistent with a quadratic model, but the difference argument is the most direct reason. In B (ii), a sign table of x − 3 and x − 2 on each interval is a complete reason.",
     commonErrors: [
@@ -812,7 +812,7 @@ export const writingQuizzes = [
       "Reporting the change in average cost, −6, instead of dividing by 60 bottles.",
       "Interpreting −0.1 as the cost of one bottle.",
       "Claiming the average cost reaches $5 for a very large order.",
-      "Leaving out units or 'on average' in the interpretation.",
+      "Omitting units or 'on average' in the interpretation.",
     ],
   },
 ];

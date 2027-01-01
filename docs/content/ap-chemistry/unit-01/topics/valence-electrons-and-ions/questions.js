@@ -14,7 +14,7 @@ export const bank = build("1.8", [
     ],
     "A",
     "Mg²⁺ needs two Cl⁻ ions to balance its charge.",
-    "Use the charges of the ions and not a ratio of one to one.",
+    "Use the charges of the ions rather than a ratio of one to one.",
   ),
   question(
     "predicting-ions",
@@ -32,7 +32,7 @@ export const bank = build("1.8", [
     ],
     "C",
     "Losing both 4s electrons leaves the stable configuration of argon.",
-    "The jump in ionization energy comes after the second electron and not after the first.",
+    "The jump in ionization energy comes after the second electron rather than after the first.",
   ),
   question(
     "ionic-formulas",
@@ -42,7 +42,7 @@ export const bank = build("1.8", [
     [
       ["ECl", "This would require E⁺, but E is 3+ in E₂O₃."],
       ["E₃Cl", "This reverses the ratio."],
-      ["E₂Cl₃", "Chloride has a 1− charge and not a 2− charge like oxide."],
+      ["E₂Cl₃", "Chloride has a 1− charge rather than a 2− charge like oxide."],
       ["ECl₃", null],
     ],
     "C",
@@ -71,7 +71,7 @@ export const bank = build("1.8", [
     "reactivity",
     6,
     "medium",
-    "A student claims that reactivity always increases down a group. Which example best shows that the claim is wrong?",
+    "A student claims that reactivity always increases down a group. Which example best refutes the claim?",
     [
       ["Cesium is more reactive than sodium.", "This fits the claim."],
       ["Barium is more reactive than magnesium.", "This fits the claim."],
@@ -82,7 +82,7 @@ export const bank = build("1.8", [
       ],
     ],
     "D",
-    "Fluorine is at the top of group 17, and iodine is lower. So for halogens, reactivity decreases down the group.",
+    "Fluorine is at the top of group 17, and iodine is lower. Therefore, for halogens, reactivity decreases down the group.",
     "One clear counterexample is enough to disprove “always.”",
   ),
   question(
@@ -107,7 +107,7 @@ export const bank = build("1.8", [
     ],
     "B",
     "Both are in group 1, so rubidium forms compounds analogous to those of sodium.",
-    "Compounds depend on valence electrons, which are the same for the whole group.",
+    "Compounds depend on valence electrons, which are the same for the entire group.",
   ),
   question(
     "predicting-ions",
@@ -118,7 +118,7 @@ export const bank = build("1.8", [
       ["The fourth ionization energy of aluminum is much greater than the third.", null],
       [
         "The first ionization energy of aluminum is lower than that of magnesium.",
-        "This is true, but it is about the first electron only.",
+        "This is true, but it concerns the first electron only.",
       ],
       [
         "Aluminum has a larger radius than silicon.",
@@ -146,6 +146,6 @@ export const bank = build("1.8", [
     ],
     "D",
     "Each mole of M loses 3 mol of electrons, so the ion is M³⁺. With O²⁻, the formula is M₂O₃.",
-    "Divide the electrons by the moles of metal to get the charge.",
+    "Divide the electrons by the moles of metal to obtain the charge.",
   ),
 ]);

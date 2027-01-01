@@ -17,7 +17,7 @@ const TURNOUT = [
 
 export const lesson = build("5.2", {
   summary:
-    "Even in a big year, about one eligible person in three stays home. Here is who, and why.",
+    "How structural barriers, demographics, and other factors affect voter turnout.",
   minutes: 8,
   learningGoals: [
     "5.2.A Explain the roles that individual choice and state laws play in voter turnout in elections.",

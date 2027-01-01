@@ -2,7 +2,7 @@ import { excerpts, lesson as build, section, sort, table } from "../../../kit.js
 
 export const lesson = build("1.2", {
   summary:
-    "A claim needs a defense. Learn to tell claims from facts, and to name what holds them up.",
+    "How to distinguish claims from facts, and how to identify the evidence that supports a claim.",
   minutes: 8,
   learningGoals: [
     "3.A (CLE-1) Identify and explain claims and evidence within an argument.",

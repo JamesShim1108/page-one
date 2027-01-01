@@ -369,7 +369,7 @@ export const problems = [
           found
             ? `f(${b}) = ${num(f[b])}, which is an input of g, so g(f(${b})) = ${num(g[f[b]])} can be found.`
             : `f(${b}) = ${num(f[b])}, but ${num(f[b])} is not an input in the table for g, so g(f(${b})) cannot be found.`,
-          `f(g(x)) can be found only when g(x) is an input of f. This happens for x = ${as.join(", ")}, which is ${as.length} values.`,
+          `f(g(x)) can be found only when g(x) is an input of f. This occurs for x = ${as.join(", ")}, which is ${as.length} values.`,
         ],
         data: { f, g, a, b, found, as },
       });

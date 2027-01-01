@@ -104,7 +104,7 @@ export const bank = build("7.5", [
       ],
       [
         "Home 2: install a pipe that vents gas from under the floor",
-        "The fix is right, but this home is below 4 pCi/L.",
+        "The fix is correct, but this home is below 4 pCi/L.",
       ],
     ],
     "A",
@@ -134,7 +134,7 @@ export const bank = build("7.5", [
     "co",
     1,
     "hard",
-    "In a village, women who cook indoors over wood fires have much more lung disease than men do. Which explanation is best?",
+    "In a village, women who cook indoors over wood fires have much more lung disease than men do. Which explanation is most accurate?",
     [
       ["They breathe in more particulates from the smoke.", null],
       ["Women in the village breathe less often.", "There is no reason to think so."],

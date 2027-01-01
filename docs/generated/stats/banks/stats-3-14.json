@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -241,7 +241,7 @@
       "title": "Estimators",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      "summary": "How to use an estimator, and how to evaluate its bias and variability."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -272,10 +272,10 @@
     "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "What if there are more than two groups, or more than two answers? One number can take in the whole table."
+    "summary": "How to set up a chi-square test for a two-way table."
   },
   "framework": null,
-  "contentRevision": "5e41369cdf240c04",
+  "contentRevision": "d2575600b02dae25",
   "questions": [
     {
       "id": "stats-3-14-q01",
@@ -325,7 +325,7 @@
       "choiceExplanations": [
         "This compares several samples or treatments.",
         "There is one sample, and there are two variables.",
-        "This is about a single proportion.",
+        "This concerns a single proportion.",
         "This estimates one difference."
       ],
       "nearMissIndex": 0,
@@ -354,7 +354,7 @@
       "explanation": "Expected counts are what the null hypothesis predicts.",
       "choiceExplanations": [
         "Expected counts are what the null hypothesis predicts.",
-        "The condition is about expected counts.",
+        "The condition concerns expected counts.",
         "This is not the rule.",
         "Row totals may differ."
       ],
@@ -373,7 +373,7 @@
       "concept": "which-test",
       "difficulty": "medium",
       "skill": "collect-data",
-      "prompt": "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she gets to work. Which null hypothesis fits?",
+      "prompt": "A researcher takes separate random samples of nurses, teachers, and drivers and asks each person how he or she commutes to work. Which null hypothesis is appropriate?",
       "choices": [
         "There is no association between age and way of getting to work.",
         "The proportion of nurses who drive is 0.5.",
@@ -411,9 +411,9 @@
         "The two variables have a strong association."
       ],
       "correctAnswer": 0,
-      "explanation": "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+      "explanation": "χ² sums the gaps between observed and expected counts, so small gaps give a small value.",
       "choiceExplanations": [
-        "χ² adds up the gaps between observed and expected counts, so small gaps give a small value.",
+        "χ² sums the gaps between observed and expected counts, so small gaps give a small value.",
         "A test never proves the null.",
         "The p-value would be close to 1.",
         "A strong association makes χ² large."
@@ -433,7 +433,7 @@
       "concept": "set-up",
       "difficulty": "medium",
       "skill": "collect-data",
-      "prompt": "A table has expected counts of 12.4, 7.6, 9.3, and 4.2. Which statement is correct?",
+      "prompt": "A table has expected counts of 12.4, 7.6, 9.3, and 4.2. Which of the following statements is correct?",
       "choices": [
         "The condition is met, because the total is greater than 30.",
         "The condition is met, because most of the counts are greater than 5.",

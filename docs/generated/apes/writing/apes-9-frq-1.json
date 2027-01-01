@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -247,7 +247,7 @@
     "stimulusBlocks": [
       {
         "type": "table",
-        "caption": "Results after eight weeks (data made up for practice)",
+        "caption": "Results after eight weeks (hypothetical data)",
         "columns": [
           "Tank",
           "Temperature (°C)",
@@ -465,14 +465,14 @@
         "field": "b1",
         "label": "(b) (i) Effect",
         "points": 1,
-        "guidance": "Earn the point for saying that growth fell from 50 to 31 mg while bleaching hardly changed."
+        "guidance": "Earn the point for stating that growth fell from 50 to 31 mg while bleaching hardly changed."
       },
       {
         "id": "b2-p1",
         "field": "b2",
         "label": "(b) (ii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that hydrogen ions join with carbonate, so that less is left to build calcium carbonate skeletons."
+        "guidance": "Earn the point for stating that hydrogen ions join with carbonate, so that less is left to build calcium carbonate skeletons."
       },
       {
         "id": "b3-p1",
@@ -486,7 +486,7 @@
         "field": "b3",
         "label": "(b) (iii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that the stressed coral loses the algae that live in it and supply its food."
+        "guidance": "Earn the point for stating that the stressed coral loses the algae that live in it and supply its food."
       },
       {
         "id": "c1-p1",
@@ -513,13 +513,13 @@
     "modelResponse": "(a) (i) Tank 1, which has the normal temperature and pH of today’s ocean.\n\n(a) (ii) The growth of the skeletons and the percent of the coral that bleached.\n\n(a) (iii) The scientists could use five tanks for each set of conditions, so that a problem in one tank would not change the conclusion.\n\n(b) (i) With a lower pH, the skeletons grew less, 31 mg and not 50, but almost no more coral bleached (3% and 2%).\n\n(b) (ii) More CO₂ in the water makes carbonic acid, which releases hydrogen ions. They join with carbonate ions, so corals have less carbonate to build skeletons of calcium carbonate.\n\n(b) (iii) The cause is warm water: at 31°C, 68% bleached, compared with 2% at 27°C. The stressed coral pushes out its algae, so it turns white and loses its main source of food.\n\n(c) (i) (50 − 18) ÷ 50 × 100 = 64%.\n\n(d) (i) Burning coal, oil, and gas releases carbon dioxide, which warms the ocean and also makes it more acidic.\n\n(d) (ii) The local government could build a better sewage plant, so that fewer nutrients reach the reef and seaweed does not smother the coral.",
     "alternateModel": "In (b3), you could compare tanks 2 and 4 to make the same point: 3% bleached at 27°C and 74% at 31°C.",
     "commonErrors": [
-      "Saying in (b1) that acid causes bleaching. Tanks 1 and 2 show that it hardly does.",
+      "Stating in (b1) that acid causes bleaching. Tanks 1 and 2 show that it hardly does.",
       "Naming temperature or pH as a dependent variable in (a2).",
       "Writing “it is bad for coral” in (b2) with no chemistry.",
       "Proposing to cool the ocean in (d2)."
     ],
     "title": "White coral, thin shells",
-    "headline": "Read a tank experiment, and keep two ocean problems apart.",
-    "prompt": "Scientists kept pieces of the same kind of coral in tanks for eight weeks. They changed the temperature or the pH and measured the growth of the skeletons and the share of coral that bleached."
+    "headline": "Interpret a tank experiment, and distinguish between two ocean problems.",
+    "prompt": "Scientists kept pieces of the same type of coral in tanks for eight weeks. They changed the temperature or the pH and measured the growth of the skeletons and the share of coral that bleached."
   }
 }

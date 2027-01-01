@@ -14,7 +14,7 @@ export const bank = build("1.13", [
     ],
     "C",
     "For x ≠ 6, f(x) = x + 6, which approaches 12.",
-    "After canceling, substitute into the whole factor that remains.",
+    "After canceling, substitute into the entire factor that remains.",
   ),
   question(
     "solve-for-a-parameter",
@@ -29,7 +29,7 @@ export const bank = build("1.13", [
     ],
     "A",
     "Set 1 + k = 5(1). Then k = 4.",
-    "The height 5 has to equal 1 + k, not k alone.",
+    "The height 5 must equal 1 + k, not k alone.",
   ),
   question(
     "fill-the-hole",
@@ -52,10 +52,10 @@ export const bank = build("1.13", [
     "medium",
     "Let f(x) = kx² for x ≤ 3 and f(x) = 2x + k for x > 3. For what value of k is f continuous for all x?",
     [
-      ["2/3", "This solves 9k = 6 and leaves out the k on the right."],
+      ["2/3", "This solves 9k = 6 and omits the k on the right."],
       ["3/4", null],
       ["3/5", "This solves 9k + k = 6, with a sign error."],
-      ["3", "This is the boundary and not the value of k."],
+      ["3", "This is the boundary rather than the value of k."],
     ],
     "A",
     "At x = 3: 9k = 6 + k, so 8k = 6 and k = 3/4.",
@@ -74,13 +74,13 @@ export const bank = build("1.13", [
     ],
     "C",
     "Multiplying by the conjugate gives 1/(√(x + 1) + 1), which approaches 1/2.",
-    "The conjugate ends up in the denominator, so the limit is 1/2 and not 2.",
+    "The conjugate appears in the denominator, so the limit is 1/2 rather than 2.",
   ),
   question(
     "solve-for-a-parameter",
     3,
     "medium",
-    "Let f(x) = x² for x < 2 and f(x) = x + 5 for x > 2. A student wants to choose f(2) so that f is continuous. Which statement is correct?",
+    "Let f(x) = x² for x < 2 and f(x) = x + 5 for x > 2. A student wants to choose f(2) so that f is continuous. Which of the following statements is correct?",
     [
       [
         "f(2) should be 5.5, halfway between the pieces.",

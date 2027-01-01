@@ -56,7 +56,7 @@ export const bank = build("2.7", [
     "What is lim h→0 (sin(π + h) − sin π)/h?",
     [
       ["−1", null],
-      ["0", "sin π = 0, but the limit is a derivative and not a value of sine."],
+      ["0", "sin π = 0, but the limit is a derivative rather than a value of sine."],
       ["1", "The derivative of sine at π is cos π, which is −1."],
       [
         "The limit does not exist",
@@ -88,14 +88,14 @@ export const bank = build("2.7", [
     "hard",
     "What is lim x→e (ln x − 1)/(x − e)?",
     [
-      ["0", "The numerator approaches 0, but the denominator does too."],
+      ["0", "The numerator approaches 0, but the denominator does as well."],
       ["1", "This is ln e, the value being subtracted."],
-      ["e", "The derivative of ln x is 1/x, so the input goes in the denominator."],
+      ["e", "The derivative of ln x is 1/x, so the input belongs in the denominator."],
       ["1/e", null],
     ],
     "C",
     "Since ln e = 1, this is f′(e) for f(x) = ln x. f′(x) = 1/x gives 1/e.",
-    "After you recognize f′(e), use 1/x and not x.",
+    "After you recognize f′(e), use 1/x rather than x.",
   ),
   question(
     "four-derivatives",
@@ -105,7 +105,7 @@ export const bank = build("2.7", [
     [
       ["y = x", "This line passes through (0, 0), but the graph passes through (0, 1)."],
       ["y = x + 1", null],
-      ["y = ex", "This line is tangent to y = eˣ at x = 1 and not at x = 0."],
+      ["y = ex", "This line is tangent to y = eˣ at x = 1 rather than at x = 0."],
       ["y = 1", "The slope at 0 is e⁰ = 1, not 0."],
     ],
     "A",

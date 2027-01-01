@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.14", {
   summary:
-    "Did the factory make them sick? It is one of the hardest questions in science.",
+    "Why it is difficult to establish a causal link between pollutants and human health problems.",
   minutes: 5,
   learningGoals: [
     "EIN-3.C Identify sources of human health issues that are linked to pollution.",

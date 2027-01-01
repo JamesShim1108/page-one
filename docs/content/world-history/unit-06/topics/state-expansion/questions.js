@@ -53,7 +53,7 @@ export const bank = {
         "Ending the slave trade did not enable conquest.",
         "Europeans, not Africans, had the machine guns.",
         "Industrial weapons, transport, and protection from malaria gave Europeans the advantage.",
-        "Ethiopia and Liberia stayed independent but did not cause conquest.",
+        "Ethiopia and Liberia remained independent but did not cause conquest.",
       ],
       nearMissIndex: 1,
       distinguisher:
@@ -348,12 +348,12 @@ export const bank = {
         "Non-European empires rejected the idea of spreading civilization",
       ],
       correctAnswer: 2,
-      explanation: "The passage says they claimed to spread civilization too.",
+      explanation: "The passage says they claimed to spread civilization as well.",
       sourceIds: ["ced-topic-6-2"],
       choiceExplanations: [
         "Japan, the US, and Russia built empires.",
         "They used force.",
-        "The passage says they claimed to spread civilization too.",
+        "The passage says they claimed to spread civilization as well.",
         "They used the idea.",
       ],
       nearMissIndex: 3,

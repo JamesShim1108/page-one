@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.7", {
   summary:
-    "Mean or median, standard deviation or IQR, and two rules for calling a value an outlier.",
+    "How to calculate measures of center, variability, and position, and how to identify outliers.",
   minutes: 11,
   learningGoals: [
     "1.7.A Calculate measures of center and position for quantitative data.",

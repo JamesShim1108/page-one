@@ -43,7 +43,7 @@ export const bank = build("9.9", [
       ["Mg", null],
     ],
     "A",
-    "The lowest reduction potential goes with the metal that loses electrons the most easily.",
+    "The lowest reduction potential corresponds to the metal that loses electrons the most easily.",
     "Find the most negative E°.",
     red,
   ),
@@ -76,7 +76,7 @@ export const bank = build("9.9", [
     ],
     "A",
     "E° = −0.13 − (−2.37) = +2.24 V.",
-    "The ion with the higher E° has to be the one that is reduced.",
+    "The ion with the higher E° must be the one that is reduced.",
     red,
   ),
   question(
@@ -100,7 +100,7 @@ export const bank = build("9.9", [
     "medium",
     "A reaction has E° = −0.30 V. Which is also true?",
     [
-      ["ΔG° < 0 and K > 1", "These go with a positive E°."],
+      ["ΔG° < 0 and K > 1", "These correspond to a positive E°."],
       ["ΔG° > 0 and K < 1", null],
       ["ΔG° < 0 and K < 1", "These two never go together."],
       ["ΔG° > 0 and K > 1", "K < 1 when ΔG° > 0."],

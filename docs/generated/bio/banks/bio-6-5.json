@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -225,7 +225,7 @@
       "title": "DNA and RNA Structure",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+      "summary": "The structure of DNA and RNA, and how genetic material is organized in cells."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "Regulation of Gene Expression",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "A cell that made every protein all of the time would starve. Here is how genes are turned on, turned off, and wrapped away."
+    "summary": "How prokaryotic and eukaryotic cells regulate gene expression."
   },
   "framework": null,
-  "contentRevision": "f7c3eeaaeadc6d5c",
+  "contentRevision": "84ea3a9216f981f9",
   "questions": [
     {
       "id": "bio-6-5-q01",
@@ -275,10 +275,10 @@
         "To an amino acid"
       ],
       "correctAnswer": 1,
-      "explanation": "The operator is a stretch of DNA near the promoter. When a repressor sits there, RNA polymerase cannot go forward.",
+      "explanation": "The operator is a stretch of DNA near the promoter. When a repressor is bound there, RNA polymerase cannot go forward.",
       "choiceExplanations": [
         "This would affect translation.",
-        "The operator is a stretch of DNA near the promoter. When a repressor sits there, RNA polymerase cannot go forward.",
+        "The operator is a stretch of DNA near the promoter. When a repressor is bound there, RNA polymerase cannot go forward.",
         "This is on mRNA and ends translation.",
         "Repressors that control operons bind to DNA."
       ],
@@ -343,7 +343,7 @@
         "This changes the sequence, so it is a mutation."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a change that leaves the sequence as it was.",
+      "distinguisher": "Identify a change that leaves the sequence as it was.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -390,7 +390,7 @@
       "prompt": "What is a constitutively expressed gene?",
       "choices": [
         "One that is on only when a signal arrives",
-        "One that has been silenced for good",
+        "One that has been silenced permanently",
         "One that is found only in bacteria",
         "One that is on all the time"
       ],
@@ -488,11 +488,11 @@
         "Their RNA polymerase does not work."
       ],
       "correctAnswer": 2,
-      "explanation": "The enzyme is made at a high level with or without lactose. The switch is stuck on, as it would be with no working repressor.",
+      "explanation": "The enzyme is made at a high level with or without lactose. The switch is permanently active, as it would be with no working repressor.",
       "choiceExplanations": [
         "They make the enzyme even when there is none.",
         "They make plenty of it.",
-        "The enzyme is made at a high level with or without lactose. The switch is stuck on, as it would be with no working repressor.",
+        "The enzyme is made at a high level with or without lactose. The switch is permanently active, as it would be with no working repressor.",
         "The gene would then never be expressed."
       ],
       "nearMissIndex": 0,
@@ -583,7 +583,7 @@
       "correctAnswer": 1,
       "explanation": "One transcription factor can bind to the same short sequence near each of them. This is how eukaryotes turn on groups of genes together.",
       "choiceExplanations": [
-        "The genes of an operon sit side by side.",
+        "The genes of an operon are adjacent.",
         "One transcription factor can bind to the same short sequence near each of them. This is how eukaryotes turn on groups of genes together.",
         "Genes do not move together in this way.",
         "Signals do not rewrite DNA."
@@ -614,7 +614,7 @@
       "explanation": "RNA polymerase can reach DNA more easily when it is loose.",
       "choiceExplanations": [
         "Loosening does not remove DNA.",
-        "The order of bases stays the same.",
+        "The order of bases remains the same.",
         "This is what happens when DNA is wound more tightly.",
         "RNA polymerase can reach DNA more easily when it is loose."
       ],

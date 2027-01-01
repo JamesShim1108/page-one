@@ -18,9 +18,9 @@ export const bank = build("9.7", [
     "chemistry",
     1,
     "easy",
-    "Which gas is the main cause of ocean acidification?",
+    "Which gas is the primary cause of ocean acidification?",
     [
-      ["Sulfur dioxide", "It is a main cause of acid rain."],
+      ["Sulfur dioxide", "It is a primary cause of acid rain."],
       ["Carbon dioxide", null],
       ["Methane", "It traps heat but does not form this acid."],
       ["Oxygen", "It does not make water acidic."],
@@ -33,10 +33,10 @@ export const bank = build("9.7", [
     "chemistry",
     1,
     "easy",
-    "What happens to the pH of the ocean as it takes in more carbon dioxide?",
+    "What happens to the pH of the ocean as it absorbs more carbon dioxide?",
     [
       ["It rises.", "A higher pH means less acidic."],
-      ["It stays at 7.", "The ocean is at about 8.1."],
+      ["It remains at 7.", "The ocean is at about 8.1."],
       ["It goes up and down each hour.", "This is not the long-term change."],
       ["It falls.", null],
     ],
@@ -78,13 +78,13 @@ export const bank = build("9.7", [
     ],
     "A",
     "Carbon dioxide and water form carbonic acid.",
-    "Look for carbonic acid.",
+    "Identify carbonic acid.",
   ),
   question(
     "effects",
     5,
     "medium",
-    "Which statement do the data support?",
+    "Which of the following statements do the data support?",
     [
       ["Oysters grow heavier shells at a lower pH.", "The mass falls from 40 to 15 mg."],
       ["More oysters survive at a lower pH.", "Survival falls from 92% to 38%."],
@@ -104,7 +104,7 @@ export const bank = build("9.7", [
     [
       ["The pH of the water", "This is what the scientists change."],
       ["The temperature of the water", null],
-      ["The number of oysters that survive", "This is measured too."],
+      ["The number of oysters that survive", "This is measured as well."],
       ["The mass of the shells at the end", "This is what they measure."],
     ],
     "C",
@@ -138,7 +138,7 @@ export const bank = build("9.7", [
     [
       ["Burning less coal and oil", null],
       ["Adding crushed shells to one oyster farm", "This raises the pH in one place."],
-      ["Shading a reef with large sheets", "This cannot help the whole ocean."],
+      ["Shading a reef with large sheets", "This cannot help the entire ocean."],
       ["Pumping cold water over a reef in summer", "This cools one place for a time."],
     ],
     "D",

@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Ecology",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow energy and atoms through an ecosystem, watch populations grow and level off, and see what happens when a species is added or lost.",
+    "description": "Trace energy and matter through ecosystems, model population growth, and evaluate the effects of adding or losing a species.",
     "quizzes": [
       {
         "id": "bio-8-practice",
@@ -203,7 +203,7 @@
       "title": "Responses to the Environment",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "Bees dance, squirrels scream, and acacia trees call for help. Ask of each one: who gains, and how?"
+      "summary": "How organisms respond to their environment and communicate, and how these behaviors affect fitness."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Community Ecology",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "Who eats whom is only the beginning. Species also crowd, help, ignore, and quietly rearrange one another."
+    "summary": "How species interactions shape community structure, and how to measure species diversity."
   },
   "framework": null,
-  "contentRevision": "386b03a97ef728d5",
+  "contentRevision": "15a9f06db79e3c7b",
   "questions": [
     {
       "id": "bio-8-5-q01",
@@ -245,7 +245,7 @@
       "concept": "pairs",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "A tick feeds on the blood of a dog. What kind of relationship is this?",
+      "prompt": "A tick feeds on the blood of a dog. What type of relationship is this?",
       "choices": [
         "Mutualism",
         "Parasitism",
@@ -275,7 +275,7 @@
       "concept": "pairs",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Bees feed on the nectar of flowers and carry pollen between them. What kind of relationship is this?",
+      "prompt": "Bees feed on the nectar of flowers and carry pollen between them. What type of relationship is this?",
       "choices": [
         "Predation",
         "Parasitism",
@@ -283,12 +283,12 @@
         "Mutualism"
       ],
       "correctAnswer": 3,
-      "explanation": "Both gain. The bees get food, and the plants are pollinated.",
+      "explanation": "Both gain. The bees receive food, and the plants are pollinated.",
       "choiceExplanations": [
         "Bees do not kill the flowers.",
         "The flowers are helped.",
         "Both sides are affected.",
-        "Both gain. The bees get food, and the plants are pollinated."
+        "Both gain. The bees receive food, and the plants are pollinated."
       ],
       "nearMissIndex": 1,
       "distinguisher": "+ for the bee, and what for the plant?",
@@ -305,7 +305,7 @@
       "concept": "index",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which two things affect the diversity of a community?",
+      "prompt": "Which two factors affect the diversity of a community?",
       "choices": [
         "The number of species and how evenly they are spread",
         "The temperature and the amount of rain",
@@ -313,9 +313,9 @@
         "The age and the size of the animals"
       ],
       "correctAnswer": 0,
-      "explanation": "Ten species with ten of each are more diverse than ten species of which one makes up nearly all.",
+      "explanation": "Ten species with ten of each are more diverse than ten species of which one constitutes nearly all.",
       "choiceExplanations": [
-        "Ten species with ten of each are more diverse than ten species of which one makes up nearly all.",
+        "Ten species with ten of each are more diverse than ten species of which one constitutes nearly all.",
         "These may affect diversity, but they are not what it measures.",
         "Diversity covers all of the species.",
         "These are not part of species diversity."
@@ -335,7 +335,7 @@
       "concept": "cascade",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Five kinds of warblers feed in the same spruce trees, but each hunts in a different part of the tree. What is this called?",
+      "prompt": "Five types of warblers feed in the same spruce trees, but each hunts in a different part of the tree. What is this called?",
       "choices": [
         "A trophic cascade",
         "Mutualism",
@@ -501,7 +501,7 @@
       "concept": "cascade",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "Sea otters eat sea urchins, and sea urchins eat kelp. What would probably happen if the otters disappeared?",
+      "prompt": "Sea otters eat sea urchins, and sea urchins eat kelp. What would most likely happen if the otters disappeared?",
       "choices": [
         "Kelp would increase, because fewer animals disturb it.",
         "Urchins would decrease, because they need otters.",
@@ -543,7 +543,7 @@
       "choiceExplanations": [
         "When barnacle B was removed, barnacle A covered 68% of the lower rocks. It can live there but is usually pushed out.",
         "It did better without it.",
-        "Nothing here says this.",
+        "The information provided does not support this.",
         "It did so when barnacle B was removed."
       ],
       "nearMissIndex": 1,
@@ -641,7 +641,7 @@
       "correctAnswer": 3,
       "explanation": "When there are many hares, more lynx survive and have young. By then, the hares are already being eaten faster.",
       "choiceExplanations": [
-        "This has nothing to do with the cycle.",
+        "This is unrelated to the cycle.",
         "Hares eat plants.",
         "Lynx eat hares.",
         "When there are many hares, more lynx survive and have young. By then, the hares are already being eaten faster."

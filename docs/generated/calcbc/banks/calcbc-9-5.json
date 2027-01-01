@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -248,7 +248,7 @@
       "title": "Defining and Differentiating Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+      "summary": "How to define a curve parametrically and find the slope of its tangent line."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -279,10 +279,10 @@
     "title": "Integrating Vector-Valued Functions",
     "period": "Unit 9",
     "status": "ready",
-    "summary": "Know the velocity and one position, and you can find every other position. You need one constant for each direction."
+    "summary": "How to integrate vector-valued functions and determine position from velocity and an initial condition."
   },
   "framework": null,
-  "contentRevision": "3bbc8dae655ee9fb",
+  "contentRevision": "874ec3dc04d39140",
   "questions": [
     {
       "id": "calcbc-9-5-q01",
@@ -388,11 +388,11 @@
         "⟨e, 4⟩"
       ],
       "correctAnswer": 2,
-      "explanation": "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+      "explanation": "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to obtain ⟨e + 1, 3⟩.",
       "choiceExplanations": [
         "e⁰ = 1, so the change in the first part is e − 1.",
         "This is the change. Add the start.",
-        "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to get ⟨e + 1, 3⟩.",
+        "The change is ⟨e − 1, 2⟩. Add ⟨2, 1⟩ to obtain ⟨e + 1, 3⟩.",
         "This is r′(1)."
       ],
       "nearMissIndex": 0,
@@ -418,12 +418,12 @@
         "⟨−7, 2⟩"
       ],
       "correctAnswer": 3,
-      "explanation": "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩.",
+      "explanation": "From 0 to 2, the change is ⟨12, 8⟩. Therefore, r(0) = ⟨5 − 12, 10 − 8⟩.",
       "choiceExplanations": [
         "Going back in time, subtract the change.",
         "The position changes between t = 0 and t = 2.",
         "This is the change from t = 0 to t = 2.",
-        "From 0 to 2, the change is ⟨12, 8⟩. So r(0) = ⟨5 − 12, 10 − 8⟩."
+        "From 0 to 2, the change is ⟨12, 8⟩. Therefore, r(0) = ⟨5 − 12, 10 − 8⟩."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find the change, and undo it.",
@@ -453,7 +453,7 @@
         "This is not the height. The velocity at t = 2 is ⟨3, 5⟩.",
         "v(t) = ⟨3, 25 − 10t⟩ and r(t) = ⟨3t, 25t − 5t²⟩. At t = 2, this is ⟨6, 30⟩.",
         "The antiderivative of −10t is −5t².",
-        "This leaves out the acceleration."
+        "This omits the acceleration."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Integrate twice, and use the start each time.",
@@ -480,7 +480,7 @@
       "correctAnswer": 2,
       "explanation": "1 + C₁ = 3 and 1 + C₂ = 5.",
       "choiceExplanations": [
-        "This would be right if the point were given at t = 0.",
+        "This would be correct if the point were given at t = 0.",
         "Subtract 1. Do not add it.",
         "1 + C₁ = 3 and 1 + C₂ = 5.",
         "t² = 1 at t = 1, so C₂ = 5 − 1."

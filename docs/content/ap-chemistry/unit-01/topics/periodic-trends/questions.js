@@ -38,17 +38,17 @@ export const bank = build("1.7", [
         "All of these elements have three shells.",
       ],
       [
-        "Each element has fewer electrons, and so less repulsion, than the last.",
+        "Each element has fewer electrons, and therefore less repulsion, than the last.",
         "The number of electrons increases from 11 to 17.",
       ],
-      ["The effective nuclear charge increases while the shell stays the same.", null],
+      ["The effective nuclear charge increases while the shell remains the same.", null],
       [
         "Shielding by core electrons increases greatly.",
         "The core is the same, [Ne], for all of them.",
       ],
     ],
     "D",
-    "Protons are added, but the valence electrons stay in the third shell and are shielded by the same core, so they are pulled in.",
+    "Protons are added, but the valence electrons remain in the third shell and are shielded by the same core, so they are pulled in.",
     "Shielding changes a great deal down a group and very little across a period.",
   ),
   question(
@@ -60,7 +60,7 @@ export const bank = build("1.7", [
       ["2", null],
       [
         "3",
-        "The third electron is the first one from the core, which is why it is so hard to remove.",
+        "The third electron is the first one from the core, which is why it is so difficult to remove.",
       ],
       [
         "1",
@@ -70,7 +70,7 @@ export const bank = build("1.7", [
     ],
     "B",
     "The large jump from 1,145 to 4,912 shows that the third electron comes from an inner shell.",
-    "Count the electrons before the jump and not after it.",
+    "Count the electrons before the jump rather than after it.",
     jumps,
   ),
   question(
@@ -111,12 +111,12 @@ export const bank = build("1.7", [
       ],
       [
         "K wants to lose its electron more than Na does, because it wants a full shell.",
-        "Atoms do not want things. The explanation has to involve forces or energy.",
+        "Atoms do not want things. The explanation must involve forces or energy.",
       ],
     ],
     "A",
     "K’s valence electron is in the fourth shell. Greater distance and more shielding reduce the Coulombic attraction.",
-    "A trend tells you what happens. An explanation says why, using charge and distance.",
+    "A trend indicates what happens. An explanation says why, using charge and distance.",
   ),
   question(
     "atomic-size",

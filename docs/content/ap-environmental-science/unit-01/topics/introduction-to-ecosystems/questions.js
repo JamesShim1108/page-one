@@ -26,7 +26,7 @@ export const bank = build("1.1", [
     ],
     "B",
     "The mistletoe benefits and the tree is harmed, so the relationship is parasitism.",
-    "Check the second species. “Weakens the tree” means harmed, and not unaffected.",
+    "Check the second species. “Weakens the tree” means harmed, not unaffected.",
   ),
   question(
     "competition",
@@ -74,11 +74,11 @@ export const bank = build("1.1", [
     "competition",
     5,
     "medium",
-    "Which conclusion do the data in the table best support?",
+    "Which of the following conclusions do the data in the table best support?",
     [
       [
         "Species A preys on species B, which is why B’s number falls so far.",
-        "The data show numbers and not beetles eating each other.",
+        "The data show numbers rather than beetles eating each other.",
       ],
       ["Each species does worse when they share food, and B is affected more.", null],
       [
@@ -103,7 +103,7 @@ export const bank = build("1.1", [
     [
       ["To see how each species does without the other, for comparison", null],
       [
-        "To make sure that the beetles had enough food for the whole month",
+        "To make sure that the beetles had enough food for the entire month",
         "Every container had the same amount of food.",
       ],
       [
@@ -112,7 +112,7 @@ export const bank = build("1.1", [
       ],
       [
         "To let each species adapt before they were combined",
-        "The containers were separate treatments and not a first step.",
+        "The containers were separate treatments rather than a first step.",
       ],
     ],
     "D",
@@ -145,13 +145,13 @@ export const bank = build("1.1", [
     ],
     "A",
     "In a mutualism, each species depends on the benefit it gets from the other.",
-    "The sugar is a cost, but the tree gets more from the trade than it gives.",
+    "The sugar is a cost, but the tree receives more from the trade than it gives.",
   ),
   question(
     "ecosystems",
     1,
     "hard",
-    "A drought kills most of the grass in an area. Which statement best describes how resource availability affects interactions there?",
+    "A drought kills most of the grass in an area. Which of the following statements best describes how resource availability affects interactions there?",
     [
       [
         "Competition among grazing animals decreases, because there is less to compete for.",
@@ -181,7 +181,7 @@ export const bank = build("1.1", [
     "An article claims: “Remoras attach to sharks and eat scraps. Since sharks do not seem to mind, the relationship is commensal.” Which finding would most weaken the claim?",
     [
       [
-        "Remoras attach to rays, whales, and sea turtles as well as to many kinds of sharks.",
+        "Remoras attach to rays, whales, and sea turtles as well as to many types of sharks.",
         "This does not show how the shark is affected.",
       ],
       ["Sharks with remoras have fewer skin parasites than sharks without them.", null],

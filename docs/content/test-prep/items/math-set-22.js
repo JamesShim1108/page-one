@@ -20,7 +20,7 @@ export const items = [
     acceptedAnswers: ["11"],
     compute: "(25 - 9) / 2 + 3",
     explanation:
-      "Subtract 9 to get 2(x − 3) = 16. Divide by 2 to get x − 3 = 8, so x = 11.",
+      "Subtract 9 to obtain 2(x − 3) = 16. Divide by 2 to obtain x − 3 = 8, so x = 11.",
   }),
   choice("002", "linear-equations-one", "easy", {
     stem: "A gym charges $20 to join and $12 for each class. Rosa paid a total of $128. Which equation can be used to find c, the number of classes that she took?",
@@ -38,9 +38,9 @@ export const items = [
   choice("003", "linear-equations-one", "hard", {
     stem: "k(4x − 6) = 10x + 3\n\nIn the given equation, k is a constant. The equation has no solution. What is the value of k?",
     options: [
-      ["−1/2", "This makes the constant terms equal and not the x terms."],
+      ["−1/2", "This makes the constant terms equal rather than the x terms."],
       ["5/2", null],
-      ["10", "This compares 10x with x and not with 4x."],
+      ["10", "This compares 10x with x rather than with 4x."],
       ["2/5", "This turns the fraction over: 4k = 10."],
     ],
     near: "D",
@@ -104,7 +104,7 @@ export const items = [
     options: [
       ["$130", null],
       ["$145", "This is the cost of 8 hours."],
-      ["$105", "This is $15 for each of 7 hours, and it leaves out the fixed $25."],
+      ["$105", "This is $15 for each of 7 hours, and it omits the fixed $25."],
       ["$280", "This multiplies the cost of the first hour by 7."],
     ],
     near: "C",
@@ -162,7 +162,7 @@ export const items = [
     options: [
       ["23", "This is the number of cookies."],
       ["22", null],
-      ["37", "This divides 112 by 3 and leaves out the cookies."],
+      ["37", "This divides 112 by 3 and omits the cookies."],
       ["24", "24 brownies and 21 cookies would bring in $114."],
     ],
     near: "A",
@@ -224,7 +224,7 @@ export const items = [
       ["7x³", "Multiply the coefficients, and do not add them."],
       ["12x³", null],
       ["12x²", "The x in 3x also counts: x · x² = x³."],
-      ["7x²", "This adds 3 and 4 and leaves out one x."],
+      ["7x²", "This adds 3 and 4 and omits one x."],
     ],
     near: "C",
     values: ["(3 * 2) * (4 * 4)", ["56", "96", "48", "28"]],
@@ -241,7 +241,7 @@ export const items = [
     near: "D",
     values: ["9 * 4 - 30 * 2 + 25", ["1", "11", "-39", "121"]],
     explanation:
-      "The first term is (3x)², the last is 5², and the middle term is −2(3x)(5) = −30x. So it is the square of 3x − 5.",
+      "The first term is (3x)², the last is 5², and the middle term is −2(3x)(5) = −30x. Therefore, it is the square of 3x − 5.",
   }),
   typed("015", "equivalent-expressions", "hard", {
     stem: "For all positive values of x, the expression (x^(3/4))(x^(5/4))/√x is equivalent to xⁿ, where n is a constant. What is the value of n?",
@@ -254,7 +254,7 @@ export const items = [
     stem: "√(x + 5) = 6\n\nWhat value of x is the solution to the given equation?",
     acceptedAnswers: ["31"],
     compute: "6 * 6 - 5",
-    explanation: "Square both sides to get x + 5 = 36, so x = 31. Check: √36 = 6.",
+    explanation: "Square both sides to obtain x + 5 = 36, so x = 31. Check: √36 = 6.",
   }),
   choice("017", "nonlinear-equations", "easy", {
     stem: "If |x − 4| = 9, which of these is a possible value of x?",
@@ -364,7 +364,7 @@ export const items = [
     options: [
       ["32%", "This is the drop in percentage points, which has to be compared with 80."],
       ["60%", "This is what is left of the morning charge."],
-      ["66⅔%", "This compares the drop with 48 and not with 80."],
+      ["66⅔%", "This compares the drop with 48 rather than with 80."],
       ["40%", null],
     ],
     near: "A",
@@ -382,7 +382,7 @@ export const items = [
     acceptedAnswers: ["20"],
     compute: "(500 - 44 * 5) / (44 - 30)",
     explanation:
-      "Let w be the original weight: 0.30w + 5 = 0.44(w + 5). So 5 − 2.2 = 0.14w, and w = 2.8/0.14 = 20.",
+      "Let w be the original weight: 0.30w + 5 = 0.44(w + 5). Therefore, 5 − 2.2 = 0.14w, and w = 2.8/0.14 = 20.",
   }),
   choice("028", "one-variable-data", "easy", {
     stem: "The bar graph shows how many hours Dana practiced the piano on each of 5 days. What is the mean number of hours that she practiced per day?",
@@ -408,7 +408,7 @@ export const items = [
     acceptedAnswers: ["21"],
     compute: "7 * 15 - 6 * 14",
     explanation:
-      "The first 6 scores add up to 84, and all 7 add up to 105. The seventh is 105 − 84 = 21.",
+      "The first 6 scores total 84, and all 7 total 105. The seventh is 105 − 84 = 21.",
   }),
   choice("030", "one-variable-data", "easy", {
     stem: "The table shows waiting times for two bus routes. Which statement about the waiting times is true?",
@@ -477,7 +477,7 @@ export const items = [
     near: "B",
     verification: idea("A"),
     explanation:
-      "The points fall from the upper left to the lower right, so warmer days go with fewer cups of soup.",
+      "The points fall from the upper left to the lower right, so warmer days correspond to fewer cups of soup.",
   }),
   typed("032", "two-variable-data", "medium", {
     stem: "The line of best fit for a set of data is y = −1.4x + 62. One of the points in the data set is (15, 44). How much greater is the actual value of y at this point than the value that the line predicts?",
@@ -501,7 +501,7 @@ export const items = [
     options: [
       ["6/25", null],
       ["1/3", "All three groups do not have the same number of dogs."],
-      ["6/19", "This compares 12 with the 38 other dogs and not with all 50."],
+      ["6/19", "This compares 12 with the 38 other dogs rather than with all 50."],
       ["1/12", "This is one dog out of the 12 young ones."],
     ],
     near: "C",
@@ -520,7 +520,7 @@ export const items = [
     options: [
       [
         "Exactly 58% of them support the library.",
-        "A sample gives an estimate and not an exact value.",
+        "A sample gives an estimate rather than an exact value.",
       ],
       ["It is plausible that between 54% and 62% of them support the library.", null],
       [
@@ -550,7 +550,7 @@ export const items = [
       ],
       [
         "Ask the runners which warm-up they like better.",
-        "This measures opinions and not speed.",
+        "This measures opinions rather than speed.",
       ],
     ],
     near: "A",
@@ -607,7 +607,7 @@ export const items = [
     stem: "The measures of the three angles of a triangle are x°, 2x°, and 3x°. What is the value of x?",
     acceptedAnswers: ["30"],
     compute: "180 / 6",
-    explanation: "The measures add up to 180°, so 6x = 180 and x = 30.",
+    explanation: "The measures total 180°, so 6x = 180 and x = 30.",
   }),
   choice("040", "lines-angles-triangles", "medium", {
     stem: "In the figure, line DE is parallel to line BC. AD = 6, DB = 3, and DE = 8. What is the length of BC?",
@@ -650,7 +650,7 @@ export const items = [
         "This adds 3 to DE, but similar triangles have equal ratios and not equal differences.",
       ],
       ["12", null],
-      ["16", "This uses 6/3 as the ratio, but AB is 9 and not 3."],
+      ["16", "This uses 6/3 as the ratio, but AB is 9 rather than 3."],
     ],
     near: "D",
     values: ["(8 * (6 + 3)) / 6", ["4", "11", "12", "16"]],
@@ -704,7 +704,7 @@ export const items = [
       ["8π", null],
       ["32π", "This uses 16 as the radius, but the radius is 8."],
       ["2π", "This is the length of the crust of one slice."],
-      ["64π", "This is the area of the whole pizza."],
+      ["64π", "This is the area of the entire pizza."],
     ],
     near: "B",
     values: [

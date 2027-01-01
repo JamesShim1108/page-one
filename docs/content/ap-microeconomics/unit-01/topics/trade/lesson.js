@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
-  summary: "Being faster at everything does not mean that you should do everything.",
+  summary: "How to determine comparative advantage and calculate the gains from trade.",
   minutes: 11,
   learningGoals: [
     "MKT-2.A Define absolute and comparative advantage, and find each from data.",

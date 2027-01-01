@@ -46,7 +46,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "Compressing a gas takes away empty space. In a liquid, the particles already touch.",
-    "Think about the space between the particles and not about the particles.",
+    "Think about the space between the particles rather than about the particles.",
   ),
   question(
     "three-phases",
@@ -56,7 +56,7 @@ export const bank = build("3.3", [
     [
       [
         "Its particles flow past each other.",
-        "The particles of any solid stay in place.",
+        "The particles of any solid remain in place.",
       ],
       ["Its particles are far apart.", "The particles of any solid touch."],
       [
@@ -67,7 +67,7 @@ export const bank = build("3.3", [
     ],
     "A",
     "Crystalline solids have a repeating pattern, and amorphous solids do not.",
-    "Both are solids, so the particles in both stay in place.",
+    "Both are solids, so the particles in both remain in place.",
   ),
   question(
     "molar-volume",
@@ -116,7 +116,7 @@ export const bank = build("3.3", [
     "three-phases",
     1,
     "medium",
-    "A student draws liquid ammonia, NH₃, boiling. In the drawing, the gas is made of separate N and H atoms. What is wrong?",
+    "A student draws liquid ammonia, NH₃, boiling. In the drawing, the gas is made of separate N and H atoms. What is the error?",
     [
       ["The atoms should be touching.", "Gas particles are far apart."],
       [
@@ -125,19 +125,19 @@ export const bank = build("3.3", [
       ],
       ["The gas should be made of whole NH₃ molecules.", null],
       [
-        "Nothing is wrong, because boiling breaks bonds.",
+        "There is no error, because boiling breaks bonds.",
         "Boiling overcomes forces between molecules and leaves the N–H bonds whole.",
       ],
     ],
     "D",
-    "Boiling is a change of phase. The molecules move apart, but each one stays whole.",
+    "Boiling is a change of phase. The molecules move apart, but each one remains whole.",
     "Decide whether the change is physical or chemical. Boiling is physical.",
   ),
   question(
     "molar-volume",
     6,
     "medium",
-    "Ice floats on liquid water. What does this say about the two phases?",
+    "Ice floats on liquid water. What does this indicate about the two phases?",
     [
       [
         "Molecules of ice have less mass than molecules of liquid water.",
@@ -166,10 +166,10 @@ export const bank = build("3.3", [
       ["0.059%", null],
       ["5.9%", "Divide 18 by 30,600, and then multiply by 100."],
       ["18%", "This uses the volume of the liquid as a percent."],
-      ["99.9%", "This is about the share that is empty space."],
+      ["99.9%", "This concerns the share that is empty space."],
     ],
     "D",
     "In the liquid the molecules touch, so 18 mL is close to their own volume. 18/30,600 = 0.00059, or 0.059%.",
-    "The question asks about the molecules and not about the empty space.",
+    "The question asks about the molecules rather than about the empty space.",
   ),
 ]);

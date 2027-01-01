@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.9", {
-  summary:
-    "Outer minus inner is back. The new part is deciding which curve is outside, and between which angles.",
+  summary: "How to find the area of a region bounded by two polar curves.",
   minutes: 8,
   learningGoals: [
     "CHA-5.D Calculate areas of regions defined by polar curves using definite integrals.",

@@ -162,7 +162,7 @@ test("each topic of a course has a tab, and its test uses only missed questions"
   const ledger = await read("bio/custom-practice.json");
   for (const { topicId } of ledger.pools)
     assert.ok(html.includes(`course=bio&amp;topic=${topicId}"`), topicId);
-  assert.match(html, /Sections to work on/);
+  assert.match(html, /Sections to review/);
   const missed = bank.questions.find((question) => question.id === wrong[0]);
   assert.ok(
     html.includes(
@@ -193,7 +193,7 @@ test("questions missed in a multiple-choice set can be practiced again", async (
   const wrong = [quiz.questionIds[0]];
   store.save(take(bank, quiz.id, { wrong }));
   const { controller } = await weakPage(store, "#/weak-spots?course=precalculus");
-  assert.match(controller.page(), /1 question, and every one/);
+  assert.match(controller.page(), /1 question that you previously missed/);
 });
 
 test("a question that was removed from the site is left out", async () => {

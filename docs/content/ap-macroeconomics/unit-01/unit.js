@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 5–10%",
   status: "ready",
   description:
-    "Scarcity, trade, and the market graph that every later unit redraws with new labels.",
+    "Study scarcity, comparative advantage, and the supply and demand model that underlies every later unit.",
   quizzes: [
     {
       id: "macro-1-practice",

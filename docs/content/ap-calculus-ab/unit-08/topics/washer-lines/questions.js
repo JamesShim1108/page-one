@@ -128,7 +128,7 @@ export const bank = build("8.12", [
     "above",
     3,
     "hard",
-    "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which statement must be true?",
+    "A region R lies between y = 0 and y = 5. It is revolved around y = 0, around y = 5, and around y = 8. Which of the following statements must be true?",
     [
       ["The volume around y = 8 is greater than the volume around y = 5.", null],
       [
@@ -145,7 +145,7 @@ export const bank = build("8.12", [
       ],
     ],
     "C",
-    "Each point of R is 3 units farther from y = 8 than from y = 5. So each strip sweeps out a larger ring.",
+    "Each point of R is 3 units farther from y = 8 than from y = 5. Therefore, each strip sweeps out a larger ring.",
     "What happens to a ring when the same strip is moved farther from the axis?",
   ),
 ]);

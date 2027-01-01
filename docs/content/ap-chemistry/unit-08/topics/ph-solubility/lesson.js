@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.11", {
-  summary:
-    "Acid rain eats statues, and an antacid dissolves in your stomach. Both are Le Châtelier at work.",
+  summary: "How pH affects the solubility of a salt.",
   minutes: 5,
   learningGoals: [
     "8.11.A Identify the qualitative effect of changes in pH on the solubility of a salt.",

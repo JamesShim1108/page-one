@@ -38,9 +38,9 @@ export const bank = build("6.6", [
     "What is ∫[0, 3] √(9 − x²) dx?",
     [
       ["9π/4", null],
-      ["9π/2", "This is the area of the whole upper half, from −3 to 3."],
+      ["9π/2", "This is the area of the entire upper half, from −3 to 3."],
       ["9π", "This is the area of the full circle."],
-      ["3π/4", "The area of a circle is πr², so the radius has to be squared."],
+      ["3π/4", "The area of a circle is πr², so the radius must be squared."],
     ],
     "B",
     "The graph is the upper half of a circle with radius 3. From 0 to 3 it is a quarter of the circle, with area (1/4)π(3)².",
@@ -53,9 +53,9 @@ export const bank = build("6.6", [
     "If ∫[1, 5] f(x) dx = 6 and ∫[1, 5] g(x) dx = −2, what is ∫[1, 5] (3f(x) − 2g(x)) dx?",
     [
       ["14", "This is 18 − 4, but subtracting −4 adds 4."],
-      ["8", "This leaves out both constant factors."],
+      ["8", "This omits both constant factors."],
       ["22", null],
-      ["20", "This leaves out the factor of 2 on g."],
+      ["20", "This omits the factor of 2 on g."],
     ],
     "A",
     "The integral is 3 · 6 − 2 · (−2) = 18 + 4 = 22.",
@@ -82,7 +82,7 @@ export const bank = build("6.6", [
     "medium",
     "If ∫[2, 7] f(x) dx = k, what is ∫[2, 7] (f(x) + 3) dx?",
     [
-      ["k + 3", "The 3 has to be integrated over an interval of width 5."],
+      ["k + 3", "The 3 must be integrated over an interval of width 5."],
       ["3k", "This multiplies by 3 instead of adding a rectangle."],
       ["15", "This is the rectangle alone, without the integral of f."],
       ["k + 15", null],
@@ -113,7 +113,7 @@ export const bank = build("6.6", [
     "Let f(x) = 3 for x < 2 and f(x) = x for x ≥ 2. What is ∫[0, 4] f(x) dx?",
     [
       ["It does not exist", "A jump does not stop a function from being integrated."],
-      ["8", "This uses f(x) = x on the whole interval."],
+      ["8", "This uses f(x) = x on the entire interval."],
       ["12", null],
       ["14", "This multiplies the width, 4, by 3.5, the average of the two end heights."],
     ],

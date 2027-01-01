@@ -20,7 +20,7 @@ export const bank = build("7.8", [
     [
       ["Growth that is as fast as possible at any cost", "This ignores the future."],
       ["Meeting today’s needs without harming the future", null],
-      ["Stopping all economic growth", "It is a kind of development."],
+      ["Stopping all economic growth", "It is a type of development."],
       [
         "Moving factories and their smoke to poorer countries",
         "This only moves the problem.",
@@ -56,7 +56,7 @@ export const bank = build("7.8", [
     [
       ["Wind", null],
       ["Natural gas", "It is a fossil fuel."],
-      ["Oil", "It is a fossil fuel too."],
+      ["Oil", "It is a fossil fuel as well."],
       ["Coal", "It takes millions of years to form."],
     ],
     "B",
@@ -69,10 +69,13 @@ export const bank = build("7.8", [
     "medium",
     "What are the Sustainable Development Goals?",
     [
-      ["Laws that every company in the world must obey", "They are goals and not laws."],
-      ["A list of the richest countries in the world", "They are not a ranking."],
+      [
+        "Laws that every company in the world must obey",
+        "They are goals rather than laws.",
+      ],
+      ["A list of the wealthiest countries in the world", "They are not a ranking."],
       ["Seventeen aims that UN members set for 2030", null],
-      ["A trade agreement among the core countries", "They cover the whole world."],
+      ["A trade agreement among the core countries", "They cover the entire world."],
     ],
     "A",
     "They include ending poverty and hunger, clean water, gender equality, and action on climate change.",
@@ -139,7 +142,7 @@ export const bank = build("7.8", [
     "hard",
     "A city borrows a small sum to run electric buses to its poorest districts. Which goals does this serve at the same time?",
     [
-      ["All three kinds of goals", null],
+      ["All three types of goals", null],
       ["Only environmental goals", "It also helps people to reach jobs."],
       ["No goals at all, because the sum is so small", "Small projects can count."],
       ["Only economic goals", "It also helps people and cleans the air."],

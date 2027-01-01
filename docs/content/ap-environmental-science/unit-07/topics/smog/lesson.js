@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.2", {
-  summary:
-    "Morning traffic supplies the ingredients. The afternoon sun does the cooking.",
+  summary: "How photochemical smog forms, and how it can be reduced.",
   minutes: 7,
   learningGoals: [
     "STB-2.B Explain the causes and effects of photochemical smog and methods to reduce it.",

@@ -1,8 +1,7 @@
 import { excerpts, image, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary:
-    "Keats writes a poem about dying without mentioning death. He does it with apples, gnats, and the light on a field.",
+  summary: "How imagery conveys an idea indirectly, examined in Keats’s “To Autumn.”",
   minutes: 10,
   learningGoals: [
     "5.D (FIG-1) Identify and explain the function of an image or imagery.",

@@ -6,10 +6,10 @@ export const writingQuizzes = [
   frq(6, 1, {
     title: "Dust from the quarry",
     headline:
-      "Measure an external cost, close the wedge, and test a policy that does not work.",
+      "Measure an external cost, correct the externality, and evaluate an ineffective policy.",
     kind: "Long question",
     prompt:
-      "Gravel is sold in a perfectly competitive market. Quarries create dust that harms people who live nearby, and they do not pay for it. The marginal external cost is the same for each ton. (The numbers are made up for practice.)",
+      "Gravel is sold in a perfectly competitive market. Quarries create dust that harms people who live nearby, and they do not pay for it. The marginal external cost is the same for each ton. (The numbers are hypothetical.)",
     blocks: [
       market(
         "The market for gravel",
@@ -108,7 +108,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "No. A lump-sum tax is a fixed cost. MPC stays the same, so the quarries still produce 12 tons.",
+          "No. A lump-sum tax is a fixed cost. MPC remains the same, so the quarries still produce 12 tons.",
         review: ["6.4", "lump", "Per unit or lump sum?"],
       },
       {
@@ -142,15 +142,15 @@ export const writingQuizzes = [
     errors: [
       "Shifting the supply curve in (a) to show the pollution. The quarries’ own costs have not changed.",
       "Using the market quantity, 12, for the tax revenue.",
-      "Saying that a monopoly is always worse. With a negative externality, it can be closer to the optimum.",
+      "Stating that a monopoly is always worse. With a negative externality, it can be closer to the optimum.",
     ],
   }),
   frq(6, 2, {
     title: "Mosquitoes in Marlow",
-    headline: "Classify a good, explain why nobody pays, and compare two taxes.",
+    headline: "Classify a good, explain the free-rider problem, and compare two taxes.",
     kind: "Short question",
     prompt:
-      "The town of Marlow has 500 households. Spraying the marshes would protect the whole town from mosquitoes. It would cost $20,000 a year and is worth $60 a year to each household. (The town and the numbers are made up for practice.)",
+      "The town of Marlow has 500 households. Spraying the marshes would protect the entire town from mosquitoes. It would cost $20,000 a year and is worth $60 a year to each household. (The town and the numbers are made up for practice.)",
     blocks: [
       table(
         "Two households in Marlow",
@@ -168,11 +168,11 @@ export const writingQuizzes = [
         points: [
           [
             "Both traits",
-            "Earn the point for neither, because one household’s protection takes nothing from another’s and nobody in town can be left out.",
+            "Earn the point for neither, because one household’s protection takes nothing from another’s and no one in town can be excluded.",
           ],
         ],
         answer:
-          "It is not rival, because protecting one household leaves just as much for the others. It is not excludable, because the spraying protects the whole town.",
+          "It is not rival, because protecting one household leaves just as much for the others. It is not excludable, because the spraying protects the entire town.",
         review: ["6.3", "traits", "Two questions about any good"],
       },
       {
@@ -193,7 +193,7 @@ export const writingQuizzes = [
         points: [
           [
             "Free riders",
-            "Earn the point for saying that households can enjoy the protection without paying.",
+            "Earn the point for stating that households can enjoy the protection without paying.",
           ],
         ],
         answer:
@@ -205,7 +205,7 @@ export const writingQuizzes = [
         ask: "The town pays for the spraying with a tax of $40 on each household. Is this tax progressive, proportional, or regressive? Explain with the two households.",
         points: [
           [
-            "Kind of tax",
+            "Type of tax",
             "Earn the point for regressive, because $40 is a larger share of the Abaras’ income than of the Lindqvists’.",
           ],
         ],

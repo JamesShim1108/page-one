@@ -20,7 +20,7 @@ export const bank = build("3.8", [
     ],
     "B",
     "You find evidence of something that is not there.",
-    "Think of a false alarm.",
+    "Consider a false alarm.",
   ),
   question(
     "how-likely",
@@ -29,11 +29,11 @@ export const bank = build("3.8", [
     "A test uses α = 0.01. If the null hypothesis is true, what is the probability of a Type I error?",
     [
       ["0.99", "This is the probability of a correct decision when the null is true."],
-      ["0.05", "This would be right if α were 0.05."],
+      ["0.05", "This would be correct if α were 0.05."],
       ["0.01", null],
       [
         "It cannot be found without the power.",
-        "Power is about what happens when the null is false.",
+        "Power concerns what happens when the null is false.",
       ],
     ],
     "D",
@@ -87,14 +87,14 @@ export const bank = build("3.8", [
     [
       [
         "Raising α from 0.01 to 0.05",
-        "This raises power, but it raises Type I errors too.",
+        "This raises power, but it raises Type I errors as well.",
       ],
       ["Lowering α from 0.05 to 0.01", "This lowers power."],
       ["Taking a larger random sample", null],
       ["Taking a sample from people who volunteer", "This adds bias."],
     ],
     "A",
-    "A larger sample makes p̂ vary less, so a real difference is easier to see, and α stays the same.",
+    "A larger sample makes p̂ vary less, so a real difference is easier to see, and α remains the same.",
     "Which change does not touch α?",
   ),
   question(
@@ -105,7 +105,7 @@ export const bank = build("3.8", [
     [
       ["Type II, because unsafe straps would be used", null],
       [
-        "Type II, because safe straps would be thrown away",
+        "Type II, because safe straps would be discarded",
         "This is the result of a Type I error.",
       ],
       [
@@ -113,7 +113,7 @@ export const bank = build("3.8", [
         "In a Type I error, the straps are safe.",
       ],
       [
-        "Type I, because safe straps would be thrown away",
+        "Type I, because safe straps would be discarded",
         "This is a real cost, but it is not as serious as a strap that fails.",
       ],
     ],
@@ -152,7 +152,7 @@ export const bank = build("3.8", [
     "how-likely",
     3,
     "hard",
-    "Two tests of H₀: p = 0.50 use the same α and the same sample size. Test A will be used where p is really 0.55, and Test B where p is really 0.70. Which has more power?",
+    "Two tests of H₀: p = 0.50 use the same α and the same sample size. Test A will be used where p is actually 0.55, and Test B where p is actually 0.70. Which has more power?",
     [
       [
         "Test A, because 0.55 is closer to the null value",

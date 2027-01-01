@@ -21,7 +21,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "In each war, factories needed workers, and both groups moved into new jobs.",
-    "The incarceration choice is close because civil liberties were limited in both wars, but the methods and targets differed.",
+    "The “incarceration” choice is plausible because civil liberties were limited in both wars, but the methods and targets differed.",
     { r: "comparison", kc: ["KC-7.3"] },
   ),
   mc(
@@ -40,7 +40,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "Progressives mainly made rules, and the New Deal also spent money on relief.",
-    "The regulate choice is close because it is a main feature of the New Deal, but it is what the two had in common.",
+    "The “regulate” choice is plausible because it is a main feature of the New Deal, but it is what the two had in common.",
     { r: "comparison", kc: ["KC-7.1.II", "KC-7.1.III"] },
   ),
   mc(
@@ -62,7 +62,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "The Federal Reserve of 1913 and the SEC of 1934 both came from this belief.",
-    "The own choice is close because critics of both used the word “socialism,” but both kept private ownership.",
+    "The “own” choice is plausible because critics of both used the word “socialism,” but both kept private ownership.",
     { r: "comparison", kc: ["KC-7.1.II", "KC-7.1.III"] },
   ),
   mc(
@@ -79,7 +79,7 @@ export const bank = topicBank("7.15", [
       ],
       [
         "The United States fought in World War I and in World War II, and it was on the winning side in both",
-        "This is a fact and not an argument.",
+        "This is a fact rather than an argument.",
       ],
       [
         "World War II began in 1939, when Germany invaded Poland",
@@ -87,7 +87,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "It takes a position on both likeness and difference, and it gives a reason.",
-    "The many effects choice is close because it mentions both sides of a comparison, but it could be written without any knowledge.",
+    "The “many effects” choice is plausible because it mentions both sides of a comparison, but it could be written without any knowledge.",
     { kc: ["KC-7.3"] },
   ),
   mc(
@@ -108,11 +108,11 @@ export const bank = topicBank("7.15", [
       ],
       [
         "The income tax of 1913 and the Social Security tax of 1935",
-        "These are about revenue and not about war.",
+        "These are about revenue rather than about war.",
       ],
     ],
     "Each one limited the rights of people at home in the name of safety.",
-    "The Zimmermann choice is close because it also pairs one fact from each war, but the subject is why the nation fought.",
+    "The “Zimmermann” choice is plausible because it also pairs one fact from each war, but the subject is why the nation fought.",
     { kc: ["KC-7.3"] },
   ),
   mc(
@@ -134,7 +134,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "Both could quote Washington’s warning about foreign entanglements.",
-    "The colonies choice is close because colonies were at the center of the first debate, but that group was against them.",
+    "The “colonies” choice is plausible because colonies were at the center of the first debate, but that group was against them.",
     { r: "comparison", kc: ["KC-7.3.I", "KC-7.3.II"] },
   ),
   mc(
@@ -159,7 +159,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "The student has one specific fact for each era, and each fits the claim.",
-    "The NAACP choice is close because it deals with race in both eras, but it shows a response to inequality and not what the reforms did.",
+    "The “NAACP” choice is plausible because it deals with race in both eras, but it shows a response to inequality rather than what the reforms did.",
     { kc: ["KC-7.1.II", "KC-7.1.III"] },
   ),
   mc(
@@ -184,7 +184,7 @@ export const bank = topicBank("7.15", [
       ],
     ],
     "War work was the strongest pull each time, and segregation was a push.",
-    "The back to farms choice is close because it sets up a contrast, but the farm population kept falling.",
+    "The “back to farms” choice is plausible because it sets up a contrast, but the farm population kept falling.",
     { r: "comparison", kc: ["KC-7.2.II"] },
   ),
 ]);

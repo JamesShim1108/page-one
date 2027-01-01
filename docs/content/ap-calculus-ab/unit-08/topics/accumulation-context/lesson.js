@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.3", {
   summary:
-    "People come in, people go out, and you want to know how many are in the room.",
+    "How to use definite integrals to find accumulated change in applied contexts.",
   minutes: 8,
   learningGoals: [
     "CHA-4.D Interpret the meaning of a definite integral in accumulation problems.",

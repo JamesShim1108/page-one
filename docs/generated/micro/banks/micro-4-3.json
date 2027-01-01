@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Imperfect Competition",
     "period": "AP Exam weighting 15–22%",
     "status": "ready",
-    "description": "Meet firms that choose their own prices, and the rivals who make it hard.",
+    "description": "Analyze firms with market power, including monopoly, monopolistic competition, and oligopoly.",
     "quizzes": [
       {
         "id": "micro-4-practice",
@@ -189,7 +189,7 @@
       "title": "Introduction to Imperfectly Competitive Markets",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "Raise your price by a dollar. If anyone still buys from you, you have market power."
+      "summary": "The characteristics of imperfectly competitive markets, and the sources of market power."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Price Discrimination",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "The student ticket is not a kindness. It is a second demand curve."
+    "summary": "How price discrimination affects output, profit, and consumer surplus."
   },
   "framework": null,
-  "contentRevision": "e1b53b9e230b1d45",
+  "contentRevision": "433a1381303fde42",
   "questions": [
     {
       "id": "micro-4-3-q01",
@@ -239,15 +239,15 @@
         "Charging more for a product that costs more to make"
       ],
       "correctAnswer": 1,
-      "explanation": "The difference reflects what buyers will pay and not what the good costs.",
+      "explanation": "The difference reflects what buyers will pay rather than what the good costs.",
       "choiceExplanations": [
         "The firm sells to all groups, but at different prices.",
-        "The difference reflects what buyers will pay and not what the good costs.",
+        "The difference reflects what buyers will pay rather than what the good costs.",
         "This is another strategy.",
         "The price difference must not come from cost."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of the student ticket.",
+      "distinguisher": "Consider the student ticket.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -402,15 +402,15 @@
         "It is as large as under perfect competition.",
         "It is half of the total surplus.",
         "It rises for the buyers who have the lowest willingness to pay.",
-        "It is zero, because nobody pays less than the good is worth."
+        "It is zero, because no one pays less than the good is worth."
       ],
       "correctAnswer": 3,
-      "explanation": "The seller captures the whole gap between value and cost.",
+      "explanation": "The seller captures the entire gap between value and cost.",
       "choiceExplanations": [
-        "Total surplus is, but look at who gets it.",
-        "Buyers get less than that.",
+        "Total surplus is, but consider who gets it.",
+        "Buyers receive less than that.",
         "They pay exactly what the good is worth to them.",
-        "The seller captures the whole gap between value and cost."
+        "The seller captures the entire gap between value and cost."
       ],
       "nearMissIndex": 1,
       "distinguisher": "How much is left between a buyer’s value and the price?",
@@ -462,7 +462,7 @@
         "From 10 to 12",
         "From 5 to 6",
         "From 5 to 10",
-        "It stays at 5."
+        "It remains at 5."
       ],
       "correctAnswer": 2,
       "explanation": "One price: 12 − 2Q = 2, so Q = 5. Perfect price discrimination: 12 − Q = 2, so Q = 10.",
@@ -492,7 +492,7 @@
         "Adults, because they paid $10 before",
         "Children, because rules like this protect them",
         "Both groups, because one price is fairer",
-        "Nobody, because the pool loses money"
+        "No one, because the pool loses money"
       ],
       "correctAnswer": 0,
       "explanation": "Adults pay $2 less, and children pay $2 more than their old price of $6.",

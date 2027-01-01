@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.10", {
   summary:
-    "Consultants, data, years of fund-raising, and posts aimed at you: what campaigns have become.",
+    "How professional consultants, fund-raising, and social media have changed modern campaigns.",
   minutes: 5,
   learningGoals: [
     "5.10.A Explain how campaign organizations and strategies affect the election process.",

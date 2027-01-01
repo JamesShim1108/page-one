@@ -39,14 +39,14 @@ export const bank = build("2.9", [
       ["In the long run, machines like this need about 0.8 repairs on average.", null],
       [
         "Each machine will need 0.8 of a repair.",
-        "A mean describes many machines and not each one.",
+        "A mean describes many machines rather than each one.",
       ],
       ["80% of machines will need a repair.", "50% need at least one."],
       ["A machine will most likely need 1 repair.", "The most likely number is 0."],
     ],
     "D",
     "A mean is a long-run average, stated in context.",
-    "Look for “average” and “in the long run.”",
+    "Identify “average” and “in the long run.”",
     repairs,
   ),
   question(
@@ -57,7 +57,10 @@ export const bank = build("2.9", [
     [
       ["The most likely value", "This is where the distribution is highest."],
       ["The difference between the largest and smallest values", "This is the range."],
-      ["The probability of an unusual value", "It is a distance and not a probability."],
+      [
+        "The probability of an unusual value",
+        "It is a distance rather than a probability.",
+      ],
       ["How far values typically are from the mean", null],
     ],
     "B",
@@ -68,15 +71,15 @@ export const bank = build("2.9", [
     "mean",
     3,
     "medium",
-    "A game costs $3 to play. You win $10 with probability 0.2 and nothing otherwise. What is your mean gain per game, after the cost?",
+    "A game costs $3 to play. A player wins $10 with probability 0.2 and nothing otherwise. What is the player’s mean gain per game, after the cost?",
     [
       ["$2", "This is the mean amount won before the cost."],
       ["−$1", null],
-      ["$7", "This is the gain when you win."],
-      ["−$3", "This is the gain when you lose."],
+      ["$7", "This is the gain when the player wins."],
+      ["−$3", "This is the gain when the player loses."],
     ],
     "A",
-    "10(0.2) + 0(0.8) − 3 = −1. Over many games, you lose about $1 a game.",
+    "10(0.2) + 0(0.8) − 3 = −1. Over many games, the player loses about $1 per game.",
     "Find the mean amount won, and then take away the cost.",
   ),
   question(
@@ -101,7 +104,7 @@ export const bank = build("2.9", [
     "spread",
     4,
     "medium",
-    "Two investments have the same mean gain of $50. The standard deviation is $10 for the first and $400 for the second. Which statement is correct?",
+    "Two investments have the same mean gain of $50. The standard deviation is $10 for the first and $400 for the second. Which of the following statements is correct?",
     [
       [
         "The second is better, because it will gain more in the long run.",
@@ -114,7 +117,7 @@ export const bank = build("2.9", [
       ["They have equal long-run averages, but results vary more for the second.", null],
       [
         "The second gains $400 more on average.",
-        "$400 is about variation and not about the average.",
+        "$400 concerns variation rather than the average.",
       ],
     ],
     "A",
@@ -144,7 +147,7 @@ export const bank = build("2.9", [
     "An insurance company charges $300 for a policy that pays $20,000 if a phone tower is hit by lightning. The probability of a hit in a year is 0.008. What is the company’s mean gain on each policy?",
     [
       ["$160", "This is the mean payment."],
-      ["$300", "This leaves out the payments."],
+      ["$300", "This omits the payments."],
       ["−$19,700", "This is the gain in a year when the tower is hit."],
       ["$140", null],
     ],

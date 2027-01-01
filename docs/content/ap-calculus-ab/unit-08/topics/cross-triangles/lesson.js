@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.8", {
-  summary: "The same loaf, cut into new shapes. You need three area formulas.",
+  summary:
+    "How to find the volume of a solid with triangular or semicircular cross sections.",
   minutes: 7,
   learningGoals: [
     "CHA-5.B Calculate volumes of solids with known cross sections using definite integrals.",

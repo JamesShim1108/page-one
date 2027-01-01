@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.3", {
-  summary: "Births minus deaths. The rest is what happens when you let the numbers run.",
+  summary:
+    "How birth rates, death rates, and resources determine population growth, and how to use the exponential model.",
   minutes: 7,
   learningGoals: [
     "8.3.A Describe factors that influence growth dynamics of populations.",
@@ -62,7 +63,7 @@ export const lesson = build("8.3", {
       "Draw it well",
       [
         table(
-          "Yeast in fresh sugar water (made up for practice)",
+          "Yeast in fresh sugar water (hypothetical data)",
           ["Hours", "Cells (millions per mL)"],
           [
             ["0", "10"],

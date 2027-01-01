@@ -1,7 +1,7 @@
 import { excerpts, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary: "Someone is talking. Before you ask what a poem means, ask who that is.",
+  summary: "How to identify the speaker of a poem and the speaker’s perspective.",
   minutes: 7,
   learningGoals: [
     "1.A (CHR-1) Identify and describe what specific textual details reveal about a character, that character’s perspective, and that character’s motives.",

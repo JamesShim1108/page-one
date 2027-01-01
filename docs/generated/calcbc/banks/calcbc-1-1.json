@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -298,7 +298,7 @@
       "choiceExplanations": [
         "The expression is a ratio of changes, not a height.",
         "A tangent line involves a single point, and this expression uses two.",
-        "Area comes from accumulating values and not from dividing two changes.",
+        "Area comes from accumulating values rather than from dividing two changes.",
         "Rise over run between two points on the graph is the slope of the secant line through them."
       ],
       "nearMissIndex": 1,
@@ -324,9 +324,9 @@
         "Undefined, because h cannot equal 0"
       ],
       "correctAnswer": 0,
-      "explanation": "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+      "explanation": "As h approaches 0, 6 + h approaches 6. That is the instantaneous rate.",
       "choiceExplanations": [
-        "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+        "As h approaches 0, 6 + h approaches 6. That is the instantaneous rate.",
         "This is the average rate over an interval of length h, not the rate at an instant.",
         "This is the position s(3), not a rate.",
         "The average rate is undefined at h = 0, but the values it approaches are not."
@@ -409,7 +409,7 @@
       "explanation": "An average rate of change is undefined when the change in the independent variable is zero.",
       "choiceExplanations": [
         "The problem occurs for every function, polynomial or not.",
-        "Rates of change use differences and not sums.",
+        "Rates of change use differences rather than sums.",
         "Any single second point gives an average rate, not the rate at an instant.",
         "An average rate of change is undefined when the change in the independent variable is zero."
       ],
@@ -458,7 +458,7 @@
       "concept": "shrinking-intervals",
       "difficulty": "medium",
       "skill": "notation",
-      "prompt": "The temperature of an oven, in degrees Fahrenheit, t minutes after it is turned on is T(t). Which statement describes an instantaneous rate of change?",
+      "prompt": "The temperature of an oven, in degrees Fahrenheit, t minutes after it is turned on is T(t). Which of the following statements describes an instantaneous rate of change?",
       "choices": [
         "The oven warmed by 120 degrees in the first 4 minutes.",
         "The oven warmed by an average of 30 degrees per minute from t = 0 to t = 4.",
@@ -471,10 +471,10 @@
         "This is a total change over an interval.",
         "The word “average” and the interval show an average rate.",
         "An instantaneous rate belongs to a single time and has units of degrees per minute.",
-        "This is a temperature at an instant and not a rate."
+        "This is a temperature at an instant rather than a rate."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for one time together with rate units.",
+      "distinguisher": "Identify one time together with rate units.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -488,7 +488,7 @@
       "concept": "shrinking-intervals",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "For a function g, the average rates of change from x = 2 to x = 2 + h are 4.1, 4.01, and 4.001 for h = 0.1, 0.01, and 0.001. For h = −0.1, −0.01, and −0.001, they are 3.9, 3.99, and 3.999. Which conclusion is best supported?",
+      "prompt": "For a function g, the average rates of change from x = 2 to x = 2 + h are 4.1, 4.01, and 4.001 for h = 0.1, 0.01, and 0.001. For h = −0.1, −0.01, and −0.001, they are 3.9, 3.99, and 3.999. Which of the following conclusions is best supported?",
       "choices": [
         "The instantaneous rate of change of g at x = 2 is about 4.",
         "The value of g(2) is about 4.",
@@ -499,7 +499,7 @@
       "explanation": "From both sides, the average rates approach 4 as the interval shrinks, so 4 is a reasonable estimate of the rate at x = 2.",
       "choiceExplanations": [
         "From both sides, the average rates approach 4 as the interval shrinks, so 4 is a reasonable estimate of the rate at x = 2.",
-        "The numbers given are rates of change and not values of g.",
+        "The numbers given are rates of change rather than values of g.",
         "The two sides approach the same number, 4.",
         "The listed average rates are all different from 4."
       ],

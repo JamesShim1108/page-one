@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Aquatic and Terrestrial Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+    "description": "Trace pollutants through water, soil, food chains, and human populations, and interpret dose-response curves.",
     "quizzes": [
       {
         "id": "apes-8-practice",
@@ -247,7 +247,7 @@
       "title": "Sources of Pollution",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "You can point at a pipe. You cannot point at a thousand lawns."
+      "summary": "How to distinguish point sources of pollution from nonpoint sources."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Solid Waste Disposal",
     "period": "Unit 8",
     "status": "ready",
-    "summary": "A landfill is not a hole with trash in it. It is a machine for keeping trash away from water and air."
+    "summary": "How solid waste is disposed of, and how sanitary landfills are designed and managed."
   },
   "framework": null,
-  "contentRevision": "d81c965223bdeb3a",
+  "contentRevision": "08ff2716cdc3972f",
   "questions": [
     {
       "id": "apes-8-9-q01",
@@ -327,12 +327,12 @@
         "Water that has passed through trash"
       ],
       "correctAnswer": 3,
-      "explanation": "It picks up chemicals on the way, so it must be collected and treated.",
+      "explanation": "It acquires chemicals on the way, so it must be collected and treated.",
       "choiceExplanations": [
         "This is mostly methane and carbon dioxide.",
         "This comes from incineration.",
         "This is part of the cap.",
-        "It picks up chemicals on the way, so it must be collected and treated."
+        "It acquires chemicals on the way, so it must be collected and treated."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What happens to rain that falls on trash?",
@@ -357,9 +357,9 @@
         "Nitrogen"
       ],
       "correctAnswer": 0,
-      "explanation": "Bacteria make methane as they break down trash without oxygen.",
+      "explanation": "Bacteria make methane as they decompose trash without oxygen.",
       "choiceExplanations": [
-        "Bacteria make methane as they break down trash without oxygen.",
+        "Bacteria make methane as they decompose trash without oxygen.",
         "It comes from rock.",
         "It supports burning but is not a fuel.",
         "It does not burn."
@@ -421,7 +421,7 @@
       "choiceExplanations": [
         "Radon comes from rock.",
         "Fleas on rodents carry plague.",
-        "They break down very slowly.",
+        "They decompose very slowly.",
         "Rain collects in the tires. The mosquitoes can carry diseases such as West Nile virus."
       ],
       "nearMissIndex": 1,
@@ -452,7 +452,7 @@
         "This is the amount that is kept out.",
         "34% + 24% = 58% is kept out, so 42% is left. 15,000 × 0.42 = 6,300 tons.",
         "This is the percent that is left.",
-        "This leaves out only the food and yard waste."
+        "This omits only the food and yard waste."
       ],
       "nearMissIndex": 0,
       "distinguisher": "What percent is left after both are taken out?",
@@ -535,7 +535,7 @@
       "concept": "special",
       "difficulty": "hard",
       "skill": "environmental-solutions",
-      "prompt": "A city wants to keep lead and mercury out of its groundwater. Which program would help most?",
+      "prompt": "A city wants to keep lead and mercury out of its groundwater. Which program would be most effective?",
       "choices": [
         "Free collection of old electronics",
         "A ban on plastic bags in stores",
@@ -551,7 +551,7 @@
         "The metals could still leach out."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Which kind of waste contains lead and mercury?",
+      "distinguisher": "Which type of waste contains lead and mercury?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

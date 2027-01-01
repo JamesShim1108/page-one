@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.7", {
   summary:
-    "What liberals, conservatives, and libertarians want, in terms that each group would call fair.",
+    "How liberal, conservative, and libertarian ideologies view the role of government.",
   minutes: 8,
   learningGoals: [
     "4.7.A Explain how ideologies of the two major parties shape policy debates.",

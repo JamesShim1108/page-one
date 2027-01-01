@@ -54,7 +54,7 @@ export const bank = topicBank("2.2", [
       ],
     ],
     why: "French and Dutch colonies had few settlers and relied on trade alliances and family ties with American Indians to acquire furs.",
-    d: "Large farming settlements were an English pattern, which is why the near miss describes the wrong empire.",
+    d: "Large farming settlements were an English pattern, which is why the closest incorrect choice describes the wrong empire.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("2.2", [
       ],
     ],
     why: "England sent many families who farmed and took land, while France built small colonies around the fur trade.",
-    d: "The near miss swaps the two colonial patterns.",
+    d: "The closest incorrect choice interchanges the two colonial patterns.",
   },
   {
     id: "q04",
@@ -126,7 +126,7 @@ export const bank = topicBank("2.2", [
       ],
       [
         "a royal army that conquered Native nations throughout New England on behalf of the Dutch crown",
-        "It was a trading company and not a royal army.",
+        "It was a trading company rather than a royal army.",
       ],
       [
         "a Spanish agency that supplied enslaved labor for plantations in the West Indies",
@@ -239,7 +239,7 @@ export const bank = topicBank("2.2", [
       ],
     ],
     why: "The table lists military, commercial, governmental, missionary, and religious purposes across four empires.",
-    d: "Religion explains Plymouth and Boston, but the table shows Jamestown was founded for profit, so the near miss overgeneralizes.",
+    d: "Religion explains Plymouth and Boston, but the table shows Jamestown was founded for profit, so the closest incorrect choice overgeneralizes.",
     stim: excerpts.originalColoniesTable,
   },
   {

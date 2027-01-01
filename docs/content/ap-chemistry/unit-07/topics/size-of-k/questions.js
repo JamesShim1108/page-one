@@ -7,20 +7,20 @@ export const bank = build("7.5", [
     "easy",
     "A reaction has K = 2 × 10¹⁵. What is in the flask at equilibrium?",
     [
-      ["Almost only reactants", "Then K would be tiny."],
+      ["Almost only reactants", "Then K would be very small."],
       ["Almost only products", null],
       ["Nothing, because all is used up", "The products are there."],
       ["Equal amounts of both", "Then K would be near 1."],
     ],
     "A",
-    "Products are on top of the fraction, so a large K means a lot of product.",
+    "Products are in the numerator, so a large K means a lot of product.",
     "Which side is on top?",
   ),
   question(
     "read",
     1,
     "easy",
-    "Which value of K belongs to the reaction that goes the least far toward products?",
+    "Which value of K corresponds to the reaction that proceeds least toward products?",
     [
       ["5 × 10²", "This favors products."],
       ["0.9", "This gives a mixture of both."],
@@ -35,10 +35,10 @@ export const bank = build("7.5", [
     "not-speed",
     6,
     "medium",
-    "A reaction has K = 10⁴⁰, but nothing seems to happen at 25°C. What is the best explanation?",
+    "A reaction has K = 10⁴⁰, but no change is observed at 25°C. What is the best explanation?",
     [
       ["Its activation energy is high, so it is very slow.", null],
-      ["K must have been measured wrongly.", "K says nothing about speed."],
+      ["K must have been measured wrongly.", "K does not address speed."],
       ["The reaction has no products.", "K would have no meaning."],
       [
         "The reaction is at equilibrium with mostly reactants.",
@@ -47,13 +47,13 @@ export const bank = build("7.5", [
     ],
     "B",
     "K tells how far, and kinetics tells how fast.",
-    "Think of hydrogen and oxygen without a spark.",
+    "Consider hydrogen and oxygen without a spark.",
   ),
   question(
     "read",
     6,
     "medium",
-    "For A ⇌ B, K = 0.010. If you start with 1.0 M A, about what is [B] at equilibrium?",
+    "For A ⇌ B, K = 0.010. If the initial concentration of A is 1.0 M, what is the approximate [B] at equilibrium?",
     [
       ["0.99 M", "K is small, so little B forms."],
       ["0.50 M", "Then K would be 1."],
@@ -68,7 +68,7 @@ export const bank = build("7.5", [
     "read",
     4,
     "medium",
-    "Which statement about K = 1.0 for A ⇌ B is correct?",
+    "Which of the following statements about K = 1.0 for A ⇌ B is correct?",
     [
       ["The reaction cannot happen.", "Half of A turns into B."],
       ["The forward rate constant is zero.", "Then K would be 0."],
@@ -98,11 +98,11 @@ export const bank = build("7.5", [
     "read",
     6,
     "medium",
-    "Why may you treat the reaction of a strong acid with a strong base as going to completion?",
+    "Why can the reaction of a strong acid with a strong base be treated as going to completion?",
     [
       [
         "It has no reverse reaction at all.",
-        "The reverse reaction exists, but it hardly happens.",
+        "The reverse reaction exists, but it hardly occurs.",
       ],
       ["Its activation energy is zero.", "This would be about speed."],
       ["Its K is very large.", null],
@@ -110,7 +110,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "For H⁺ + OH⁻ ⇌ H₂O, K is about 10¹⁴.",
-    "What kind of K goes with “complete”?",
+    "What type of K corresponds to “complete”?",
   ),
   question(
     "read",
@@ -119,7 +119,7 @@ export const bank = build("7.5", [
     "For AB₂(aq) ⇌ A(aq) + 2 B(aq), K = 4.0 × 10⁻¹². Start with 1.0 M AB₂. About what is [B] at equilibrium?",
     [
       ["2.0 × 10⁻⁴ M", null],
-      ["2.0 × 10⁻⁶ M", "K = 4x³ and not x²."],
+      ["2.0 × 10⁻⁶ M", "K = 4x³ rather than x²."],
       ["4.0 × 10⁻¹² M", "K is not a concentration."],
       ["1.0 × 10⁻⁴ M", "This is [A]. Multiply it by 2."],
     ],

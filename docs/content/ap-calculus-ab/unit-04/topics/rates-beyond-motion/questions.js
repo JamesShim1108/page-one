@@ -24,16 +24,16 @@ export const bank = build("4.3", [
     [
       [
         "It is increasing at 12 gallons per hour.",
-        "This leaves out the water that is leaving.",
+        "This omits the water that is leaving.",
       ],
       ["It is decreasing at 3 gallons per hour.", null],
       [
         "It is increasing at 27 gallons per hour.",
-        "The rate out is subtracted and not added.",
+        "The rate out is subtracted rather than added.",
       ],
       [
         "It is decreasing at 15 gallons per hour.",
-        "This leaves out the water that is entering.",
+        "This omits the water that is entering.",
       ],
     ],
     "D",
@@ -83,7 +83,7 @@ export const bank = build("4.3", [
     "in-and-out",
     4,
     "medium",
-    "The cost of making x lamps is C(x) = 500 + 8x + 0.01x² dollars. Which statement best interprets C′(100)?",
+    "The cost of making x lamps is C(x) = 500 + 8x + 0.01x² dollars. Which of the following statements best interprets C′(100)?",
     [
       ["Making 100 lamps costs $1,400.", "This is C(100)."],
       ["After 100 lamps, one more lamp costs about $10.", null],
@@ -113,7 +113,7 @@ export const bank = build("4.3", [
       ],
       [
         "There are 300 people in the museum, and 40 are leaving.",
-        "R(2) is a rate, in people per hour, and not a number of people.",
+        "R(2) is a rate, in people per hour, not a number of people.",
       ],
       [
         "People are entering at 260 people per hour.",
@@ -130,7 +130,7 @@ export const bank = build("4.3", [
     "medium",
     "The air temperature at altitude h kilometers is T(h) degrees Celsius, and T′(h) = −6.5 at every altitude up to 10 kilometers. What does this mean?",
     [
-      ["The air cools by 6.5°C each hour.", "The input is altitude and not time."],
+      ["The air cools by 6.5°C each hour.", "The input is altitude rather than time."],
       [
         "The air at 1 kilometer is −6.5°C.",
         "This describes a temperature. T′ is a rate.",
@@ -161,6 +161,6 @@ export const bank = build("4.3", [
     ],
     "A",
     "Solve 10 + 2t = t² + 2: t² − 2t − 8 = 0, so t = 4. Before then I > O, and after then I < O.",
-    "The amount stops increasing where the net rate is 0, and not where the net rate is greatest.",
+    "The amount stops increasing where the net rate is 0, not where the net rate is greatest.",
   ),
 ]);

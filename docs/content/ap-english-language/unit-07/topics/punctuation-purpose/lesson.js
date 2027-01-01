@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("7.3", {
   summary:
-    "A semicolon can keep a man fighting for a whole sentence. Read Roosevelt’s most famous paragraph for its small black marks.",
+    "How punctuation organizes ideas and creates emphasis, examined in a speech by Roosevelt.",
   minutes: 8,
   learningGoals: [
     "7.C (STL-1) Explain how grammar and mechanics contribute to the clarity and effectiveness of an argument.",

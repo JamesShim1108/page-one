@@ -20,7 +20,7 @@ export const bank = build("4.7", [
     "systems",
     1,
     "easy",
-    "In which kind of state does the central government hold most of the power?",
+    "In which type of state does the central government hold most of the power?",
     [
       ["A federal state", "Here, power is shared with regions."],
       ["A unitary state", null],
@@ -28,7 +28,7 @@ export const bank = build("4.7", [
       ["A multistate nation", "This is a people in more than one state."],
     ],
     "A",
-    "In a unitary state, local governments can do only what the central government lets them do.",
+    "In a unitary state, local governments can do only what the central government allows them to do.",
     "“Uni” means one.",
   ),
   question(
@@ -53,7 +53,7 @@ export const bank = build("4.7", [
     "choosing",
     1,
     "easy",
-    "Which kind of country is most likely to choose a federal system?",
+    "Which type of country is most likely to choose a federal system?",
     [
       ["A large country with several cultures", null],
       ["A city with its own government", "It has few regions to share power with."],
@@ -132,7 +132,7 @@ export const bank = build("4.7", [
     "choosing",
     1,
     "hard",
-    "Spain is officially unitary, but regions such as Catalonia have their own parliaments and control their schools. What does this show?",
+    "Spain is officially unitary, but regions such as Catalonia have their own parliaments and control their schools. What does this demonstrate?",
     [
       ["Spain is a failed state.", "Its government works."],
       ["Unitary states can have no regions.", "They usually do have them."],
@@ -147,7 +147,7 @@ export const bank = build("4.7", [
     "choosing",
     1,
     "hard",
-    "A student writes, “Federal states are democracies, and unitary states are dictatorships.” Which fact best shows that this is wrong?",
+    "A student writes, “Federal states are democracies, and unitary states are dictatorships.” Which fact best refutes this claim?",
     [
       ["Japan and France are unitary and democratic.", null],
       [
@@ -159,6 +159,6 @@ export const bank = build("4.7", [
     ],
     "C",
     "Unitary and federal describe how power is divided between places. They do not say how leaders are chosen.",
-    "Look for a country that breaks the student’s rule.",
+    "Identify a country that breaks the student’s rule.",
   ),
 ]);

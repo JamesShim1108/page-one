@@ -4,24 +4,24 @@ A separate section at `#/test-prep` for PSAT 8/9, PSAT 10, PSAT/NMSQT, and SAT. 
 
 ## Pages
 
-| Route                                             | Page                                                            |
-| ------------------------------------------------- | --------------------------------------------------------------- |
-| `#/test-prep`                                     | Test selection: four cards                                      |
-| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts           |
-| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback               |
-| `#/test-practice/<test>?domain=<id>`              | Domain practice                                                 |
-| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                         |
-| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate        |
-| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                              |
-| `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)          |
-| `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                             |
-| `#/test-practice/<test>?mode=retest`              | Untimed test of the questions missed most (optional `domain`)   |
-| `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                          |
-| `#/test-practice/<test>?mode=random`              | Random problems, checked on tap (`section`, `skill`, `level`)   |
-| `#/test-learn/<test>`                             | Learn: a lesson for every skill, with what is finished          |
-| `#/test-skill/<test>?skill=<id>`                  | One lesson: parts with checks, guide, worked example, lab, quiz |
-| `#/test-words/<test>`                             | Word gym: rounds of eight words in context, with spaced review  |
-| `#/test-kinds/<test>`                             | Name the kind of math question, ten at a time                   |
+| Route                                             | Page                                                                      |
+| ------------------------------------------------- | ------------------------------------------------------------------------- |
+| `#/test-prep`                                     | Test selection: four cards                                                |
+| `#/test-prep/<test>`                              | One test's sections, domains, skills, and item counts                     |
+| `#/test-practice/<test>?skill=<id>`               | Skill practice, one item at a time, with feedback                         |
+| `#/test-practice/<test>?domain=<id>`              | Domain practice                                                           |
+| `#/test-practice/<test>?section=<rw or math>`     | Every item in a section                                                   |
+| `#/test-practice/<test>?section=<id>&mode=module` | Timed module, scored at the end with a practice estimate                  |
+| `#/test-practice/<test>?mode=full`                | Full-length adaptive practice test                                        |
+| `#/test-practice/<test>?mode=smart`               | Mixed set of 10 (`size=5` or `20`, optional `section`)                    |
+| `#/test-practice/<test>?mode=missed`              | Questions last answered incorrectly                                       |
+| `#/test-practice/<test>?mode=retest`              | Untimed test of the questions missed most (optional `domain`)             |
+| `#/test-practice/<test>?skill=<id>&mode=endless`  | Generated math questions for one skill                                    |
+| `#/test-practice/<test>?mode=random`              | Random problems, checked on tap (`section`, `skill`, `level`)             |
+| `#/test-learn/<test>`                             | Learn: a lesson for every skill, with what is finished                    |
+| `#/test-skill/<test>?skill=<id>`                  | One lesson: parts with checks, guide, worked example, lab, quiz           |
+| `#/test-words/<test>`                             | Vocabulary practice: rounds of eight words in context, with spaced review |
+| `#/test-kinds/<test>`                             | Name the kind of math question, ten at a time                             |
 
 Test IDs are `psat89`, `psat10`, `psatnmsqt`, and `sat`. Practice and single modules keep answers in the open tab only. The full-length test saves its progress in the browser (`localStorage`, key `page-one:test-prep:full:<test>`), pauses the timer while the page is closed, and offers to resume.
 
@@ -172,7 +172,7 @@ Every skill has one lesson, in `docs/content/test-prep/lessons/`, with builders 
 
 `docs/app/test-prep/random-problem.js` picks the next problem. Problems never answered come first, then the ones answered longest ago, and nothing repeats until the whole filtered pool has been shown. About one math pick in four is a template with new numbers, unless a level is chosen. A tap or click checks a choice at once. Arrow keys only move the choice, so that a keyboard user can still change it before pressing Check answer.
 
-## Word gym
+## Vocabulary practice
 
 Words are in `docs/content/test-prep/words.js`, and the page is `docs/app/test-prep/words.js`. Each entry has a meaning, an original sentence with one `___`, the clue in that sentence, and three other words with their meanings. The build checks that the clue is in the sentence and that the article before the blank fits every choice.
 
@@ -180,7 +180,7 @@ When you add a word, read the sentence with each of the other three words. If on
 
 A word answered correctly returns after 1, 3, 7, 16, and then 35 days, or sooner when a test date is near. A missed word returns after ten minutes.
 
-## What kind is it?
+## Identify the question type
 
 `#/test-kinds/<test>` shows ten math questions, and the student names the kind of each one without solving it. It is built from the math bank and the skill guides, so it needs no content of its own (`docs/app/test-prep/methods.js`). Questions with a table or a figure are left out. `OVERLAPS` lists kinds that could both describe one question, such as linear functions and linear equations in two variables. They are never offered against each other. If a round offers two answers that are both fair, add the pair there.
 

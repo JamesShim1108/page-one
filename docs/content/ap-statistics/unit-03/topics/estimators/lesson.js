@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary:
-    "You want a number about everyone. You have a number from some. How good is the guess?",
+  summary: "How to use an estimator, and how to evaluate its bias and variability.",
   minutes: 5,
   learningGoals: [
     "3.1.A Explain why an estimator is or is not unbiased.",

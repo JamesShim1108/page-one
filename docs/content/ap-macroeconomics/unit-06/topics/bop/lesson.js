@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.1", {
   summary:
-    "Every purchase that crosses a border is written down twice, and in the end the two columns match.",
+    "How the current account and the capital and financial account record international transactions.",
   minutes: 9,
   learningGoals: [
     "MEA-4.A Define the current account, the capital and financial account, and the balance of payments, and calculate each one.",

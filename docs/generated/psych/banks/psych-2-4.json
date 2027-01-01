@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -189,7 +189,7 @@
       "title": "Perception",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -212,10 +212,10 @@
     "title": "Encoding Memories",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Strategies that help information get into memory, and why spacing and order matter."
+    "summary": "Strategies for encoding information into memory, and the effects of spacing and serial position."
   },
   "framework": null,
-  "contentRevision": "a7efca2dc8ccc234",
+  "contentRevision": "76ab8fe9c572864d",
   "questions": [
     {
       "id": "psych-2-4-q01",
@@ -236,10 +236,10 @@
         "He is not combining several items into one unit.",
         "He is not making a word from first letters.",
         "The method of loci places each item at a spot along a familiar route.",
-        "He is not repeating the list over and over."
+        "He is not repeating the list repeatedly."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "“Loci” means places. Look for locations.",
+      "distinguisher": "“Loci” means places. Identify locations.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -291,12 +291,12 @@
         "The recency effect"
       ],
       "correctAnswer": 3,
-      "explanation": "Asked right away, the visitor still has the last names in short-term memory.",
+      "explanation": "Asked immediately, the visitor still has the last names in short-term memory.",
       "choiceExplanations": [
         "This is better memory for the first items.",
-        "This is about spreading practice over time.",
-        "Nobody tied the names to places.",
-        "Asked right away, the visitor still has the last names in short-term memory."
+        "This concerns spreading practice over time.",
+        "No one tied the names to places.",
+        "Asked immediately, the visitor still has the last names in short-term memory."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Recent means last. Primary means first.",
@@ -343,7 +343,7 @@
       "concept": "spacing",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Based on the table, which statement is best supported?",
+      "prompt": "Based on the table, which of the following statements is best supported?",
       "choices": [
         "Studying in one session produced higher scores at both times",
         "The schedules gave similar scores at first but not later",
@@ -351,10 +351,10 @@
         "The spaced group forgot nothing over the two weeks"
       ],
       "correctAnswer": 1,
-      "explanation": "The groups differed by only 3 points right after studying and by 26 points two weeks later.",
+      "explanation": "The groups differed by only 3 points immediately after studying and by 26 points two weeks later.",
       "choiceExplanations": [
         "Two weeks later, the one-session group scored 26 percentage points lower.",
-        "The groups differed by only 3 points right after studying and by 26 points two weeks later.",
+        "The groups differed by only 3 points immediately after studying and by 26 points two weeks later.",
         "Both groups studied for a total of 60 minutes.",
         "Its average fell from 82% to 64%."
       ],
@@ -404,12 +404,12 @@
         "To rule out study time as the cause of a difference"
       ],
       "correctAnswer": 3,
-      "explanation": "If one group had studied longer, the difference could come from time and not from spacing. Holding time constant removes that confounding variable.",
+      "explanation": "If one group had studied longer, the difference could come from time rather than from spacing. Holding time constant removes that confounding variable.",
       "choiceExplanations": [
         "Neither group scored 100%, and learning everything was not the goal.",
         "That depends on who was in the sample.",
         "Random assignment to schedules makes it an experiment.",
-        "If one group had studied longer, the difference could come from time and not from spacing. Holding time constant removes that confounding variable."
+        "If one group had studied longer, the difference could come from time rather than from spacing. Holding time constant removes that confounding variable."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The point of the control is to leave only one difference between the groups.",
@@ -495,7 +495,7 @@
         "Sensory memory comes before encoding."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The gain comes from meaning and organization and not from position on a list.",
+      "distinguisher": "The gain comes from meaning and organization rather than from position on a list.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -512,8 +512,8 @@
       "prompt": "A student says, “I cram because I remember everything right after I study.” Which response uses the best evidence and reasoning?",
       "choices": [
         "Cramming is wrong because teachers do not recommend it.",
-        "Cramming never works, because nobody can learn anything in one session.",
-        "Recall right after studying is misleading, because it fades quickly after cramming.",
+        "Cramming never works, because no one can learn anything in one session.",
+        "Recall immediately after studying is misleading, because it fades quickly after cramming.",
         "Everyone learns in a different way, so no method of study can be better than any other one."
       ],
       "correctAnswer": 2,
@@ -552,7 +552,7 @@
         "The advantage of the last items comes from short-term memory and fades.",
         "Primacy lasts after a delay, because early items are more likely to have been stored in long-term memory.",
         "Items in the middle are remembered least.",
-        "Position affects many kinds of ordered information."
+        "Position affects many types of ordered information."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Both ends help at first. Only the beginning still helps after a week.",

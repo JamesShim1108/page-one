@@ -16,7 +16,7 @@ export const bank = build("5.5", [
       ["It must be at rest already.", "Zero net torque allows a steady spin as well."],
     ],
     "A",
-    "Zero net torque means zero angular acceleration, so ω stays constant.",
+    "Zero net torque means zero angular acceleration, so ω remains constant.",
     "This is the first law for rotation.",
   ),
   question(
@@ -25,7 +25,7 @@ export const bank = build("5.5", [
     "easy",
     "A seesaw balances on its center. A 500 N person sits 1.2 m from the center. How far from the center must a 400 N person sit on the other side?",
     [
-      ["0.96 m", "The lighter person has to sit farther away."],
+      ["0.96 m", "The lighter person must sit farther away."],
       ["1.2 m", "Equal distances need equal weights."],
       ["2.4 m", "This doubles the distance. Balance the torques."],
       ["1.5 m", null],
@@ -40,9 +40,9 @@ export const bank = build("5.5", [
     "medium",
     "Two forces of the same size act on a level rod that lies on smooth ice. One pushes the left end north, and the other pushes the right end south. What does the rod do?",
     [
-      ["It turns, and its center stays at rest.", null],
+      ["It turns, and its center remains at rest.", null],
       [
-        "It stays at rest, because the forces cancel.",
+        "It remains at rest, because the forces cancel.",
         "The forces cancel, but their torques do not.",
       ],
       ["It moves east without turning.", "No force acts to the east."],
@@ -62,9 +62,9 @@ export const bank = build("5.5", [
     "A uniform 6 m beam with a weight of 300 N rests on supports at its two ends. A 120 N box sits 2 m from the left end. What is the force of the right support?",
     [
       ["210 N", "This gives each support half of the total weight."],
-      ["150 N", "This leaves out the box."],
+      ["150 N", "This omits the box."],
       ["190 N", null],
-      ["40 N", "This leaves out the weight of the beam."],
+      ["40 N", "This omits the weight of the beam."],
     ],
     "D",
     "About the left end: 6F = 300(3) + 120(2) = 1,140, so F = 190 N.",
@@ -74,7 +74,7 @@ export const bank = build("5.5", [
     "solve",
     3,
     "medium",
-    "You want to find the force of a cable that holds up a hinged beam. Why is it useful to take torques about the hinge?",
+    "A student wants to determine the force exerted by a cable that supports a hinged beam. Why is it useful to calculate torques about the hinge?",
     [
       [
         "The hinge is always the center of mass.",
@@ -123,12 +123,12 @@ export const bank = build("5.5", [
         "A satellite that moves in a circle around Earth",
         "Its velocity changes direction, so a net force acts.",
       ],
-      ["A shelf that holds books and stays level on its brackets", null],
+      ["A shelf that holds books and remains level on its brackets", null],
       ["A yo-yo that speeds up as it unwinds", "It moves and spins faster and faster."],
     ],
     "D",
     "At rest, both the net force and the net torque are zero.",
-    "Look for the object whose velocity and spin do not change.",
+    "Identify the object whose velocity and spin do not change.",
   ),
   question(
     "solve",
@@ -137,7 +137,7 @@ export const bank = build("5.5", [
     "A 4 m uniform beam with a weight of 100 N is hinged to a wall. A vertical rope holds up its other end, and the beam is level. A 200 N sign hangs 3 m from the wall. What is the tension in the rope?",
     [
       ["200 N", null],
-      ["150 N", "This leaves out the weight of the beam."],
+      ["150 N", "This omits the weight of the beam."],
       ["250 N", "This puts the weight of the beam at its end."],
       ["300 N", "This makes the rope carry everything. The hinge carries a part."],
     ],

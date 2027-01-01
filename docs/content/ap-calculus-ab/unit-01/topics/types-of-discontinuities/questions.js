@@ -33,7 +33,7 @@ export const bank = build("1.10", [
     "The graph of f is shown. What type of discontinuity does f have at x = −2?",
     [
       ["Jump", "Both sides approach the same height, 1."],
-      ["Infinite", "The values stay close to 1 near x = −2."],
+      ["Infinite", "The values remain close to 1 near x = −2."],
       ["Removable", null],
       ["None, because f(−2) is defined", "f(−2) = 5 does not equal the limit, 1."],
     ],
@@ -101,7 +101,7 @@ export const bank = build("1.10", [
     "three-types",
     3,
     "medium",
-    "lim x→2⁻ h(x) = 6, lim x→2⁺ h(x) = 6, and h(2) = −6. Which statement is true?",
+    "lim x→2⁻ h(x) = 6, lim x→2⁺ h(x) = 6, and h(2) = −6. Which of the following statements is true?",
     [
       [
         "h has a jump discontinuity at x = 2",
@@ -155,7 +155,7 @@ export const bank = build("1.10", [
     "three-types",
     3,
     "hard",
-    "Which statement is true of every removable discontinuity at x = c?",
+    "Which of the following statements is true of every removable discontinuity at x = c?",
     [
       ["f(c) is undefined.", "f(c) may be defined but different from the limit."],
       ["lim x→c f(x) exists.", null],

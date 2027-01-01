@@ -22,7 +22,7 @@ export const items = [
       ],
       [
         "Mean 8, standard deviation 6",
-        "Every value is tripled, so the mean is tripled too.",
+        "Every value is tripled, so the mean is tripled as well.",
       ],
       ["Mean 24, standard deviation 6", null],
       ["Mean 11, standard deviation 5", "This adds 3 and does not multiply by it."],
@@ -59,7 +59,7 @@ export const items = [
       ],
       [
         "Every member who exercises in the morning visits more often than every member who does not.",
-        "The result compares averages and not single members.",
+        "The result compares averages rather than single members.",
       ],
     ],
     near: "C",
@@ -107,7 +107,7 @@ export const items = [
     stem: "An angle measures 150°. What is its measure in radians?",
     options: [
       ["5π/6", null],
-      ["6π/5", "This turns the fraction 150/180 upside down."],
+      ["6π/5", "This inverts the fraction 150/180."],
       ["5π/3", "This divides 150 by 90, but 180° equals π radians."],
       ["150π", "The number of degrees must also be divided by 180."],
     ],
@@ -121,8 +121,8 @@ export const items = [
   choice("008", "circles", "medium", {
     stem: "The circumference of a circle is 24π. What is the area of a sector of this circle with a central angle of 60°?",
     options: [
-      ["4π", "This is the length of the arc and not the area of the sector."],
-      ["144π", "This is the area of the whole circle."],
+      ["4π", "This is the length of the arc rather than the area of the sector."],
+      ["144π", "This is the area of the entire circle."],
       ["48π", "A 60° angle is one-sixth of a circle and not one-third."],
       ["24π", null],
     ],
@@ -244,7 +244,7 @@ export const items = [
     acceptedAnswers: ["18"],
     compute: "(12 * 12) / (4 * 2)",
     explanation:
-      "There is exactly one real solution when b² − 4ac = 0. So 144 − 4(2)k = 0, and k = 18.",
+      "There is exactly one real solution when b² − 4ac = 0. Therefore, 144 − 4(2)k = 0, and k = 18.",
   }),
 
   // ---------- Percentages and rates ----------
@@ -284,8 +284,8 @@ export const items = [
         "The radius is squared in the formula, so doubling it does more than halving the height.",
       ],
       ["It is 2 times as large.", null],
-      ["It is 4 times as large.", "This leaves out the change in height."],
-      ["It is half as large.", "This leaves out the change in radius."],
+      ["It is 4 times as large.", "This omits the change in height."],
+      ["It is half as large.", "This omits the change in radius."],
     ],
     near: "A",
     explanation:

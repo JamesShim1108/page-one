@@ -85,7 +85,7 @@ export const items = [
     acceptedAnswers: ["2"],
     compute: "(1 + (-2 - 4) * (9 / 6)) + (1 + (10 - 4) * (9 / 6))",
     explanation:
-      "From x = 4, go down 6 to reach −2 and up 6 to reach 10. So g(−2) = 1 − 9 = −8 and g(10) = 1 + 9 = 10. The sum is 2, which is twice g(4) because 4 is halfway between −2 and 10.",
+      "From x = 4, go down 6 to reach −2 and up 6 to reach 10. Therefore, g(−2) = 1 − 9 = −8 and g(10) = 1 + 9 = 10. The sum is 2, which is twice g(4) because 4 is halfway between −2 and 10.",
   }),
   choice("004", "linear-equations-two", "easy", {
     stem: "The graph of a line in the xy-plane is shown. Which equation represents the line?",
@@ -111,7 +111,7 @@ export const items = [
       ["2x − 3y = −12", "This line has y-intercept 4 but rises to the right."],
       [
         "3x + 2y = 12",
-        "This swaps the intercepts, crossing the axes at (4, 0) and (0, 6).",
+        "This interchanges the intercepts, crossing the axes at (4, 0) and (0, 6).",
       ],
       ["2x + 3y = 24", "This has the right slope but crosses the y-axis at 8."],
       ["2x + 3y = 12", null],
@@ -152,7 +152,7 @@ export const items = [
       ],
       [
         "x + y = 3",
-        "This says the whole mixture is 3 liters, but 3 liters is only the salt.",
+        "This says the entire mixture is 3 liters, but 3 liters is only the salt.",
       ],
     ],
     near: "C",
@@ -228,7 +228,7 @@ export const items = [
       ],
       [
         "6x − 4y = 10",
-        "This swaps the coefficients, which gives a line with a different slope.",
+        "This interchanges the coefficients, which gives a line with a different slope.",
       ],
       [
         "2x + 3y = 5",
@@ -309,7 +309,7 @@ export const items = [
     near: "D",
     values: ["15 / 3", ["3", "5", "12", "15"]],
     explanation:
-      "Distribute: 3kx + 12 = 15x + 9. There is no solution when the x-terms match and the constants differ. So 3k = 15 and k = 5, which leaves 12 = 9, never true.",
+      "Distribute: 3kx + 12 = 15x + 9. There is no solution when the x-terms match and the constants differ. Therefore, 3k = 15 and k = 5, which leaves 12 = 9, never true.",
   }),
 
   // ---------- Advanced Math ----------
@@ -325,7 +325,7 @@ export const items = [
     options: [
       [
         "One",
-        "This counts only the point where the graph crosses the axis and leaves out where it touches.",
+        "This counts only the point where the graph crosses the axis and omits where it touches.",
       ],
       ["Two", null],
       [
@@ -337,7 +337,7 @@ export const items = [
     near: "A",
     values: ["[-3, 1].length", ["1", "2", "3", "4"]],
     explanation:
-      "f(x) = 0 wherever the graph meets the x-axis, whether it crosses or only touches. That happens at x = −3 and x = 1, so there are two values.",
+      "f(x) = 0 wherever the graph meets the x-axis, whether it crosses or only touches. That occurs at x = −3 and x = 1, so there are two values.",
   }),
   choice("015", "nonlinear-functions", "medium", {
     stem: "The function f is defined by f(x) = (x − 2)² + 1. In the xy-plane, the graph of y = g(x) is the graph of y = f(x) moved 5 units left and 4 units down. Which equation defines g?",
@@ -349,7 +349,7 @@ export const items = [
       ["g(x) = (x + 3)² + 5", "This moves the graph 4 units up instead of down."],
       [
         "g(x) = (x − 6)² − 4",
-        "This swaps the two moves, using 4 for left and right and 5 for down.",
+        "This interchanges the two moves, using 4 for left and right and 5 for down.",
       ],
       ["g(x) = (x + 3)² − 3", null],
     ],
@@ -381,7 +381,7 @@ export const items = [
       ["The number of fish becomes 4 times as large every 6 months.", null],
       [
         "The number of fish becomes 6 times as large every 4 months.",
-        "This swaps the growth factor and the time it takes.",
+        "This interchanges the growth factor and the time it takes.",
       ],
       [
         "The number of fish increases by 4% every 6 months.",
@@ -394,7 +394,7 @@ export const items = [
     ],
     near: "D",
     explanation:
-      "When t goes up by 6, the exponent t/6 goes up by 1, so the output is multiplied by 4 once. The number of fish is multiplied by 4 every 6 months.",
+      "When t increases by 6, the exponent t/6 increases by 1, so the output is multiplied by 4 once. The number of fish is multiplied by 4 every 6 months.",
     verification: {
       kind: "predicate",
       variables: ["f", "m"],
@@ -439,7 +439,7 @@ export const items = [
     near: "A",
     values: ["2 * 2 + 5 * 5", ["7", "10", "29", "49"]],
     explanation:
-      "Let u = √x, so x = u². Then u² − 7u + 10 = 0 factors as (u − 2)(u − 5) = 0. So √x = 2 or √x = 5, which gives x = 4 or x = 25. Both check, and 4 + 25 = 29.",
+      "Let u = √x, so x = u². Then u² − 7u + 10 = 0 factors as (u − 2)(u − 5) = 0. Therefore, √x = 2 or √x = 5, which gives x = 4 or x = 25. Both check, and 4 + 25 = 29.",
   }),
   typed("020", "nonlinear-equations", "medium", {
     stem: "|2x − 9| = 15\n\nWhat is the positive solution to the given equation?",
@@ -458,7 +458,7 @@ export const items = [
   choice("022", "nonlinear-equations", "medium", {
     stem: "y = x² − 4x + 1\ny = −2\n\nIf (x, y) is a solution to the given system of equations, which could be the value of x?",
     options: [
-      ["−3", "This has the wrong sign; x² − 4x + 3 factors as (x − 1)(x − 3)."],
+      ["−3", "This has the incorrect sign; x² − 4x + 3 factors as (x − 1)(x − 3)."],
       ["−2", "This is the value of y, not x."],
       ["2", "This is the x-value of the parabola’s vertex, where y = −3."],
       ["3", null],
@@ -601,11 +601,11 @@ export const items = [
     options: [
       [
         "Increasing linear, because the number goes up each week",
-        "Any growing pattern goes up; a linear one goes up by equal amounts, and these rise by 100, 150, and 225.",
+        "Any growing pattern increases; a linear one increases by equal amounts, and these rise by 100, 150, and 225.",
       ],
       [
         "Increasing linear, because the weeks are evenly spaced",
-        "Even spacing of the weeks says nothing about how the downloads change.",
+        "Even spacing of the weeks does not address how the downloads change.",
       ],
       [
         "Increasing exponential, because the number rises by 100 each week",
@@ -662,7 +662,7 @@ export const items = [
     ],
     near: "D",
     explanation:
-      "Both classes have a mean of 3. In Class 1 most students are at or next to 3, but in Class 2 ten students are at 1 or 5, as far from 3 as possible. So Class 2 is more spread out.",
+      "Both classes have a mean of 3. In Class 1 most students are at or next to 3, but in Class 2 ten students are at 1 or 5, as far from 3 as possible. Therefore, Class 2 is more spread out.",
     verification: {
       kind: "predicate",
       variables: ["d"],
@@ -714,7 +714,7 @@ export const items = [
     acceptedAnswers: ["216"],
     compute: "1.5 * 12 * 12",
     explanation:
-      "One square foot is 12 inches by 12 inches, or 144 square inches. So 1.5 square feet is 1.5 × 144 = 216 square inches.",
+      "One square foot is 12 inches by 12 inches, or 144 square inches. Therefore, 1.5 square feet is 1.5 × 144 = 216 square inches.",
   }),
   choice("033", "ratios-rates", "medium", {
     stem: "The density of a type of oak wood is 0.75 gram per cubic centimeter. A block of this wood has a volume of 240 cubic centimeters. What is the mass, in grams, of the block?",
@@ -737,7 +737,7 @@ export const items = [
     acceptedAnswers: ["8000"],
     compute: "(8400 * 100 * 100) / (140 * 75)",
     explanation:
-      "If May had m visitors, June had 1.4m and July had 0.75(1.4m) = 1.05m. So 1.05m = 8,400 and m = 8,000.",
+      "If May had m visitors, June had 1.4m and July had 0.75(1.4m) = 1.05m. Therefore, 1.05m = 8,400 and m = 8,000.",
   }),
   choice("035", "percentages", "medium", {
     stem: "The value of a is 60% of the value of b. The value of b is what percent of the value of a, to the nearest whole percent? Both values are positive.",
@@ -825,7 +825,7 @@ export const items = [
     ],
     near: "C",
     explanation:
-      "Random assignment supports a claim about cause. Because the students were volunteers and not a random sample, that claim covers the people in the study, not everyone.",
+      "Random assignment supports a claim about cause. Because the students were volunteers rather than a random sample, that claim covers the people in the study, not everyone.",
     verification: {
       kind: "study",
       design: { randomSample: false, randomAssignment: true },
@@ -856,7 +856,7 @@ export const items = [
     ],
     near: "C",
     explanation:
-      "Only a random sample gives every resident the same chance to be chosen, and that is what lets a result apply to the whole city.",
+      "Only a random sample gives every resident the same chance to be chosen, and that is what lets a result apply to the entire city.",
     verification: {
       kind: "predicate",
       variables: ["r"],
@@ -942,7 +942,7 @@ export const items = [
     acceptedAnswers: ["65"],
     compute: "180 - 48 - 67",
     explanation:
-      "The angles of a triangle add to 180°. So the third angle is 180 − 48 − 67 = 65 degrees.",
+      "The angles of a triangle add to 180°. Therefore, the third angle is 180 − 48 − 67 = 65 degrees.",
   }),
   choice("045", "lines-angles-triangles", "hard", {
     stem: "Two sides of a triangle have lengths of 7 and 12. Which could be the length of the third side?",
@@ -1038,8 +1038,8 @@ export const items = [
     stem: "In a circle with center O, angle AOB is a central angle with a measure of 5π/6 radians. The radius of the circle is 12. What is the area of the sector formed by angle AOB?",
     options: [
       ["10π", "This is the length of the arc, rθ, not the area of the sector."],
-      ["120π", "This uses r²θ and leaves out the factor of 1/2."],
-      ["144π", "This is the area of the whole circle."],
+      ["120π", "This uses r²θ and omits the factor of 1/2."],
+      ["144π", "This is the area of the entire circle."],
       ["60π", null],
     ],
     near: "B",

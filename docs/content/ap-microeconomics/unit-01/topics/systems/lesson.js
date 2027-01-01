@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "Three questions face every society. The systems differ in who gets to answer them.",
+    "How economic systems determine what to produce, how to produce it, and for whom.",
   minutes: 7,
   learningGoals: [
     "MKT-1.B Define how resource allocation is influenced by the economic system of a society.",

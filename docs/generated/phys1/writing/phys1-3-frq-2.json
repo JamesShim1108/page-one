@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Work, Energy, and Power",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Follow energy as it moves between motion, height, springs, and heat, and measure how fast it goes.",
+    "description": "Trace energy as it is transferred and transformed among its forms, and calculate power.",
     "quizzes": [
       {
         "id": "phys1-3-practice",
@@ -189,7 +189,7 @@
       "title": "Translational Kinetic Energy",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Double the speed of a car, and it carries four times the energy into the wall."
+      "summary": "How kinetic energy depends on mass and speed."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -431,7 +431,7 @@
         "field": "d1",
         "label": "(d) (i) No change, with a reason",
         "points": 1,
-        "guidance": "Earn the point for saying that the slope stays the same because the mass cancels in mgh = μ_k mgd."
+        "guidance": "Earn the point for stating that the slope remains the same because the mass cancels in mgh = μ_k mgd."
       }
     ],
     "modelResponse": "(a) (i) Hold the block at rest at a height h above the board, and measure h with a meterstick. Let it go, and measure the distance d from the start of the board to the place where the block stops. Repeat with at least five heights.\n\n(a) (ii) Repeat each height three times and use the average of d. Random differences between the trials partly cancel.\n\n(b) (i) All of the potential energy at the start is dissipated by friction: mgh = μ_k mgd. The mass and g cancel, so d = h/μ_k.\n\n(c) (i) The points lie close to a straight line through the origin. From the points (0, 0) and (0.50, 1.25) on the line, the slope is 1.25 ÷ 0.50 = 2.5.\n\n(c) (ii) The slope is 1/μ_k, so μ_k = 1 ÷ 2.5 = 0.40.\n\n(d) (i) The slope will not change. The heavier block starts with more energy, and the friction on it is larger by the same factor. The mass cancels.",
@@ -442,7 +442,7 @@
       "Using two of the measured points for the slope when they are not on the line."
     ],
     "title": "How rough is the board?",
-    "headline": "Use energy to plan an experiment that measures friction.",
+    "headline": "Use energy to design an experiment that measures friction.",
     "prompt": "A block slides down a curved, smooth track from a height h and then moves onto a level, rough board. It slides a distance d along the board before it stops. Students want to find the coefficient of kinetic friction μ_k between the block and the board."
   }
 }

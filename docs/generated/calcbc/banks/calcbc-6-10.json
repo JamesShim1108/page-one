@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "Integrating Functions Using Long Division and Completing the Square",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Two algebra moves that turn a hard fraction into one you can integrate."
+    "summary": "How to integrate rational functions by long division and by completing the square."
   },
   "framework": null,
-  "contentRevision": "5e8f01ca3477714b",
+  "contentRevision": "22574606f6217d28",
   "questions": [
     {
       "id": "calcbc-6-10-q01",
@@ -308,15 +308,15 @@
         "Use long division"
       ],
       "correctAnswer": 3,
-      "explanation": "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction.",
+      "explanation": "The top has degree 3 and the bottom has degree 1, so divide to obtain a polynomial plus a simple fraction.",
       "choiceExplanations": [
         "The bottom is linear, so there is no square to complete.",
         "Then du = 3x² dx, and there is no factor of x².",
         "Integrals do not work that way for quotients.",
-        "The top has degree 3 and the bottom has degree 1, so divide to get a polynomial plus a simple fraction."
+        "The top has degree 3 and the bottom has degree 1, so divide to obtain a polynomial plus a simple fraction."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Compare degrees. When the top is at least as big, division comes first.",
+      "distinguisher": "Compare degrees. When the top is at least as large, division comes first.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -463,7 +463,7 @@
         "Substitution also brings out a factor of 1/3.",
         "a² is 9, so a is 3.",
         "x² + 4x + 13 = (x + 2)² + 9, so u = x + 2 and a = 3 in (1/a) arctan(u/a).",
-        "arcsin goes with a square root in the bottom."
+        "arcsin corresponds to a square root in the denominator."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The arctangent form has a factor of 1/a in front.",

@@ -15,11 +15,11 @@ export const items = [
     options: [
       [
         "(1, 1) and (2, 6)",
-        "At x = 1 the line is at y = 1, so (1, 1) is on the line and not above it.",
+        "At x = 1 the line is at y = 1, so (1, 1) is on the line rather than above it.",
       ],
       [
         "(1, 2) and (2, 5)",
-        "At x = 2 the line is at y = 5, so (2, 5) is on the line and not above it.",
+        "At x = 2 the line is at y = 5, so (2, 5) is on the line rather than above it.",
       ],
       ["(1, 2) and (2, 6)", null],
       [
@@ -79,7 +79,7 @@ export const items = [
     acceptedAnswers: ["2"],
     compute: "(9 - 1) / (3 + 1)",
     explanation:
-      "The second inequality gives y ≥ 9 − x. For some y to work, 9 − x must be no more than 3x + 1. So 8 ≤ 4x, and x ≥ 2.",
+      "The second inequality gives y ≥ 9 − x. For some y to work, 9 − x must be no more than 3x + 1. Therefore, 8 ≤ 4x, and x ≥ 2.",
   }),
 
   // ---------- Linear equations in two variables ----------
@@ -212,7 +212,7 @@ export const items = [
     ],
     near: "A",
     explanation:
-      "Adding 2 to every value slides the whole data set up by 2. The center moves with it, but the distances from the mean do not change, so the standard deviation stays the same.",
+      "Adding 2 to every value slides the entire data set up by 2. The center moves with it, but the distances from the mean do not change, so the standard deviation remains the same.",
     verification: {
       kind: "predicate",
       variables: ["m", "s"],
@@ -408,7 +408,7 @@ export const items = [
       ],
       [
         "For each additional mile of weekly training, the predicted time falls by 0.6%.",
-        "A slope is a constant amount of change and not a percent.",
+        "A slope is a constant amount of change rather than a percent.",
       ],
       [
         "For each additional mile of weekly training, the predicted time falls by 0.6 minute.",
@@ -417,7 +417,7 @@ export const items = [
     ],
     near: "B",
     explanation:
-      "Slope is the change in y for each increase of 1 in x. Here y is minutes and x is miles, so each additional weekly mile goes with a predicted time that is 0.6 minute less.",
+      "Slope is the change in y for each increase of 1 in x. Here y is minutes and x is miles, so each additional weekly mile corresponds to a predicted time that is 0.6 minute less.",
     verification: {
       kind: "predicate",
       variables: ["x", "c", "p"],

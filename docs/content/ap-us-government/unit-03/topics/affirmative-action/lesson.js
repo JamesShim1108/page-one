@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.13", {
   summary:
-    "Can the government use race to undo what was done because of race? The Court has given more than one answer.",
+    "How the Supreme Court has interpreted equal protection in cases concerning affirmative action.",
   minutes: 6,
   learningGoals: [
     "3.13.A Describe the debates about affirmative action policies on the Supreme Court.",

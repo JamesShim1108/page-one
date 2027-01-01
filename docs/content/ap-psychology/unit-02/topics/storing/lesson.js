@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
   summary:
-    "How long each kind of memory lasts, how rehearsal helps it stay, and what happens when storage is damaged.",
+    "How memories are stored and maintained, and how damage to the brain affects storage.",
   minutes: 11,
   learningGoals: [
     "2.5.A Explain how memory storage processes retain information in memory.",

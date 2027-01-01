@@ -20,14 +20,14 @@ export const bank = build("3.1", [
     "easy",
     "Which description fits a specialist species?",
     [
-      ["It eats many kinds of food.", "This describes a generalist."],
+      ["It eats many types of food.", "This describes a generalist."],
       ["It lives in many habitats.", "This describes a generalist."],
       ["It adapts easily to change.", "This is typical of a generalist."],
-      ["It depends on one kind of food.", null],
+      ["It depends on one type of food.", null],
     ],
     "C",
     "A specialist has a narrow niche, so it relies on a few resources.",
-    "Special means particular. Look for “one” or “only.”",
+    "Special means particular. Identify “one” or “only.”",
   ),
   question(
     "when-habitats-change",
@@ -42,19 +42,19 @@ export const bank = build("3.1", [
         "The shade and the streams may be gone.",
       ],
       [
-        "A beetle that eats one kind of forest fungus",
+        "A beetle that eats one type of forest fungus",
         "Its food is likely to disappear with the forest.",
       ],
     ],
     "B",
-    "A generalist can find food and shelter in many kinds of places.",
-    "Ask which species still has what it needs after the change.",
+    "A generalist can find food and shelter in many types of places.",
+    "Determine which species still has what it needs after the change.",
   ),
   question(
     "two-strategies",
     5,
     "easy",
-    "Based on the table, which statement is best supported?",
+    "Based on the table, which of the following statements is best supported?",
     [
       [
         "Species A is a generalist, because it eats snails.",
@@ -62,17 +62,17 @@ export const bank = build("3.1", [
       ],
       [
         "Species A and species B are both specialists.",
-        "Species B eats four kinds of food in similar amounts.",
+        "Species B eats four types of food in similar amounts.",
       ],
       ["Species B is a generalist, because it eats many foods.", null],
       [
         "Species B is a specialist, because it eats fish.",
-        "Fish make up less than a quarter of its diet.",
+        "Fish constitute less than a quarter of its diet.",
       ],
     ],
     "D",
-    "Species B uses four kinds of food, and no single one makes up more than 32 percent.",
-    "Look at how the diet is spread out, and not at any one food.",
+    "Species B uses four types of food, and no single one constitutes more than 32 percent.",
+    "Consider how the diet is distributed, not any one food.",
     birds,
   ),
   question(
@@ -118,7 +118,7 @@ export const bank = build("3.1", [
         "A city spreads into a wetland.",
         "This destroys habitat that a specialist may need.",
       ],
-      ["A rain forest stays the same for ages.", null],
+      ["A rain forest remains the same for ages.", null],
     ],
     "B",
     "In a stable habitat, a specialist can become very good at using one resource.",
@@ -146,7 +146,7 @@ export const bank = build("3.1", [
     ],
     "B",
     "A species that arrives in a new place is more likely to survive if it can use whatever it finds there.",
-    "Think about the first week in a new place. What would the species have to do?",
+    "Consider the first week in a new place. What would the species have to do?",
   ),
   question(
     "two-strategies",
@@ -169,7 +169,7 @@ export const bank = build("3.1", [
       ],
     ],
     "A",
-    "The bill suits one kind of food, and the bird rarely eats anything else.",
+    "The bill suits one type of food, and the bird rarely eats anything else.",
     "Stay with what the report says: the shape of the bill, and the single food.",
   ),
   question(
@@ -179,7 +179,7 @@ export const bank = build("3.1", [
     "Managers have money to help one of two declining species. The first is a mouse that eats many seeds and lives in fields and forests. The second is a moth whose young eat only one rare plant. Which action would most directly help the moth?",
     [
       [
-        "Planting several common kinds of seed plants",
+        "Planting several common types of seed plants",
         "This would help the mouse. The young moths eat only one plant.",
       ],
       ["Protecting and replanting the rare plant", null],

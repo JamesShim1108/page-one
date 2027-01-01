@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Gene Expression and Regulation",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "Copy DNA, turn it into RNA and protein, find out how genes are switched on and off, and see what happens when a letter changes.",
+    "description": "Examine DNA replication, transcription, and translation, the regulation of gene expression, and the effects of mutations.",
     "quizzes": [
       {
         "id": "bio-6-practice",
@@ -225,7 +225,7 @@
       "title": "DNA and RNA Structure",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Four bases, two pairing rules, and enough thread in one cell to stretch taller than you are."
+      "summary": "The structure of DNA and RNA, and how genetic material is organized in cells."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -403,7 +403,7 @@
       {
         "id": "d",
         "label": "Part (d)",
-        "prompt": "(d) Predict what kind of mutation could explain the results for mutant 2, and justify your prediction.",
+        "prompt": "(d) Predict what type of mutation could explain the results for mutant 2, and justify your prediction.",
         "required": true,
         "rows": 6,
         "placeholder": "Answer the verb in the question, and name the structure or bond.",
@@ -422,7 +422,7 @@
         "field": "a",
         "label": "(a) Role",
         "points": 1,
-        "guidance": "Earn the point for saying that it is the DNA sequence where the repressor binds, which blocks transcription."
+        "guidance": "Earn the point for stating that it is the DNA sequence where the repressor binds, which blocks transcription."
       },
       {
         "id": "b1-p1",
@@ -436,35 +436,35 @@
         "field": "b2",
         "label": "(b) (ii) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that this shows whether a mutation affects transcription or a later step, such as translation or the protein itself."
+        "guidance": "Earn the point for stating that this shows whether a mutation affects transcription or a later step, such as translation or the protein itself."
       },
       {
         "id": "c1-p1",
         "field": "c1",
         "label": "(c) (i) Normal cells",
         "points": 1,
-        "guidance": "Earn the point for saying that lactose raises the mRNA from about 3 to about 98 units."
+        "guidance": "Earn the point for stating that lactose raises the mRNA from about 3 to about 98 units."
       },
       {
         "id": "c1-p2",
         "field": "c1",
         "label": "(c) (i) Mutant 1",
         "points": 1,
-        "guidance": "Earn the point for saying that lactose has no clear effect, because the mRNA is high in both cases (96 and 99) and the error bars overlap."
+        "guidance": "Earn the point for stating that lactose has no clear effect, because the mRNA is high in both cases (96 and 99) and the error bars overlap."
       },
       {
         "id": "c2-p1",
         "field": "c2",
         "label": "(c) (ii) Evidence",
         "points": 1,
-        "guidance": "Earn the point for saying that mutant 1 makes a large amount of mRNA even without lactose."
+        "guidance": "Earn the point for stating that mutant 1 makes a large amount of mRNA even without lactose."
       },
       {
         "id": "c2-p2",
         "field": "c2",
         "label": "(c) (ii) Reasoning",
         "points": 1,
-        "guidance": "Earn the point for saying that, in normal cells without lactose, the repressor on the operator blocks RNA polymerase, so a repressor that cannot bind would leave the genes on."
+        "guidance": "Earn the point for stating that, in normal cells without lactose, the repressor on the operator blocks RNA polymerase, so a repressor that cannot bind would leave the genes on."
       },
       {
         "id": "d-p1",
@@ -478,19 +478,19 @@
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that mRNA is made in the normal way, so regulation works, but the protein is cut short or misfolded and has no activity."
+        "guidance": "Earn the point for stating that mRNA is made in the normal way, so regulation works, but the protein is cut short or misfolded and has no activity."
       }
     ],
     "modelResponse": "(a) The operator is a stretch of DNA near the promoter. When the repressor binds to it, RNA polymerase cannot transcribe the genes.\n\n(b) (i) The type of cell (normal, mutant 1, or mutant 2) and whether lactose was present.\n\n(b) (ii) If only the enzyme had been measured, they could not tell why it was missing. The mRNA shows whether the genes are transcribed. If there is mRNA but no active enzyme, the problem comes after transcription.\n\n(c) (i) In normal cells, lactose raises the mRNA from about 3 units to about 98. In mutant 1, the mRNA is about 96 without lactose and 99 with it. The error bars overlap, so lactose makes no clear difference.\n\n(c) (ii) Mutant 1 makes about 96 units of mRNA with no lactose, when normal cells make about 3. In a normal cell without lactose, the repressor sits on the operator and blocks RNA polymerase. If the repressor could not bind, nothing would stop transcription, and the genes would be on all of the time, as they are in mutant 1.\n\n(d) Mutant 2 probably has a nonsense mutation early in the gene for the enzyme. Its mRNA rises with lactose, just as in normal cells, so the promoter, the operator, and the repressor work. But there is no enzyme activity. A stop codon near the start would make a very short protein that cannot break down lactose.",
     "alternateModel": "In (c2), a change in the operator itself, so that the repressor cannot recognize it, would give the same results. You can earn the points in (d) with a frameshift, or with a change of one amino acid in the active site.",
     "commonErrors": [
       "Writing that lactose is the repressor. Lactose binds to the repressor and makes it let go.",
-      "Saying that mutant 1 makes “more” without saying more than what.",
+      "Stating that mutant 1 makes “more” without saying more than what.",
       "Forgetting the error bars in part (c1).",
-      "Saying that mutant 2 cannot transcribe the genes. Look at its mRNA."
+      "Stating that mutant 2 cannot transcribe the genes. Examine its mRNA."
     ],
     "title": "A switch that is stuck",
-    "headline": "Work out which part of a lac operon is broken in each of two mutants.",
-    "prompt": "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two kinds of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are made up for practice.)"
+    "headline": "Determine which part of a lac operon is defective in each of two mutants.",
+    "prompt": "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two types of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are hypothetical.)"
   }
 }

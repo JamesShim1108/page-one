@@ -5,14 +5,14 @@
       "id": "strategy-calculator",
       "title": "Use the graphing calculator",
       "minutes": 9,
-      "lead": "A Desmos graphing calculator is built into the test and is open for every math question. It can solve some of the hardest ones in seconds, if you know what to type.",
+      "lead": "A Desmos graphing calculator is built into the test and is available for every math question. Used well, it can solve some of the most difficult ones in seconds.",
       "parts": [
         {
-          "title": "Solve an equation by drawing it",
+          "title": "Solve an equation by graphing it",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Type the left side as one graph and the right side as another. Where the graphs cross, the two sides are equal. The x-value there is a solution."
+              "text": "Enter the left side as one graph and the right side as another. Where the graphs intersect, the two sides are equal. The x-value there is a solution."
             },
             {
               "type": "example",
@@ -20,15 +20,15 @@
               "prompt": "2x² − 5x = 3x + 10. What is the positive solution?",
               "steps": [
                 {
-                  "move": "Type the left side.",
+                  "move": "Enter the left side.",
                   "why": "y = 2x² − 5x"
                 },
                 {
-                  "move": "Type the right side.",
+                  "move": "Enter the right side.",
                   "why": "y = 3x + 10"
                 },
                 {
-                  "move": "Click where they cross.",
+                  "move": "Select the points of intersection.",
                   "why": "(−1, 7) and (5, 25). The gray dots show the numbers."
                 },
                 {
@@ -1046,11 +1046,11 @@
             }
           ],
           "check": {
-            "prompt": "You graph both sides of an equation, and the graphs never meet. What does this tell you?",
+            "prompt": "A student graphs both sides of an equation, and the graphs never meet. What does this indicate?",
             "options": [
               {
                 "text": "The equation has infinitely many solutions.",
-                "why": "Then the two graphs would lie on top of each other."
+                "why": "The two graphs would then coincide."
               },
               {
                 "text": "The equation has no real solution.",
@@ -1061,43 +1061,43 @@
                 "why": "Then they would cross where x = 0."
               }
             ],
-            "explanation": "A solution is a point where both sides are equal. No crossing point means no solution. Zoom out first, to be sure."
+            "explanation": "A solution is a point where both sides are equal. No point of intersection means no solution. Zoom out first to confirm."
           }
         },
         {
-          "title": "Let a slider find the constant",
+          "title": "Use a slider to find a constant",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Some questions hide a number behind a letter such as k. Type the equation with the letter, and the calculator offers a slider. Move it until the graph does what the question says."
+              "text": "Some questions represent an unknown constant with a letter such as k. Enter the equation with the letter, and the calculator offers a slider. Adjust it until the graph meets the condition in the question."
             },
             {
               "type": "example",
-              "title": "Touch once",
+              "title": "One point of tangency",
               "prompt": "The line y = 4x + k touches the parabola y = x² + 1 at exactly one point. What is k?",
               "steps": [
                 {
-                  "move": "Type both.",
+                  "move": "Enter both.",
                   "why": "y = x² + 1 and y = 4x + k. Add the slider for k."
                 },
                 {
-                  "move": "Move it.",
+                  "move": "Adjust it.",
                   "why": "At k = 0 the line crosses twice. At k = −5 it misses."
                 },
                 {
-                  "move": "Find the edge.",
+                  "move": "Find the boundary.",
                   "why": "At k = −3 the line touches the curve at (2, 5) only."
                 },
                 {
-                  "move": "Check it.",
+                  "move": "Verify it.",
                   "why": "x² + 1 = 4x − 3 gives (x − 2)² = 0, so there is one solution."
                 }
               ]
             },
             {
               "type": "callout",
-              "title": "Type every condition",
-              "text": "You can type a limit next to a rule, such as y = 3x {x > 2}. You can also type an inequality, and the calculator shades it."
+              "title": "Enter every condition",
+              "text": "You can enter a restriction next to a rule, such as y = 3x {x > 2}. You can also enter an inequality, and the calculator shades the solution region."
             }
           ],
           "check": {
@@ -1109,7 +1109,7 @@
               },
               {
                 "text": "The parabola crosses the y-axis at one point.",
-                "why": "Every parabola like this one does that, whatever c is."
+                "why": "Every parabola of this form does so, regardless of c."
               },
               {
                 "text": "The parabola is entirely above the x-axis.",
@@ -1124,14 +1124,14 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Put a table of values in the calculator, and it can find the rule. Use a tilde (~) where an equation would have an equals sign."
+              "text": "Enter a table of values, and the calculator can determine the rule. Use a tilde (~) where an equation would have an equals sign."
             },
             {
               "type": "table",
-              "caption": "What to type under a table with columns x₁ and y₁",
+              "caption": "What to enter below a table with columns x₁ and y₁",
               "columns": [
-                "Kind of rule",
-                "Type this"
+                "Type of rule",
+                "Enter this"
               ],
               "rows": [
                 [
@@ -1154,7 +1154,7 @@
             }
           ],
           "check": {
-            "prompt": "A table gives f(0) = 5, f(1) = 15, and f(2) = 45, and f is exponential. You type y₁ ~ a · b^x₁. What does the calculator give?",
+            "prompt": "A table gives f(0) = 5, f(1) = 15, and f(2) = 45, and f is exponential. A student enters y₁ ~ a · b^x₁. What does the calculator give?",
             "options": [
               {
                 "text": "a = 5 and b = 10",
@@ -1173,19 +1173,19 @@
           }
         },
         {
-          "title": "When to leave it alone",
+          "title": "When not to use the calculator",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Typing takes time. If you can see the answer, take it. The calculator pays off when the algebra is long, when the numbers are ugly, or when you want to check."
+              "text": "Entering expressions takes time. If the answer is evident, choose it. The calculator is most useful when the algebra is long, when the numbers are inconvenient, or when you want to verify a result."
             },
             {
               "type": "sort",
-              "title": "Calculator, or your head?",
+              "title": "Calculator or mental math?",
               "prompt": "Choose the faster way.",
               "bins": [
-                "Graph it",
-                "Do it by hand"
+                "Graph",
+                "Solve by hand"
               ],
               "items": [
                 {
@@ -1196,7 +1196,7 @@
                 {
                   "text": "Solve x³ − 4x = 2x² − 8",
                   "bin": 0,
-                  "why": "Graph both sides and read the crossings."
+                  "why": "Graph both sides and read the points of intersection."
                 },
                 {
                   "text": "What is 25% of 80?",
@@ -1206,7 +1206,7 @@
                 {
                   "text": "Find the maximum of −0.3x² + 7.2x + 11",
                   "bin": 0,
-                  "why": "The calculator marks the top of the curve."
+                  "why": "The calculator marks the maximum of the curve."
                 },
                 {
                   "text": "Which form shows the vertex?",
@@ -1228,7 +1228,7 @@
                 "why": "Two choices may be close. Test them."
               },
               {
-                "text": "Turn each choice into a decimal and compare.",
+                "text": "Convert each choice to a decimal and compare.",
                 "why": null
               }
             ],
@@ -1237,23 +1237,23 @@
         }
       ],
       "recap": [
-        "Graph both sides, and read where they cross.",
+        "Graph both sides, and read where they intersect.",
         "Use a slider for a missing constant and a tilde to fit a table.",
-        "If you can do it in your head in ten seconds, do that."
+        "If mental math takes ten seconds or less, use it instead."
       ]
     },
     {
       "id": "strategy-choices",
       "title": "Test the choices",
       "minutes": 7,
-      "lead": "On a multiple-choice question, the answer is already on the screen. Sometimes the fastest way to find it is to try the choices, or to try a number of your own.",
+      "lead": "On a multiple-choice question, the correct answer is already on the screen. Sometimes the most efficient method is to test the choices or to test a number of your own.",
       "parts": [
         {
           "title": "Work backward from the answers",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "If the choices are numbers and the question asks for x, put a choice into the problem. Numbers are usually in order, so begin with one in the middle. If it is too big, you know which way to go."
+              "text": "If the choices are numbers and the question asks for x, substitute a choice into the problem. Numbers are usually in order, so begin with one in the middle. If it is too large, you know which direction to move."
             },
             {
               "type": "example",
@@ -1261,11 +1261,11 @@
               "prompt": "Tickets cost $8 for adults and $5 for children. A group of 20 paid $124. How many adults were there? (A) 6 (B) 8 (C) 10 (D) 12",
               "steps": [
                 {
-                  "move": "Try C, 10 adults.",
+                  "move": "Test C, 10 adults.",
                   "why": "10 · 8 + 10 · 5 = $130. This is too much, so there were fewer adults."
                 },
                 {
-                  "move": "Try B, 8 adults.",
+                  "move": "Test B, 8 adults.",
                   "why": "8 · 8 + 12 · 5 = $124 ✓"
                 },
                 {
@@ -1276,7 +1276,7 @@
             }
           ],
           "check": {
-            "prompt": "You test choice B, 12, and the total comes out too small. The choices are 9, 12, 15, and 18, and a larger number gives a larger total. What next?",
+            "prompt": "You test choice B, 12, and the total is too small. The choices are 9, 12, 15, and 18, and a larger number gives a larger total. What should you do next?",
             "options": [
               {
                 "text": "Try 9.",
@@ -1291,15 +1291,15 @@
                 "why": "You have already ruled out two of the four choices."
               }
             ],
-            "explanation": "12 is too small, so 9 is out as well. If 15 is also too small, the answer is 18, and you do not have to test it."
+            "explanation": "12 is too small, so 9 is eliminated as well. If 15 is also too small, the answer is 18, and you do not have to test it."
           }
         },
         {
-          "title": "Pick a number for the letter",
+          "title": "Choose a number for the variable",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "If the choices have letters in them, choose an easy number for the letter. Work out the problem with it. Then put the same number into each choice and look for a match."
+              "text": "If the choices contain variables, choose a convenient number for the variable. Solve the problem with it. Then substitute the same number into each choice and look for a match."
             },
             {
               "type": "example",
@@ -1311,16 +1311,16 @@
                   "why": "Let x = 5. Avoid 0, 1, and numbers in the problem."
                 },
                 {
-                  "move": "Work out the original.",
+                  "move": "Evaluate the original.",
                   "why": "(25 − 9)/(5 − 3) = 16/2 = 8"
                 },
                 {
-                  "move": "Try each choice.",
+                  "move": "Evaluate each choice.",
                   "why": "5 − 3 = 2, 5 + 3 = 8 ✓, 25 + 3 = 28"
                 },
                 {
                   "move": "Check for ties.",
-                  "why": "Only one gave 8. If two had, you would try another number."
+                  "why": "Only one gave 8. If two had, you would test another number."
                 }
               ]
             }
@@ -1334,29 +1334,29 @@
               },
               {
                 "text": "The test does not allow it.",
-                "why": "You may use any number you like."
+                "why": "You may use any number."
               },
               {
                 "text": "1 is too small to be a real answer.",
-                "why": "It could be. The trouble is that it hides differences."
+                "why": "It could be. The problem is that it conceals differences."
               }
             ],
             "explanation": "x, x², and x³ are all 1 when x = 1, so you could not tell them apart."
           }
         },
         {
-          "title": "Cross out, and always answer",
+          "title": "Eliminate choices, and always answer",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "There is no penalty for a wrong answer. A blank is always worth nothing, so never leave one. Each choice that you can cross out makes a guess better."
+              "text": "There is no penalty for a wrong answer. A blank always earns no credit, so never leave one. Each choice that you eliminate improves the value of a guess."
             },
             {
               "type": "table",
-              "caption": "What a guess is worth",
+              "caption": "The value of a guess",
               "columns": [
                 "Choices left",
-                "Chance of being right"
+                "Probability of being correct"
               ],
               "rows": [
                 [
@@ -1375,11 +1375,11 @@
             },
             {
               "type": "paragraph",
-              "text": "Estimate before you work. If a price goes up, a choice below the old price is out. If an angle is less than 90° in the drawing and the drawing is to scale, a choice of 130° is out."
+              "text": "Estimate before you calculate. If a price increases, a choice below the original price can be eliminated. If an angle is less than 90° in the drawing and the drawing is to scale, a choice of 130° can be eliminated."
             }
           ],
           "check": {
-            "prompt": "A shirt costs $40 after a 20% discount. The choices for the first price are $32, $48, $50, and $60. Which can you cross out at once?",
+            "prompt": "A shirt costs $40 after a 20% discount. The choices for the original price are $32, $48, $50, and $60. Which can you eliminate immediately?",
             "options": [
               {
                 "text": "$32",
@@ -1394,13 +1394,13 @@
                 "why": "You need a quick test for this one: 0.8 · 60 = 48."
               }
             ],
-            "explanation": "A discount lowers the price, so the first price must be more than $40."
+            "explanation": "A discount lowers the price, so the original price must be more than $40."
           }
         }
       ],
       "recap": [
-        "Numbers in the choices: try a middle one.",
-        "Letters in the choices: put in your own number.",
+        "Numbers in the choices: test a middle value.",
+        "Variables in the choices: substitute your own number.",
         "Never leave a blank."
       ]
     },
@@ -1408,7 +1408,7 @@
       "id": "strategy-pacing",
       "title": "Manage your time",
       "minutes": 7,
-      "lead": "The clock is the same for everyone. What differs is where people spend it. The aim is to see every question that you could get right.",
+      "lead": "Every student has the same amount of time. What differs is how students use it. The goal is to reach every question that you are able to answer correctly.",
       "parts": [
         {
           "title": "Know the numbers",
@@ -1488,18 +1488,18 @@
             },
             {
               "type": "paragraph",
-              "text": "So the last few math questions are usually the hardest. In Reading and Writing, the last questions are often quick ones. Do not let a hard reading question in the middle keep you from reaching them."
+              "text": "So the last few math questions are usually the hardest. In Reading and Writing, the last questions often take less time. Do not let a difficult reading question in the middle prevent you from reaching them."
             }
           ],
           "check": {
             "prompt": "You have 6 minutes left in a Reading and Writing module, and you are stuck on question 15 of 27. What is the best plan?",
             "options": [
               {
-                "text": "Stay with it, since the later ones will be harder.",
+                "text": "Continue working on it, since the later ones will be harder.",
                 "why": "The grammar and transition questions at the end are often faster."
               },
               {
-                "text": "Mark it, guess, and move on to the grammar questions.",
+                "text": "Mark it, enter a guess, and proceed to the grammar questions.",
                 "why": null
               },
               {
@@ -1511,7 +1511,7 @@
           }
         },
         {
-          "title": "Go through twice",
+          "title": "Work through the module twice",
           "blocks": [
             {
               "type": "order",
@@ -1519,20 +1519,20 @@
               "prompt": "Put the steps in order.",
               "steps": [
                 "Answer every question that you can see how to do.",
-                "Guess on the others, and mark them for review.",
-                "Return to the marked ones, starting with those that you nearly had.",
+                "Enter a guess for the others, and mark them for review.",
+                "Return to the marked ones, starting with those that you nearly solved.",
                 "In the last minute, check that nothing is blank."
               ],
-              "why": "The first pass collects the points that you are sure of. A guess goes in at once, so a marked question is never left empty."
+              "why": "The first pass secures the points of which you are certain. A guess is entered immediately, so a marked question is never left blank."
             },
             {
               "type": "callout",
               "title": "A limit for one question",
-              "text": "If you have spent a minute and do not know what to do next, mark it and go on. Knowing what to do and needing more time is different: finish it."
+              "text": "If you have spent a minute and do not know what to do next, mark it and continue. If you know the method and need only more time, finish the question."
             }
           ],
           "check": {
-            "prompt": "Why put in a guess before you move on?",
+            "prompt": "Why enter a guess before you move on?",
             "options": [
               {
                 "text": "A guess is easier to change than a blank.",
@@ -1543,11 +1543,11 @@
                 "why": "It shows all of them, and it shows your marks."
               },
               {
-                "text": "If time runs out, a guess may be right, and a blank cannot be.",
+                "text": "If time expires, a guess may be correct, and a blank cannot be.",
                 "why": null
               }
             ],
-            "explanation": "Wrong answers cost nothing, so a guess can only help."
+            "explanation": "Incorrect answers carry no penalty, so a guess can only help."
           }
         }
       ],
@@ -1559,16 +1559,16 @@
     },
     {
       "id": "strategy-wrong-answers",
-      "title": "Know the wrong answers",
+      "title": "Recognize incorrect answers",
       "minutes": 7,
-      "lead": "Every wrong choice was written to look right to someone. There are only a few ways to do that, and once you can name them, they lose their power.",
+      "lead": "Every incorrect choice is written to appear plausible. There are only a few ways to do this, and once you can name them, they are much easier to reject.",
       "parts": [
         {
-          "title": "The usual suspects",
+          "title": "Common types of incorrect choices",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Read this short text. Then see how wrong choices could be made from it."
+              "text": "Read this short text. Then note how incorrect choices could be constructed from it."
             },
             {
               "type": "reading",
@@ -1576,7 +1576,7 @@
             },
             {
               "type": "table",
-              "caption": "Five ways to be wrong",
+              "caption": "Five types of incorrect choices",
               "columns": [
                 "Kind",
                 "What it might say about the owls"
@@ -1587,19 +1587,19 @@
                   "Owls always hunt near roads in winter."
                 ],
                 [
-                  "Half right",
+                  "Partly correct",
                   "Owls hunted closer to roads in winter because cars scare up mice."
                 ],
                 [
-                  "New fact",
+                  "Unsupported fact",
                   "Mice are more common near roads than in the forest."
                 ],
                 [
-                  "Wrong size",
+                  "Wrong scope",
                   "Winter changes how all birds find food."
                 ],
                 [
-                  "Cause from a link",
+                  "Unsupported cause",
                   "Roads cause owls to change the season in which they hunt."
                 ]
               ]
@@ -1609,27 +1609,27 @@
             "prompt": "“Owls hunted nearer to roads in winter, and the researchers proved that this was because of mice.” What is wrong with it?",
             "options": [
               {
-                "text": "It is too broad. It talks about all birds.",
-                "why": "It talks only about owls."
+                "text": "It is too broad, because it concerns all birds.",
+                "why": "It concerns only owls."
               },
               {
-                "text": "The first half is right, and the second half goes too far.",
+                "text": "The first half is correct, and the second half goes too far.",
                 "why": null
               },
               {
                 "text": "Nothing is wrong with it.",
-                "why": "Look at “proved.” The researchers only suggest a reason."
+                "why": "Consider “proved.” The researchers only suggest a reason."
               }
             ],
-            "explanation": "This is the most tempting kind. Read to the end of every choice, because the mistake is often in the last few words."
+            "explanation": "This is the most tempting type. Read to the end of every choice, because the mistake is often in the last few words."
           }
         },
         {
-          "title": "Familiar words are bait",
+          "title": "Be cautious with familiar words",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "A wrong choice often borrows the exact words of the text and changes what they say. The right one often says the same thing in new words."
+              "text": "An incorrect choice often borrows the exact words of the text and changes their meaning. The correct one often states the same idea in different words."
             },
             {
               "type": "pair",
@@ -1644,7 +1644,7 @@
             },
             {
               "type": "paragraph",
-              "text": "So when a choice sounds just like the text, slow down. Put your finger on the sentence and compare the meaning, not the words."
+              "text": "When a choice closely echoes the text, read it with particular care. Locate the sentence and compare the meaning, not the words."
             }
           ],
           "check": {
@@ -1656,10 +1656,10 @@
               },
               {
                 "text": "The mice hunted by owls moved closer to roads in summer.",
-                "why": "The text says nothing about where mice moved."
+                "why": "The text does not address where mice moved."
               },
               {
-                "text": "The season affected where the owls looked for food.",
+                "text": "The season affected where the owls searched for food.",
                 "why": null
               }
             ],
@@ -1667,15 +1667,15 @@
           }
         },
         {
-          "title": "Traps in math",
+          "title": "Common errors in math",
           "blocks": [
             {
               "type": "paragraph",
-              "text": "In math, a wrong choice is usually a right answer to another question, or the result of one common slip."
+              "text": "In math, an incorrect choice is usually the correct answer to a different question or the result of one common error."
             },
             {
               "type": "table",
-              "caption": "Where the wrong numbers come from",
+              "caption": "Sources of incorrect answers",
               "columns": [
                 "Trap",
                 "Example"
@@ -1694,7 +1694,7 @@
                   "−(x − 4) written as −x − 4"
                 ],
                 [
-                  "The wrong whole",
+                  "The wrong base",
                   "20% of the new price in place of the old one"
                 ],
                 [
@@ -1705,7 +1705,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Before you choose, read the last line of the question again. It takes three seconds, and it is the cheapest point on the test."
+              "text": "Before you choose, read the last line of the question again. This takes three seconds, and it prevents one of the most common errors on the test."
             }
           ],
           "check": {

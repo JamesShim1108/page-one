@@ -103,7 +103,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-13"],
       choiceExplanations: [
         "Negative times are before the throw, and large times give negative heights.",
-        "The start is right, but times after t ≈ 3.101 give heights below the ground.",
+        "The start is correct, but times after t ≈ 3.101 give heights below the ground.",
         "The domain starts at the throw and ends when h(t) = 0.",
         "The ball is still in the air after reaching its maximum height.",
       ],
@@ -260,7 +260,7 @@ export const bank = {
         "The height of a plant, in centimeters, is modeled by H(t) = 2t + 10, where t is the number of days after the first measurement. Which of the following is an assumption of this model?",
       choices: [
         "The plant grows faster and faster as the days pass.",
-        "The plant stops growing after day 10 and then stays the same height.",
+        "The plant stops growing after day 10 and then remains the same height.",
         "The plant is exactly 10 centimeters tall on day 10.",
         "The plant grows by the same number of centimeters each day.",
       ],

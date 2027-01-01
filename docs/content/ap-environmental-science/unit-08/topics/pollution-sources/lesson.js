@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.1", {
-  summary: "You can point at a pipe. You cannot point at a thousand lawns.",
+  summary: "How to distinguish point sources of pollution from nonpoint sources.",
   minutes: 4,
   learningGoals: [
     "STB-3.A Identify differences between point and nonpoint sources of pollution.",

@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.1", {
-  summary:
-    "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait.",
+  summary: "How to express reaction rate, and which factors affect it.",
   minutes: 7,
   learningGoals: [
     "5.1.A Explain the relationship between the rate of a chemical reaction and experimental parameters.",

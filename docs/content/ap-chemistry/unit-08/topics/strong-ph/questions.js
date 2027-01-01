@@ -23,7 +23,7 @@ export const bank = build("8.2", [
     "What is the pH of 0.010 M KOH at 25°C?",
     [
       ["2.00", "This is the pOH."],
-      ["10.00", "pOH is 2 and not 4."],
+      ["10.00", "pOH is 2 rather than 4."],
       ["7.00", "KOH is a strong base."],
       ["12.00", null],
     ],
@@ -68,7 +68,7 @@ export const bank = build("8.2", [
     "10. mL of HCl with pH 2.00 is diluted to 1,000. mL. What is the new pH?",
     [
       ["1.00", "Dilution makes an acid less acidic, so the pH rises."],
-      ["3.00", "The volume is 100 times as large and not 10 times."],
+      ["3.00", "The volume is 100 times as large rather than 10 times."],
       ["2.00", "The concentration has changed."],
       ["4.00", null],
     ],
@@ -110,7 +110,7 @@ export const bank = build("8.2", [
     "dilute",
     6,
     "hard",
-    "A student calculates that 1.0 × 10⁻⁹ M HCl has a pH of 9.00. Why can this not be right?",
+    "A student calculates that 1.0 × 10⁻⁹ M HCl has a pH of 9.00. Why can this not be correct?",
     [
       ["Water itself gives more H₃O⁺ than this acid does.", null],
       ["The pH of an acid is always 1.", "It depends on the concentration."],

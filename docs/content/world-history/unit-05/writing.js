@@ -171,7 +171,7 @@ export const writingQuizzes = [
             "Work moved away from the household and into workplaces run by owners, which changed how families earned a living.",
         },
         alternatives:
-          "Answers can also describe the ideal of a middle-class home in which wives stayed at home, or the growth of domestic service as a major occupation for working-class women.",
+          "Answers can also describe the ideal of a middle-class home in which wives remained at home, or the growth of domestic service as a major occupation for working-class women.",
         review: [
           {
             topicId: "world-5-9",

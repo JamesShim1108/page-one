@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.13", {
-  summary:
-    "Measure the gap in standard errors, find the p-value, and answer the question about both groups.",
+  summary: "How to carry out a test for a difference in proportions.",
   minutes: 7,
   learningGoals: [
     "3.13.A Calculate a test statistic for the difference between two population proportions.",

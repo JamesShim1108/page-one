@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.9", {
   summary:
-    "The dodo could not fly, had no fear, and lived on one island. Each of these would have been enough to worry about.",
+    "Why some species are more vulnerable to extinction, and how they can be protected.",
   minutes: 6,
   learningGoals: [
     "EIN-4.B Explain how species become endangered and strategies to combat the problem.",

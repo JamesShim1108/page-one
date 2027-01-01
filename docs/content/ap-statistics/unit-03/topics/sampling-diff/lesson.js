@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary: "Now there are two groups, and the thing that varies is the gap between them.",
+  summary:
+    "How to describe the sampling distribution of a difference in sample proportions.",
   minutes: 6,
   learningGoals: [
     "3.9.A Calculate the mean and standard deviation of a sampling distribution for the difference between two sample proportions.",

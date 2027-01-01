@@ -25,7 +25,7 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "After Reconstruction ended, thousands of Black Southerners left to start farms and towns in the West.",
-    "The mines choice is close because jobs did draw many migrants west, but the Exodusters were looking for land and for safety.",
+    "The “mines” choice is plausible because jobs did draw many migrants west, but the Exodusters were looking for land and for safety.",
   ),
   mc(
     "q02",
@@ -43,10 +43,13 @@ export const bank = topicBank("6.3", [
         "Settlers left the Plains because they had no meat",
         "Settlers raised cattle and crops.",
       ],
-      ["The army closed its forts in the West", "The army stayed and fought more wars."],
+      [
+        "The army closed its forts in the West",
+        "The army remained and fought more wars.",
+      ],
     ],
     "Without the bison, it was far harder to live outside of a reservation.",
-    "The settlers choice is close because it links the bison with food, but it was Native peoples who depended on them.",
+    "The “settlers” choice is plausible because it links the bison with food, but it was Native peoples who depended on them.",
     { r: "causation", kc: ["KC-6.2.II.C"] },
   ),
   mc(
@@ -67,8 +70,8 @@ export const bank = topicBank("6.3", [
         "This was closer to the policy of the 1830s.",
       ],
     ],
-    "Its supporters thought that private land would lead people to give up tribal life.",
-    "The full control choice is close because it is about land, but the law took power from the tribes.",
+    "Its supporters thought that private land would lead people to relinquish tribal life.",
+    "The “full control” choice is plausible because it is about land, but the law took power from the tribes.",
     { kc: ["KC-6.2.II.D"] },
   ),
   mc(
@@ -93,7 +96,7 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "Miners entered land that had been set aside for the Lakota, and the government sided with the miners.",
-    "The Homestead Act choice is close because it also brought settlers to the Plains, but it came before the discovery.",
+    "The “Homestead Act” choice is plausible because it also brought settlers to the Plains, but it came before the discovery.",
     { r: "causation", kc: ["KC-6.2.II.D"] },
   ),
   mc(
@@ -107,12 +110,12 @@ export const bank = topicBank("6.3", [
       ["the arrival of the Exodusters in the region", "Most Exodusters went to Kansas."],
       [
         "the high price of barbed wire for ranchers",
-        "They opposed the fences and not their price.",
+        "They opposed the fences rather than their price.",
       ],
       ["the use of reservations for American Indians", "Their own land was the issue."],
     ],
     "New owners had fenced off land that Mexican American families had long used in common.",
-    "The barbed wire choice is close because the fences were made of it, but the protest was about land.",
+    "The “barbed wire” choice is plausible because the fences were made of it, but the protest was about land.",
     { kc: ["KC-6.2.II.C"] },
   ),
   mc(
@@ -134,7 +137,7 @@ export const bank = topicBank("6.3", [
       ["the growth of the bison herds after 1885", "The herds were almost gone."],
     ],
     "It promised a world in which the bison and the dead would return.",
-    "The government program choice is close because officials paid close attention to the dance, but they feared it and tried to stop it.",
+    "The “government program” choice is plausible because officials paid close attention to the dance, but they feared it and tried to stop it.",
     { kc: ["KC-6.2.II.E"] },
   ),
   mc(
@@ -159,7 +162,7 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "Removal gave way to assimilation through schools and private land.",
-    "The move them choice is close because removal also took land, but it describes the earlier policy.",
+    "The “move them” choice is plausible because removal also took land, but it describes the earlier policy.",
     { r: "continuity", kc: ["KC-6.2.II.D"] },
   ),
   mc(
@@ -180,11 +183,11 @@ export const bank = topicBank("6.3", [
       ],
       [
         "The signing of the Treaty of Fort Laramie",
-        "This was an agreement and not a battle.",
+        "This was an agreement rather than a battle.",
       ],
     ],
     "Lakota and Cheyenne fighters won the battle in June 1876.",
-    "The parents choice is close because it is also resistance, but it did not use military force.",
+    "The “parents” choice is plausible because it is also resistance, but it did not use military force.",
     { kc: ["KC-6.2.II.D"] },
   ),
   mc(
@@ -209,14 +212,14 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "She writes that she “lost [her] spirit” when her braids were cut.",
-    "The better life choice is close because this is what the schools claimed to do, but it is not what she describes.",
+    "The “better life” choice is plausible because this is what the schools claimed to do, but it is not what she describes.",
     T,
   ),
   mc(
     "t02",
     "assimilation",
     "4.B",
-    "The events in the excerpt took place in the context of a federal policy that",
+    "The events in the excerpt occurred in the context of a federal policy that",
     0,
     "sought to replace Native cultures with American customs",
     [
@@ -234,7 +237,7 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "Boarding schools changed students’ clothing, hair, language, and religion.",
-    "The run their own schools choice is close because the excerpt is about a school, but the tribes did not control it.",
+    "The “run their own schools” choice is plausible because the excerpt is about a school, but the tribes did not control it.",
     { ...T, kc: ["KC-6.2.II.D"] },
   ),
   mc(
@@ -259,7 +262,7 @@ export const bank = topicBank("6.3", [
       ],
     ],
     "Few readers had heard from a former student, and she used the language of the school to criticize it.",
-    "The teachers choice is close because teachers might have read it, but nothing in the excerpt offers them advice.",
+    "The “teachers” choice is plausible because teachers might have read it, but nothing in the excerpt offers them advice.",
     T,
   ),
 ]);

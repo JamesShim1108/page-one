@@ -41,7 +41,7 @@ export const bank = build("7.1", [
     "graph",
     3,
     "medium",
-    "On a graph of concentration against time, how do you recognize equilibrium?",
+    "On a graph of concentration against time, what indicates that equilibrium has been reached?",
     [
       ["The curves become flat.", null],
       ["The curves reach zero.", "At equilibrium, some of everything is left."],
@@ -70,7 +70,7 @@ export const bank = build("7.1", [
       ["It starts at zero and rises without limit.", "It levels off at equilibrium."],
     ],
     "A",
-    "Products build up, so the reverse reaction gets faster.",
+    "Products accumulate, so the reverse reaction becomes faster.",
     "How much product is there at the start?",
   ),
   question(
@@ -79,7 +79,7 @@ export const bank = build("7.1", [
     "easy",
     "What does the arrow ⇌ mean?",
     [
-      ["The reaction is at equilibrium at every moment.", "It has to get there first."],
+      ["The reaction is at equilibrium at every moment.", "It must get there first."],
       ["The reaction has no products.", "It has products that can react."],
       ["The amounts on both sides are equal.", "They are not equal in general."],
       ["The reaction can go in both directions.", null],
@@ -92,7 +92,7 @@ export const bank = build("7.1", [
     "dynamic",
     6,
     "medium",
-    "N₂O₄ and NO₂ are at equilibrium in a flask. A few molecules of NO₂ with a radioactive atom are added, with almost no change in the total. An hour later, some N₂O₄ is radioactive. What does this show?",
+    "N₂O₄ and NO₂ are at equilibrium in a flask. A few molecules of NO₂ with a radioactive atom are added, with almost no change in the total. An hour later, some N₂O₄ is radioactive. What does this demonstrate?",
     [
       ["The system was not at equilibrium.", "The total amounts did not change."],
       ["The reactions go on in both directions at equilibrium.", null],
@@ -110,11 +110,11 @@ export const bank = build("7.1", [
     "Why does an open cup of water never reach equilibrium with its vapor?",
     [
       ["Water does not evaporate in an open cup.", "It does."],
-      ["The temperature is too low.", "Evaporation happens at any temperature."],
+      ["The temperature is too low.", "Evaporation occurs at any temperature."],
       ["The vapor escapes, so condensation cannot keep up.", null],
       [
         "The reverse process, condensation, is impossible.",
-        "It is possible, but too little vapor stays near.",
+        "It is possible, but too little vapor remains near.",
       ],
     ],
     "D",
@@ -129,7 +129,7 @@ export const bank = build("7.1", [
     [
       ["0.60 M", null],
       ["0.15 M", "Multiply by 2. Do not divide."],
-      ["1.4 M", "Use the change in [A] and not what is left."],
+      ["1.4 M", "Use the change in [A] rather than what is left."],
       ["0.30 M", "Two B form for each A that is used."],
     ],
     "D",

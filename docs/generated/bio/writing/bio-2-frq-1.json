@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -197,7 +197,7 @@
       "title": "Cell Structure and Function",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      "summary": "The structure and function of the organelles, traced through the synthesis and secretion of a protein."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -397,7 +397,7 @@
         "field": "a",
         "label": "(a) Osmosis",
         "points": 1,
-        "guidance": "Earn the point for saying that water moves across a selectively permeable membrane from higher to lower water potential."
+        "guidance": "Earn the point for stating that water moves across a selectively permeable membrane from higher to lower water potential."
       },
       {
         "id": "b1-p1",
@@ -418,7 +418,7 @@
         "field": "b2",
         "label": "(b) (ii) Percent change",
         "points": 1,
-        "guidance": "Earn the point for saying that the pieces had different starting masses, so a percent allows a fair comparison."
+        "guidance": "Earn the point for stating that the pieces had different starting masses, so a percent allows a fair comparison."
       },
       {
         "id": "c1-p1",
@@ -439,14 +439,14 @@
         "field": "d1",
         "label": "(d) (i) Prediction",
         "points": 1,
-        "guidance": "Earn the point for saying that water will leave the potato cells."
+        "guidance": "Earn the point for stating that water will leave the potato cells."
       },
       {
         "id": "d2-p1",
         "field": "d2",
         "label": "(d) (ii) Comparison",
         "points": 1,
-        "guidance": "Earn the point for saying that a 0.5 M solution is hypertonic to the cells, or has a lower water potential than they do."
+        "guidance": "Earn the point for stating that a 0.5 M solution is hypertonic to the cells, or has a lower water potential than they do."
       },
       {
         "id": "d2-p2",
@@ -459,13 +459,13 @@
     "modelResponse": "(a) Water moves across a selectively permeable membrane from an area of higher water potential to an area of lower water potential.\n\n(b) (i) The independent variable is the concentration of sucrose. The dependent variable is the percent change in the mass of the potato pieces.\n\n(b) (ii) The pieces did not all start with the same mass. A large piece could gain more grams than a small one only because it is large. A percent lets the students compare them fairly.\n\n(c) (i) 0.4 M, because the mean change in mass was 0.\n\n(c) (ii) In the isotonic solution, the potato and the solution have the same water potential. The beaker is open, so Ψp = 0. Ψ = Ψs = −(1)(0.4)(0.0831)(300) = −9.97, or about −10.0 bars.\n\n(d) (i) Water will move out of the potato cells and into the solution.\n\n(d) (ii) The cells are isotonic to 0.4 M sucrose. A 0.5 M solution has more solute, so its water potential is lower than that of the cells. Water moves from higher to lower water potential, so it leaves the cells. The data agree, because the pieces lost mass at 0.6 M.",
     "alternateModel": "In (d2), you can use the numbers. The solute potential of 0.5 M sucrose at 300 K is about −12.5 bars, which is lower than the −10.0 bars of the cells.",
     "commonErrors": [
-      "Saying that water moves “to where there is more water.” It moves toward the lower water potential.",
+      "Stating that water moves “to where there is more water.” It moves toward the lower water potential.",
       "Using 27 for the temperature. The equation needs kelvins.",
-      "Leaving out the negative sign, or using i = 2 for sucrose.",
-      "Writing “hypertonic” without saying what is compared with what."
+      "Omitting the negative sign, or using i = 2 for sucrose.",
+      "Writing “hypertonic” without stating what is compared with what."
     ],
     "title": "Potatoes in sugar water",
-    "headline": "Read an osmosis experiment, calculate a water potential, and justify a prediction.",
-    "prompt": "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are made up for practice.)"
+    "headline": "Interpret an osmosis experiment, calculate a water potential, and justify a prediction.",
+    "prompt": "Students cut pieces of potato, weighed them, and placed groups of six in sucrose solutions in open beakers at 27 °C. After 24 hours, they weighed the pieces again. (The data are hypothetical.)"
   }
 }

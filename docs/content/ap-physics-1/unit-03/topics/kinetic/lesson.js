@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary:
-    "Double the speed of a car, and it carries four times the energy into the wall.",
+  summary: "How kinetic energy depends on mass and speed.",
   minutes: 5,
   learningGoals: [
     "3.1.A Describe the translational kinetic energy of an object in terms of its mass and velocity.",

@@ -52,7 +52,7 @@ export const bank = build("10.14", [
     "medium",
     "What is the sum of 1 + 2 + 2²/2! + 2³/3! + ⋯?",
     [
-      ["2e", "The 2 is in the place of x, so it goes in the exponent."],
+      ["2e", "The 2 is in the place of x, so it belongs in the exponent."],
       ["1/(1 − 2)", "This is not a geometric series. It has factorials."],
       ["e²", null],
       ["The series diverges.", "The series for eˣ converges for every x."],
@@ -68,8 +68,8 @@ export const bank = build("10.14", [
     "For a function f, f⁽ⁿ⁾(0) = (−1)ⁿ(n + 1)! for every n ≥ 0. Which is the Maclaurin series for f?",
     [
       ["Σ[n = 0, ∞] (−1)ⁿ(n + 1)!xⁿ", "Divide each derivative by n!."],
-      ["Σ[n = 0, ∞] (−1)ⁿxⁿ", "(n + 1)!/n! is n + 1 and not 1."],
-      ["Σ[n = 0, ∞] (−1)ⁿxⁿ/(n + 1)", "The ratio is upside down."],
+      ["Σ[n = 0, ∞] (−1)ⁿxⁿ", "(n + 1)!/n! is n + 1 rather than 1."],
+      ["Σ[n = 0, ∞] (−1)ⁿxⁿ/(n + 1)", "The ratio is inverted."],
       ["Σ[n = 0, ∞] (−1)ⁿ(n + 1)xⁿ", null],
     ],
     "A",
@@ -82,7 +82,7 @@ export const bank = build("10.14", [
     "medium",
     "Which is the Taylor series for eˣ about x = 1?",
     [
-      ["Σ[n = 0, ∞] (x − 1)ⁿ/n!", "Every derivative at 1 is e and not 1."],
+      ["Σ[n = 0, ∞] (x − 1)ⁿ/n!", "Every derivative at 1 is e rather than 1."],
       ["Σ[n = 0, ∞] e(x − 1)ⁿ/n!", null],
       ["Σ[n = 0, ∞] eⁿ(x − 1)ⁿ/n!", "The derivative at 1 is e¹ each time."],
       ["Σ[n = 0, ∞] exⁿ/n!", "The powers are of (x − 1)."],
@@ -95,9 +95,9 @@ export const bank = build("10.14", [
     "sums",
     3,
     "medium",
-    "A student puts x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and gets −1/2 = 1 + 3 + 9 + ⋯. What went wrong?",
+    "A student substitutes x = 3 into 1/(1 − x) = 1 + x + x² + ⋯ and obtains −1/2 = 1 + 3 + 9 + ⋯. What is the error?",
     [
-      ["1/(1 − 3) is not −1/2.", "This part is right."],
+      ["1/(1 − 3) is not −1/2.", "This part is correct."],
       ["The series should alternate.", "Its terms are all powers of x."],
       ["The series is equal to the function only for −1 < x < 1.", null],
       ["The student left out the factorials.", "This series has none."],

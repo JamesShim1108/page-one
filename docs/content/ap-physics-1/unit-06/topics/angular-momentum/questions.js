@@ -20,7 +20,7 @@ export const bank = build("6.3", [
     "spin",
     2,
     "medium",
-    "A 2 kg ball moves at 6 m/s in a straight line. The line passes 3 m from point P at its closest. What is the size of the ball’s angular momentum about P?",
+    "A 2 kg ball moves at 6 m/s in a straight line. The line passes 3 m from point P at its closest. What is the magnitude of the ball’s angular momentum about P?",
     [
       [
         "0, because the ball moves in a straight line",
@@ -53,7 +53,7 @@ export const bank = build("6.3", [
     "impulse",
     3,
     "medium",
-    "What does the slope of a graph of angular momentum against time tell you?",
+    "What does the slope of a graph of angular momentum against time represent?",
     [
       ["The rotational inertia", "That would be the slope of L against ω."],
       ["The angular velocity", "That would be the slope of θ against t."],
@@ -82,17 +82,17 @@ export const bank = build("6.3", [
         "It is zero, because the bird does not turn.",
         "The line of flight does not pass through the tree.",
       ],
-      ["It stays the same, although the bird’s distance changes.", null],
+      ["It remains the same, although the bird’s distance changes.", null],
     ],
     "A",
     "L = mv(r sin θ), and r sin θ is the fixed distance from the tree to the line of flight. No torque acts.",
-    "Which distance in the picture stays fixed?",
+    "Which distance in the picture remains fixed?",
   ),
   question(
     "impulse",
     2,
     "medium",
-    "A wheel with I = 2 kg·m² turns at 15 rad/s. A brake stops it in 5 s. What is the size of the average torque of the brake?",
+    "A wheel with I = 2 kg·m² turns at 15 rad/s. A brake stops it in 5 s. What is the magnitude of the average torque of the brake?",
     [
       ["30 N·m", "This is the change in angular momentum. Divide by the time."],
       ["6 N·m", null],

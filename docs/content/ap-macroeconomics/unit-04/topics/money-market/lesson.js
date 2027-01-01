@@ -1,8 +1,7 @@
 import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary:
-    "The market graph is back. This time, the thing for sale is money, and its price is the interest rate.",
+  summary: "How the supply of and demand for money determine the nominal interest rate.",
   minutes: 9,
   learningGoals: [
     "MKT-3.A Define money demand and money supply.",

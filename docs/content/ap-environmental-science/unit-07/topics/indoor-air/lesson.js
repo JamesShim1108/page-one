@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.5", {
-  summary:
-    "Most people spend most of the day indoors. Some of the most dangerous air is there with them.",
+  summary: "The sources and health effects of common indoor air pollutants.",
   minutes: 7,
   learningGoals: [
     "STB-2.E Identify indoor air pollutants.",

@@ -29,7 +29,7 @@ export const bank = build("4.3", [
     ],
     "A",
     "It is a program. The cell cuts up its own parts, and nearby cells clean up.",
-    "Look for the choice in which the cell follows instructions.",
+    "Identify the choice in which the cell follows instructions.",
   ),
   question(
     "epinephrine",
@@ -39,11 +39,11 @@ export const bank = build("4.3", [
     [
       ["Break glycogen down into glucose", null],
       ["Store glucose as glycogen", "This is what insulin causes."],
-      ["Take epinephrine in through a channel", "The hormone stays outside."],
-      ["Divide into two new cells", "The response is about fuel."],
+      ["Take epinephrine in through a channel", "The hormone remains outside."],
+      ["Divide into two new cells", "The response concerns fuel."],
     ],
     "B",
-    "The body is getting ready to act, and the muscles need glucose from the blood.",
+    "The body is preparing to act, and the muscles need glucose from the blood.",
     "Would a frightened animal store its fuel or spend it?",
   ),
   question(
@@ -57,18 +57,21 @@ export const bank = build("4.3", [
         "The ligand enters the cell another way.",
         "A ligand that cannot cross the membrane still cannot.",
       ],
-      ["The pathway runs all the time.", "This would need a receptor that is stuck on."],
+      [
+        "The pathway runs all the time.",
+        "This would need a receptor that is permanently active.",
+      ],
       ["The cell does not respond to the ligand.", null],
     ],
     "C",
     "The first step of the pathway cannot happen, so the later ones do not happen either.",
-    "Ask what the receptor does next if nothing ever binds to it.",
+    "Determine what the receptor does next if nothing ever binds to it.",
   ),
   question(
     "broken",
     5,
     "medium",
-    "The percentages show how many cells grew. Which statement fits the data for mutant 2?",
+    "The percentages show how many cells grew. Which of the following statements fits the data for mutant 2?",
     [
       [
         "A part of its pathway is stuck off.",
@@ -109,7 +112,7 @@ export const bank = build("4.3", [
     "epinephrine",
     1,
     "medium",
-    "A drug blocks the enzyme that makes cAMP. A liver cell is then given epinephrine. Which step will still happen?",
+    "A drug blocks the enzyme that makes cAMP. A liver cell is then given epinephrine. Which step will still occur?",
     [
       ["Epinephrine will bind to its receptor.", null],
       ["cAMP will switch on a kinase.", "There will be almost no cAMP."],
@@ -130,13 +133,13 @@ export const bank = build("4.3", [
     "A cell responds to one signal within seconds and to another only after an hour. What is the most likely reason?",
     [
       ["The slow signal is a larger molecule.", "Size does not explain an hour."],
-      ["The fast signal has to travel farther.", "Distance would make it slower."],
+      ["The fast signal must travel farther.", "Distance would make it slower."],
       ["The slow signal does not need a receptor.", "Every signal needs one."],
       ["The slow response requires new proteins to be made.", null],
     ],
     "A",
     "Switching on enzymes that already exist is quick. Turning on a gene and building its protein takes much longer.",
-    "Think about which tools the cell already has and which it has to build.",
+    "Consider which tools the cell already has and which it has to build.",
   ),
   question(
     "broken",
@@ -160,6 +163,6 @@ export const bank = build("4.3", [
     ],
     "A",
     "The G protein is already locked on. Blocking the step before it changes nothing after it. A useful drug would have to act on the G protein or on something later.",
-    "Put the receptor and the G protein in order. The drug has to act at or after the problem.",
+    "Put the receptor and the G protein in order. The drug must act at or after the problem.",
   ),
 ]);

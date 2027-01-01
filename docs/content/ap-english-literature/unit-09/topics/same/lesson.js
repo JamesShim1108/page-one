@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("9.1", {
   summary:
-    "Mr. Collins proposes in numbered points. Elizabeth reads a letter twice. Only one of them will ever be wrong and know it.",
+    "How characters change, or fail to change, in response to events, examined in Pride and Prejudice.",
   minutes: 10,
   learningGoals: [
     "1.B (CHR-1) Explain the function of a character changing or remaining unchanged.",

@@ -9,7 +9,8 @@ export const unit = {
   title: "Production, Cost, and the Perfect Competition Model",
   period: "AP Exam weighting 22–25%",
   status: "ready",
-  description: "Follow one firm from its first worker to its last cent of profit.",
+  description:
+    "Analyze a firm’s production, costs, and profit-maximizing decisions in a perfectly competitive market.",
   quizzes: [
     {
       id: "micro-3-practice",

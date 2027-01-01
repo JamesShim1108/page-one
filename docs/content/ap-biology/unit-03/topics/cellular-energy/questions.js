@@ -24,13 +24,13 @@ export const bank = build("3.3", [
       ["To keep its reactions from ever starting", "A cell depends on its reactions."],
       [
         "To turn all of its proteins into heat",
-        "Heat is given off, and it is not the aim.",
+        "Heat is released, and it is not the aim.",
       ],
       ["To make energy out of nothing", "Energy cannot be created."],
     ],
     "D",
     "Order is lost unless energy keeps coming in.",
-    "What happens to a room that nobody tidies?",
+    "What happens to a room that no one tidies?",
   ),
   question(
     "coupling",
@@ -39,7 +39,7 @@ export const bank = build("3.3", [
     "What happens when ATP becomes ADP?",
     [
       ["A phosphate is added, and energy is stored.", "This is how ATP is made."],
-      ["A sugar is removed, and energy is stored.", "The sugar stays in place."],
+      ["A sugar is removed, and energy is stored.", "The sugar remains in place."],
       ["A phosphate is removed, and energy is released.", null],
       ["An amino acid is removed, and energy is released.", "ATP has no amino acids."],
     ],
@@ -63,13 +63,13 @@ export const bank = build("3.3", [
     ],
     "B",
     "The steps form a chain.",
-    "Think of an assembly line.",
+    "Consider an assembly line.",
   ),
   question(
     "coupling",
     6,
     "medium",
-    "Joining two amino acids needs energy. How can a cell make this happen?",
+    "Joining two amino acids needs energy. How can a cell accomplish this?",
     [
       [
         "By waiting until the amino acids gain energy by themselves",
@@ -87,7 +87,7 @@ export const bank = build("3.3", [
     ],
     "C",
     "ATP breakdown releases more energy than the joining needs, so the two together can go forward.",
-    "What kind of reaction could pay for it?",
+    "What type of reaction could pay for it?",
   ),
   question(
     "pathways",
@@ -96,12 +96,12 @@ export const bank = build("3.3", [
     "Which enzyme is most likely missing in the mutant cells?",
     [
       ["The one that changes W to X", "Plenty of X is made."],
-      ["The one that changes Y to Z", "Y would build up, and there is none."],
+      ["The one that changes Y to Z", "Y would accumulate, and there is none."],
       ["The one that changes Z to W", "This is not a step in the pathway."],
       ["The one that changes X to Y", null],
     ],
     "B",
-    "X builds up to 95, and there is no Y or Z. The line is blocked right after X.",
+    "X accumulates to 95, and there is no Y or Z. The line is blocked immediately after X.",
     "Find where the material piles up.",
     steps,
   ),
@@ -112,16 +112,16 @@ export const bank = build("3.3", [
     "A student says, “Living things become more ordered as they grow, so they break the laws of energy.” What is the best response?",
     [
       [
-        "The student is right, and life cannot be explained by science.",
+        "The student is correct, and life cannot be explained by science.",
         "Life obeys the same laws as everything else.",
       ],
       [
-        "The student is wrong, because living things do not become more ordered.",
+        "The student is incorrect, because living things do not become more ordered.",
         "They do build ordered structures.",
       ],
-      ["The student is wrong, because living things take in energy.", null],
+      ["The student is incorrect, because living things take in energy.", null],
       [
-        "The student is right, but only about organisms that eat other organisms.",
+        "The student is correct, but only about organisms that eat other organisms.",
         "The laws hold for all organisms.",
       ],
     ],
@@ -133,7 +133,7 @@ export const bank = build("3.3", [
     "pathways",
     6,
     "hard",
-    "Glycolysis takes place in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
+    "Glycolysis occurs in the cytosol, needs no oxygen, and is found in nearly all organisms. What does this suggest?",
     [
       ["It arose very early, before the major groups of life split apart.", null],
       [
@@ -168,13 +168,13 @@ export const bank = build("3.3", [
         "Only 14 are needed there.",
       ],
       [
-        "17 more units have to be supplied before either can go.",
+        "17 more units must be supplied before either can go.",
         "Reaction 2 releases more than enough.",
       ],
       ["17 units are left over, and much of this is lost as heat.", null],
     ],
     "C",
-    "31 − 14 = 17. Because energy is left over, the pair can go forward.",
+    "31 − 14 = 17. Because energy remains, the pair can go forward.",
     "Subtract the cost from the payment.",
   ),
 ]);

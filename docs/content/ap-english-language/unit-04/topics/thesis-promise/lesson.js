@@ -1,7 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "What a thesis tells the reader about the shape of the argument to come.",
+  summary: "How a thesis can preview the structure of an argument.",
   minutes: 9,
   learningGoals: [
     "3.B (CLE-1) Identify and describe the overarching thesis of an argument, and any indication it provides of the argument’s structure.",

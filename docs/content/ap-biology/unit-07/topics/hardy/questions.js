@@ -25,7 +25,7 @@ export const bank = build("7.5", [
       ["The frequency of heterozygotes", "This is 2pq."],
       [
         "The number of individuals with the recessive trait",
-        "It is a frequency, from 0 to 1, and not a count.",
+        "It is a frequency, from 0 to 1, not a count.",
       ],
     ],
     "A",
@@ -45,7 +45,7 @@ export const bank = build("7.5", [
     ],
     "B",
     "p + q = 1, so q = 1 − 0.7 = 0.3.",
-    "There are only two alleles, and their frequencies add up to 1.",
+    "There are only two alleles, and their frequencies sum to 1.",
   ),
   question(
     "conditions",
@@ -84,7 +84,7 @@ export const bank = build("7.5", [
     "equation",
     5,
     "medium",
-    "In the same kind of population, with q = 0.4, what share of individuals are heterozygous?",
+    "In the same type of population, with q = 0.4, what share of individuals are heterozygous?",
     [
       ["0.24", "This is pq. There are two ways to be heterozygous."],
       ["0.36", "This is p²."],
@@ -111,7 +111,7 @@ export const bank = build("7.5", [
         "It can be used as a comparison for any population.",
       ],
       [
-        "It tells us which allele is better for survival.",
+        "It indicates which allele is better for survival.",
         "It does not say which allele is better.",
       ],
     ],
@@ -176,7 +176,7 @@ export const bank = build("7.5", [
     "test",
     6,
     "hard",
-    "In a flower population, q was 0.50 in 1980 and 0.30 in 2020. The population is large, and no pollen comes in from outside. What is the most likely cause?",
+    "In a flower population, q was 0.50 in 1980 and 0.30 in 2020. The population is large, and no pollen enters from other populations. What is the most likely cause?",
     [
       ["Genetic drift", "Drift is weak in a large population."],
       ["Gene flow", "No pollen comes in from outside."],

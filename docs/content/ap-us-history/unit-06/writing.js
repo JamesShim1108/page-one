@@ -108,7 +108,7 @@ export const writingQuizzes = [
           prove:
             "Railroads grew from about 35,000 to about 167,000 miles, almost five times. Steel grew from 15,000 to 4,779,000 tons, more than three hundred times.",
           explain:
-            "This shows that steel had been a tiny industry in 1865 and had become one of the nation’s largest by 1890.",
+            "This shows that steel had been a very small industry in 1865 and had become one of the nation’s largest by 1890.",
         },
         alternatives:
           "A response can also say that both rose in every period shown, or that the growth of steel was fastest between 1870 and 1880.",
@@ -159,7 +159,7 @@ export const writingQuizzes = [
   leq({
     id: "apush-6-leq-industry",
     unitNumber: 6,
-    headline: "How much did industry change?",
+    headline: "The extent of industrial change",
     context:
       "Between 1865 and 1898, the United States became the largest industrial economy in the world.",
     task: "Evaluate the extent to which industrialization brought change to American society in the period 1865 to 1898.",
@@ -206,7 +206,7 @@ export const writingQuizzes = [
       "Listing changes with no judgment about extent. The word asks how much.",
       "Writing only about change. A strong essay gives at least one real continuity.",
       "Using evidence from after 1898, such as the Pure Food and Drug Act of 1906, as if it belonged to the period.",
-      "Saying that the government did nothing. It helped business with tariffs, land, and troops.",
+      "Stating that the government did nothing. It helped business with tariffs, land, and troops.",
     ],
   }),
 ];

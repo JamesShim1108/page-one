@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Basic Economic Concepts",
     "period": "AP Exam weighting 12–15%",
     "status": "ready",
-    "description": "Start with scarcity, and learn to think in opportunity costs and in one more.",
+    "description": "Examine scarcity, opportunity cost, and marginal analysis as the foundations of economic decision-making.",
     "quizzes": [
       {
         "id": "micro-1-practice",
@@ -217,7 +217,7 @@
       "title": "Scarcity",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Every price in this course exists because there is not enough of something."
+      "summary": "How scarcity affects the allocation of resources."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Resource Allocation and Economic Systems",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Three questions face every society. The systems differ in who gets to answer them."
+    "summary": "How economic systems determine what to produce, how to produce it, and for whom."
   },
   "framework": null,
-  "contentRevision": "b60e009209d74e79",
+  "contentRevision": "1ba80031d5453ead",
   "questions": [
     {
       "id": "micro-1-2-q01",
@@ -297,12 +297,12 @@
         "The government, through a central plan"
       ],
       "correctAnswer": 3,
-      "explanation": "A command economy allocates resources by orders and not by prices.",
+      "explanation": "A command economy allocates resources by orders rather than by prices.",
       "choiceExplanations": [
         "This describes a market economy.",
         "Their choices guide a market economy.",
         "Free choice of jobs belongs to a labor market.",
-        "A command economy allocates resources by orders and not by prices."
+        "A command economy allocates resources by orders rather than by prices."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Someone gives the commands.",
@@ -362,7 +362,7 @@
         "A higher price rewards growers who plant more.",
         "Prices favor those who are willing to pay.",
         "The price passes on the news of the fungus and gives both sides a reason to respond.",
-        "Nobody has to announce a price."
+        "No one must announce a price."
       ],
       "nearMissIndex": 0,
       "distinguisher": "How would a buyer react? How would a grower?",
@@ -409,7 +409,7 @@
       "concept": "questions",
       "difficulty": "medium",
       "skill": "principles-and-models",
-      "prompt": "In one country, most firms are private, prices are free, and the state runs schools and railways. What kind of economy is it?",
+      "prompt": "In one country, most firms are private, prices are free, and the state runs schools and railways. What type of economy is it?",
       "choices": [
         "A market economy, because most firms are private",
         "A mixed economy, because it uses both methods",
@@ -421,7 +421,7 @@
       "choiceExplanations": [
         "The state also produces services here.",
         "Nearly every real economy combines markets with public ownership and rules.",
-        "Schools have nothing to do with this label.",
+        "Schools are unrelated to this label.",
         "Most choices here are guided by prices."
       ],
       "nearMissIndex": 2,
@@ -439,7 +439,7 @@
       "concept": "prices",
       "difficulty": "medium",
       "skill": "principles-and-models",
-      "prompt": "A city has 500 free camping spots and gives them out by lottery. Which question has the city answered without prices?",
+      "prompt": "A city has 500 free campsites and allocates them by lottery. Which question has the city answered without prices?",
       "choices": [
         "What to produce",
         "How to produce it",
@@ -485,7 +485,7 @@
         "Each person who lets a fish go leaves it for someone else."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Who gets the fish that is thrown back today?",
+      "distinguisher": "Who receives the fish that is thrown back today?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

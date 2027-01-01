@@ -27,7 +27,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "Colonists carried their experience of elected assemblies into the new state governments.",
-    d: "The Crown-appoints choice is close because royal governors had been common in the colonies, but independence ended that practice.",
+    d: "The “Crown-appoints” choice is plausible because royal governors had been common in the colonies, but independence ended that practice.",
   },
   {
     id: "q02",
@@ -54,7 +54,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "The Revolution replaced rule by a king and Parliament with republican governments based on written constitutions.",
-    d: "The single-executive choice is close because the Constitution created a president, but it divided power among three branches.",
+    d: "The “single-executive” choice is plausible because the Constitution created a president, but it divided power among three branches.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "The Revolution inspired antislavery action in the North, yet slavery remained central to the Southern economy and grew with cotton.",
-    d: "The slavery-ended choice is close because the northern states did act, but slavery continued across the South.",
+    d: "The “slavery-ended” choice is plausible because the northern states did act, but slavery continued across the South.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "A strong claim names both the change and the continuity and explains the limits of change.",
-    d: "The changed-nothing choice is close because some patterns continued, but it ignores the major changes in government.",
+    d: "The “changed-nothing” choice is plausible because some patterns continued, but it ignores the major changes in government.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "Republican ideals did not immediately produce universal suffrage, and property qualifications continued in most states.",
-    d: "The all-residents choice is close because the Revolution encouraged ideas of democracy, but voting rights remained limited.",
+    d: "The “all-residents” choice is plausible because the Revolution encouraged ideas of democracy, but voting rights remained limited.",
   },
   {
     id: "q06",
@@ -161,7 +161,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "Settlers continued to move into Native lands, from the Proclamation of 1763 through the Treaty of Greenville.",
-    d: "The land-gain choice is close because treaties were signed, but treaties more often transferred land to the United States.",
+    d: "The “land-gain” choice is plausible because treaties were signed, but treaties more often transferred land to the United States.",
   },
   {
     id: "q07",
@@ -188,7 +188,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "Europe remained a factor from the Seven Years' War through the 1790s, when the United States dealt with Britain and Spain on borders and with Britain and France on trade.",
-    d: "The withdrawal choice is close because France left the East, but Britain and Spain stayed.",
+    d: "The “withdrawal” choice is plausible because France left the East, but Britain and Spain stayed.",
   },
   {
     id: "q08",
@@ -215,7 +215,7 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "The Constitution changed the structure and powers of the national government, while it preserved republican principles and limits on power.",
-    d: "The copied-Articles choice is close because the Constitution kept some features, but it made important changes.",
+    d: "The “copied-Articles” choice is plausible because the Constitution kept some features, but it made important changes.",
   },
   {
     id: "q09",
@@ -242,6 +242,6 @@ export const bank = topicBank("3.13", [
       ],
     ],
     why: "The language of the Revolution encouraged groups to ask whether its ideals applied to them.",
-    d: "The Constitution choice is close because it shaped later reforms, but it did not require these changes.",
+    d: "The “Constitution” choice is plausible because it shaped later reforms, but it did not require these changes.",
   },
 ]);

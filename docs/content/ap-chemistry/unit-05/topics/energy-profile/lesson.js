@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("5.6", {
   summary:
-    "A reaction is a hike over a hill. The height of the hill sets the speed, and the drop on the other side sets the energy released.",
+    "How a reaction energy profile represents activation energy and the overall energy change.",
   minutes: 7,
   learningGoals: [
     "5.6.A Represent the activation energy and overall energy change in an elementary reaction using a reaction energy profile.",

@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.1", {
-  summary:
-    "A man loves his wife and cannot stand a mark on her cheek. Who is the enemy in this story?",
+  summary: "How protagonists and antagonists represent contrasting values.",
   minutes: 10,
   learningGoals: [
     "1.A (CHR-1) Identify and describe what specific textual details reveal about a character’s perspective and motives.",

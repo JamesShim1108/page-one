@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary: "How to find an unknown amount by adding just enough of something you know.",
+  summary: "How to determine an unknown amount by titration.",
   minutes: 10,
   learningGoals: [
     "4.6.A Identify the equivalence point in a titration based on the amounts of the titrant and analyte.",

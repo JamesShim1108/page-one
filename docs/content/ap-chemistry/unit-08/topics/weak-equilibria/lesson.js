@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.3", {
-  summary:
-    "In a bottle of vinegar, about 1 molecule in 200 has given up its proton. Ka tells you how many.",
+  summary: "How to calculate the pH and percent ionization of weak acids and bases.",
   minutes: 10,
   learningGoals: [
     "8.3.A Explain the relationship among pH, pOH, and concentrations of all species in a solution of a monoprotic weak acid or weak base.",

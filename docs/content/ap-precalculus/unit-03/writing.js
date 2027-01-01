@@ -236,7 +236,7 @@ export const writingQuizzes = [
       },
     ],
     modelResponse:
-      "A (i). The highest point is at t = 0 and the next lowest point is at t = 5, which is half a cycle, so the period is 10. G is a quarter cycle after F, on the midline h = (14 + 2)/2 = 8, so G = (2.5, 8). J is the minimum, J = (5, 2).\n\nA (ii). The second maximum is at t = 10, so K, a quarter cycle later on the midline, is (12.5, 8), and P, the following minimum, is (15, 2).\n\nB (i). The amplitude is (14 − 2)/2 = 6, so a = 6, and the midline is h = 8, so d = 8.\n\nB (ii). The period is 10 = 2π/b, so b = π/5. The sine function increases through its midline when its input is 0; h increases through its midline at t = −2.5 (a quarter cycle before the maximum at t = 0). So (π/5)(−2.5 + c) = 0, c = 5/2. h(t) = 6 sin((π/5)(t + 5/2)) + 8.\n\nC (i). From G to J the graph falls from the midline to the minimum, so h is decreasing. Below the midline the graph is concave up.\n\nC (ii). The rate of change of h is increasing on (t₁, t₂): it is negative, and it gets closer to 0, reaching 0 at the minimum J. This is because the graph of h is concave up on the interval.",
+      "A (i). The highest point is at t = 0 and the next lowest point is at t = 5, which is half a cycle, so the period is 10. G is a quarter cycle after F, on the midline h = (14 + 2)/2 = 8, so G = (2.5, 8). J is the minimum, J = (5, 2).\n\nA (ii). The second maximum is at t = 10, so K, a quarter cycle later on the midline, is (12.5, 8), and P, the following minimum, is (15, 2).\n\nB (i). The amplitude is (14 − 2)/2 = 6, so a = 6, and the midline is h = 8, so d = 8.\n\nB (ii). The period is 10 = 2π/b, so b = π/5. The sine function increases through its midline when its input is 0; h increases through its midline at t = −2.5 (a quarter cycle before the maximum at t = 0). Therefore, (π/5)(−2.5 + c) = 0, c = 5/2. h(t) = 6 sin((π/5)(t + 5/2)) + 8.\n\nC (i). From G to J the graph falls from the midline to the minimum, so h is decreasing. Below the midline the graph is concave up.\n\nC (ii). The rate of change of h is increasing on (t₁, t₂): it is negative, and it approaches 0, reaching 0 at the minimum J. This is because the graph of h is concave up on the interval.",
     alternateModel:
       "With a = −6, the sine is reflected, so h(t) = −6 sin((π/5)(t − 5/2)) + 8 is also correct. Any c that differs from 5/2 by a multiple of the period 10, such as c = −15/2, also works. In cosine form, h(t) = 6 cos((π/5)t) + 8.",
     commonErrors: [
@@ -244,7 +244,7 @@ export const writingQuizzes = [
       "Placing G at the minimum instead of on the midline.",
       "Giving a = 12, the full difference between the highest and lowest points.",
       "Using b = 10 or b = 1/10 instead of b = 2π/10.",
-      "Saying the rate of change is decreasing because h is decreasing.",
+      "Stating the rate of change is decreasing because h is decreasing.",
     ],
   },
   {
@@ -636,7 +636,7 @@ export const writingQuizzes = [
       },
     ],
     modelResponse:
-      "A (i). Factor: (2 sin x + 1)(sin x − 1) = 0. So sin x = −1/2, giving x = 7π/6 and 11π/6, or sin x = 1, giving x = π/2.\n\nA (ii). cos(2x) = 1/2. Since 0 ≤ x < 2π, 0 ≤ 2x < 4π, so 2x = π/3, 5π/3, 7π/3, 11π/3. Then x = π/6, 5π/6, 7π/6, 11π/6.\n\nB (i). By the Pythagorean identity, 1 − cos²x = sin²x. So h(x) = sin²x/(sin x cos x) = sin x/cos x = tan x, for x where sin x ≠ 0 and cos x ≠ 0.\n\nB (ii). cos(x + π/3) = cos x cos(π/3) − sin x sin(π/3) = (1/2)cos x − (√3/2)sin x.\n\nC (i). Let θ = arccos(−3/5). Then cos θ = −3/5 and θ is in [0, π], so sin θ ≥ 0. sin θ = √(1 − 9/25) = 4/5.\n\nC (ii). 2 sin x + 1 > 0 means sin x > −1/2. sin x = −1/2 at x = 7π/6 and 11π/6, and sin x < −1/2 between them. So the solution is [0, 7π/6) ∪ (11π/6, 2π).",
+      "A (i). Factor: (2 sin x + 1)(sin x − 1) = 0. Therefore, sin x = −1/2, giving x = 7π/6 and 11π/6, or sin x = 1, giving x = π/2.\n\nA (ii). cos(2x) = 1/2. Since 0 ≤ x < 2π, 0 ≤ 2x < 4π, so 2x = π/3, 5π/3, 7π/3, 11π/3. Then x = π/6, 5π/6, 7π/6, 11π/6.\n\nB (i). By the Pythagorean identity, 1 − cos²x = sin²x. Therefore, h(x) = sin²x/(sin x cos x) = sin x/cos x = tan x, for x where sin x ≠ 0 and cos x ≠ 0.\n\nB (ii). cos(x + π/3) = cos x cos(π/3) − sin x sin(π/3) = (1/2)cos x − (√3/2)sin x.\n\nC (i). Let θ = arccos(−3/5). Then cos θ = −3/5 and θ is in [0, π], so sin θ ≥ 0. sin θ = √(1 − 9/25) = 4/5.\n\nC (ii). 2 sin x + 1 > 0 means sin x > −1/2. sin x = −1/2 at x = 7π/6 and 11π/6, and sin x < −1/2 between them. Therefore, the solution is [0, 7π/6) ∪ (11π/6, 2π).",
     alternateModel:
       "In A (i) you may substitute u = sin x and solve 2u² − u − 1 = 0 first. In C (i) a right triangle with adjacent side −3 and hypotenuse 5 in Quadrant II gives the same value, 4/5.",
     commonErrors: [

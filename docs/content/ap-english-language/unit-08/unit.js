@@ -12,7 +12,7 @@ export const unit = {
   period: "Shared comparisons, irony, and asides",
   status: "ready",
   description:
-    "Borrow a comparison that your audience already owns, tell a mask from a face, and put every phrase beside the word it describes.",
+    "Select comparisons suited to an audience, recognize irony, and place modifiers precisely.",
   quizzes: [
     {
       id: "lang-8-practice",

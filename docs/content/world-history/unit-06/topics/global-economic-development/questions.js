@@ -249,7 +249,7 @@ export const bank = {
       difficulty: "Apply",
       skill: "argumentation",
       prompt:
-        "The last sentence of the passage best supports which conclusion about Argentina's growth?",
+        "The last sentence of the passage best supports which of the following conclusions about Argentina's growth?",
       choices: [
         "Argentina had no foreign investment",
         "Export growth always ended dependence",

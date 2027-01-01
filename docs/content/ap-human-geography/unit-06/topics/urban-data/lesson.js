@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.9", {
-  summary:
-    "The census can tell you that 400 families left a neighborhood. It cannot tell you what they said on the last evening.",
+  summary: "How quantitative and qualitative data show changes in urban areas.",
   minutes: 5,
   learningGoals: [
     "IMP-6.E Explain how qualitative and quantitative data are used to show the causes and effects of geographic change within urban areas.",
@@ -45,7 +44,7 @@ export const lesson = build("6.9", {
       "Read a changing neighborhood",
       [
         table(
-          "One census tract (made up for practice)",
+          "One census tract (hypothetical data)",
           ["Measure", "2010", "2020"],
           [
             ["Typical income", "$41,000", "$74,000"],

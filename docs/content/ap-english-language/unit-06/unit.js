@@ -12,7 +12,7 @@ export const unit = {
   period: "Synthesis and tone",
   status: "ready",
   description:
-    "Weigh what your sources can and cannot see, let new evidence improve your thesis, and hear how Lincoln’s tone turns in a single letter.",
+    "Evaluate the perspectives and limitations of sources, revise a thesis in response to new evidence, and analyze shifts in tone in a letter by Lincoln.",
   quizzes: [
     {
       id: "lang-6-practice",

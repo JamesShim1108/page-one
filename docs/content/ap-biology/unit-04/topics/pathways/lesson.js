@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary: "What cells do with a signal, and what goes wrong when one link is broken.",
+  summary:
+    "How signaling pathways change cell activity, and how mutations or chemicals can disrupt them.",
   minutes: 9,
   learningGoals: [
     "4.3.A Describe the different types of cellular responses elicited by a signal transduction pathway.",

@@ -19,7 +19,7 @@ export const bank = {
       choiceExplanations: [
         "Multiplying by −4 each step describes a geometric sequence, not an arithmetic one.",
         "aₙ = a₀ + dn with a₀ = 12 and d = −4.",
-        "This swaps the roles of the initial value and the common difference.",
+        "This interchanges the roles of the initial value and the common difference.",
         "The form aₖ + d(n − k) needs the kth term. Here 12 is a₀, so subtracting 1 shifts every term: this gives a₀ = 16.",
       ],
       nearMissIndex: 3,
@@ -86,7 +86,7 @@ export const bank = {
       skill: "describe",
       prompt: "Which of the following best describes the graph of a sequence?",
       choices: [
-        "A set of discrete points, because a sequence is a function from the whole numbers to the real numbers",
+        "A set of discrete points, because a sequence is a function from the entire numbers to the real numbers",
         "A smooth curve, because each term is found from a function rule",
         "A line, because consecutive terms always change by the same amount",
         "A set of discrete points, because a sequence must be either increasing or decreasing",
@@ -96,7 +96,7 @@ export const bank = {
         "The inputs of a sequence are whole numbers, so the graph consists of discrete points instead of a curve.",
       sourceIds: ["ced", "ced-topic-2-1"],
       choiceExplanations: [
-        "The domain is the whole numbers, so only separate points are plotted.",
+        "The domain is the entire numbers, so only separate points are plotted.",
         "Having a rule does not make the domain all real numbers.",
         "Only arithmetic sequences change by the same amount, and even then the graph is points.",
         "The graph is discrete points, but the reason is the whole-number domain, not whether the sequence increases.",
@@ -157,7 +157,7 @@ export const bank = {
       choices: ["12", "4", "8", "3"],
       correctAnswer: 3,
       explanation:
-        "From n = 3 to n = 7 there are 4 steps, and the terms change by 32 − 20 = 12. So d = 12/4 = 3.",
+        "From n = 3 to n = 7 there are 4 steps, and the terms change by 32 − 20 = 12. Therefore, d = 12/4 = 3.",
       sourceIds: ["ced", "ced-topic-2-1"],
       choiceExplanations: [
         "12 is the total change over 4 steps, not the change per step.",
@@ -197,7 +197,7 @@ export const bank = {
       difficulty: "Core",
       skill: "describe",
       prompt:
-        "Sequence A is 4, 7, 10, 13, … and sequence B is 4, 8, 16, 32, …. Which statement about the change from one term to the next is true?",
+        "Sequence A is 4, 7, 10, 13, … and sequence B is 4, 8, 16, 32, …. Which of the following statements about the change from one term to the next is true?",
       choices: [
         "Both sequences change by a constant amount.",
         "A changes by a constant ratio, and B changes by a constant amount.",
@@ -206,7 +206,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "A has a common difference of 3. B has a common ratio of 2, so its increases 4, 8, 16 get larger with each step.",
+        "A has a common difference of 3. B has a common ratio of 2, so its increases 4, 8, 16 become larger with each step.",
       sourceIds: ["ced", "ced-topic-2-1"],
       choiceExplanations: [
         "B changes by 4, then 8, then 16, which is not constant.",

@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "Three models of who really shapes decisions, all of them alive in one system.",
+    "How participatory, pluralist, and elite models describe representative democracy.",
   minutes: 7,
   learningGoals: [
     "1.2.A Explain how models of representative democracy are visible in major institutions, policies, events, or debates in the U.S.",

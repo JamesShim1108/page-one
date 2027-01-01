@@ -5,7 +5,7 @@ export const bank = build("1.11", [
     "definition",
     3,
     "easy",
-    "Which statement is equivalent to “f is continuous at x = 6”?",
+    "Which of the following statements is equivalent to “f is continuous at x = 6”?",
     [
       ["f(6) exists.", "This is only one of the three conditions."],
       ["lim x→6 f(x) exists.", "The limit must also equal f(6)."],
@@ -32,13 +32,13 @@ export const bank = build("1.11", [
     ],
     "C",
     "Both numbers exist, but 7 ≠ 4.",
-    "Existing is not enough. The two numbers have to be the same.",
+    "Existing is not enough. The two numbers must be the same.",
   ),
   question(
     "justify",
     1,
     "medium",
-    "Let f(x) = 3x − 2 for x < 1, f(1) = 1, and f(x) = x² for x > 1. Which statement is true?",
+    "Let f(x) = 3x − 2 for x < 1, f(1) = 1, and f(x) = x² for x > 1. Which of the following statements is true?",
     [
       ["f is continuous at x = 1, because both sides and f(1) equal 1.", null],
       [
@@ -80,7 +80,7 @@ export const bank = build("1.11", [
     ],
     "B",
     "The one-sided limits differ, so the limit does not exist, and the second condition fails.",
-    "A justification has to name a condition that fails and show why.",
+    "A justification must name a condition that fails and show why.",
   ),
   question(
     "definition",

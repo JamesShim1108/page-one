@@ -23,7 +23,7 @@ export const bank = build("3.2", [
     "The MPC is 0.9. What is the spending multiplier?",
     [
       ["9", "This is the size of the tax multiplier."],
-      ["1.1", "Divide 1 by the MPS and not by the MPC."],
+      ["1.1", "Divide 1 by the MPS rather than by the MPC."],
       ["0.1", "This is the MPS."],
       ["10", null],
     ],
@@ -40,7 +40,7 @@ export const bank = build("3.2", [
       ["It becomes income, and part of it is spent again.", null],
       [
         "Prices rise by the same amount.",
-        "The multiplier is about spending and not about prices.",
+        "The multiplier concerns spending rather than prices.",
       ],
       ["Each firm hides part of its income.", "This would make the effect smaller."],
       [
@@ -49,7 +49,7 @@ export const bank = build("3.2", [
       ],
     ],
     "D",
-    "One person’s spending is another person’s income, and this goes on in smaller and smaller rounds.",
+    "One person’s spending is another person’s income, and this continues in smaller and smaller rounds.",
     "What does the person who receives the dollar do?",
   ),
   question(
@@ -61,7 +61,7 @@ export const bank = build("3.2", [
       ["$250 billion", "This uses the spending multiplier, 5."],
       ["$40 billion", "This is only the first round of spending."],
       ["$200 billion", null],
-      ["$50 billion", "This leaves out the multiplier."],
+      ["$50 billion", "This omits the multiplier."],
     ],
     "A",
     "The tax multiplier is −0.8 ÷ 0.2 = −4. −4 × (−50) = $200 billion.",
@@ -93,11 +93,11 @@ export const bank = build("3.2", [
         "This is a lag, and it does not change the multiplier.",
       ],
       ["People save part of a tax cut before the first round.", null],
-      ["A tax cut lowers what the government buys.", "Purchases stay the same here."],
-      ["Only rich people pay taxes.", "Most people pay some tax."],
+      ["A tax cut lowers what the government buys.", "Purchases remain the same here."],
+      ["Only wealthy people pay taxes.", "Most people pay some tax."],
     ],
     "D",
-    "With purchases, the whole amount is spent in round one. With a tax cut, only the MPC times the amount is.",
+    "With purchases, the entire amount is spent in round one. With a tax cut, only the MPC times the amount is.",
     "Compare the first round of each.",
   ),
   question(
@@ -115,7 +115,7 @@ export const bank = build("3.2", [
       ["The government spent less than it said.", "Nothing in the question says so."],
     ],
     "D",
-    "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level and not output.",
+    "The multiplier gives the shift of AD. Along an upward-sloping SRAS, some of it raises the price level rather than output.",
     "What does SRAS look like?",
   ),
   question(
@@ -125,8 +125,8 @@ export const bank = build("3.2", [
     "The government raises purchases by $60 billion and pays for them with $60 billion in new taxes. The MPC is 0.8. What is the largest change in real GDP?",
     [
       ["A rise of $60 billion", null],
-      ["A rise of $300 billion", "This leaves out the effect of the taxes."],
-      ["A fall of $240 billion", "This leaves out the effect of the purchases."],
+      ["A rise of $300 billion", "This omits the effect of the taxes."],
+      ["A fall of $240 billion", "This omits the effect of the purchases."],
       ["No change, because the budget is balanced", "The two multipliers are not equal."],
     ],
     "D",

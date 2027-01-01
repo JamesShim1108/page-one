@@ -2,7 +2,7 @@ import { excerpts, image, lesson as build, order, section, sort } from "../../..
 
 export const lesson = build("9.1", {
   summary:
-    "Darwin says that his own idea sounds absurd. It is one of the most confident things in the book.",
+    "How conceding a point can strengthen an argument, examined in a passage by Darwin.",
   minutes: 9,
   learningGoals: [
     "3.C (CLE-1) Explain ways claims are qualified through modifiers, counterarguments, and alternative perspectives.",

@@ -92,7 +92,10 @@ export const bank = build("6.1", [
         "The part of a chromosome that holds two chromatids together",
         "This is the centromere.",
       ],
-      ["An organelle that makes DNA", "A plasmid is a molecule and not an organelle."],
+      [
+        "An organelle that makes DNA",
+        "A plasmid is a molecule rather than an organelle.",
+      ],
       ["A small circle of DNA apart from the chromosome", null],
     ],
     "A",
@@ -103,11 +106,11 @@ export const bank = build("6.1", [
     "why",
     6,
     "medium",
-    "What kind of nucleic acid does virus 2 most likely have?",
+    "What type of nucleic acid does virus 2 most likely have?",
     [
       ["Double-stranded DNA", "It has uracil, so it is not DNA."],
       ["Single-stranded RNA", null],
-      ["Single-stranded DNA", "DNA has thymine and not uracil."],
+      ["Single-stranded DNA", "DNA has thymine rather than uracil."],
       [
         "Double-stranded RNA, all paired",
         "A and U would then be equal, and so would G and C.",
@@ -128,15 +131,15 @@ export const bank = build("6.1", [
         "It has no uracil.",
         "This shows that it is DNA, but single-stranded DNA has no uracil either.",
       ],
-      ["It has four kinds of bases.", "So do all of the others."],
+      ["It has four types of bases.", "So do all of the others."],
       ["It has equal amounts of A and T, and of G and C.", null],
       [
         "It has more A than G, and more T than C, by a wide margin.",
-        "The ratio of A to G can vary in any kind of DNA.",
+        "The ratio of A to G can vary in any type of DNA.",
       ],
     ],
     "A",
-    "If every A is across from a T, and every G is across from a C, their amounts have to match.",
+    "If every A is across from a T, and every G is across from a C, their amounts must match.",
     "What does pairing do to the numbers?",
     virus,
   ),
@@ -149,7 +152,7 @@ export const bank = build("6.1", [
       ["It keeps the two strands the same distance apart.", null],
       [
         "It makes the molecule able to leave the nucleus.",
-        "DNA in a eukaryote stays in the nucleus.",
+        "DNA in a eukaryote remains in the nucleus.",
       ],
       [
         "It gives the molecule its negative charge.",
@@ -192,7 +195,7 @@ export const bank = build("6.1", [
     "pairing",
     6,
     "hard",
-    "DNA from two species is heated until the strands separate. The DNA of species 1 separates at 85 °C, and that of species 2 separates at 92 °C. Which claim is best supported?",
+    "DNA from two species is heated until the strands separate. The DNA of species 1 separates at 85 °C, and that of species 2 separates at 92 °C. Which of the following claims is best supported?",
     [
       [
         "Species 2 has more genes.",

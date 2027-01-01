@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcab-5-practice",
@@ -205,7 +205,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -236,10 +236,10 @@
     "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Where the highest and lowest values of a function can be."
+    "summary": "How the extreme value theorem and critical points locate the extrema of a function."
   },
   "framework": null,
-  "contentRevision": "f6b2742b5a5594a6",
+  "contentRevision": "1f7852af9c24e120",
   "questions": [
     {
       "id": "calcab-5-2-q01",
@@ -257,7 +257,7 @@
       "correctAnswer": 3,
       "explanation": "By definition, a critical point is where the first derivative is 0 or does not exist.",
       "choiceExplanations": [
-        "This is a zero of f and not of its derivative.",
+        "This is a zero of f rather than of its derivative.",
         "This is a possible point of inflection.",
         "A greatest value at an endpoint does not need to be a critical point.",
         "By definition, a critical point is where the first derivative is 0 or does not exist."
@@ -293,7 +293,7 @@
         "This solves 3x − 12 = 0, but the derivative has x²."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Set the derivative equal to 0 and not the function.",
+      "distinguisher": "Set the derivative equal to 0 rather than the function.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -320,7 +320,7 @@
         "The extrema could be at the endpoints or at a corner.",
         "A function that is continuous on a closed interval has both an absolute maximum and an absolute minimum there.",
         "The greatest value could be inside the interval.",
-        "The theorem is about extreme values of f, and 1 and 5 are inputs."
+        "The theorem concerns extreme values of f, and 1 and 5 are inputs."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The theorem says that extrema exist. It does not say that they come from f′ = 0.",
@@ -397,7 +397,7 @@
       "concept": "the-theorem",
       "difficulty": "medium",
       "skill": "representations",
-      "prompt": "The graph of g is shown. Which statement is true on the interval [−2, 4]?",
+      "prompt": "The graph of g is shown. Which of the following statements is true on the interval [−2, 4]?",
       "choices": [
         "The absolute maximum value of g is 3.",
         "The absolute minimum value of g is 0.",
@@ -485,7 +485,7 @@
       "concept": "critical-points",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "For f(x) = x³, f′(0) = 0. What does this tell you about f at x = 0?",
+      "prompt": "For f(x) = x³, f′(0) = 0. What does this indicate about f at x = 0?",
       "choices": [
         "f has a relative minimum at x = 0.",
         "f has a critical point at x = 0 that is not a relative extremum.",
@@ -493,10 +493,10 @@
         "f is not differentiable at x = 0."
       ],
       "correctAnswer": 1,
-      "explanation": "f′(0) = 0 makes 0 a critical point. But x³ is less than 0 on the left and greater than 0 on the right.",
+      "explanation": "f′(0) = 0 makes 0 a critical point. However, x³ is less than 0 on the left and greater than 0 on the right.",
       "choiceExplanations": [
         "f(x) is negative just to the left of 0, so f(0) is not the least value nearby.",
-        "f′(0) = 0 makes 0 a critical point. But x³ is less than 0 on the left and greater than 0 on the right.",
+        "f′(0) = 0 makes 0 a critical point. However, x³ is less than 0 on the left and greater than 0 on the right.",
         "f(x) is positive just to the right of 0, so f(0) is not the greatest.",
         "f′(0) exists and equals 0."
       ],
@@ -515,7 +515,7 @@
       "concept": "critical-points",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "The function f is continuous on [0, 6], and its absolute maximum on this interval is at x = 2. Which statement must be true?",
+      "prompt": "The function f is continuous on [0, 6], and its absolute maximum on this interval is at x = 2. Which of the following statements must be true?",
       "choices": [
         "f′(2) = 0",
         "f is differentiable at x = 2.",

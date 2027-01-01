@@ -73,8 +73,8 @@ export const bank = build("4.7", [
     "medium",
     "A difference in means is 8, its standard error is 3, and t* = 1.99. What is the 95% confidence interval?",
     [
-      ["(5.0, 11.0)", "This leaves out the critical value."],
-      ["(6.0, 10.0)", "This leaves out the standard error."],
+      ["(5.0, 11.0)", "This omits the critical value."],
+      ["(6.0, 10.0)", "This omits the standard error."],
       ["(2.1, 13.9)", "This uses 1.96 in place of t*."],
       ["(2.0, 14.0)", null],
     ],
@@ -104,14 +104,14 @@ export const bank = build("4.7", [
     "Which study calls for a two-sample t-interval and not a paired one?",
     [
       [
-        "40 people drive the same car with two kinds of gas",
+        "40 people drive the same car with two types of gas",
         "Each driver gives a pair of values.",
       ],
       [
         "The left and right eyes of 25 patients get different drops",
         "Each patient gives a pair.",
       ],
-      ["80 cars are assigned at random to two kinds of gas", null],
+      ["80 cars are assigned at random to two types of gas", null],
       ["30 stores are measured before and after a sale", "Each store gives a pair."],
     ],
     "A",
@@ -131,6 +131,6 @@ export const bank = build("4.7", [
     ],
     "C",
     "Fewer degrees of freedom mean wider tails and a larger t*, so the margin of error is larger. This is the cautious choice.",
-    "What happens to t* when df goes down?",
+    "What happens to t* when df decreases?",
   ),
 ]);

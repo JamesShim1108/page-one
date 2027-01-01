@@ -4,12 +4,12 @@
     "id": "hug",
     "title": "AP Human Geography",
     "shortTitle": "AP Human Geography",
-    "description": "Ask why things are where they are: people, cities, farms, borders, and ideas.",
+    "description": "Investigate the spatial patterns of populations, cities, agriculture, political boundaries, and culture.",
     "status": "ready",
     "period": "People, places, and patterns",
     "subject": "Social sciences",
     "order": 13,
-    "previewDescription": "Read maps with care, spot patterns at every scale, and explain the “why of where.”"
+    "previewDescription": "Interpret maps, identify patterns at multiple scales, and explain the “why of where.”"
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Political Patterns and Processes",
     "period": "AP Exam weighting 12–17%",
     "status": "ready",
-    "description": "How the world is divided into states, who drew the lines, and what holds countries together or pulls them apart.",
+    "description": "Examine how the world is divided into states, how boundaries were established, and which forces unify or divide countries.",
     "quizzes": [
       {
         "id": "hug-4-practice",
@@ -269,7 +269,7 @@
       "title": "Introduction to Political Geography",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "In everyday speech, nation, state, and country mean the same thing. In this course, they do not."
+      "summary": "How to distinguish nations, states, nation-states, and other political entities."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -300,10 +300,10 @@
     "title": "Defining Political Boundaries",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Ask one question about any border: which came first, the line or the people?"
+    "summary": "How to classify political boundaries by their origin."
   },
   "framework": null,
-  "contentRevision": "18b93f69e0abbec0",
+  "contentRevision": "3492baefaee644dd",
   "questions": [
     {
       "id": "hug-4-4-q01",
@@ -311,7 +311,7 @@
       "concept": "before-after",
       "difficulty": "easy",
       "skill": "concepts-and-processes",
-      "prompt": "Which kind of boundary was set before many people lived in the area?",
+      "prompt": "Which type of boundary was set before many people lived in the area?",
       "choices": [
         "Subsequent",
         "Antecedent",
@@ -327,7 +327,7 @@
         "This no longer works as a boundary."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the first part of each word.",
+      "distinguisher": "Consider the first part of each word.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -341,7 +341,7 @@
       "concept": "imposed",
       "difficulty": "easy",
       "skill": "concepts-and-processes",
-      "prompt": "Which kind of boundary follows a straight line, such as a parallel of latitude?",
+      "prompt": "Which type of boundary follows a straight line, such as a parallel of latitude?",
       "choices": [
         "Consequent",
         "Relict",
@@ -371,7 +371,7 @@
       "concept": "imposed",
       "difficulty": "easy",
       "skill": "concepts-and-processes",
-      "prompt": "The Berlin Wall no longer divides the city, but pieces of it still stand. What kind of boundary is it now?",
+      "prompt": "The Berlin Wall no longer divides the city, but pieces of it still stand. What type of boundary is it now?",
       "choices": [
         "Relict",
         "Geometric",
@@ -383,11 +383,11 @@
       "choiceExplanations": [
         "A relict boundary has stopped working but can still be seen in the landscape.",
         "It did not follow a line of latitude or longitude.",
-        "This is about cultural divisions.",
-        "This is about when it was made."
+        "This concerns cultural divisions.",
+        "This concerns when it was made."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of the word “relic,” something left from the past.",
+      "distinguisher": "Consider the word “relic,” something left from the past.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -401,7 +401,7 @@
       "concept": "before-after",
       "difficulty": "medium",
       "skill": "concepts-and-processes",
-      "prompt": "A boundary is drawn between two religious groups to keep them apart. Which kind is it?",
+      "prompt": "A boundary is drawn to separate two religious groups. Which type of boundary is it?",
       "choices": [
         "Superimposed",
         "Antecedent",
@@ -409,11 +409,11 @@
         "Relict"
       ],
       "correctAnswer": 2,
-      "explanation": "A consequent boundary is a kind of subsequent boundary that is drawn to fit cultural differences, such as religion or language.",
+      "explanation": "A consequent boundary is a type of subsequent boundary that is drawn to fit cultural differences, such as religion or language.",
       "choiceExplanations": [
         "This ignores cultural divisions.",
         "This comes before the people.",
-        "A consequent boundary is a kind of subsequent boundary that is drawn to fit cultural differences, such as religion or language.",
+        "A consequent boundary is a type of subsequent boundary that is drawn to fit cultural differences, such as religion or language.",
         "This is no longer in use."
       ],
       "nearMissIndex": 0,
@@ -535,7 +535,7 @@
         "People lived there already, and the line ignores them."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for one fact about who drew it and one about its shape.",
+      "distinguisher": "Identify one fact about who drew it and one about its shape.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

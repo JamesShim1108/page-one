@@ -10,7 +10,7 @@ export const bank = build("8.7", [
       ["A(b) − A(a)", "This is a change in area."],
       ["∫[a, b] A(x) dx", null],
       ["π ∫[a, b] A(x)² dx", "This would square an area."],
-      ["(b − a) · A(a)", "This works only if every cross section is the same."],
+      ["(b − a) · A(a)", "This is valid only if every cross section is the same."],
     ],
     "A",
     "Each slice has a volume of about A(x) dx, and the integral adds them up.",
@@ -53,9 +53,9 @@ export const bank = build("8.7", [
     "The base of a solid is the region bounded by y = √x, the x-axis, and x = 4. Cross sections perpendicular to the x-axis are squares. What is its volume?",
     [
       ["16/3", "This is the area of the base."],
-      ["8π", "The slices are squares and not circles."],
+      ["8π", "The slices are squares rather than circles."],
       ["8", null],
-      ["64/3", "This squares x and not √x."],
+      ["64/3", "This squares x rather than √x."],
     ],
     "A",
     "A(x) = (√x)² = x. The integral of x from 0 to 4 is 8.",
@@ -69,7 +69,7 @@ export const bank = build("8.7", [
     [
       [
         "∫[0, 2] (2x − x²) dx",
-        "This adds up the sides of the squares and not their areas.",
+        "This sums the sides of the squares rather than their areas.",
       ],
       [
         "∫[0, 2] ((2x)² − (x²)²) dx",
@@ -80,7 +80,7 @@ export const bank = build("8.7", [
     ],
     "C",
     "The side of each square is 2x − x², from the parabola up to the line.",
-    "Find the side first. Then square the whole side.",
+    "Find the side first. Then square the entire side.",
   ),
   question(
     "rectangles",
@@ -90,8 +90,8 @@ export const bank = build("8.7", [
     [
       ["(4 − x²)/2", "This is the height of the rectangle."],
       ["(4 − x²)²/2", null],
-      ["2(4 − x²)²", "The height is half of the side and not twice as long."],
-      ["4 − x²", "This is the side in the base and not an area."],
+      ["2(4 − x²)²", "The height is half of the side rather than twice as long."],
+      ["4 − x²", "This is the side in the base rather than an area."],
     ],
     "D",
     "The side in the base is 4 − x², and the height is half of this. Their product is (4 − x²)²/2.",
@@ -104,9 +104,9 @@ export const bank = build("8.7", [
     "The base of a solid is the region bounded by y = x², y = 4, and the y-axis, with x ≥ 0. Cross sections perpendicular to the y-axis are squares. What is its volume?",
     [
       ["256/15", "This is for squares perpendicular to the x-axis."],
-      ["16/3", "This adds up the sides, √y, and does not square them."],
+      ["16/3", "This sums the sides, √y, and does not square them."],
       ["8", null],
-      ["32/3", "The side of each square is √y and not 2√y."],
+      ["32/3", "The side of each square is √y rather than 2√y."],
     ],
     "A",
     "At height y, the side goes from x = 0 to x = √y. The area is y, and the integral of y from 0 to 4 is 8.",
@@ -121,7 +121,7 @@ export const bank = build("8.7", [
       ["144", null],
       ["36π", "This is the volume of a sphere of radius 3."],
       ["72", "This integrates only from 0 to 3."],
-      ["36", "The side is 2√(9 − x²), and its square has to be integrated."],
+      ["36", "The side is 2√(9 − x²), and its square must be integrated."],
     ],
     "C",
     "The side is 2√(9 − x²), so A(x) = 4(9 − x²). The integral from −3 to 3 is 4(36) = 144.",

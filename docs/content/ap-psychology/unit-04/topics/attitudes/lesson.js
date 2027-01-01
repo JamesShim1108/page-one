@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "Where our attitudes about people come from, and what makes them change.",
+  summary:
+    "How attitudes form and change, including stereotypes, prejudice, and cognitive dissonance.",
   minutes: 10,
   learningGoals: [
     "4.2.A Explain how stereotypes and implicit attitudes contribute to the behaviors and mental processes of prejudice and discrimination.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Learn why some species crash and others hold steady, and use births, deaths, and age groups to predict the future of human populations.",
+    "Explain why some populations fluctuate while others remain stable, and use birth rates, death rates, and age structure to project human population change.",
   quizzes: [
     {
       id: "apes-3-practice",

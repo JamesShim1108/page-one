@@ -102,13 +102,13 @@ export const bank = build("1.7", [
     ],
     "D",
     "A nonpolar R group is hydrophobic, so it tends to move away from water, and that can change how the chain folds.",
-    "Ask how the new R group behaves in water.",
+    "Determine how the new R group behaves in water.",
   ),
   question(
     "changing-shape",
     4,
     "medium",
-    "Which statement is best supported by the data?",
+    "Which of the following statements is best supported by the data?",
     [
       ["The enzyme works best at 70°C.", "There was no activity left after 70°C."],
       [

@@ -8,7 +8,7 @@ export const writingQuizzes = [
     headline: "Test a claim about paired data, from the design to the conclusion.",
     kind: "Practices 2, 3, and 4",
     prompt:
-      "Twelve volunteers who run for a school team each ran one mile in their old shoes and one mile in a new kind of shoe, a week apart. The order was decided at random for each runner. The coach wants to know whether times are shorter, on average, in the new shoes. For the differences (old − new), the mean is 1.8 seconds, and the standard deviation is 2.4 seconds. A dotplot of the 12 differences is roughly symmetric with no outliers. (The data are made up for practice.)",
+      "Twelve volunteers who run for a school team each ran one mile in their old shoes and one mile in a new type of shoe, a week apart. The order was decided at random for each runner. The coach wants to know whether times are shorter, on average, in the new shoes. For the differences (old − new), the mean is 1.8 seconds, and the standard deviation is 2.4 seconds. A dotplot of the 12 differences is roughly symmetric with no outliers. (The data are hypothetical.)",
     parts: [
       {
         id: "a",
@@ -16,11 +16,11 @@ export const writingQuizzes = [
         points: [
           [
             "Pairs",
-            "Earn the point for saying that each runner gives two times, one for each kind of shoe, so the two lists are not independent.",
+            "Earn the point for stating that each runner gives two times, one for each type of shoe, so the two lists are not independent.",
           ],
         ],
         answer:
-          "Each runner ran in both kinds of shoe, so each time in the old shoes has a partner, the same runner’s time in the new shoes. The two lists are not independent, and the coach should work with the 12 differences.",
+          "Each runner ran in both types of shoe, so each time in the old shoes has a partner, the same runner’s time in the new shoes. The two lists are not independent, and the coach should work with the 12 differences.",
         review: ["4.2", "choose", "One list or pairs?"],
       },
       {
@@ -43,11 +43,11 @@ export const writingQuizzes = [
         points: [
           [
             "Randomization",
-            "Earn the point for saying that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)",
+            "Earn the point for stating that the order of the shoes was assigned at random. (The 10% condition is not needed for an experiment.)",
           ],
           [
             "Sample data",
-            "Earn the point for saying that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers.",
+            "Earn the point for stating that 12 is less than 30, but the graph of the differences shows no strong skewness or outliers.",
           ],
         ],
         answer:
@@ -107,10 +107,10 @@ export const writingQuizzes = [
   }),
   frq(4, 2, {
     title: "Two bus lines",
-    headline: "Estimate a difference between two means, and use it to judge a claim.",
+    headline: "Estimate a difference between two means, and use it to evaluate a claim.",
     kind: "Practices 2, 3, and 4",
     prompt:
-      "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are made up for practice.)",
+      "A city runs thousands of buses on each of two lines every month. An official takes a random sample of 40 trips on the Red Line and an independent random sample of 45 trips on the Blue Line. The table shows the times for the trip, in minutes. (The data are hypothetical.)",
     blocks: [
       table(
         "Trip times, in minutes",
@@ -183,7 +183,7 @@ export const writingQuizzes = [
         points: [
           [
             "Answer with 0",
-            "Earn the point for saying yes, because 0 is not in the interval.",
+            "Earn the point for stating yes, because 0 is not in the interval.",
           ],
         ],
         answer:
@@ -196,7 +196,7 @@ export const writingQuizzes = [
         points: [
           [
             "Sample size",
-            "Earn the point for saying that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n.",
+            "Earn the point for stating that both samples should be about four times as large, since the margin of error is roughly proportional to 1/√n.",
           ],
         ],
         answer:
@@ -209,7 +209,7 @@ export const writingQuizzes = [
         points: [
           [
             "Cause",
-            "Earn the point for saying no, because trips were not assigned to lines at random, with a possible other cause.",
+            "Earn the point for stating no, because trips were not assigned to lines at random, with a possible other cause.",
           ],
         ],
         answer:
@@ -222,7 +222,7 @@ export const writingQuizzes = [
     errors: [
       "Adding 40 and 45 to check for a sample of 30. Check each sample by itself.",
       "Interpreting the interval as the time of 95% of the trips.",
-      "Leaving out the order of subtraction, so that no one knows which line is slower.",
+      "Omitting the order of subtraction, so that no one knows which line is slower.",
       "Writing “twice as large” in (f). Twice the sample divides the margin of error by only √2.",
     ],
   }),

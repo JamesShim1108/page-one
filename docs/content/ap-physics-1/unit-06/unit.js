@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 5–8%",
   status: "ready",
   description:
-    "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
   quizzes: [
     {
       id: "phys1-6-practice",

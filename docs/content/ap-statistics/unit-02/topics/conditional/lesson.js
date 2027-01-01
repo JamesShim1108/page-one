@@ -1,7 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary: "New information shrinks the group, and the probability changes with it.",
+  summary: "How to calculate and interpret conditional probabilities.",
   minutes: 8,
   learningGoals: ["2.6.A Calculate conditional probabilities."],
   bigIdea: "“Given B” means that you may throw away everyone who is not in B.",
@@ -14,7 +14,7 @@ export const lesson = build("2.6", {
         "P(A | B) is read “the probability of A given B.” You already know that B happened. So B becomes the whole group, and you ask what part of it is also A.",
         "P(A | B) = P(A ∩ B) ÷ P(B)",
         table(
-          "Age and phone of 300 customers (made up for practice)",
+          "Age and phone of 300 customers (hypothetical data)",
           ["Age", "Phone X", "Phone Y", "Total"],
           [
             ["Under 30", "90", "30", "120"],

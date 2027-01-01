@@ -34,7 +34,7 @@ export const bank = build("5.4", [
     "blend",
     1,
     "easy",
-    "A person with blood type AB has both A and B markers on their red blood cells. What does this show?",
+    "A person with blood type AB has both A and B markers on their red blood cells. What does this demonstrate?",
     [
       ["Incomplete dominance", "The markers are not blended into something in between."],
       ["Pleiotropy", "This is one gene with many different effects."],
@@ -68,14 +68,14 @@ export const bank = build("5.4", [
     [
       [
         "1/4",
-        "This is the chance that any child is a color-blind son. The question is about sons only.",
+        "This is the chance that any child is a color-blind son. The question concerns sons only.",
       ],
-      ["0", "He gets his X from his mother, who is a carrier."],
+      ["0", "He receives his X from his mother, who is a carrier."],
       ["1/2", null],
       ["1", "She has one normal allele as well."],
     ],
     "A",
-    "A son gets his only X from his mother. Half of her eggs carry the allele.",
+    "A son receives his only X from his mother. Half of her eggs carry the allele.",
     "Where does a son’s X chromosome come from?",
   ),
   question(
@@ -86,7 +86,7 @@ export const bank = build("5.4", [
     [
       [
         "Males receive the allele from both parents.",
-        "A male gets an X only from his mother.",
+        "A male receives an X only from his mother.",
       ],
       [
         "The allele becomes dominant in males.",
@@ -122,7 +122,7 @@ export const bank = build("5.4", [
     "linked",
     4,
     "medium",
-    "Which result would you expect if the two genes were on different chromosomes?",
+    "Which result would be expected if the two genes were on different chromosomes?",
     [
       ["Two groups of about 500", "This would mean complete linkage."],
       [
@@ -136,7 +136,7 @@ export const bank = build("5.4", [
       ],
     ],
     "A",
-    "With independent assortment, the heterozygous parent makes four kinds of gametes in equal numbers.",
+    "With independent assortment, the heterozygous parent makes four types of gametes in equal numbers.",
     "This is a test cross of two genes. What are the four gametes, and how often would each be made?",
     flies,
   ),
@@ -149,7 +149,7 @@ export const bank = build("5.4", [
       ["One gene affects several traits.", null],
       [
         "The traits are inherited through mitochondria.",
-        "Nothing here says that only mothers pass them on.",
+        "The information provided does not indicate that only mothers pass them on.",
       ],
       ["The environment causes all three traits.", "They follow the allele."],
       [
@@ -172,7 +172,7 @@ export const bank = build("5.4", [
       ["A, C, B", "A and B would then be farther apart than A and C."],
       [
         "They are on three different chromosomes.",
-        "They would then assort independently, and not at 5, 12, and 17.",
+        "They would then assort independently, not at 5, 12, and 17.",
       ],
     ],
     "A",
@@ -183,7 +183,7 @@ export const bank = build("5.4", [
     "xlinked",
     6,
     "hard",
-    "In fruit flies, red eyes are dominant to white. A white-eyed female is crossed with a red-eyed male. All of the daughters have red eyes, and all of the sons have white eyes. Which conclusion is best supported?",
+    "In fruit flies, red eyes are dominant to white. A white-eyed female is crossed with a red-eyed male. All of the daughters have red eyes, and all of the sons have white eyes. Which of the following conclusions is best supported?",
     [
       [
         "The gene is on an autosome.",
@@ -200,7 +200,7 @@ export const bank = build("5.4", [
       ["The gene is on the X chromosome.", null],
     ],
     "A",
-    "A son gets his only X from his white-eyed mother. A daughter also gets an X with the red allele from her father.",
+    "A son receives his only X from his white-eyed mother. A daughter also receives an X with the red allele from her father.",
     "Follow the X chromosomes from each parent to each child.",
   ),
 ]);

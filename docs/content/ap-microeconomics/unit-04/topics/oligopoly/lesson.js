@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.5", {
-  summary:
-    "Two gas stations on one corner. Each one’s best price depends on a sign across the street.",
+  summary: "How game theory explains strategic behavior in an oligopoly.",
   minutes: 13,
   learningGoals: [
     "PRD-3.C Define oligopoly, dominant strategy, and Nash equilibrium, find them in a payoff table, and calculate the incentive that changes a player’s choice.",

@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Newton’s Third Law",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "You cannot touch without being touched. Every force has a twin, and the twin acts on something else."
+    "summary": "How Newton’s third law describes the forces that two objects exert on each other."
   },
   "framework": null,
-  "contentRevision": "de5caaa2718818c8",
+  "contentRevision": "2b22039f3bbba7e2",
   "questions": [
     {
       "id": "phys1-2-3-q01",
@@ -335,7 +335,7 @@
         "Swap the names in “the force of Earth on the cup.”"
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Name both objects, and then swap them.",
+      "distinguisher": "Name both objects, and then interchange them.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -357,9 +357,9 @@
         "It is larger on the side of the heavier block."
       ],
       "correctAnswer": 0,
-      "explanation": "A massless string and an ideal pulley pass the same tension along the whole string.",
+      "explanation": "A massless string and an ideal pulley pass the same tension along the entire string.",
       "choiceExplanations": [
-        "A massless string and an ideal pulley pass the same tension along the whole string.",
+        "A massless string and an ideal pulley pass the same tension along the entire string.",
         "Then the lighter block would not accelerate.",
         "The string is still pulling on both blocks.",
         "For an ideal string and pulley, it is the same on both sides."
@@ -392,7 +392,7 @@
         "The forces are equal, but the masses are not.",
         "The heavier skater accelerates less, not more.",
         "The force is 40 × 3 = 120 N on each skater. For the heavier one, 120 ÷ 80 = 1.5 m/s².",
-        "The lighter skater pushes back, so the heavier one accelerates too."
+        "The lighter skater pushes back, so the heavier one accelerates as well."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Find the force on the lighter skater first.",
@@ -409,7 +409,7 @@
       "concept": "find",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A person stands in an elevator that speeds up as it moves up. Which statement is correct?",
+      "prompt": "A person stands in an elevator that speeds up as it moves up. Which of the following statements is correct?",
       "choices": [
         "The floor pushes the person harder than the person pushes the floor.",
         "The person pushes the floor harder than the floor pushes the person.",
@@ -442,7 +442,7 @@
       "prompt": "A heavy chain hangs at rest from a ceiling. Where is the tension in the chain greatest?",
       "choices": [
         "At the bottom, because the weight collects there",
-        "At the top, because it holds the whole chain",
+        "At the top, because it holds the entire chain",
         "Nowhere, because it is the same all along the chain",
         "In the middle, at the center of mass"
       ],
@@ -482,7 +482,7 @@
         "There is nothing there to push.",
         "The engine is part of the rocket, and an object cannot push itself.",
         "The rocket pushes the gas backward, and the gas pushes the rocket forward. The two forces are partners.",
-        "Its velocity changes, so there has to be a net force."
+        "Its velocity changes, so there must be a net force."
       ],
       "nearMissIndex": 1,
       "distinguisher": "What does the rocket push on?",
@@ -499,7 +499,7 @@
       "concept": "twins",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "A 2 kg book falls toward Earth, whose mass is 6 × 10²⁴ kg. What is the size of the gravitational force of the book on Earth?",
+      "prompt": "A 2 kg book falls toward Earth, whose mass is 6 × 10²⁴ kg. What is the magnitude of the gravitational force of the book on Earth?",
       "choices": [
         "20 N, because the two forces are partners",
         "6 × 10²⁵ N, because Earth has a huge mass",

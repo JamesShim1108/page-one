@@ -24,10 +24,10 @@ export const bank = build("4.9", [
     "easy",
     "What happens to the trade winds over the Pacific during El Niño?",
     [
-      ["They become stronger.", "This happens during La Niña."],
+      ["They become stronger.", "This occurs during La Niña."],
       ["They become weaker.", null],
       [
-        "They stay the same as in other years.",
+        "They remain the same as in other years.",
         "A change in the winds is what starts the event.",
       ],
       ["They move to the Atlantic Ocean.", "The Atlantic has its own trade winds."],
@@ -44,12 +44,12 @@ export const bank = build("4.9", [
     [
       ["Warm water that spreads over the surface", "Upwelling brings cold water."],
       ["Air that rises over a warm ocean", "This is convection in the air."],
-      ["Rain that falls on the ocean near a coast", "Rain comes down and not up."],
+      ["Rain that falls on the ocean near a coast", "Rain comes down rather than up."],
       ["Cold, nutrient-rich water that rises from below", null],
     ],
     "A",
     "When wind pushes the surface water away, deep water comes up and brings nutrients.",
-    "The word tells you the direction: water wells up.",
+    "The word indicates the direction: water wells up.",
   ),
   question(
     "la-nina",
@@ -58,7 +58,7 @@ export const bank = build("4.9", [
     "During La Niña, what is the weather usually like in Australia and Indonesia?",
     [
       ["Wetter than normal", null],
-      ["Drier than normal", "This happens during El Niño."],
+      ["Drier than normal", "This occurs during El Niño."],
       ["The same as normal", "ENSO affects this region strongly."],
       [
         "Too cold for rain to form",
@@ -110,7 +110,7 @@ export const bank = build("4.9", [
     ],
     "A",
     "(8.0 − 2.2) ÷ 8.0 = 0.725, or 72.5%.",
-    "Divide the drop of 5.8 million tons by the catch in year 1 and not by the catch in year 2.",
+    "Divide the drop of 5.8 million tons by the catch in year 1 rather than by the catch in year 2.",
     catches,
   ),
   question(
@@ -125,7 +125,7 @@ export const bank = build("4.9", [
       ],
       [
         "Fish cannot swim in water that is warmer than normal.",
-        "Some fish move or die, but the main cause is a lack of food.",
+        "Some fish move or die, but the primary cause is a lack of food.",
       ],
       [
         "Heavy rain makes the ocean too fresh for fish to live in.",

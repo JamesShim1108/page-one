@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary:
-    "The Constitution never says “privacy.” The Court found it there, built on it, and then took part of it down.",
+  summary: "How the Supreme Court has interpreted the right to privacy.",
   minutes: 8,
   learningGoals: [
     "3.9.A Explain the extent to which the government is limited by substantive due process from infringing upon individual rights.",

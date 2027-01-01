@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 10–15%",
   status: "ready",
   description:
-    "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
   quizzes: [
     {
       id: "calcbc-9-practice",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "How factories, trade, and theories of development explain why some places grow rich and others do not.",
+    "Examine how industrialization, trade, and theories of development explain differences in wealth among places.",
   quizzes: [
     {
       id: "hug-7-practice",

@@ -75,7 +75,7 @@ export const items = [
     acceptedAnswers: ["1"],
     compute: "37 - (10 - 1) * 12 / 3",
     explanation:
-      "From x = 1 to x = 4, f(x) rises by 12, so the slope is 4. From x = 1 to x = 10, it rises by 9(4) = 36. So a + 36 = 37, and a = 1.",
+      "From x = 1 to x = 4, f(x) rises by 12, so the slope is 4. From x = 1 to x = 10, it rises by 9(4) = 36. Therefore, a + 36 = 37, and a = 1.",
   }),
   typed("008", "linear-systems", "easy", {
     stem: "x + y = 9\nx = 2y\n\nThe solution to the given system of equations is (x, y). What is the value of y?",
@@ -120,7 +120,7 @@ export const items = [
       choicePoints: { A: [10, 25, -1], B: [25, 10, 1], C: [35, 35, 1], D: [10, 25, 1] },
     },
     explanation:
-      "The quizzes earn 10q points, and the projects earn 25p points. The total has to be 90 or more.",
+      "The quizzes earn 10q points, and the projects earn 25p points. The total must be 90 or more.",
   }),
 
   // ---------- Data and proportion ----------
@@ -144,7 +144,7 @@ export const items = [
         "0.93c",
         "This combines −15% and +8% as if they were percents of the same amount.",
       ],
-      ["0.85c + 0.08", "The tax is 8% of the sale price and not 8 cents."],
+      ["0.85c + 0.08", "The tax is 8% of the sale price rather than 8 cents."],
       ["(0.85c)(1.08)", null],
       ["(0.15c)(1.08)", "This is the tax on the amount that was taken off."],
     ],
@@ -168,7 +168,7 @@ export const items = [
     acceptedAnswers: ["2.5", "5/2"],
     compute: "R(5, 2)",
     explanation:
-      "The mixture has 0.15(40) = 6 grams of salt. Adding x grams changes both the salt and the total: 6 + x = 0.20(40 + x). So 0.8x = 2, and x = 2.5.",
+      "The mixture has 0.15(40) = 6 grams of salt. Adding x grams changes both the salt and the total: 6 + x = 0.20(40 + x). Therefore, 0.8x = 2, and x = 2.5.",
   }),
   typed("016", "one-variable-data", "medium", {
     stem: "The mean of a list of 9 numbers is 20. Each number in the list is multiplied by 3, and then 4 is added to each result. What is the mean of the new list?",
@@ -335,7 +335,7 @@ export const items = [
       choicePoints: { A: [0], B: [1], C: [0], D: [0] },
     },
     explanation:
-      "A random sample is likely to look like the whole population. People who visit a hiking website and choose to answer are not a random sample, however many there are.",
+      "A random sample is likely to look like the entire population. People who visit a hiking website and choose to answer are not a random sample, however many there are.",
   }),
   choice("025", "statistical-claims", "hard", {
     stem: "Researchers took 40 volunteers with back pain from one clinic and randomly assigned them either to stretch every day or not to stretch. Those who stretched had less pain. Which change would let the researchers apply the result to all adults in the country with back pain?",
@@ -363,15 +363,15 @@ export const items = [
       choicePoints: { A: [0], B: [0], C: [1], D: [0] },
     },
     explanation:
-      "Random assignment shows cause. To apply a result to a population, the people studied have to be chosen at random from that population.",
+      "Random assignment shows cause. To apply a result to a population, the people studied must be chosen at random from that population.",
   }),
 
   // ---------- Advanced math ----------
   choice("026", "equivalent-expressions", "easy", {
     stem: "Which expression is equivalent to (x + 5)(x − 2)?",
     options: [
-      ["x² − 10", "This leaves out the two middle terms."],
-      ["x² − 3x − 10", "The middle terms are −2x and +5x, which add up to +3x."],
+      ["x² − 10", "This omits the two middle terms."],
+      ["x² − 3x − 10", "The middle terms are −2x and +5x, which total +3x."],
       ["x² + 7x − 10", "This adds 5 and 2, but the 2 is negative."],
       ["x² + 3x − 10", null],
     ],
@@ -506,7 +506,7 @@ export const items = [
     acceptedAnswers: ["3/4", "6/8", ".75", "0.75"],
     compute: "R(3, 4)",
     explanation:
-      "BC is opposite angle A, and AC is adjacent to it. So tan A = 6/8 = 3/4.",
+      "BC is opposite angle A, and AC is adjacent to it. Therefore, tan A = 6/8 = 3/4.",
   }),
   typed("038", "right-triangles-trig", "medium", {
     stem: "In right triangle ABC, angle C is the right angle, sin A = 8/17, and BC = 24. What is the length of AC?",

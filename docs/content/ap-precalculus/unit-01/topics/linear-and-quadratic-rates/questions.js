@@ -181,7 +181,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-3"],
       choiceExplanations: [
         "8 is the change in output values. The slope divides it by the change in input values, 4.",
-        "1/2 inverts the ratio. Output change goes in the numerator.",
+        "1/2 inverts the ratio. Output change belongs in the numerator.",
         "The change in input values is 4, not 3, and it is not the average rate of change.",
         "8/4 = 2, and the secant slope equals the average rate of change.",
       ],

@@ -15,7 +15,7 @@ export const bank = topicBank("7.7", [
       ["make every car to the buyer’s own design", "Every Model T was much the same."],
     ],
     "The work moved to the worker, and each worker did one small task.",
-    "The pay choice is close because lower costs were the aim, but Ford paid more in order to keep workers.",
+    "The “pay” choice is plausible because lower costs were the aim, but Ford paid more in order to keep workers.",
   ),
   mc(
     "q02",
@@ -33,7 +33,7 @@ export const bank = topicBank("7.7", [
       ["A rise in crop prices that made farmers rich", "Farm prices fell."],
     ],
     "Buying on credit became a normal part of life.",
-    "The crop prices choice is close because higher incomes did help some buyers, but farmers had a hard decade.",
+    "The “crop prices” choice is plausible because higher incomes did help some buyers, but farmers had a hard decade.",
     { r: "causation" },
   ),
   mc(
@@ -52,7 +52,7 @@ export const bank = topicBank("7.7", [
       ],
     ],
     "By 1929, about ten million households had a radio.",
-    "The large cities choice is close because movie palaces were found in cities, but radio could reach almost anywhere.",
+    "The “large cities” choice is plausible because movie palaces were found in cities, but radio could reach almost anywhere.",
     { kc: ["KC-7.2.I.A"] },
   ),
   mc(
@@ -74,7 +74,7 @@ export const bank = topicBank("7.7", [
       ],
     ],
     "Sounds that had belonged to one region could now be heard across the country.",
-    "The Hollywood choice is close because it is about film and place, but it shows culture spreading out from one spot.",
+    "The “Hollywood” choice is plausible because it is about film and place, but it shows culture spreading out from one spot.",
     { kc: ["KC-7.2.I.A"] },
   ),
   mc(
@@ -93,7 +93,7 @@ export const bank = topicBank("7.7", [
       ["Managers in advertising and sales", "Their fields were growing."],
     ],
     "Demand from Europe fell after the war, and so did the price of crops.",
-    "The builders choice is close because building slowed before 1929, but it had been strong for years.",
+    "The “builders” choice is plausible because building slowed before 1929, but it had been strong for years.",
   ),
   mc(
     "q06",
@@ -111,7 +111,7 @@ export const bank = topicBank("7.7", [
       ],
     ],
     "One product changed where people lived and what other industries made.",
-    "The steel choice is close because it names industries tied to the car, but the car gave them more work.",
+    "The “steel” choice is plausible because it names industries tied to the car, but the car gave them more work.",
     { r: "causation" },
   ),
   mc(
@@ -133,7 +133,7 @@ export const bank = topicBank("7.7", [
       ],
     ],
     "It is good evidence of what companies thought buyers wanted.",
-    "The wealthy choice is close because the picture gives that idea, but this is the claim that a careful reader should doubt.",
+    "The “wealthy” choice is plausible because the picture gives that idea, but this is the claim that a careful reader should doubt.",
   ),
   mc(
     "q08",
@@ -145,10 +145,10 @@ export const bank = topicBank("7.7", [
     [
       ["The cotton gin of the 1790s", "It changed farming and slavery."],
       ["The Homestead Act of 1862", "It gave out land."],
-      ["The Erie Canal, which opened in 1825", "It moved goods and not news."],
+      ["The Erie Canal, which opened in 1825", "It moved goods rather than news."],
     ],
     "Each one carried news and ideas to more people, and faster.",
-    "The canal choice is close because it also joined regions, but it did so by moving goods.",
+    "The “canal” choice is plausible because it also joined regions, but it did so by moving goods.",
     { r: "comparison", kc: ["KC-7.2.I.A"] },
   ),
 ]);

@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary:
-    "One rule decides how much every firm in this course makes. It has four letters.",
+  summary: "How firms maximize profit where marginal revenue equals marginal cost.",
   minutes: 9,
   learningGoals: [
     "CBA-2.D Define the profit-maximizing rule, and explain the profit-maximizing level of production.",

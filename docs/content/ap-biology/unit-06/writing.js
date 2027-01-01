@@ -5,10 +5,10 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(6, 1, {
     title: "A switch that is stuck",
-    headline: "Work out which part of a lac operon is broken in each of two mutants.",
+    headline: "Determine which part of a lac operon is defective in each of two mutants.",
     kind: "Long question",
     prompt:
-      "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two kinds of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are made up for practice.)",
+      "In E. coli, the lac operon codes for proteins that take in and break down lactose. Researchers grew normal cells and two types of mutant cells without glucose, with or without lactose. They then measured the amount of lac mRNA and the activity of the enzyme that breaks down lactose. (The data are hypothetical.)",
     blocks: [
       table(
         "Results",
@@ -30,7 +30,7 @@ export const writingQuizzes = [
         points: [
           [
             "Role",
-            "Earn the point for saying that it is the DNA sequence where the repressor binds, which blocks transcription.",
+            "Earn the point for stating that it is the DNA sequence where the repressor binds, which blocks transcription.",
           ],
         ],
         answer:
@@ -56,7 +56,7 @@ export const writingQuizzes = [
         points: [
           [
             "Reason",
-            "Earn the point for saying that this shows whether a mutation affects transcription or a later step, such as translation or the protein itself.",
+            "Earn the point for stating that this shows whether a mutation affects transcription or a later step, such as translation or the protein itself.",
           ],
         ],
         answer:
@@ -69,11 +69,11 @@ export const writingQuizzes = [
         points: [
           [
             "Normal cells",
-            "Earn the point for saying that lactose raises the mRNA from about 3 to about 98 units.",
+            "Earn the point for stating that lactose raises the mRNA from about 3 to about 98 units.",
           ],
           [
             "Mutant 1",
-            "Earn the point for saying that lactose has no clear effect, because the mRNA is high in both cases (96 and 99) and the error bars overlap.",
+            "Earn the point for stating that lactose has no clear effect, because the mRNA is high in both cases (96 and 99) and the error bars overlap.",
           ],
         ],
         answer:
@@ -86,11 +86,11 @@ export const writingQuizzes = [
         points: [
           [
             "Evidence",
-            "Earn the point for saying that mutant 1 makes a large amount of mRNA even without lactose.",
+            "Earn the point for stating that mutant 1 makes a large amount of mRNA even without lactose.",
           ],
           [
             "Reasoning",
-            "Earn the point for saying that, in normal cells without lactose, the repressor on the operator blocks RNA polymerase, so a repressor that cannot bind would leave the genes on.",
+            "Earn the point for stating that, in normal cells without lactose, the repressor on the operator blocks RNA polymerase, so a repressor that cannot bind would leave the genes on.",
           ],
         ],
         answer:
@@ -99,7 +99,7 @@ export const writingQuizzes = [
       },
       {
         id: "d",
-        ask: "Predict what kind of mutation could explain the results for mutant 2, and justify your prediction.",
+        ask: "Predict what type of mutation could explain the results for mutant 2, and justify your prediction.",
         points: [
           [
             "Prediction",
@@ -107,7 +107,7 @@ export const writingQuizzes = [
           ],
           [
             "Justification",
-            "Earn the point for saying that mRNA is made in the normal way, so regulation works, but the protein is cut short or misfolded and has no activity.",
+            "Earn the point for stating that mRNA is made in the normal way, so regulation works, but the protein is cut short or misfolded and has no activity.",
           ],
         ],
         answer:
@@ -119,9 +119,9 @@ export const writingQuizzes = [
       "In (c2), a change in the operator itself, so that the repressor cannot recognize it, would give the same results. You can earn the points in (d) with a frameshift, or with a change of one amino acid in the active site.",
     errors: [
       "Writing that lactose is the repressor. Lactose binds to the repressor and makes it let go.",
-      "Saying that mutant 1 makes “more” without saying more than what.",
+      "Stating that mutant 1 makes “more” without saying more than what.",
       "Forgetting the error bars in part (c1).",
-      "Saying that mutant 2 cannot transcribe the genes. Look at its mRNA.",
+      "Stating that mutant 2 cannot transcribe the genes. Examine its mRNA.",
     ],
   }),
   frq(6, 2, {
@@ -137,7 +137,7 @@ export const writingQuizzes = [
         points: [
           [
             "Code",
-            "Earn the point for saying that nearly all living things use the same code, so a codon stands for the same amino acid in both.",
+            "Earn the point for stating that nearly all living things use the same code, so a codon stands for the same amino acid in both.",
           ],
         ],
         answer:
@@ -150,7 +150,7 @@ export const writingQuizzes = [
         points: [
           [
             "Introns",
-            "Earn the point for saying that the gene has introns, which bacteria cannot remove, and that they have already been removed from the mature mRNA.",
+            "Earn the point for stating that the gene has introns, which bacteria cannot remove, and that they have already been removed from the mature mRNA.",
           ],
         ],
         answer:
@@ -163,7 +163,7 @@ export const writingQuizzes = [
         points: [
           [
             "Prediction",
-            "Earn the point for saying that the plates would be covered with bacteria, most of which would not glow.",
+            "Earn the point for stating that the plates would be covered with bacteria, most of which would not glow.",
           ],
         ],
         answer:
@@ -176,7 +176,7 @@ export const writingQuizzes = [
         points: [
           [
             "Justification",
-            "Earn the point for saying that only a few cells take up the plasmid, and that without the antibiotic, cells that lack it can grow too.",
+            "Earn the point for stating that only a few cells take up the plasmid, and that without the antibiotic, cells that lack it can grow as well.",
           ],
         ],
         answer:
@@ -185,10 +185,10 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b), you can also say that the ribosomes of the bacterium would translate the introns, and the protein would be wrong.",
+      "In (b), you can also state that the ribosomes of the bacterium would translate the introns, and the protein would be wrong.",
     errors: [
-      "Saying that bacteria and jellyfish have the same genes. They share a code.",
-      "Saying that the antibiotic makes the bacteria take up the plasmid. It only removes the ones that did not.",
+      "Stating that bacteria and jellyfish have the same genes. They share a code.",
+      "Stating that the antibiotic makes the bacteria take up the plasmid. It only removes the ones that did not.",
       "Giving the same sentence for (c) and (d).",
     ],
   }),

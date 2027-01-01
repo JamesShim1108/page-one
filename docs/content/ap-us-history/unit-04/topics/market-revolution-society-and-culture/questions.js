@@ -25,7 +25,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "The potato famine and economic hardship sent many Irish to Northern cities, while many Germans moved to cities and farmland in the Midwest.",
-    d: "The Italian choice is close because Italians also immigrated in great numbers, but their main migration came later.",
+    d: "The “Italian” choice is plausible because Italians also immigrated in great numbers, but their main migration came later.",
   },
   {
     id: "q02",
@@ -39,7 +39,7 @@ export const bank = topicBank("4.6", [
     wrong: [
       [
         "The federal government moved its offices there to be nearer to the frontier",
-        "The capital stayed in Washington.",
+        "The capital remained in Washington.",
       ],
       [
         "Railroads from the East had replaced river travel by the time these cities were founded",
@@ -51,7 +51,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Steamboats and river trade linked western farms with markets, and the towns along the rivers prospered.",
-    d: "The railroads choice is close because railroads later became important, but river trade came first.",
+    d: "The “railroads” choice is plausible because railroads later became important, but river trade came first.",
   },
   {
     id: "q03",
@@ -73,11 +73,11 @@ export const bank = topicBank("4.6", [
       ],
       [
         "skilled craftsmen who owned their own shops and sold cloth to the mill owners",
-        "The mills employed wage earners and not independent craftsmen.",
+        "The mills employed wage earners rather than independent craftsmen.",
       ],
     ],
     why: "Mill owners recruited young farm women, who earned cash wages and lived under supervision in boardinghouses.",
-    d: "The Irish families choice is close because Irish workers later filled the mills, but the first Lowell workers were native-born farm women.",
+    d: "The “Irish families” choice is plausible because Irish workers later filled the mills, but the first Lowell workers were native-born farm women.",
   },
   {
     id: "q04",
@@ -103,7 +103,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Manufacturing raised living standards for some while many workers earned low wages in crowded conditions.",
-    d: "The narrowing choice is close because wages rose for some workers, but class divisions widened.",
+    d: "The “narrowing” choice is plausible because wages rose for some workers, but class divisions widened.",
   },
   {
     id: "q05",
@@ -129,7 +129,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Transportation and factories reduced costs, and families who could earn cash wages or sell goods no longer depended on semi-subsistence farming.",
-    d: "The farmland choice is close because some families left farms for work elsewhere, but the main cause was the growth of markets.",
+    d: "The “farmland” choice is plausible because some families left farms for work elsewhere, but the primary cause was the growth of markets.",
   },
   {
     id: "q06",
@@ -155,7 +155,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "The ideal emphasized the separation of public and private spheres and gave women moral authority in the home.",
-    d: "The equal-roles choice is close because the women's rights movement made such claims, but the cult of domesticity did not.",
+    d: "The “equal-roles” choice is plausible because the women's rights movement made such claims, but the cult of domesticity did not.",
   },
   {
     id: "q07",
@@ -169,7 +169,7 @@ export const bank = topicBank("4.6", [
     at: 3,
     wrong: [
       [
-        "Middle-class women worked in factories, while working-class women stayed at home to raise children",
+        "Middle-class women worked in factories, while working-class women remained at home to raise children",
         "The roles were reversed.",
       ],
       [
@@ -182,7 +182,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "The domestic ideal described the middle class, and women who were poor, immigrant, or enslaved usually had to work.",
-    d: "The reversed-roles choice is close because it uses the same terms, but wage work was more common for working-class women.",
+    d: "The “reversed-roles” choice is plausible because it uses the same terms, but wage work was more common for working-class women.",
   },
   {
     id: "q08",
@@ -207,7 +207,7 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Wage workers formed unions to seek better pay and shorter hours, and the Massachusetts court ruled that unions were lawful.",
-    d: "The slavery choice is close because labor was a topic of reform, but unions arose from wage work.",
+    d: "The “slavery” choice is plausible because labor was a topic of reform, but unions arose from wage work.",
   },
   {
     id: "q09",
@@ -221,7 +221,7 @@ export const bank = topicBank("4.6", [
     wrong: [
       [
         "A campaign to open the nation's borders and grant all newcomers immediate voting rights",
-        "Most reactions were hostile and not welcoming.",
+        "Most reactions were hostile rather than welcoming.",
       ],
       [
         "Support for the Catholic Church as a leader of the reform movements of the era",
@@ -233,6 +233,6 @@ export const bank = topicBank("4.6", [
       ],
     ],
     why: "Nativists feared the Catholic faith and the competition of immigrant workers, and they formed groups and sometimes rioted.",
-    d: "The immigration law choice is close because nativists wanted limits, but Congress did not pass them in these decades.",
+    d: "The “immigration law” choice is plausible because nativists wanted limits, but Congress did not pass them in these decades.",
   },
 ]);

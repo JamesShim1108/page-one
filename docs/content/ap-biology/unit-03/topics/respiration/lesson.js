@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("3.5", {
   summary:
-    "Take sugar apart slowly, catch the electrons, and let them pay for everything.",
+    "How glycolysis, the Krebs cycle, and the electron transport chain release energy from glucose to form ATP.",
   minutes: 9,
   learningGoals: [
     "3.5.A Describe the processes and structural features of mitochondria that allow organisms to use energy stored in biological macromolecules.",

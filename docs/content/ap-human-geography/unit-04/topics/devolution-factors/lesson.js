@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.8", {
   summary:
-    "What makes people in one part of a country say, “We would be better off without you”?",
+    "How separatism, terrorism, and other forces challenge the sovereignty of states.",
   minutes: 7,
   learningGoals: ["SPS-4.A Define factors that lead to the devolution of states."],
   bigIdea:

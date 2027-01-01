@@ -55,7 +55,7 @@ export const bank = build("4.5", [
       ["Only animal cells divide their cytoplasm.", "Both do."],
       [
         "Plant cells pinch inward, and animal cells build a plate.",
-        "This has them the wrong way around.",
+        "This reverses them.",
       ],
       [
         "Plant cells divide before their DNA is copied.",
@@ -65,7 +65,7 @@ export const bank = build("4.5", [
     ],
     "B",
     "A plant cell has a stiff wall that cannot pinch, so a new wall grows between the two halves.",
-    "Ask which of the two has a cell wall.",
+    "Determine which of the two has a cell wall.",
   ),
   question(
     "counting",
@@ -80,7 +80,7 @@ export const bank = build("4.5", [
     ],
     "C",
     "In S, each chromosome is copied into two chromatids that stay joined at one centromere. The number of chromosomes does not change.",
-    "Count centromeres and not chromatids.",
+    "Count centromeres rather than chromatids.",
   ),
   question(
     "interphase",
@@ -121,19 +121,19 @@ export const bank = build("4.5", [
     "Most nerve cells in an adult never divide again. In which state are they?",
     [
       ["G0", null],
-      ["G1", "A cell in G1 is getting ready to copy its DNA."],
+      ["G1", "A cell in G1 is preparing to copy its DNA."],
       ["S", "They are not copying their DNA."],
       ["Prophase", "They would be in the middle of dividing."],
     ],
     "B",
     "They have left the cycle. They are alive and active, and they are not preparing to divide.",
-    "Ask whether the cell is waiting in line or has stepped out of it.",
+    "Determine whether the cell is waiting in line or has stepped out of it.",
   ),
   question(
     "counting",
     6,
     "hard",
-    "A drug stops spindle fibers from forming. Cells are treated and then examined. What would you expect to see?",
+    "A drug stops spindle fibers from forming. Cells are treated and then examined. What is the most likely observation?",
     [
       [
         "Cells with two complete nuclei and one cytoplasm",
@@ -146,7 +146,7 @@ export const bank = build("4.5", [
       ],
       [
         "Cells that have not copied their DNA",
-        "Copying happens in S, before a spindle is needed.",
+        "Copying occurs in S, before a spindle is needed.",
       ],
     ],
     "A",

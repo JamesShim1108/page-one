@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.8", {
   summary:
-    "How consequences make a behavior more or less likely, and why timing matters.",
+    "How reinforcement and punishment shape behavior, and how schedules of reinforcement differ.",
   minutes: 13,
   learningGoals: [
     "3.8.A Explain how operant conditioning applies to behavior and mental processes.",
@@ -121,8 +121,7 @@ export const lesson = build("3.8", {
         ),
         {
           type: "graph",
-          caption:
-            "Total responses over time on four schedules (invented data for practice)",
+          caption: "Total responses over time on four schedules (hypothetical data)",
           alt: "Four rising lines. Variable ratio is the steepest and is straight. Fixed ratio is almost as steep, with small steps. Variable interval is lower and straight. Fixed interval rises in scallops, flat after each reward and steep before the next.",
           window: { x: [0, 13], y: [0, 100] },
           axisLabels: { x: "minutes", y: "responses" },

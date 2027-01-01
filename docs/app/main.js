@@ -215,8 +215,8 @@ async function selectPage(route, data, generation) {
       : {
           html: () =>
             emptyPage(
-              "We can’t find that page.",
-              "The link may be old. Pick a course to continue.",
+              "This page could not be found.",
+              "The link may be outdated. Select a course to continue.",
             ),
           title: "Page not found",
           description: "Choose a course to continue studying.",
@@ -229,12 +229,12 @@ async function selectPage(route, data, generation) {
     data.guide?.title ||
     data.unit?.title ||
     data.course?.title ||
-    "Study smarter";
+    "AP, PSAT, and SAT preparation";
   const description =
     data.lesson?.summary ||
     data.unit?.description ||
     data.course?.description ||
-    "Free lessons, key terms, and practice in one place.";
+    "Free lessons, key terms, and practice for AP courses, the PSAT, and the SAT.";
   const selected = { title, description };
   const offlineReading = offlineReadingActive();
   const enhancements = [];
@@ -478,7 +478,7 @@ async function selectPage(route, data, generation) {
     selected.quiz = weakSpots.quiz;
     selected.title = weakSpots.title;
     selected.description =
-      "The sections to work on most, with practice tests made from the questions that you miss.";
+      "The sections that most need review, with practice tests built from previously missed questions.";
     selected.html = weakSpots.page;
     // On a phone the topic list starts closed, so that the results come first.
     selected.enhance = () => {

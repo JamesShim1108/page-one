@@ -32,11 +32,11 @@ export const bank = build("1.4", [
       ["Giving up less to make it than others do", null],
       [
         "Selling it at a higher price than others can",
-        "A comparative advantage is about cost.",
+        "A comparative advantage concerns cost.",
       ],
       [
         "Making it with less labor than others need",
-        "This compares speed and not opportunity cost.",
+        "This compares speed rather than opportunity cost.",
       ],
     ],
     "D",
@@ -182,6 +182,6 @@ export const bank = build("1.4", [
     ],
     "B",
     "There is no price between 2 and 2, so neither island has a comparative advantage.",
-    "Look for a price that lies between the two costs.",
+    "Identify a price that lies between the two costs.",
   ),
 ]);

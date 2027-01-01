@@ -25,7 +25,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "Supporters called this supply-side economics, and critics called it “trickle-down.”",
-    "The hire everyone choice is close because unemployment was a central problem of 1981 and 1982, but his answer was tax cuts.",
+    "The “hire everyone” choice is plausible because unemployment was a central problem of 1981 and 1982, but his answer was tax cuts.",
   ),
   mc(
     "q02",
@@ -38,7 +38,7 @@ export const bank = topicBank("9.2", [
       ["Social Security was ended", "It went on."],
       [
         "The government bought most of the nation’s railroads and factories",
-        "These stayed in private hands.",
+        "These remained in private hands.",
       ],
       [
         "Congress had refused to let the president spend any money at all on the armed forces",
@@ -46,7 +46,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "The debt almost tripled in eight years.",
-    "The Social Security choice is close because it is one of the largest programs, but it was kept, and in 1983 it was strengthened.",
+    "The “Social Security” choice is plausible because it is one of the largest programs, but it was kept, and in 1983 it was strengthened.",
     { r: "causation" },
   ),
   mc(
@@ -68,7 +68,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "These programs were popular with voters of both parties.",
-    "The top rate choice is close because it is a real result of the period, but it is about taxes and not about the size of programs.",
+    "The “top rate” choice is plausible because it is a real result of the period, but it is about taxes rather than about the size of programs.",
     { kc: ["KC-9.1.I.B"] },
   ),
   mc(
@@ -87,7 +87,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "A Democratic president had promised to “end welfare as we know it.”",
-    "The doubled choice is close because some spending on child care did rise, but the main point was to limit aid.",
+    "The “doubled” choice is plausible because some spending on child care did rise, but the main point was to limit aid.",
     { kc: ["KC-9.1.I.C"] },
   ),
   mc(
@@ -105,11 +105,11 @@ export const bank = topicBank("9.2", [
       ["ended Medicare and Medicaid", "It built on them."],
       [
         "put all hospitals under the ownership of the federal government, as in Britain",
-        "Most hospitals stayed private.",
+        "Most hospitals remained private.",
       ],
     ],
     "Democrats had tried to widen health coverage since the time of Truman.",
-    "The both parties choice is close because Medicare had won some Republican votes in 1965, but this law did not.",
+    "The “both parties” choice is plausible because Medicare had won some Republican votes in 1965, but this law did not.",
     { r: "continuity", kc: ["KC-9.1.I.C"] },
   ),
   mc(
@@ -131,7 +131,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "Each side thought that the nation’s basic values were at stake.",
-    "The films choice is close because films and music were often the target of complaints, but the quarrel was among Americans.",
+    "The “films” choice is plausible because films and music were often the target of complaints, but the quarrel was among Americans.",
     { kc: ["KC-9.2.II.C"] },
   ),
   mc(
@@ -153,7 +153,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "The number of large strikes fell sharply in the years after.",
-    "The union membership choice is close because workers might have joined in answer, but the decline went on.",
+    "The “union membership” choice is plausible because workers might have joined in answer, but the decline went on.",
     { r: "causation" },
   ),
   mc(
@@ -175,7 +175,7 @@ export const bank = topicBank("9.2", [
       ["The use of social media in campaigns", "This was new in the 2000s."],
     ],
     "Groups such as the Moral Majority were founded at the end of the 1970s.",
-    "The Southerners choice is close because it had been true for a century, but it was a pattern that ended.",
+    "The “Southerners” choice is plausible because it had been true for a century, but it was a pattern that ended.",
     { r: "continuity", kc: ["KC-9.1.I"] },
   ),
   mc(
@@ -200,7 +200,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "He says that “government is not the solution to our problem; government is the problem.”",
-    "The weeks choice is close because he does promise to act at once, but he warns that results will take time.",
+    "The “weeks” choice is plausible because he does promise to act at once, but he warns that results will take time.",
     { ...T },
   ),
   mc(
@@ -222,7 +222,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "The Great Society had rested on the belief that government could solve such problems.",
-    "The Goldwater choice is close because he is the name most often linked with this speech, but as someone who agreed with it.",
+    "The “Goldwater” choice is plausible because he is the name most often linked with this speech, but as someone who agreed with it.",
     { ...T },
   ),
   mc(
@@ -244,7 +244,7 @@ export const bank = topicBank("9.2", [
       ],
     ],
     "Reagan thought that people would use the money better than Washington.",
-    "The jobs program choice is close because unemployment was high, but such a program would have made government larger.",
+    "The “jobs program” choice is plausible because unemployment was high, but such a program would have made government larger.",
     { ...T, r: "causation", kc: ["KC-9.1.I.A"] },
   ),
 ]);

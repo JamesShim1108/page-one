@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("6.5", {
   summary:
-    "Keep heating a pot of boiling water. The burner is on high, and the thermometer does not move.",
+    "How energy is absorbed or released during a phase change at constant temperature.",
   minutes: 7,
   learningGoals: [
     "6.5.A Explain changes in the heat q absorbed or released by a system undergoing a phase transition based on the amount of the substance in moles and the molar enthalpy of the phase transition.",

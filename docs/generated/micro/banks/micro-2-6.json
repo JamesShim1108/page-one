@@ -4,12 +4,12 @@
     "id": "micro",
     "title": "AP Microeconomics",
     "shortTitle": "AP Microeconomics",
-    "description": "Find out how prices are made, why some firms can charge more than others, and when a market needs help.",
+    "description": "Examine how prices are determined, why some firms have market power, and when government intervention can improve market outcomes.",
     "status": "ready",
     "period": "Choices, firms, and markets",
     "subject": "Social sciences",
     "order": 18,
-    "previewDescription": "Work through the choices of buyers, sellers, bosses, and rivals, one curve at a time."
+    "previewDescription": "Analyze the decisions of consumers, firms, employers, and competitors with graphical models."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Supply and Demand",
     "period": "AP Exam weighting 20–25%",
     "status": "ready",
-    "description": "See how a price is made, how strongly people react to it, and what happens when a government steps in.",
+    "description": "Examine how prices are determined, how responsive buyers and sellers are to price changes, and how government intervention affects markets.",
     "quizzes": [
       {
         "id": "micro-2-practice",
@@ -247,7 +247,7 @@
       "title": "Demand",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "A demand curve is a list of what people would pay, drawn as a line."
+      "summary": "The law of demand, and the determinants that shift the demand curve."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Market Equilibrium and Consumer and Producer Surplus",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "You would have paid $11, and you paid $8. That $3 is real, and it can be measured."
+    "summary": "How market equilibrium determines consumer surplus and producer surplus."
   },
   "framework": null,
-  "contentRevision": "edc4c66723e85382",
+  "contentRevision": "a7f8e4ad65b9774d",
   "questions": [
     {
       "id": "micro-2-6-q01",
@@ -305,7 +305,7 @@
         "This is producer surplus."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of a buyer who smiles at a price tag.",
+      "distinguisher": "Consider a buyer who smiles at a price tag.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -493,11 +493,11 @@
         "$108"
       ],
       "correctAnswer": 2,
-      "explanation": "The whole triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
+      "explanation": "The entire triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
       "choiceExplanations": [
         "This is consumer surplus alone.",
         "This is producer surplus alone.",
-        "The whole triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
+        "The entire triangle has a height of 20 − 2 = $18 and a base of 6, and ½ × 6 × 18 = 54.",
         "Take half of the rectangle."
       ],
       "nearMissIndex": 3,
@@ -608,10 +608,10 @@
       "correctAnswer": 1,
       "explanation": "At 5, demand is 20 − 10 = $10, and supply is 2 + 5 = $7, so making it would add $3 of surplus.",
       "choiceExplanations": [
-        "Look at both curves at 5.",
+        "Consider both curves at 5.",
         "At 5, demand is 20 − 10 = $10, and supply is 2 + 5 = $7, so making it would add $3 of surplus.",
         "It would add to it.",
-        "This happens at the sixth mug."
+        "This occurs at the sixth mug."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Read both curves above 5.",
@@ -691,7 +691,7 @@
       "correctAnswer": 2,
       "explanation": "The sellers gain 30 − 10 = $20, 30 − 20 = $10, and $0. The fourth does not sell.",
       "choiceExplanations": [
-        "This leaves out the second seller.",
+        "This omits the second seller.",
         "This is what three sellers would accept in total.",
         "The sellers gain 30 − 10 = $20, 30 − 20 = $10, and $0. The fourth does not sell.",
         "This is what three sellers receive."
@@ -747,7 +747,7 @@
       "prompt": "A planner arranges for the fourth buyer and the fourth seller to trade as well. What happens to total surplus?",
       "choices": [
         "It falls by $20, because the good is worth less than it costs.",
-        "It stays the same, because one side’s gain is the other’s loss.",
+        "It remains the same, because one side’s gain is the other’s loss.",
         "It rises by $20, the value to the fourth buyer.",
         "It rises, because one more person has the good."
       ],

@@ -1,7 +1,7 @@
 import { lesson as build, section, sketch, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary: "A demand curve is a list of what people would pay, drawn as a line.",
+  summary: "The law of demand, and the determinants that shift the demand curve.",
   minutes: 9,
   learningGoals: [
     "MKT-3.A Define demand, and explain why quantity demanded falls when a price rises.",

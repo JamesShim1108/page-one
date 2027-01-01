@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -189,7 +189,7 @@
       "title": "Scalars and Vectors in One Dimension",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+      "summary": "How to distinguish scalars from vectors, and how to add vectors in one dimension."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Reference Frames and Relative Motion",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Your coffee is still, and it is also moving at 250 meters per second. It depends on who measures."
+    "summary": "How the motion of an object depends on the reference frame of the observer."
   },
   "framework": null,
-  "contentRevision": "c1fd569ea683e782",
+  "contentRevision": "129783316a704262",
   "questions": [
     {
       "id": "phys1-1-4-q01",
@@ -271,7 +271,7 @@
       "correctAnswer": 3,
       "explanation": "35 − (−25) = 60 m/s. The gap between the trains closes by 60 m each second.",
       "choiceExplanations": [
-        "This would be right if they moved in the same direction.",
+        "This would be correct if they moved in the same direction.",
         "This is the average of the two speeds.",
         "This is relative to the ground.",
         "35 − (−25) = 60 m/s. The gap between the trains closes by 60 m each second."
@@ -307,7 +307,7 @@
         "The passenger sees a straight line, and the person on the platform sees a curve."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "What stays the same when you add a constant velocity?",
+      "distinguisher": "What remains the same when you add a constant velocity?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -321,7 +321,7 @@
       "concept": "frames",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "Which of these is an inertial frame, or very nearly one?",
+      "prompt": "Which of the following is an inertial frame, or very nearly one?",
       "choices": [
         "A car that brakes for a red light",
         "A bus that turns a corner at a steady speed",
@@ -381,7 +381,7 @@
       "concept": "frames",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is right?",
+      "prompt": "Dana says that a book on an airplane seat is at rest. Lee, on the ground, says that the book moves at 240 m/s. Who is correct?",
       "choices": [
         "Dana, because the book does not slide on the seat",
         "Both, because each uses a different frame",
@@ -411,7 +411,7 @@
       "concept": "adding",
       "difficulty": "hard",
       "skill": "mathematical-routines",
-      "prompt": "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway goes from one end to the other in the direction of motion, turns, and walks back against it. How long does the whole trip take?",
+      "prompt": "A moving walkway is 60 m long and moves at 1.0 m/s. A child who walks at 2.0 m/s relative to the walkway travels from one end to the other in the direction of motion, turns, and walks back against it. How long does the entire trip take?",
       "choices": [
         "60 s",
         "40 s",
@@ -441,7 +441,7 @@
       "concept": "acceleration",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Ignore air resistance. What does a person beside the road see?",
+      "prompt": "From a car that drives at a constant 20 m/s, a child throws a ball straight up, as seen from the car. Air resistance is negligible. What does a person beside the road see?",
       "choices": [
         "The ball follows an arc and lands back in the car.",
         "The ball rises straight up and lands in front of the car.",
@@ -453,7 +453,7 @@
       "choiceExplanations": [
         "The ball has a forward velocity of 20 m/s all the time, the same as the car. Add the up-and-down motion, and the path is an arc.",
         "The ball has the same forward velocity as the car, so it does not get ahead.",
-        "The arc is right, but the ball and the car move forward at the same rate.",
+        "The arc is correct, but the ball and the car move forward at the same rate.",
         "The ball keeps the car’s forward velocity while it is in the air."
       ],
       "nearMissIndex": 3,

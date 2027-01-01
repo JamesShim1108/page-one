@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.2", {
-  summary:
-    "You do not have to solve an equation to know whether an answer is right. Take a derivative, and see whether the two sides agree.",
+  summary: "How to verify that a function is a solution of a differential equation.",
   minutes: 7,
   learningGoals: ["FUN-7.B Verify solutions to differential equations."],
   bigIdea:

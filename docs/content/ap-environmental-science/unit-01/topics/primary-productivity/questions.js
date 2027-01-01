@@ -56,7 +56,7 @@ export const bank = build("1.8", [
     ],
     "D",
     "Productivity is held back by whatever is in shortest supply, and in a desert that is water.",
-    "Plenty of one resource cannot make up for a shortage of another.",
+    "Plenty of one resource cannot compensate for a shortage of another.",
   ),
   question(
     "light-in-water",
@@ -88,7 +88,7 @@ export const bank = build("1.8", [
       ["22,500 kcal/m²/yr", null],
     ],
     "C",
-    "If 60% is used, NPP is 40% of GPP. So GPP = 9,000/0.40 = 22,500 kcal/m²/yr.",
+    "If 60% is used, NPP is 40% of GPP. Therefore, GPP = 9,000/0.40 = 22,500 kcal/m²/yr.",
     "NPP is the part that is left, so divide by the share that is left.",
   ),
   question(
@@ -122,7 +122,7 @@ export const bank = build("1.8", [
     "gross-and-net",
     4,
     "hard",
-    "To measure productivity, a student puts pond water with algae in a clear bottle and in a dark bottle for one day. In the clear bottle, oxygen rises by 5 mg/L. In the dark bottle, it falls by 3 mg/L. What is the gross productivity, in mg of O₂ per liter per day?",
+    "To measure productivity, a student places pond water with algae in a clear bottle and in a dark bottle for one day. In the clear bottle, oxygen rises by 5 mg/L. In the dark bottle, it falls by 3 mg/L. What is the gross productivity, in mg of O₂ per liter per day?",
     [
       ["2", "This subtracts the two changes."],
       ["5", "This is net productivity, which is what the clear bottle shows."],
@@ -137,7 +137,7 @@ export const bank = build("1.8", [
     "light-in-water",
     1,
     "hard",
-    "A river begins carrying a lot of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
+    "A river begins carrying a large amount of sediment into a clear bay. Which prediction about the seagrass on the bottom is best?",
     [
       ["Its GPP will fall, because less light reaches it.", null],
       [
@@ -149,12 +149,12 @@ export const bank = build("1.8", [
         "Respiration does not need light.",
       ],
       [
-        "Its NPP will rise, because it no longer has to photosynthesize.",
+        "Its NPP will rise, because it no longer must photosynthesize.",
         "With less photosynthesis, there is less energy to store.",
       ],
     ],
     "C",
     "Turbid water blocks light. Photosynthesis slows, but respiration continues, so NPP falls as well.",
-    "Darkness slows photosynthesis and not respiration.",
+    "Darkness slows photosynthesis rather than respiration.",
   ),
 ]);

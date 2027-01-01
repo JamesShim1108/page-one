@@ -26,7 +26,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "A comparison places two things side by side in the same category, here the labor system and economy of each section.",
-    d: "The canals choice is close because it concerns the North's economy, but it explains why the North built transportation and says nothing about the South.",
+    d: "The “canals” choice is plausible because it concerns the North's economy, but it explains why the North built transportation and does not address the South.",
   },
   {
     id: "q02",
@@ -53,7 +53,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Abolitionists made moral arguments against slavery itself, while free-soilers stressed that its spread threatened free labor.",
-    d: "The reversed choice is close because it names the same two groups and the same two goals, but it assigns each goal to the wrong group.",
+    d: "The “reversed” choice is plausible because it names the same two groups and the same two goals, but it assigns each goal to the wrong group.",
   },
   {
     id: "q03",
@@ -79,7 +79,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Douglas would let settlers decide, while Lincoln and the Republicans held that slavery should not expand.",
-    d: "The Union choice is close because the debates took place on the eve of secession, but both men wished to preserve the Union.",
+    d: "The “Union” choice is plausible because the debates occurred on the eve of secession, but both men wished to preserve the Union.",
   },
   {
     id: "q04",
@@ -105,7 +105,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Both laws let the settlers of the territories decide, which was the idea of popular sovereignty.",
-    d: "The repeal choice is close because it also concerns the territories, but only the Kansas–Nebraska Act repealed the Missouri Compromise line.",
+    d: "The “repeal” choice is plausible because it also concerns the territories, but only the Kansas–Nebraska Act repealed the Missouri Compromise line.",
   },
   {
     id: "q05",
@@ -131,7 +131,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "The Union's greater manpower and industrial resources helped it to win a long war of attrition.",
-    d: "The Southern officers choice is close because the Union did keep the army and navy, but a large number of officers resigned to serve the Confederacy.",
+    d: "The “Southern officers” choice is plausible because the Union did keep the army and navy, but a large number of officers resigned to serve the Confederacy.",
   },
   {
     id: "q06",
@@ -157,7 +157,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "The Confederacy passed a draft in 1862, the Union passed one in 1863, and both met resistance at home.",
-    d: "The volunteers choice is close because both sides began with volunteers, but they turned to a draft when the volunteers ran short.",
+    d: "The “volunteers” choice is plausible because both sides began with volunteers, but they turned to a draft when the volunteers ran short.",
   },
   {
     id: "q07",
@@ -183,7 +183,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Lincoln issued the Proclamation as a war measure, and the Amendment, ratified in 1865, made abolition part of the Constitution.",
-    d: "The reversed choice is close because both documents concern emancipation, but it assigns the ratification to the war order.",
+    d: "The “reversed” choice is plausible because both documents concern emancipation, but it assigns the ratification to the war order.",
   },
   {
     id: "q08",
@@ -209,7 +209,7 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "The war brought a draft, taxes, and a national bank, and Reconstruction brought the Freedmen's Bureau, army rule, and new amendments.",
-    d: "The Southern control choice is close because Reconstruction ended with that result, but both periods began with federal action that limited the states.",
+    d: "The “Southern control” choice is plausible because Reconstruction ended with that result, but both periods began with federal action that limited the states.",
   },
   {
     id: "q09",
@@ -235,6 +235,6 @@ export const bank = topicBank("5.12", [
       ],
     ],
     why: "Poll taxes, literacy tests, violence, and Jim Crow laws took away rights that the amendments had promised.",
-    d: "The land choice is close because freed people wanted land, but the amendments did not promise it, and most freed people did not become owners.",
+    d: "The “land” choice is plausible because freed people wanted land, but the amendments did not promise it, and most freed people did not become owners.",
   },
 ]);

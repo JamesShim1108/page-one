@@ -160,7 +160,7 @@ export function overviewPage({ course, state, now, failed }) {
 
 const saveWarning = (failed) =>
   failed
-    ? `<p class="note" role="alert">Your last answer could not be saved in this browser. Reload the page before you go on.</p>`
+    ? `<p class="note" role="alert">Your last answer could not be saved in this browser. Reload the page before you continue.</p>`
     : "";
 
 function notes(section) {

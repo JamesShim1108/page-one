@@ -10,7 +10,7 @@ import {
 } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "One seller, one graph, and more points on the exam than any other picture.",
+  summary: "How a monopoly sets price and quantity, and why the outcome is inefficient.",
   minutes: 15,
   learningGoals: [
     "PRD-3.B Explain and calculate the price, output, profit, and deadweight loss of a monopoly.",

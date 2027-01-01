@@ -1,8 +1,7 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary:
-    "Two chambers, built to be different, so that they would slow each other down.",
+  summary: "How the House and the Senate differ in structure, powers, and functions.",
   minutes: 7,
   learningGoals: [
     "2.1.A Describe the different structures, powers, and functions of each house of Congress.",

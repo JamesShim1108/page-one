@@ -10,7 +10,7 @@ export const bank = build("6.13", [
       ["∫[1, 4] 1/x² dx", "1/x² is unbounded only near 0, which is outside [1, 4]."],
       ["∫[0, 3] 1/(x − 2)² dx", null],
       ["∫[0, 1] 1/(x + 1) dx", "The asymptote is at x = −1."],
-      ["∫[0, 9] √x dx", "√x is defined and bounded on the whole interval."],
+      ["∫[0, 9] √x dx", "√x is defined and bounded on the entire interval."],
     ],
     "A",
     "1/(x − 2)² has a vertical asymptote at x = 2, which is inside [0, 3].",
@@ -28,7 +28,7 @@ export const bank = build("6.13", [
       ["1/3", null],
     ],
     "A",
-    "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term goes to 0 as b → ∞.",
+    "∫[1, b] x⁻⁴ dx = −1/(3b³) + 1/3, and the first term approaches 0 as b → ∞.",
     "Subtracting the value at 1, which is −1/3, makes the answer positive.",
   ),
   question(
@@ -40,10 +40,10 @@ export const bank = build("6.13", [
       ["p > 1 only", null],
       ["p ≥ 1 only", "At p = 1 the integral is ln b, which grows without limit."],
       ["p < 1 only", "With a small p, the graph falls too slowly."],
-      ["every p > 0", "The function goes to 0, but that is not enough."],
+      ["every p > 0", "The function approaches 0, but that is not enough."],
     ],
     "B",
-    "The area up to b has b^(1 − p) in it, and that goes to 0 only if 1 − p is negative.",
+    "The area up to b has b^(1 − p) in it, and that approaches 0 only if 1 − p is negative.",
     "1/x is the borderline case, and it diverges.",
   ),
   question(
@@ -55,7 +55,7 @@ export const bank = build("6.13", [
       ["3", "The antiderivative divides by 3."],
       ["−1/3", "Subtracting −1/3 at the lower limit gives a positive number."],
       ["1/3", null],
-      ["It diverges", "e^(−3x) goes to 0 fast enough for the area to be finite."],
+      ["It diverges", "e^(−3x) approaches 0 fast enough for the area to be finite."],
     ],
     "B",
     "∫[0, b] e^(−3x) dx = −(1/3)e^(−3b) + 1/3. As b → ∞, this approaches 1/3.",
@@ -80,7 +80,7 @@ export const bank = build("6.13", [
     "unbounded",
     3,
     "medium",
-    "Which statement about ∫[−1, 1] 1/x² dx is true?",
+    "Which of the following statements about ∫[−1, 1] 1/x² dx is true?",
     [
       [
         "It equals −2.",
@@ -92,7 +92,7 @@ export const bank = build("6.13", [
     ],
     "A",
     "Split at 0. ∫[a, 1] 1/x² dx = 1/a − 1, which grows without limit as a → 0⁺.",
-    "Look for asymptotes inside the interval before you use the Fundamental Theorem.",
+    "Identify asymptotes inside the interval before you use the Fundamental Theorem.",
   ),
   question(
     "limit-form",
@@ -115,7 +115,7 @@ export const bank = build("6.13", [
     "hard",
     "What is ∫[0, ∞] x e^(−x) dx?",
     [
-      ["0", "The term b e^(−b) goes to 0, but another term does not."],
+      ["0", "The term b e^(−b) approaches 0, but another term does not."],
       ["1", null],
       ["e", "The value at the lower limit is −e⁰ = −1."],
       ["It diverges", "x grows, but e^(−x) shrinks much faster."],

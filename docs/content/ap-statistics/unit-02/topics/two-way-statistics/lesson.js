@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.2", {
   summary:
-    "The same 84 students can be 42%, 70%, or 68%. It depends on what you divide by.",
+    "How to calculate joint, marginal, and conditional relative frequencies from a two-way table.",
   minutes: 7,
   learningGoals: [
     "2.2.A Calculate joint, marginal, and conditional relative frequencies from a two-way table.",
@@ -19,7 +19,7 @@ export const lesson = build("2.2", {
       "Three kinds of relative frequency.",
       [
         table(
-          "Grade and favorite lunch of 200 students (made up for practice)",
+          "Grade and favorite lunch of 200 students (hypothetical data)",
           ["Grade", "Pizza", "Salad", "Total"],
           [
             ["9th", "84", "36", "120"],

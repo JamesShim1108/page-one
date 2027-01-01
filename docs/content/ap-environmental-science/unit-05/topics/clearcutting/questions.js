@@ -32,7 +32,7 @@ export const bank = build("5.2", [
     ],
     "C",
     "Everything is cut at the same time, which is what separates clearcutting from selective cutting.",
-    "Think about the word “clear.”",
+    "Consider the word “clear.”",
   ),
   question(
     "what",
@@ -41,13 +41,16 @@ export const bank = build("5.2", [
     "Why do logging companies often choose to clearcut?",
     [
       ["It protects the habitat of forest animals.", "It destroys most of that habitat."],
-      ["It leaves the oldest trees standing.", "All of the trees are cut, old ones too."],
+      [
+        "It leaves the oldest trees standing.",
+        "All of the trees are cut, old ones as well.",
+      ],
       ["It keeps streams cool.", "Streams become warmer."],
       ["It is the cheapest way to harvest the wood.", null],
     ],
     "A",
     "The machines come once, cut everything, and leave, so each log costs less.",
-    "Think about money.",
+    "Consider money.",
   ),
   question(
     "effects",
@@ -77,7 +80,7 @@ export const bank = build("5.2", [
     "How does clearcutting a hillside affect floods in the valley below?",
     [
       [
-        "Floods decrease, because bare soil takes in more water.",
+        "Floods decrease, because bare soil absorbs more water.",
         "Rain packs bare soil down, and more of it runs off.",
       ],
       [
@@ -86,7 +89,7 @@ export const bank = build("5.2", [
       ],
       ["Floods increase, because less rain is absorbed.", null],
       [
-        "Floods are not affected, because rainfall stays the same.",
+        "Floods are not affected, because rainfall remains the same.",
         "The rain is the same, but more of it runs off.",
       ],
     ],
@@ -98,7 +101,7 @@ export const bank = build("5.2", [
     "effects",
     5,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       ["Clearcutting made the stream cleaner.", "Sediment rose from 25 to 350 kg/ha."],
       [
@@ -137,11 +140,11 @@ export const bank = build("5.2", [
     [
       [
         "Less shade → warmer water → more dissolved oxygen → fewer trout",
-        "Warm water holds less oxygen and not more.",
+        "Warm water holds less oxygen rather than more.",
       ],
       [
         "More shade → colder water → more dissolved oxygen → fewer trout",
-        "Cutting trees removes shade, and trout do well in cold water with a lot of oxygen.",
+        "Cutting trees removes shade, and trout do well in cold water with a large amount of oxygen.",
       ],
       ["Less shade → warmer water → less dissolved oxygen → fewer trout", null],
       [
@@ -174,7 +177,7 @@ export const bank = build("5.2", [
       ],
     ],
     "B",
-    "Trees store carbon. Burning them returns it to the air, and they are no longer there to take in more.",
-    "What element makes up much of the mass of wood?",
+    "Trees store carbon. Burning them returns it to the air, and they are no longer there to absorb more.",
+    "What element constitutes much of the mass of wood?",
   ),
 ]);

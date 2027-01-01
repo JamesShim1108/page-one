@@ -5,7 +5,8 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(3, 1, {
     title: "A recession in Corvo",
-    headline: "Draw the gap, close it with policy, and then close it without.",
+    headline:
+      "Graph an output gap, close it with policy, and then explain how it closes without policy.",
     kind: "Long question",
     prompt:
       "The economy of Corvo is in short-run equilibrium. Real GDP is $760 billion, full-employment real GDP is $800 billion, and the marginal propensity to consume is 0.8. (The country and the numbers are made up for practice.)",
@@ -39,7 +40,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Higher. Output is below full employment, so there is cyclical unemployment as well as the natural rate.",
-        review: ["3.5", "gaps", "Two kinds of gap"],
+        review: ["3.5", "gaps", "Two types of gap"],
       },
       {
         id: "c1",
@@ -86,11 +87,11 @@ export const writingQuizzes = [
         points: [
           [
             "SRAS",
-            "Earn the point for saying that lower wages reduce production costs, so SRAS shifts right.",
+            "Earn the point for stating that lower wages reduce production costs, so SRAS shifts right.",
           ],
           [
             "Result",
-            "Earn the point for saying that output rises to $800 billion and the price level falls.",
+            "Earn the point for stating that output rises to $800 billion and the price level falls.",
           ],
         ],
         answer:
@@ -122,7 +123,7 @@ export const writingQuizzes = [
   }),
   frq(3, 2, {
     title: "A year without rain",
-    headline: "Follow a supply shock through output, jobs, and prices.",
+    headline: "Trace the effects of a supply shock on output, employment, and prices.",
     kind: "Short question",
     prompt:
       "The economy of Sorel is in long-run equilibrium. A drought destroys much of its harvest, and the price of food crops, which many firms use as inputs, rises sharply for one year. (The country is made up for practice.)",
@@ -170,12 +171,12 @@ export const writingQuizzes = [
         points: [
           [
             "Stabilizer",
-            "Earn the point for saying that taxes fall or benefits rise as incomes fall, so consumption and AD fall by less.",
+            "Earn the point for stating that taxes fall or benefits rise as incomes fall, so consumption and AD fall by less.",
           ],
         ],
         answer:
           "As people lose income, they pay less tax. Their disposable income falls by less than their pay does, so consumption and AD fall by less.",
-        review: ["3.9", "how", "Nobody has to decide"],
+        review: ["3.9", "how", "No one has to decide"],
       },
       {
         id: "d1",
@@ -191,9 +192,9 @@ export const writingQuizzes = [
     alternate:
       "In (c), unemployment benefits work as well: more people receive them when jobs are lost, so consumption is held up.",
     errors: [
-      "Shifting LRAS. The drought lasts one year, so the country’s capacity does not change for good.",
+      "Shifting LRAS. The drought lasts one year, so the country’s capacity does not change permanently.",
       "Shifting AD in (a) because “food is a consumer good.” The shock is to costs.",
-      "Saying in (b) that inflation always comes with more output. That is true for a shift of AD only.",
+      "Stating in (b) that inflation always comes with more output. That is true for a shift of AD only.",
     ],
   }),
 ];

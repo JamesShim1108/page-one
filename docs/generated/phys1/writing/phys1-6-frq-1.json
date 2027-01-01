@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy and Momentum of Rotating Systems",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "description": "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
     "quizzes": [
       {
         "id": "phys1-6-practice",
@@ -217,7 +217,7 @@
       "title": "Rotational Kinetic Energy",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+      "summary": "How to calculate the kinetic energy of a rotating system."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -334,14 +334,14 @@
         "field": "a1",
         "label": "(a) (i) Smaller",
         "points": 1,
-        "guidance": "Earn the point for saying that it is smaller."
+        "guidance": "Earn the point for stating that it is smaller."
       },
       {
         "id": "a1-p2",
         "field": "a1",
         "label": "(a) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that no outside torque acts on the child and the platform, so the angular momentum stays the same while the rotational inertia grows."
+        "guidance": "Earn the point for stating that no outside torque acts on the child and the platform, so the angular momentum remains the same while the rotational inertia grows."
       },
       {
         "id": "b1-p1",
@@ -376,25 +376,25 @@
         "field": "d1",
         "label": "(d) (i) Smaller",
         "points": 1,
-        "guidance": "Earn the point for saying that it is smaller."
+        "guidance": "Earn the point for stating that it is smaller."
       },
       {
         "id": "d1-p2",
         "field": "d1",
         "label": "(d) (i) Reason",
         "points": 1,
-        "guidance": "Earn the point for saying that friction between the shoes and the platform dissipates energy, or using K = L²/(2I) with a larger inertia."
+        "guidance": "Earn the point for stating that friction between the shoes and the platform dissipates energy, or using K = L²/(2I) with a larger inertia."
       }
     ],
-    "modelResponse": "(a) (i) It is smaller. No outside torque acts on the child and the platform, so their angular momentum stays the same. The child adds rotational inertia, so the platform has to turn more slowly.\n\n(b) (i) The angular momentum is conserved: Iω₀ = (I + mR²)ω. So ω = Iω₀/(I + mR²).\n\n(c) (i) Yes. The fraction I/(I + mR²) is less than 1, so ω is smaller than ω₀.\n\n(d) (i) It is smaller. While the platform drags the child up to its speed, kinetic friction acts between the shoes and the platform and turns kinetic energy into thermal energy. Also, K = L²/(2I), and I has grown.",
-    "alternateModel": "In (a), you may say that the platform exerts a torque on the child to make her turn, so the child exerts an opposite torque on the platform, which slows it.",
+    "modelResponse": "(a) (i) It is smaller. No outside torque acts on the child and the platform, so their angular momentum remains the same. The child adds rotational inertia, so the platform has to turn more slowly.\n\n(b) (i) The angular momentum is conserved: Iω₀ = (I + mR²)ω. Therefore, ω = Iω₀/(I + mR²).\n\n(c) (i) Yes. The fraction I/(I + mR²) is less than 1, so ω is smaller than ω₀.\n\n(d) (i) It is smaller. While the platform drags the child up to its speed, kinetic friction acts between the shoes and the platform and turns kinetic energy into thermal energy. Also, K = L²/(2I), and I has grown.",
+    "alternateModel": "In (a), you may state that the platform exerts a torque on the child to make her turn, so the child exerts an opposite torque on the platform, which slows it.",
     "commonErrors": [
-      "Saying that the kinetic energy is conserved because the angular momentum is.",
+      "Stating that the kinetic energy is conserved because the angular momentum is.",
       "Using mR for the inertia of the child.",
-      "Saying that an outside force of the axle changes the angular momentum. It has no torque about the axis."
+      "Stating that an outside force of the axle changes the angular momentum. It has no torque about the axis."
     ],
     "title": "A child steps onto a platform",
-    "headline": "Decide what is conserved, derive an angular velocity, and find the missing energy.",
+    "headline": "Determine what is conserved, derive an angular velocity, and account for the lost energy.",
     "prompt": "A platform with the rotational inertia I turns freely at the angular velocity ω₀. A child of mass m, who stands on the ground beside it, steps straight onto the edge, at the distance R from the axis, and moves around with the platform. Treat the child as a small object."
   }
 }

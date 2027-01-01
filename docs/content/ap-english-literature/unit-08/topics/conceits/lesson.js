@@ -2,7 +2,7 @@ import { excerpts, image, lesson as build, order, section, sort } from "../../..
 
 export const lesson = build("8.4", {
   summary:
-    "Anger is a tree. Two lovers are a tool from a geometry class. A conceit asks you to say, “Really?” and then shows you.",
+    "How a conceit develops a complex comparison, examined in works by Blake and Donne.",
   minutes: 10,
   learningGoals: [
     "6.B (FIG-1) Identify and explain the function of a metaphor, including a conceit.",

@@ -88,11 +88,11 @@ export const bank = build("2.7", [
       ["sp", "This is for two domains, as in C₂H₂."],
       ["sp³", "This is for four domains. A double bond counts as one."],
       ["sp²", null],
-      ["s²p²", "This is an electron configuration and not a hybridization."],
+      ["s²p²", "This is an electron configuration rather than a hybridization."],
     ],
     "B",
     "Each carbon has three domains: two C–H bonds and one C=C bond.",
-    "Count domains and not electron pairs. The double bond is one domain.",
+    "Count domains rather than electron pairs. The double bond is one domain.",
   ),
   question(
     "hybridization",

@@ -398,7 +398,7 @@ export const items = [
     stem: "The mean of five numbers is 12. Four of the numbers are 8, 15, 10, and 9. What is the fifth number?",
     acceptedAnswers: ["18"],
     explanation:
-      "Five numbers with a mean of 12 add up to 5 × 12 = 60. The four given numbers add up to 42, so the fifth is 60 − 42 = 18.",
+      "Five numbers with a mean of 12 total 5 × 12 = 60. The four given numbers total 42, so the fifth is 60 − 42 = 18.",
     verification: { kind: "value", compute: "5 * 12 - (8 + 15 + 10 + 9)" },
   },
   {
@@ -417,7 +417,7 @@ export const items = [
     answer: "C",
     nearMiss: "B",
     explanation:
-      "Both sets add up to 150, so both means are 30. The values in set A lie much farther from 30 than those in set B, so set A has the greater standard deviation.",
+      "Both sets total 150, so both means are 30. The values in set A lie much farther from 30 than those in set B, so set A has the greater standard deviation.",
     rationales: {
       A: "Both sets have a mean of 30, and their spreads are very different.",
       B: "The means are equal, but set B's values are clustered near 30, so its standard deviation is smaller.",

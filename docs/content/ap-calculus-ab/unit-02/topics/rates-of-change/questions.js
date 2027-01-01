@@ -30,12 +30,12 @@ export const bank = build("2.1", [
         "g(2 + h)/h",
         "The numerator needs the change in output, so g(2) must be subtracted.",
       ],
-      ["(g(2) + h − g(2))/h", "g(2) + h adds h to the output and not to the input."],
+      ["(g(2) + h − g(2))/h", "g(2) + h adds h to the output rather than to the input."],
       ["(g(2 + h) − g(2))/h", null],
     ],
     "A",
     "The change in output is g(2 + h) − g(2), and the change in input is h.",
-    "Divide by the width of the interval and not by its right endpoint.",
+    "Divide by the width of the interval rather than by its right endpoint.",
   ),
   question(
     "average-rate",
@@ -43,7 +43,7 @@ export const bank = build("2.1", [
     "medium",
     "The table gives selected values of W. What is the average rate of change of W from t = 2 to t = 9?",
     [
-      ["10/9", "The interval begins at t = 2, so its width is 7 and not 9."],
+      ["10/9", "The interval begins at t = 2, so its width is 7 rather than 9."],
       ["18/9", "This uses t = 0 as the start of the interval."],
       ["10/7", null],
       ["7/10", "This divides the change in t by the change in W."],
@@ -66,7 +66,7 @@ export const bank = build("2.1", [
     "Let f(x) = x² − 3x. What is lim h→0 (f(2 + h) − f(2))/h?",
     [
       ["1", null],
-      ["−2", "This is f(2), a height and not a rate."],
+      ["−2", "This is f(2), a height rather than a rate."],
       ["4", "This is the rate for x² alone. The −3x term also changes."],
       [
         "0",
@@ -81,7 +81,7 @@ export const bank = build("2.1", [
     "instantaneous-rate",
     2,
     "medium",
-    "The graph of f is shown. Which statement compares the average rate of change of f from x = 0 to x = 4 with the instantaneous rate at x = 4?",
+    "The graph of f is shown. Which of the following statements compares the average rate of change of f from x = 0 to x = 4 with the instantaneous rate at x = 4?",
     [
       [
         "They are equal, because both use the point (4, 8).",
@@ -163,7 +163,7 @@ export const bank = build("2.1", [
       ["1/2", "This is the value f(2)."],
       [
         "−1/2",
-        "The simplified quotient is −1/(2(2 + h)), so both factors of 2 stay in the denominator.",
+        "The simplified quotient is −1/(2(2 + h)), so both factors of 2 remain in the denominator.",
       ],
       ["−1/4", null],
       ["1/4", "1/(2 + h) − 1/2 = −h/(2(2 + h)), which has a minus sign."],
@@ -176,7 +176,7 @@ export const bank = build("2.1", [
     "instantaneous-rate",
     4,
     "hard",
-    "For a function f, lim h→0 (f(3 + h) − f(3))/h = 4. Which statement must be true?",
+    "For a function f, lim h→0 (f(3 + h) − f(3))/h = 4. Which of the following statements must be true?",
     [
       [
         "The slopes of secant lines through (3, f(3)) and (3 + h, f(3 + h)) approach 4 as h approaches 0.",
@@ -184,7 +184,7 @@ export const bank = build("2.1", [
       ],
       [
         "The average rate of change of f from x = 0 to x = 3 is equal to 4, the same as the limit.",
-        "The limit describes intervals that shrink to 3 and says nothing about x = 0.",
+        "The limit describes intervals that shrink to 3 and does not address x = 0.",
       ],
       [
         "The outputs f(3 + h) approach 4 as h approaches 0.",
@@ -197,6 +197,6 @@ export const bank = build("2.1", [
     ],
     "C",
     "Each quotient is the slope of a secant line through (3, f(3)). The limit says what those slopes approach.",
-    "The limit is taken of a slope and not of an output.",
+    "The limit is taken of a slope rather than of an output.",
   ),
 ]);

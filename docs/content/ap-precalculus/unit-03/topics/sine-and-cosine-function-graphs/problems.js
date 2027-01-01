@@ -567,7 +567,7 @@ export const problems = [
         ),
         solution: specs.map(
           ([fn, v], i) =>
-            `${fn} θ = ${target(v)} when P is at ${v === 0 ? (fn === "sin" ? "(1, 0) or (−1, 0)" : "(0, 1) or (0, −1)") : fn === "sin" ? (v > 0 ? "(0, 1)" : "(0, −1)") : v > 0 ? "(1, 0)" : "(−1, 0)"}, which happens at ${sets[i].map(piText).join(", ")} in ${range(windows[i])}.`,
+            `${fn} θ = ${target(v)} when P is at ${v === 0 ? (fn === "sin" ? "(1, 0) or (−1, 0)" : "(0, 1) or (0, −1)") : fn === "sin" ? (v > 0 ? "(0, 1)" : "(0, −1)") : v > 0 ? "(1, 0)" : "(−1, 0)"}, which occurs at ${sets[i].map(piText).join(", ")} in ${range(windows[i])}.`,
         ),
         data: { specs, windows, sets },
       });

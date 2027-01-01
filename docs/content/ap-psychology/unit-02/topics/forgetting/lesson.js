@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.7", {
   summary:
-    "Why we forget, why old and new memories get in each other’s way, and how a confident memory can be false.",
+    "Why forgetting occurs, how interference affects memory, and how false memories form.",
   minutes: 12,
   learningGoals: [
     "2.7.A Explain possible reasons why memory failure or errors may occur.",

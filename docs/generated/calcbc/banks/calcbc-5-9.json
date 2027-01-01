@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcbc-5-practice",
@@ -206,7 +206,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -237,10 +237,10 @@
     "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How the key features of f, f′, and f″ line up."
+    "summary": "How the key features of f, f′, and f″ are related."
   },
   "framework": null,
-  "contentRevision": "6fd6f0f768a6f1ec",
+  "contentRevision": "185a3204ec6008d9",
   "questions": [
     {
       "id": "calcbc-5-9-q01",
@@ -264,7 +264,7 @@
         "The graph of f′ gives no information about the height of f."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Extrema of f′ go with points of inflection of f.",
+      "distinguisher": "Extrema of f′ correspond to points of inflection of f.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -475,7 +475,7 @@
       "concept": "the-chain",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "Use the table. Which statement about f on 0 < x < 4 must be true?",
+      "prompt": "Use the table. Which of the following statements about f on 0 < x < 4 must be true?",
       "choices": [
         "f has a relative maximum at x = 2, and its graph is concave down.",
         "f has a relative minimum at x = 2, and its graph is concave up.",
@@ -537,12 +537,12 @@
         "f′ changes from increasing to decreasing at x = 2."
       ],
       "correctAnswer": 3,
-      "explanation": "Increasing slopes mean concave up, and decreasing slopes mean concave down. So the concavity changes at 2.",
+      "explanation": "Increasing slopes mean concave up, and decreasing slopes mean concave down. Therefore, the concavity changes at 2.",
       "choiceExplanations": [
         "The graph of f′ has a peak at 2, but its height there is not known.",
         "f′ has a maximum at 2. This does not say where f′ changes sign.",
         "This alone is not enough, since f″ must change sign.",
-        "Increasing slopes mean concave up, and decreasing slopes mean concave down. So the concavity changes at 2."
+        "Increasing slopes mean concave up, and decreasing slopes mean concave down. Therefore, the concavity changes at 2."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Name the change, and name the function that changes.",

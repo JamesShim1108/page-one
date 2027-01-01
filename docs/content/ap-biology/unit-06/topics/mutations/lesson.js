@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
   summary:
-    "One wrong letter can do nothing, ruin a protein, or save a life. Which one it is depends on the letter, and on where you live.",
+    "The types of mutations, and how their effects depend on the protein produced and on the environment.",
   minutes: 10,
   learningGoals: [
     "6.7.A Describe the various types of mutation.",

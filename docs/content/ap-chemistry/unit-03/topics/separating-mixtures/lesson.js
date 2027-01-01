@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.9", {
-  summary: "How chromatography and distillation use attractions to pull a mixture apart.",
+  summary:
+    "How chromatography and distillation separate mixtures through differences in intermolecular forces.",
   minutes: 9,
   learningGoals: [
     "3.9.A Explain the results of a separation experiment based on intermolecular interactions.",

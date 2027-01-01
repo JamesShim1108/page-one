@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.9", {
-  summary: "Courts follow their own past decisions, until the day that they do not.",
+  summary:
+    "How precedent and judicial philosophy influence the decisions of the Supreme Court.",
   minutes: 5,
   learningGoals: [
     "2.9.A Explain the role of legal precedent in judicial decision making.",

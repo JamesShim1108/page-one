@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.7", {
-  summary:
-    "One point turns a family of curves into one curve. It also chooses the sign, and the place where the curve ends.",
+  summary: "How an initial condition determines a particular solution and its domain.",
   minutes: 10,
   learningGoals: ["FUN-7.E Determine particular solutions to differential equations."],
   bigIdea: "Separate, integrate, add C, use the point, and solve for y, in that order.",

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 15–25%",
   status: "ready",
   description:
-    "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
   quizzes: [
     {
       id: "psych-3-practice",

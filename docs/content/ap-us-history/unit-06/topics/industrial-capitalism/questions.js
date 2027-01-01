@@ -21,11 +21,11 @@ export const bank = topicBank("6.6", [
       ],
       [
         "A farmer joins a cooperative to buy seed",
-        "This is a group of buyers and not a company that buys rivals.",
+        "This is a group of buyers rather than a company that buys rivals.",
       ],
     ],
     "The company takes over competitors at the same stage of production.",
-    "The coal mines choice is close because it is also a way to grow, but it joins different steps.",
+    "The “coal mines” choice is plausible because it is also a way to grow, but it joins different steps.",
   ),
   mc(
     "q02",
@@ -40,13 +40,13 @@ export const bank = topicBank("6.6", [
         "He sold steel for less than his rivals did.",
       ],
       [
-        "ended strikes in his mills for good",
-        "The Homestead strike took place at his company.",
+        "ended strikes in his mills permanently",
+        "The Homestead strike occurred at his company.",
       ],
       ["made him a member of the United States Senate", "He did not hold this office."],
     ],
     "He did not have to pay other companies a profit for ore, coal, or transport.",
-    "The charge more choice is close because it is about prices, but his strategy was to undersell.",
+    "The “charge more” choice is plausible because it is about prices, but his strategy was to undersell.",
   ),
   mc(
     "q03",
@@ -64,7 +64,7 @@ export const bank = topicBank("6.6", [
       ["obey laws that required them to join together", "Laws came to forbid them."],
     ],
     "One board could set prices and output for many companies.",
-    "The increase choice is close because a trust did include many companies, but they acted as one.",
+    "The “increase” choice is plausible because a trust did include many companies, but they acted as one.",
     { kc: ["KC-6.1.I.D"] },
   ),
   mc(
@@ -80,7 +80,7 @@ export const bank = topicBank("6.6", [
       ["The Dawes Act", "This law was about reservation land."],
     ],
     "Congress passed it in 1890 to forbid combinations that restrained trade.",
-    "The Pendleton Act choice is close because it was also a reform of the period, but it dealt with the civil service.",
+    "The “Pendleton Act” choice is plausible because it was also a reform of the period, but it dealt with the civil service.",
     { r: "causation", kc: ["KC-6.1.I.D"] },
   ),
   mc(
@@ -102,7 +102,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "Goods could be made in large amounts and shipped anywhere on a rail line.",
-    "The small shops choice is close because many small shops did lose business, but this was a result and not a cause.",
+    "The “small shops” choice is plausible because many small shops did lose business, but this was a result rather than a cause.",
     { kc: ["KC-6.1.I.B.ii"] },
   ),
   mc(
@@ -124,7 +124,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "Factories produced more than many leaders thought that Americans could buy.",
-    "The reduce trade choice is close because high tariffs did limit imports, but exporters wanted to sell more abroad.",
+    "The “reduce trade” choice is plausible because high tariffs did limit imports, but exporters wanted to sell more abroad.",
     { r: "causation", kc: ["KC-6.1.I.E.i"] },
   ),
   mc(
@@ -137,7 +137,7 @@ export const bank = topicBank("6.6", [
     [
       [
         "Standard Oil received secret rebates from railroads",
-        "This shows how it beat rivals and not what buyers paid.",
+        "This shows how it beat rivals rather than what buyers paid.",
       ],
       [
         "Standard Oil refined about 90 percent of the nation’s oil",
@@ -145,11 +145,11 @@ export const bank = topicBank("6.6", [
       ],
       [
         "Rockefeller gave large sums to churches and schools",
-        "This is about giving and not about prices.",
+        "This concerns giving rather than prices.",
       ],
     ],
     "It links the growth of the company with what customers paid.",
-    "The rebates choice is close because rebates lowered the company’s costs, but they do not show that buyers paid less.",
+    "The “rebates” choice is plausible because rebates lowered the company’s costs, but they do not show that buyers paid less.",
     { kc: ["KC-6.1.I.D"] },
   ),
   mc(
@@ -162,7 +162,7 @@ export const bank = topicBank("6.6", [
     [
       [
         "the Senate chamber was too small for visitors",
-        "The cartoon is about power and not about space.",
+        "The cartoon concerns power rather than space.",
       ],
       [
         "senators had asked the public for more advice",
@@ -174,7 +174,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "The trusts enter through a wide door of their own, while the public is shut out.",
-    "The too small choice is close because the giants do fill the room, but their size stands for their power.",
+    "The “too small” choice is plausible because the giants do fill the room, but their size stands for their power.",
     { kc: ["KC-6.1.I.D"] },
   ),
   mc(
@@ -199,7 +199,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "He calls extra income “trust funds” that a wealthy person has a duty to manage for others.",
-    "The leave to their children choice is close because he does mention dependents, but he wants them to have only a moderate amount.",
+    "The “leave to their children” choice is plausible because he does mention dependents, but he wants them to have only a moderate amount.",
     { ...T, kc: ["KC-6.3.I.B"] },
   ),
   mc(
@@ -221,7 +221,7 @@ export const bank = topicBank("6.6", [
       ],
     ],
     "A defense of wealthy givers was also a defense of people like himself.",
-    "The workers choice is close because Carnegie had once been a poor worker, but by 1889 his interests were those of an owner.",
+    "The “workers” choice is plausible because Carnegie had once been a poor worker, but by 1889 his interests were those of an owner.",
     { ...T, kc: ["KC-6.3.I.B"] },
   ),
   mc(
@@ -242,11 +242,11 @@ export const bank = topicBank("6.6", [
       ],
       [
         "Directors of new universities, who hoped for large donations from the rich",
-        "They gained from this kind of giving.",
+        "They gained from this type of giving.",
       ],
     ],
     "Union members argued that the money had come from their labor and should have been paid to them.",
-    "The Social Darwinists choice is close because some of them thought that charity helped the unfit, but they agreed that inequality was natural.",
+    "The “Social Darwinists” choice is plausible because some of them thought that charity helped the unfit, but they agreed that inequality was natural.",
     { ...T, r: "comparison", kc: ["KC-6.1.II.C"], lo: "E" },
   ),
 ]);

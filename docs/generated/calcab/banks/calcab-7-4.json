@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Differential Equations",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Turn a sentence about a rate into an equation, see its solutions in a slope field, and find the one function that fits.",
+    "description": "Translate statements about rates into differential equations, interpret slope fields, and find particular solutions.",
     "quizzes": [
       {
         "id": "calcab-7-practice",
@@ -203,7 +203,7 @@
       "title": "Modeling Situations with Differential Equations",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "An equation that does not tell you where something is, but only how it is changing."
+      "summary": "How to write a differential equation that models a described relationship."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -234,10 +234,10 @@
     "title": "Reasoning Using Slope Fields",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Drop a cork in a river and watch where it goes. A slope field is the river."
+    "summary": "How to use a slope field to describe and sketch solution curves."
   },
   "framework": null,
-  "contentRevision": "65d0a0e61f9a7398",
+  "contentRevision": "4efb01d34d601516",
   "questions": [
     {
       "id": "calcab-7-4-q01",
@@ -258,7 +258,7 @@
         "The curve follows the segment.",
         "Each segment is a small piece of the tangent line to the solution curve through that point.",
         "At a minimum of a smooth curve, the slope is zero.",
-        "A solution goes on in both directions as long as it is defined."
+        "A solution continues in both directions as long as it is defined."
       ],
       "nearMissIndex": 0,
       "distinguisher": "A segment shows the direction of the curve.",
@@ -854,7 +854,7 @@
         "It falls toward 0.",
         "It grows without bound.",
         "It rises toward 5.",
-        "It stays at 1."
+        "It remains at 1."
       ],
       "correctAnswer": 2,
       "explanation": "Between 0 and 5, y(5 − y) is positive, so the solution rises. It cannot cross the equilibrium at y = 5.",
@@ -865,7 +865,7 @@
         "The slope at y = 1 is not zero."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Find the constant solutions first. Then look at the sign of the slope between them.",
+      "distinguisher": "Find the constant solutions first. Then examine the sign of the slope between them.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -887,12 +887,12 @@
         "y = √(25 − x²)"
       ],
       "correctAnswer": 3,
-      "explanation": "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half.",
+      "explanation": "The distance from the origin to (3, 4) is 5. Therefore, the circle is x² + y² = 25, and y > 0 gives the upper half.",
       "choiceExplanations": [
         "At x = 3, this is not even defined.",
         "This is a lower half, and it passes through (3, −4).",
         "At x = 3, this gives 16.",
-        "The distance from the origin to (3, 4) is 5. So the circle is x² + y² = 25, and y > 0 gives the upper half."
+        "The distance from the origin to (3, 4) is 5. Therefore, the circle is x² + y² = 25, and y > 0 gives the upper half."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What is the radius of the circle through (3, 4)?",
@@ -980,7 +980,7 @@
       "explanation": "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
       "choiceExplanations": [
         "The slope is 1 · 2 = 2, so the estimate is 2 + 2(0.1) = 2.2. y″ = y + x(dy/dx) = 2 + 2 = 4 > 0, so the curve is above its tangent line.",
-        "The slope at (1, 2) is 2 and not 0.2.",
+        "The slope at (1, 2) is 2 rather than 0.2.",
         "Multiply the slope by the change in x, which is 0.1.",
         "The curve is concave up near x = 1, so the tangent line is below it."
       ],

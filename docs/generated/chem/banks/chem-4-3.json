@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Chemical Reactions",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Write what happens when substances react, count the particles, and find out how much you can make.",
+    "description": "Represent chemical reactions with balanced equations, and use stoichiometry to calculate the amounts of reactants and products.",
     "quizzes": [
       {
         "id": "chem-4-practice",
@@ -193,7 +193,7 @@
       "title": "Introduction for Reactions",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How to tell from what you see whether a new substance has formed."
+      "summary": "How to use observations as evidence that a new substance has formed."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -224,10 +224,10 @@
     "title": "Representations of Reactions",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How to draw a reaction with particles, and how to read such a drawing."
+    "summary": "How to represent reactions with particulate diagrams, and how to interpret them."
   },
   "framework": null,
-  "contentRevision": "7603fbb4aefb6cf3",
+  "contentRevision": "62acb5fc00c9854e",
   "questions": [
     {
       "id": "chem-4-3-q01",
@@ -238,7 +238,7 @@
       "prompt": "In particle diagrams of a reaction in a closed container, what must be the same before and after the reaction?",
       "choices": [
         "The number of molecules",
-        "The kinds of molecules",
+        "The types of molecules",
         "The number of atoms of each element",
         "The distance between the particles"
       ],
@@ -251,7 +251,7 @@
         "This can change, for example if a solid forms."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Count atoms and not molecules.",
+      "distinguisher": "Count atoms rather than molecules.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -277,7 +277,7 @@
       "choiceExplanations": [
         "H₂ and H₂O have the same coefficient, so 6 H₂ make 6 H₂O.",
         "This is the number of O₂ molecules that are used.",
-        "The ratio of H₂ to H₂O is 2 to 2 and not 1 to 2.",
+        "The ratio of H₂ to H₂O is 2 to 2 rather than 1 to 2.",
         "This is the coefficient. The actual number depends on how much reacts."
       ],
       "nearMissIndex": 1,
@@ -333,15 +333,15 @@
         "Neither, because the numbers of atoms are equal in both boxes"
       ],
       "correctAnswer": 1,
-      "explanation": "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
+      "explanation": "One O₂ is left in the After box, and no H₂ is left. Therefore, there was more O₂ than the reaction needed.",
       "choiceExplanations": [
         "There were 4 H₂, but all of them were used.",
-        "One O₂ is left in the After box, and no H₂ is left. So there was more O₂ than the reaction needed.",
+        "One O₂ is left in the After box, and no H₂ is left. Therefore, there was more O₂ than the reaction needed.",
         "A product is not a reactant in excess.",
         "This is always true. It does not tell which reactant is left."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at what is left at the end and not at which one there was more of at the start.",
+      "distinguisher": "Consider what is left at the end rather than which one was more abundant at the start.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -379,7 +379,7 @@
         "6 H₂ ÷ 3 = 2, so the reaction happens twice. It makes 4 NH₃, uses 2 N₂, and leaves 2 N₂."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Always include the reactant that is left over.",
+      "distinguisher": "Always include the reactant that remains.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -433,7 +433,7 @@
       "correctAnswer": 2,
       "explanation": "The precipitate is a solid of Ag⁺ and Cl⁻ ions. The spectator ions remain dissolved and apart.",
       "choiceExplanations": [
-        "NaNO₃ is soluble, so its ions stay in the solution.",
+        "NaNO₃ is soluble, so its ions remain in the solution.",
         "This shows no solid.",
         "The precipitate is a solid of Ag⁺ and Cl⁻ ions. The spectator ions remain dissolved and apart.",
         "AgCl is an ionic solid, and NaNO₃ is present as ions."
@@ -453,18 +453,18 @@
       "concept": "reading-a-diagram",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A student draws 3 CH₄ and 4 O₂ in a “before” box and 3 CO₂ and 6 H₂O in an “after” box, for CH₄ + 2O₂ → CO₂ + 2H₂O. What is wrong with the drawing?",
+      "prompt": "A student draws 3 CH₄ and 4 O₂ in a “before” box and 3 CO₂ and 6 H₂O in an “after” box, for CH₄ + 2O₂ → CO₂ + 2H₂O. What is the error in the drawing?",
       "choices": [
         "Carbon is not conserved, because CH₄ was in excess.",
         "Oxygen is not conserved, because 4 O₂ can react with only 2 CH₄.",
         "Hydrogen is not conserved, because water has fewer H atoms than CH₄ does.",
-        "Nothing is wrong, because the numbers match the coefficients of the equation."
+        "There is no error, because the numbers match the coefficients of the equation."
       ],
       "correctAnswer": 1,
-      "explanation": "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ left over, with 8 O atoms in each box.",
+      "explanation": "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ remaining, with 8 O atoms in each box.",
       "choiceExplanations": [
         "There are 3 C atoms in each box.",
-        "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ left over, with 8 O atoms in each box.",
+        "The correct “after” box has 2 CO₂, 4 H₂O, and 1 CH₄ remaining, with 8 O atoms in each box.",
         "There are 12 H atoms in each box.",
         "The “after” box has 12 O atoms, but the “before” box has only 8."
       ],

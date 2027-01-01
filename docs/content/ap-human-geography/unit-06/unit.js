@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–17%",
   status: "ready",
   description:
-    "Why cities stand where they do, how they are arranged inside, and what happens to people when they change.",
+    "Examine the location and internal structure of cities, and evaluate the effects of urban change on residents.",
   quizzes: [
     {
       id: "hug-6-practice",

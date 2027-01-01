@@ -128,7 +128,7 @@ export const bank = {
       choiceExplanations: [
         "The war's atrocities spurred efforts to define universal rights.",
         "The Cold War was beginning in 1948.",
-        "That took place in the 1880s.",
+        "That occurred in the 1880s.",
         "That began in 1517.",
       ],
       nearMissIndex: 1,

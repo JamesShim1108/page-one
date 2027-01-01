@@ -6,7 +6,7 @@ import { frq, table } from "../kit.js";
 export const writingQuizzes = [
   frq(5, 1, {
     title: "Who shows up?",
-    headline: "Read real census data on voting, and connect it with policy.",
+    headline: "Interpret census data on voting, and relate it to policy.",
     kind: "Quantitative Analysis",
     prompt:
       "The table shows the percent of adult citizens in each age group who told the Census Bureau that they voted in November 2024.",
@@ -36,7 +36,7 @@ export const writingQuizzes = [
         points: [
           [
             "Describe a pattern",
-            "Earn the point for saying that the share who voted rises with age, with support from the table.",
+            "Earn the point for stating that the share who voted rises with age, with support from the table.",
           ],
         ],
         answer:
@@ -53,7 +53,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "In most states, people have to register again after they move to a new address. Young adults move often, for college and for work, and may miss the deadline. Older adults have usually lived in one place for years and are already registered. So the same rule keeps more young people from voting.",
+          "In most states, people have to register again after they move to a new address. Young adults move often, for college and for work, and may miss the deadline. Older adults have usually lived in one place for years and are already registered. Therefore, the same rule keeps more young people from voting.",
         review: ["5.2", "rules", "State rules"],
       },
       {
@@ -73,9 +73,9 @@ export const writingQuizzes = [
     alternate:
       "In (c), you could use the time that voting takes. Many young workers have jobs with changing hours and cannot leave to stand in line, while most people over 65 are retired.",
     errors: [
-      "Saying in (b) that more old people voted. The table shows shares of each group, and not numbers of people.",
+      "Stating in (b) that more older adults voted. The table shows shares of each group, and not numbers of people.",
       "Giving a reason in (c) that is not structural, such as that young people do not care. The question asks for a barrier.",
-      "Leaving out the link to reelection in (d). Say why the votes matter to a member of Congress.",
+      "Omitting the link to reelection in (d). Explain why the votes matter to a member of Congress.",
       "Explaining in (d) why young people do not vote. That is part (c).",
     ],
   }),
@@ -84,7 +84,7 @@ export const writingQuizzes = [
     headline: "Compare an earlier case about corporate speech with Citizens United.",
     kind: "SCOTUS Comparison",
     prompt:
-      "Massachusetts had a law that barred banks and other corporations from spending money to influence the vote on most ballot questions. In 1976, voters were to decide whether the state could adopt a new kind of income tax. The First National Bank of Boston wanted to pay for ads against it. The state’s attorney general said that he would enforce the law, and the bank sued. In First National Bank of Boston v. Bellotti (1978), the Supreme Court ruled 5 to 4 for the bank. The majority said that the value of speech in informing the public does not depend on who the speaker is.",
+      "Massachusetts had a law that barred banks and other corporations from spending money to influence the vote on most ballot questions. In 1976, voters were to decide whether the state could adopt a new type of income tax. The First National Bank of Boston wanted to pay for ads against it. The state’s attorney general said that he would enforce the law, and the bank sued. In First National Bank of Boston v. Bellotti (1978), the Supreme Court ruled 5 to 4 for the bank. The majority said that the value of speech in informing the public does not depend on who the speaker is.",
     parts: [
       {
         id: "a",
@@ -139,20 +139,20 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (c), you could say that Congress could propose an amendment that allows limits on spending. It would need two-thirds of both houses and three-fourths of the states.",
+      "In (c), you could state that Congress could propose an amendment that allows limits on spending. It would need two-thirds of both houses and three-fourths of the states.",
     errors: [
       "Writing only “the First Amendment” in (a). Name the clause: free speech.",
-      "Saying that Citizens United lets corporations give unlimited money to candidates. It is about independent spending.",
-      "Leaving out the difference between a ballot question and a race between candidates, if you use it. It is a fair point, but it does not explain why the rulings were alike.",
-      "Saying in (c) that Congress can overturn the ruling with an ordinary law.",
+      "Stating that Citizens United lets corporations give unlimited money to candidates. It is about independent spending.",
+      "Omitting the difference between a ballot question and a race between candidates, if you use it. It is a fair point, but it does not explain why the rulings were alike.",
+      "Stating in (c) that Congress can overturn the ruling with an ordinary law.",
     ],
   }),
   frq(5, 3, {
     title: "Water in the valley",
-    headline: "Find the iron triangle, and explain what could break it.",
+    headline: "Identify the iron triangle, and explain what could weaken it.",
     kind: "Concept Application",
     prompt:
-      "This scenario is made up for practice. For twenty years, a House subcommittee has given steady funds to a federal agency that supplies cheap water to farms in a dry valley. The Valley Growers Association meets with the agency each month and gives money to the campaigns of the subcommittee’s members. This year, reporters show that nearby towns are running out of water. Scientists, town mayors, and environmental groups call for change, and the story is on the national news for weeks.",
+      "This scenario is hypothetical. For twenty years, a House subcommittee has given steady funds to a federal agency that supplies cheap water to farms in a dry valley. The Valley Growers Association meets with the agency each month and gives money to the campaigns of the subcommittee’s members. This year, reporters show that nearby towns are running out of water. Scientists, town mayors, and environmental groups call for change, and the story is on the national news for weeks.",
     parts: [
       {
         id: "a",
@@ -197,15 +197,16 @@ export const writingQuizzes = [
     alternate:
       "In (b), you could stress the watchdog role: the reporters found a harm that officials had not made public.",
     errors: [
-      "Naming an iron triangle in (a) without saying what each partner gains.",
-      "Saying in (b) that the media make the policy. They inform and press those who do.",
-      "Saying in (c) that the growers have more members. The scenario does not say so.",
+      "Naming an iron triangle in (a) without stating what each partner gains.",
+      "Stating in (b) that the media make the policy. They inform and press those who do.",
+      "Stating in (c) that the growers have more members. The scenario does not say so.",
       "Calling the new alliance of mayors and scientists an iron triangle. It is closer to an issue network.",
     ],
   }),
   frq(5, 4, {
     title: "Do interest groups help democracy?",
-    headline: "Defend a claim with a foundational document and what you know of groups.",
+    headline:
+      "Defend a claim with a foundational document and knowledge of interest groups.",
     kind: "Argument Essay",
     prompt:
       "Develop an argument about whether interest groups strengthen or weaken representative democracy in the United States. Use at least one piece of evidence from one of these documents: Federalist No. 10, Letter from a Birmingham Jail, or the First Amendment to the Constitution. Use a second piece of evidence from another of these documents or from your knowledge of the course.",
@@ -275,7 +276,7 @@ export const writingQuizzes = [
       "You could argue the other side: that groups weaken democracy because resources are unequal and free riders keep large groups weak. Citizens United and the iron triangle would be good evidence, and Madison’s own warning about factions would serve as the document.",
     errors: [
       "Writing “interest groups have good and bad effects.” This does not take a position.",
-      "Using Madison only to say that factions exist. Say what he expected to happen when there are many.",
+      "Using Madison only to say that factions exist. Explain what he expected to happen when there are many.",
       "Describing King’s letter without linking it to organized groups.",
       "Naming the opposing view and stopping. Answer it.",
     ],

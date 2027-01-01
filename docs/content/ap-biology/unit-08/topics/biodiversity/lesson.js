@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.6", {
-  summary:
-    "Some species can disappear and hardly be missed. Others take the whole community with them.",
+  summary: "How biodiversity and keystone species affect the stability of ecosystems.",
   minutes: 7,
   learningGoals: [
     "8.6.A Describe the relationship between ecosystem diversity and its resilience to changes in the environment.",
@@ -18,7 +17,7 @@ export const lesson = build("8.6", {
       "Many ways to get by",
       [
         table(
-          "A drought in one field (made up for practice)",
+          "A drought in one field (hypothetical data)",
           ["Species planted", "Biomass lost"],
           [
             ["1", "78%"],

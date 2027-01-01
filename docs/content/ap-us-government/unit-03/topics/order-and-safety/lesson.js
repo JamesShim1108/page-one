@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
   summary:
-    "How far can the government go to keep people safe? The Court keeps moving the line.",
+    "How the Supreme Court has balanced individual freedom against public order and safety.",
   minutes: 6,
   learningGoals: [
     "3.6.A Explain how the Supreme Court has attempted to balance claims of individual freedom with laws and enforcement procedures that promote public order and safety.",

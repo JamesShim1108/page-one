@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.5", {
-  summary:
-    "A reliable method for drawing Lewis diagrams, with the exceptions that matter.",
+  summary: "How to draw Lewis diagrams systematically, including the common exceptions.",
   minutes: 11,
   learningGoals: ["2.5.A Represent a molecule with a Lewis diagram."],
   bigIdea:

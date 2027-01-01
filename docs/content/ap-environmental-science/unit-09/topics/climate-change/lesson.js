@@ -2,7 +2,7 @@ import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("9.5", {
   summary:
-    "Bubbles in old ice hold samples of old air. They show how closely carbon dioxide and temperature move together.",
+    "The evidence for climate change, and its effects on ecosystems and human populations.",
   minutes: 9,
   learningGoals: [
     "STB-4.F Explain how changes in climate, both short- and long-term, impact ecosystems.",

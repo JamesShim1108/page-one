@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.15", {
-  summary:
-    "Find what you would expect, measure how far off the table is, and draw your conclusion.",
+  summary: "How to calculate a chi-square statistic and draw a conclusion from the test.",
   minutes: 9,
   learningGoals: [
     "3.15.A Calculate the expected counts for a two-way table.",
@@ -20,7 +19,7 @@ export const lesson = build("3.15", {
       [
         "A researcher takes random samples of 100 students from each of two colleges and asks how they mainly get their news.",
         table(
-          "Observed counts (made up for practice)",
+          "Observed counts (hypothetical data)",
           ["College", "Social media", "Television", "Websites", "Total"],
           [
             ["East", "40", "30", "30", "100"],

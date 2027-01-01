@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.5", {
-  summary:
-    "Walk along the slope field with your eyes closed, and open them every few steps to check the direction.",
+  summary: "How to approximate solutions of differential equations with Euler’s method.",
   minutes: 9,
   learningGoals: [
     "FUN-7.C Estimate solutions to differential equations (Euler’s method).",

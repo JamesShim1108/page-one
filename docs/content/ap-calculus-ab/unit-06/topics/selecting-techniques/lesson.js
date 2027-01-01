@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.14", {
-  summary: "A short list of questions to ask before you start an integral.",
+  summary: "How to select an appropriate technique of integration.",
   minutes: 10,
   learningGoals: [
     "FUN-6.D.a Determine indefinite integrals that require substitution or rearrangement into equivalent forms.",

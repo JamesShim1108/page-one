@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy Resources and Consumption",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Compare the sources of our energy: how each one works, what it costs the environment, and how to do the math.",
+    "description": "Compare energy sources by how they operate, their environmental costs, and the calculations used to evaluate them.",
     "quizzes": [
       {
         "id": "apes-6-practice",
@@ -221,7 +221,7 @@
       "title": "Renewable and Nonrenewable Resources",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+      "summary": "How renewable and nonrenewable energy sources differ."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Renewable and Nonrenewable Resources",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Coal took hundreds of millions of years to form. A power plant can burn a trainload in a day."
+    "summary": "How renewable and nonrenewable energy sources differ."
   },
   "framework": null,
-  "contentRevision": "65f6f5d6594bf59d",
+  "contentRevision": "6cef6a04b837f11e",
   "questions": [
     {
       "id": "apes-6-1-q01",
@@ -279,7 +279,7 @@
         "This describes solar energy, which is renewable."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think about supply and not about pollution.",
+      "distinguisher": "Think about supply rather than about pollution.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -309,7 +309,7 @@
         "Wind, sunlight, and heat from the Earth are refilled naturally."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for a source in each list that is mined or pumped.",
+      "distinguisher": "Identify a source in each list that is mined or pumped.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -331,11 +331,11 @@
         "Its power plants wear out after some years."
       ],
       "correctAnswer": 0,
-      "explanation": "“Renewable” is about the supply of the source and not about its emissions.",
+      "explanation": "“Renewable” is about the supply of the source rather than about its emissions.",
       "choiceExplanations": [
-        "“Renewable” is about the supply of the source and not about its emissions.",
+        "“Renewable” is about the supply of the source rather than about its emissions.",
         "Geothermal plants do too, and they are renewable.",
-        "This has nothing to do with being renewable.",
+        "This is unrelated to being renewable.",
         "All power plants do."
       ],
       "nearMissIndex": 3,
@@ -363,7 +363,7 @@
       "correctAnswer": 2,
       "explanation": "Wood is refilled only if the harvest is no larger than the growth.",
       "choiceExplanations": [
-        "The kind of fire does not matter.",
+        "The type of fire does not matter.",
         "Drying wood helps it to burn well.",
         "Wood is refilled only if the harvest is no larger than the growth.",
         "The user does not matter."
@@ -393,7 +393,7 @@
       "correctAnswer": 3,
       "explanation": "Wind 17% + hydroelectric 7% + solar 4% = 28%.",
       "choiceExplanations": [
-        "This leaves out hydroelectric power.",
+        "This omits hydroelectric power.",
         "This is the nonrenewable share.",
         "This counts nuclear power, which is nonrenewable.",
         "Wind 17% + hydroelectric 7% + solar 4% = 28%."
@@ -449,7 +449,7 @@
       "concept": "two",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement about the table is correct?",
+      "prompt": "Which of the following statements about the table is correct?",
       "choices": [
         "Most of the electricity comes from coal.",
         "Half of the electricity comes from fossil fuels.",
@@ -531,7 +531,7 @@
         "This is reversed."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Which supply gets smaller when people use more?",
+      "distinguisher": "Which supply becomes smaller when people use more?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -545,7 +545,7 @@
       "concept": "care",
       "difficulty": "hard",
       "skill": "environmental-solutions",
-      "prompt": "A country plans to replace all of its coal plants with nuclear plants. Which claim about the plan is accurate?",
+      "prompt": "A country plans to replace all of its coal plants with nuclear plants. Which of the following claims about the plan is accurate?",
       "choices": [
         "It would cut carbon emissions.",
         "It would end thermal pollution in rivers.",
@@ -558,7 +558,7 @@
         "Nuclear power is low in carbon and nonrenewable. Both halves matter.",
         "Nuclear plants also release warm water.",
         "Uranium is not renewable.",
-        "Uranium has to be mined."
+        "Uranium must be mined."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Check each claim against what you know about uranium.",

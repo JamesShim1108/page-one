@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort } from "../../../kit.js";
 
 export const lesson = build("7.2", {
-  summary:
-    "Pull a pendulum twice as far to the side, and it still takes the same time to swing.",
+  summary: "How to calculate the period and frequency of a spring system and a pendulum.",
   minutes: 7,
   learningGoals: ["7.2.A Describe the frequency and period of an object in SHM."],
   bigIdea:

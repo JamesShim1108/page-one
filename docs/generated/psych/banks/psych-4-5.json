@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Social Psychology and Personality",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "See how other people change what we think and do, what makes each person different, and what drives and moves us.",
+    "description": "Examine social influence, theories of personality, motivation, and emotion.",
     "quizzes": [
       {
         "id": "psych-4-practice",
@@ -197,7 +197,7 @@
       "title": "Attribution Theory and Person Perception",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "How we explain what people do, and why our explanations are often unfair."
+      "summary": "How people explain behavior, and how biases affect their attributions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Social-Cognitive and Trait Theories of Personality",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "How thoughts and situations shape personality, and how psychologists measure traits."
+    "summary": "How social-cognitive and trait theories explain personality, and how personality is assessed."
   },
   "framework": null,
-  "contentRevision": "771eec797a4840b8",
+  "contentRevision": "1d8ce2bfdc54d6fc",
   "questions": [
     {
       "id": "psych-4-5-q01",
@@ -241,9 +241,9 @@
       "correctAnswer": 3,
       "explanation": "She believes that she can succeed at a certain task.",
       "choiceExplanations": [
-        "This is a judgment of overall worth and not of one task.",
-        "This is about being kind and cooperative.",
-        "This is about how thoughts, behavior, and environment affect each other.",
+        "This is a judgment of overall worth rather than of one task.",
+        "This concerns being kind and cooperative.",
+        "This concerns how thoughts, behavior, and environment affect each other.",
         "She believes that she can succeed at a certain task."
       ],
       "nearMissIndex": 0,
@@ -271,10 +271,10 @@
       "correctAnswer": 1,
       "explanation": "She is organized and dependable.",
       "choiceExplanations": [
-        "This is about curiosity and new ideas.",
+        "This concerns curiosity and new ideas.",
         "She is organized and dependable.",
-        "This is about energy around other people.",
-        "This is about being calm and secure."
+        "This concerns energy around other people.",
+        "This concerns being calm and secure."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Conscientious people do what they said they would do.",
@@ -307,7 +307,7 @@
         "This shows a stable trait."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for influence that comes back to where it started.",
+      "distinguisher": "Identify influence that comes back to where it started.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -321,7 +321,7 @@
       "concept": "big-five",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "A psychologist uses factor analysis on answers to a questionnaire. Based on the table, which conclusion fits best?",
+      "prompt": "A psychologist uses factor analysis on answers to a questionnaire. Based on the table, which of the following conclusions fits best?",
       "choices": [
         "All four items measure one trait.",
         "Each item measures a different trait.",
@@ -392,7 +392,7 @@
         "Self-concept is how a person sees himself or herself.",
         "He is not saying that he can succeed at a task.",
         "He is not saying who controls what happens to him.",
-        "This is a push to grow and not a description."
+        "This is a push to grow rather than a description."
       ],
       "nearMissIndex": 1,
       "distinguisher": "It answers the question “Who am I?”",
@@ -439,7 +439,7 @@
       "concept": "reciprocal",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "A shy teenager avoids parties. As a result, she gets little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
+      "prompt": "A shy teenager avoids parties. As a result, she has little practice in talking with new people, and she feels even less sure of herself. Which theory best explains this cycle?",
       "choices": [
         "Trait theory",
         "Psychodynamic theory",
@@ -452,7 +452,7 @@
         "It would describe her as low in extraversion, but it would not explain a cycle.",
         "It would look for an unconscious conflict.",
         "Her thoughts, her behavior, and her environment keep influencing each other.",
-        "It would look at whether she is accepted without conditions."
+        "It would examine whether she is accepted without conditions."
       ],
       "nearMissIndex": 0,
       "distinguisher": "A cycle with thoughts, actions, and surroundings points to reciprocal determinism.",
@@ -469,7 +469,7 @@
       "concept": "big-five",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "In a study, extraversion scores at age 20 and at age 50 have a correlation of +0.60. Which statement is best supported?",
+      "prompt": "In a study, extraversion scores at age 20 and at age 50 have a correlation of +0.60. Which of the following statements is best supported?",
       "choices": [
         "A person’s level of extraversion does not change at all after age 20.",
         "People who were more extraverted at 20 tended to be so at 50.",
@@ -499,7 +499,7 @@
       "concept": "the-self",
       "difficulty": "hard",
       "skill": "research-methods",
-      "prompt": "A researcher wants to raise self-efficacy for math. Students are randomly assigned to solve either problems that slowly get harder or problems that are very hard from the start. What should she measure to test her idea most directly?",
+      "prompt": "A researcher wants to raise self-efficacy for math. Students are randomly assigned to solve either problems that slowly become harder or problems that are very difficult from the start. What should she measure to test her idea most directly?",
       "choices": [
         "How much the students like themselves as people",
         "How sure the students are that they can solve new math problems",

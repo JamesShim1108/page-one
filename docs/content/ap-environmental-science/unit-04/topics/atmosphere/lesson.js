@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary: "What air is made of, and how temperature divides the atmosphere into layers.",
+  summary: "The composition of the atmosphere, and how temperature defines its layers.",
   minutes: 8,
   learningGoals: [
     "ERT-4.D Describe the structure and composition of the Earth’s atmosphere.",

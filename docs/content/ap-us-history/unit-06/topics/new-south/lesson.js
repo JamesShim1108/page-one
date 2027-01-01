@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.4", {
   summary:
-    "Boosters promised a South of factories and progress. Most Southerners still picked cotton on someone else’s land, and Jim Crow became law.",
+    "How the “New South” remained largely agricultural, and how segregation became law.",
   minutes: 10,
   goals: [
     "Explain what the “New South” was supposed to be, and how far it went.",

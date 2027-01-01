@@ -43,17 +43,17 @@ export const bank = build("3.1", [
       ],
       [
         "The estimates do not vary from one sample to another.",
-        "This is about variability, and it is never quite true.",
+        "This concerns variability, and it is never quite true.",
       ],
       [
         "The person who collects the data has no opinion about the result.",
-        "In statistics, bias is about the method and not about opinions.",
+        "In statistics, bias concerns the method rather than opinions.",
       ],
       ["Its sampling distribution is centered at the parameter.", null],
     ],
     "A",
     "On average, it is neither too high nor too low.",
-    "Think of the center of many estimates.",
+    "Consider the center of many estimates.",
   ),
   question(
     "bias-variability",
@@ -113,7 +113,7 @@ export const bank = build("3.1", [
     ],
     "D",
     "They are close together, near 51, but far from 40.",
-    "Look for numbers that agree with each other and are wrong.",
+    "Identify numbers that agree with each other and are incorrect.",
   ),
   question(
     "bias-variability",
@@ -140,7 +140,7 @@ export const bank = build("3.1", [
     ],
     "A",
     "Both methods are unbiased. The larger sample is closer on average but not in every case.",
-    "Judge a method by many samples and not by one.",
+    "Judge a method by many samples rather than by one.",
   ),
   question(
     "statistic-parameter",
@@ -156,11 +156,11 @@ export const bank = build("3.1", [
       ["The sample is large enough to be normal.", "Size and shape are not the reason."],
       [
         "The 61% is an unbiased estimate of the proportion at all companies.",
-        "It says nothing about other companies.",
+        "It does not address other companies.",
       ],
     ],
     "D",
-    "A census measures the whole population, so nothing has to be estimated.",
-    "Who was left out of the survey?",
+    "A census measures the entire population, so nothing must be estimated.",
+    "Who was excluded from the survey?",
   ),
 ]);

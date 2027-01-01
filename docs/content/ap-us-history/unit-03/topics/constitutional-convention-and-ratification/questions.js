@@ -29,7 +29,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Large states favored representation by population, and small states favored equal representation for each state.",
-    d: "The reversed-plans choice is close because it uses the same terms, but it swaps which plan supported which kind of representation.",
+    d: "The “reversed-plans” choice is plausible because it uses the same terms, but it interchanges which plan supported which type of representation.",
   },
   {
     id: "q02",
@@ -55,7 +55,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The compromise gave large states representation by population in the House and small states equal votes in the Senate.",
-    d: "The reversed-houses choice is close because it names the same features, but it swaps the two houses.",
+    d: "The “reversed-houses” choice is plausible because it names the same features, but it interchanges the two houses.",
   },
   {
     id: "q03",
@@ -81,7 +81,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The compromise increased the representation of the slave states in Congress and in the Electoral College by counting part of the enslaved population.",
-    d: "The full-count choice is close because the South had wanted a full count, but the compromise was three-fifths.",
+    d: "The “full-count” choice is plausible because the South had wanted a full count, but the compromise was three-fifths.",
   },
   {
     id: "q04",
@@ -107,7 +107,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The delegates compromised by delaying any federal prohibition of the international slave trade until 1808.",
-    d: "The immediate-ban choice is close because some delegates opposed the trade, but the delay was part of the compromise.",
+    d: "The “immediate-ban” choice is plausible because some delegates opposed the trade, but the delay was part of the compromise.",
   },
   {
     id: "q05",
@@ -134,7 +134,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Deep South delegates made clear that they would not accept a plan that threatened slavery, and the others chose compromise over failure.",
-    d: "The delegates-owned-slaves choice is close because many delegates did, but the compromise was driven by the need to form a union.",
+    d: "The “delegates-owned-slaves” choice is plausible because many delegates did, but the compromise was driven by the need to form a union.",
   },
   {
     id: "q06",
@@ -155,12 +155,12 @@ export const bank = topicBank("3.8", [
         "Federalists did not insist on a bill of rights before ratification.",
       ],
       [
-        "republics work best in small communities where representatives stay close to the people they serve",
+        "republics work best in small communities where representatives remain close to the people they serve",
         "This describes the Anti-Federalist view.",
       ],
     ],
     why: "Federalists argued, as in the Federalist Papers, that a stronger government was needed and that dividing power would protect liberty.",
-    d: "The bill-of-rights choice is close because the Bill of Rights became part of the deal, but Federalists first resisted adding one.",
+    d: "The “bill-of-rights” choice is plausible because the Bill of Rights became part of the deal, but Federalists first resisted adding one.",
   },
   {
     id: "q07",
@@ -175,7 +175,7 @@ export const bank = topicBank("3.8", [
     wrong: [
       [
         "The Constitution gave too much power to the states and left the national government unable to tax",
-        "This was a complaint about the Articles and not the Constitution.",
+        "This was a complaint about the Articles rather than the Constitution.",
       ],
       [
         "The Constitution made Congress a single house with one vote for each state, as the Articles had done",
@@ -187,7 +187,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Anti-Federalists, such as Patrick Henry and George Mason, feared a distant government and wanted explicit protections for individual rights.",
-    d: "The too-much-state-power choice is close because it concerns the balance of power, but that was the Federalist complaint about the Articles.",
+    d: "The “too-much-state-power” choice is plausible because it concerns the balance of power, but that was the Federalist complaint about the Articles.",
   },
   {
     id: "q08",
@@ -214,7 +214,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Anti-Federalist opposition and the lack of a bill of rights threatened ratification, and Federalists agreed to add one.",
-    d: "The Convention choice is close because many delegates wanted a bill of rights, but the Convention did not include one.",
+    d: "The “Convention” choice is plausible because many delegates wanted a bill of rights, but the Convention did not include one.",
   },
   {
     id: "t01",
@@ -240,7 +240,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The excerpt is from the Federalist Papers, a series of essays that argued for ratification of the Constitution.",
-    d: "The opponent choice is close because the author discusses dangers to liberty, but the author argues that the Constitution will address them.",
+    d: "The “opponent” choice is plausible because the author discusses dangers to liberty, but the author argues that the Constitution will address them.",
     stim: excerpts.federalistTen,
   },
   {
@@ -268,7 +268,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "The author argues that a greater variety of interests makes it less likely that a majority will share a common motive to invade others' rights.",
-    d: "The forbid-parties choice is close because it addresses faction, but the author relies on variety and not prohibition.",
+    d: "The “forbid-parties” choice is plausible because it addresses faction, but the author relies on variety rather than prohibition.",
     stim: excerpts.federalistTen,
   },
   {
@@ -296,7 +296,7 @@ export const bank = topicBank("3.8", [
       ],
     ],
     why: "Anti-Federalists argued that a large republic would be too distant from the people, which is the opposite of Madison's argument.",
-    d: "The Federalists choice is close because Federalists argued over amendments, but they supported the argument in the excerpt.",
+    d: "The “Federalists” choice is plausible because Federalists argued over amendments, but they supported the argument in the excerpt.",
     stim: excerpts.federalistTen,
   },
 ]);

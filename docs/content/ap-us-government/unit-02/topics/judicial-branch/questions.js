@@ -79,7 +79,7 @@ export const bank = build("2.8", [
     ],
     "D",
     "A judge who cannot be fired for a ruling is free to follow the law.",
-    "Ask what would make a judge afraid, and what removes that fear.",
+    "Determine what would make a judge afraid, and what removes that fear.",
     hamilton,
   ),
   question(
@@ -103,7 +103,7 @@ export const bank = build("2.8", [
       ],
     ],
     "D",
-    "Limits mean little if nobody can say when they have been crossed. Hamilton thought that this was the job of judges.",
+    "Limits mean little if no one can say when they have been crossed. Hamilton thought that this was the responsibility of judges.",
     "A “limited” constitution says what a government may not do. Who decides when it has done so?",
     hamilton,
   ),
@@ -111,7 +111,7 @@ export const bank = build("2.8", [
     "marbury",
     1,
     "medium",
-    "Which statement about judicial review is correct?",
+    "Which of the following statements about judicial review is correct?",
     [
       [
         "It is listed among the powers of the courts in Article III.",
@@ -150,7 +150,7 @@ export const bank = build("2.8", [
     ],
     "A",
     "Refusing a case is not a ruling on it. It only leaves things as they are.",
-    "Ask who spoke last.",
+    "Determine who spoke last.",
   ),
   question(
     "marbury",
@@ -174,6 +174,6 @@ export const bank = build("2.8", [
     ],
     "C",
     "A critic can say that unelected judges claimed a power that the text does not give them.",
-    "Look for a claim that is both true and useful to a critic.",
+    "Identify a claim that is both true and useful to a critic.",
   ),
 ]);

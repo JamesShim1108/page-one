@@ -116,7 +116,8 @@ export const bank = {
       concept: "containment",
       difficulty: "Core",
       skill: "argumentation",
-      prompt: "Which claim about the origins of the Cold War is most defensible?",
+      prompt:
+        "Which of the following claims about the origins of the Cold War is most defensible?",
       choices: [
         "The Soviet Union alone caused it by occupying Eastern Europe",
         "The Cold War began because of a dispute over colonies in Africa",
@@ -221,7 +222,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "The United States stayed in the UN and used it, rather than leaving.",
+        "The United States remained in the UN and used it, rather than leaving.",
       stimulusId: "truman-inaugural-1949-communism",
       stimulusBlocks: [excerpts.trumanCommunism],
     },
@@ -417,7 +418,7 @@ export const bank = {
       sourceIds: ["ced-topic-8-2"],
       choiceExplanations: [
         "The address mentions the “deadly atom” but offers no technical detail.",
-        "The address states principles and not detailed treaties.",
+        "The address states principles rather than detailed treaties.",
         "Inaugural addresses seek to unite listeners and do not blame them.",
         "An inaugural address speaks to the nation and the world, so it states general commitments such as paying “any price.”",
       ],
@@ -449,7 +450,7 @@ export const bank = {
         "Decolonization changed the Cold War's map but did not create the nuclear balance.",
         "The European Economic Community was an economic project and did not create a balance of terror.",
         "Both superpowers built nuclear arsenals large enough to destroy each other, which made direct war too dangerous.",
-        "The Non-Aligned Movement, founded in 1961, was a response to superpower rivalry and not its cause.",
+        "The Non-Aligned Movement, founded in 1961, was a response to superpower rivalry rather than its cause.",
       ],
       nearMissIndex: 0,
       distinguisher:

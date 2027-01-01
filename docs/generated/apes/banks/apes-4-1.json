@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -193,7 +193,7 @@
       "title": "Plate Tectonics",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "What happens where plates meet, and how to find it on a map."
+      "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -216,10 +216,10 @@
     "title": "Plate Tectonics",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "What happens where plates meet, and how to find it on a map."
+    "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
   },
   "framework": null,
-  "contentRevision": "b3ef8ea92d23a5f0",
+  "contentRevision": "44c04e4a683b9b99",
   "questions": [
     {
       "id": "apes-4-1-q01",
@@ -227,7 +227,7 @@
       "concept": "three-boundaries",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "At which kind of boundary do two plates slide past each other?",
+      "prompt": "At which type of boundary do two plates slide past each other?",
       "choices": [
         "Convergent",
         "Transform",
@@ -295,15 +295,15 @@
         "Volcanic ash that settles on the ground"
       ],
       "correctAnswer": 0,
-      "explanation": "Plates keep moving while the fault is stuck. When it slips, the stored energy is released.",
+      "explanation": "Plates keep moving while the fault is locked. When it slips, the stored energy is released.",
       "choiceExplanations": [
-        "Plates keep moving while the fault is stuck. When it slips, the stored energy is released.",
+        "Plates keep moving while the fault is locked. When it slips, the stored energy is released.",
         "Rain is not what drives the movement of plates.",
         "Weather does not move plates.",
         "Ash is a result of an eruption."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think of energy stored in the rock and let go all at once.",
+      "distinguisher": "Consider energy stored in the rock and let go all at once.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -333,7 +333,7 @@
         "Warm rock is less dense, so this would help it stay up."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Sinking depends on density and not on size.",
+      "distinguisher": "Sinking depends on density rather than on size.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -347,7 +347,7 @@
       "concept": "quakes-and-maps",
       "difficulty": "medium",
       "skill": "visual-representations",
-      "prompt": "A map shows many earthquakes along a line but no volcanoes. Which kind of boundary is most likely there?",
+      "prompt": "A map shows many earthquakes along a line but no volcanoes. Which type of boundary is most likely there?",
       "choices": [
         "Convergent, between an ocean plate and a continent",
         "Divergent, in the middle of an ocean",
@@ -440,7 +440,7 @@
       "concept": "quakes-and-maps",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion about the island chain in the table is best supported?",
+      "prompt": "Which of the following conclusions about the island chain in the table is best supported?",
       "choices": [
         "Each island was formed by a different hot spot.",
         "The islands formed one after another as the plate moved.",
@@ -456,7 +456,7 @@
         "The closest island has the youngest rock."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at how age changes with distance.",
+      "distinguisher": "Consider how age changes with distance.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -516,10 +516,10 @@
         "Transform boundaries do not produce volcanoes.",
         "There is no volcanic ash from a transform boundary.",
         "The hazard is earthquakes. Most deaths come from falling buildings, so stronger building rules save lives.",
-        "Earthquakes here are caused by stress and not by rising hot rock."
+        "Earthquakes here are caused by stress rather than by rising hot rock."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "First name the hazard at this kind of boundary. Then look for a plan that fits it.",
+      "distinguisher": "First name the hazard at this type of boundary. Then look for a plan that fits it.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

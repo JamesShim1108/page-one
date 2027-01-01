@@ -14,7 +14,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "Differentiate πr² with the chain rule: 2πr times dr/dt.",
-    "Ask what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
+    "Determine what the variable of differentiation is. Since r depends on t, a factor of dr/dt appears.",
   ),
   question(
     "words-to-symbols",
@@ -22,9 +22,12 @@ export const bank = build("4.4", [
     "easy",
     "The radius r of a balloon is shrinking at 2 centimeters per second. Which equation says this?",
     [
-      ["r = −2", "This gives a radius and not a rate."],
+      ["r = −2", "This gives a radius rather than a rate."],
       ["dr/dt = 2", "This says that the radius is growing."],
-      ["dt/dr = −2", "The changing quantity goes on top and time goes on the bottom."],
+      [
+        "dt/dr = −2",
+        "The changing quantity belongs in the numerator and time belongs in the denominator.",
+      ],
       ["dr/dt = −2", null],
     ],
     "B",
@@ -38,12 +41,15 @@ export const bank = build("4.4", [
     "If x and y are both functions of t and x² + y² = 25, which equation is true?",
     [
       ["2x · dx/dt + 2y · dy/dt = 0", null],
-      ["2x + 2y · dy/dt = 0", "This would be right for d/dx. Here x also depends on t."],
+      [
+        "2x + 2y · dy/dt = 0",
+        "This would be correct for d/dx. Here x also depends on t.",
+      ],
       ["2x · dx/dt + 2y · dy/dt = 25", "The derivative of the constant 25 is 0."],
       ["2x + 2y = 0", "Both terms need the chain rule."],
     ],
     "B",
-    "Both x and y depend on t, so each term gets its own rate. The constant 25 becomes 0.",
+    "Both x and y depend on t, so each term has its own rate. The constant 25 becomes 0.",
     "With respect to t, x² gives 2x · dx/dt and not only 2x.",
   ),
   question(
@@ -105,7 +111,7 @@ export const bank = build("4.4", [
     [
       ["−4", null],
       ["4", "As the volume grows, the pressure must fall to keep the product at 100."],
-      ["−20", "This leaves out the division by V."],
+      ["−20", "This omits the division by V."],
       ["100", "The derivative of the constant 100 is 0."],
     ],
     "B",
@@ -129,11 +135,11 @@ export const bank = build("4.4", [
       ["Yes, because the radius does not change with time.", null],
       [
         "Yes, because the radius may always be substituted first.",
-        "This would be wrong for a balloon, whose radius changes.",
+        "This would be incorrect for a balloon, whose radius changes.",
       ],
     ],
     "A",
     "The radius is the same at every moment, so it is a constant and can be put in at the start.",
-    "Ask whether the quantity changes. A value that holds for only one moment must wait.",
+    "Determine whether the quantity changes. A value that holds for only one moment must wait.",
   ),
 ]);

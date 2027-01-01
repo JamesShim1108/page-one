@@ -21,7 +21,7 @@ export const bank = topicBank("8.11", [
       ],
     ],
     "In 1966, she helped to found the National Organization for Women.",
-    "The already treated choice is close because some readers said this in reply, but the book says the opposite.",
+    "The “already treated” choice is plausible because some readers said this in reply, but the book says the opposite.",
     { kc: ["KC-8.2.II.A"] },
   ),
   mc(
@@ -36,11 +36,11 @@ export const bank = topicBank("8.11", [
       ["private clubs", "The law did not cover them."],
       [
         "the election of members of Congress and of the president",
-        "It is about education.",
+        "It concerns education.",
       ],
     ],
     "It is best known for its effect on college and high school sports.",
-    "The armed forces choice is close because women’s roles there also changed in the 1970s, but through other decisions.",
+    "The “armed forces” choice is plausible because women’s roles there also changed in the 1970s, but through other decisions.",
     { kc: ["KC-8.2.II.A"] },
   ),
   mc(
@@ -59,7 +59,7 @@ export const bank = topicBank("8.11", [
       ],
     ],
     "It fell three states short of the number that it needed by the deadline in 1982.",
-    "The no state choice is close because it did fall short, but by only a few states.",
+    "The “no state” choice is plausible because it did fall short, but by only a few states.",
     { r: "causation", kc: ["KC-8.2.II.A"] },
   ),
   mc(
@@ -80,15 +80,15 @@ export const bank = topicBank("8.11", [
         "This was Mendez v. Westminster.",
       ],
     ],
-    "Their union asked the whole country to stop buying grapes, and in 1970 the growers signed contracts.",
-    "The separate schools choice is close because it is an important victory for Mexican Americans, but it came twenty years earlier.",
+    "Their union asked the entire country to stop buying grapes, and in 1970 the growers signed contracts.",
+    "The “separate schools” choice is plausible because it is an important victory for Mexican Americans, but it came twenty years earlier.",
     { kc: ["KC-8.2.II.B"] },
   ),
   mc(
     "q05",
     "latino-and-indian",
     "1.B",
-    "The main goal of the American Indian Movement was to",
+    "The primary goal of the American Indian Movement was to",
     0,
     "win respect for treaties and the right of tribes to govern themselves",
     [
@@ -103,7 +103,7 @@ export const bank = topicBank("8.11", [
       ["join the tribes together into one new state", "This was not its goal."],
     ],
     "In 1975, Congress passed a law that gave tribes more control over schools and services.",
-    "The end the reservations choice is close because many activists did live in cities, but they fought against this policy.",
+    "The “end the reservations” choice is plausible because many activists did live in cities, but they fought against this policy.",
     { kc: ["KC-8.2.II.B"] },
   ),
   mc(
@@ -115,14 +115,14 @@ export const bank = topicBank("8.11", [
     "used the power of buyers to put pressure on businesses",
     [
       ["were led by the same person", "Chavez led one, and King led the other."],
-      ["took place in California", "Montgomery is in Alabama."],
+      ["occurred in California", "Montgomery is in Alabama."],
       [
         "were mainly aimed at winning the vote for people who had been kept from the polls",
         "Neither was about voting.",
       ],
     ],
     "One asked people not to ride, and the other asked them not to buy grapes.",
-    "The led by choice is close because the leaders did admire each other, but they led separate movements.",
+    "The “led by” choice is plausible because the leaders did admire each other, but they led separate movements.",
     { r: "comparison", kc: ["KC-8.2.II.B"] },
   ),
   mc(
@@ -144,7 +144,7 @@ export const bank = topicBank("8.11", [
       ],
     ],
     "The first Pride marches were held one year later.",
-    "The first time choice is close because Stonewall is often called the beginning, but it built on earlier work.",
+    "The “first time” choice is plausible because Stonewall is often called the beginning, but it built on earlier work.",
     { kc: ["KC-8.2.II.A"] },
   ),
   mc(
@@ -163,7 +163,7 @@ export const bank = topicBank("8.11", [
       ],
     ],
     "They saw that even groups that spoke of equality left women to make the coffee.",
-    "The Nineteenth Amendment choice is close because it is part of the same long history, but these activists were young in the 1960s.",
+    "The “Nineteenth Amendment” choice is plausible because it is part of the same long history, but these activists were young in the 1960s.",
     { r: "causation", kc: ["KC-8.3.II.B.i"] },
   ),
 ]);

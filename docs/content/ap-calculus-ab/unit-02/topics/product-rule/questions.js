@@ -57,7 +57,7 @@ export const bank = build("2.8", [
     ],
     "A",
     "f′(x) = 1 · eˣ + x · eˣ = eˣ(x + 1).",
-    "After you differentiate x, switch and differentiate eˣ too.",
+    "After you differentiate x, switch and differentiate eˣ as well.",
   ),
   question(
     "the-rule",
@@ -87,7 +87,7 @@ export const bank = build("2.8", [
     ],
     "B",
     "y′ = 2x cos x − (x² + 1) sin x. At x = 0, both terms are 0.",
-    "The question asks for the slope, so evaluate y′ and not y.",
+    "The question asks for the slope, so evaluate y′ rather than y.",
   ),
   question(
     "tables-and-graphs",
@@ -116,7 +116,7 @@ export const bank = build("2.8", [
       ["−3/2", null],
     ],
     "A",
-    "f(2) = 3, f′(2) = 1/2, g(2) = 3, and g′(2) = −1. So (1/2)(3) + (3)(−1) = −3/2.",
+    "f(2) = 3, f′(2) = 1/2, g(2) = 3, and g′(2) = −1. Therefore, (1/2)(3) + (3)(−1) = −3/2.",
     "You need two heights and two slopes from the graph.",
     stimulus(
       graph(

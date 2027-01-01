@@ -2,7 +2,7 @@ import { image, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("3.7", {
   summary:
-    "The Bill of Rights once limited only the national government. One clause, and a century of cases, changed that.",
+    "How selective incorporation applies the Bill of Rights to the states through the Fourteenth Amendment.",
   minutes: 6,
   learningGoals: [
     "3.7.A Explain the implications of the doctrine of selective incorporation.",

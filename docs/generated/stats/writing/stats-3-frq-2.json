@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -241,7 +241,7 @@
       "title": "Estimators",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      "summary": "How to use an estimator, and how to evaluate its bias and variability."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -447,7 +447,7 @@
         "field": "b",
         "label": "(b) Conditions",
         "points": 1,
-        "guidance": "Earn the point for random assignment and for saying that every expected count is 40, which is greater than 5."
+        "guidance": "Earn the point for random assignment and for stating that every expected count is 40, which is greater than 5."
       },
       {
         "id": "c-p1",
@@ -492,7 +492,7 @@
         "guidance": "Earn the point for yes to cause, because of random assignment, but only for people like these volunteers, because they were not a random sample of a larger population."
       }
     ],
-    "modelResponse": "(a) Use a chi-square test for homogeneity. H₀: for people like these volunteers, the proportion who keep the habit is the same for all three treatments. Hₐ: the proportion is not the same for all three.\n\n(b) The expected count is 80 × 120/240 = 40. Volunteers were assigned at random. All six expected counts are 40, and this is greater than 5. The 10% condition is not needed in an experiment.\n\n(c) The app and no-reminder cells each differ from 40 by 8, so each adds 8²/40 = 1.6. The two text cells add 0. χ² = 4(1.6) = 6.4. The degrees of freedom are (3 − 1)(2 − 1) = 2. The p-value is about 0.041.\n\n(d) Because 0.041 is less than 0.05, we reject H₀. There is convincing evidence that the proportion of people like these who keep the habit is not the same for the app, the text, and no reminder.\n\n(e) 0.60 − 0.40 = 0.20, and the standard error is √(0.6 × 0.4/80 + 0.4 × 0.6/80) = 0.077. The interval is 0.20 ± 1.96(0.077), or about (0.048, 0.352). Every plausible difference is greater than 0, so there is convincing evidence that a greater proportion of people like these keep the habit with the app than with no reminder.\n\n(f) Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be put down to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
+    "modelResponse": "(a) Use a chi-square test for homogeneity. H₀: for people like these volunteers, the proportion who keep the habit is the same for all three treatments. Hₐ: the proportion is not the same for all three.\n\n(b) The expected count is 80 × 120/240 = 40. Volunteers were assigned at random. All six expected counts are 40, and this is greater than 5. The 10% condition is not needed in an experiment.\n\n(c) The app and no-reminder cells each differ from 40 by 8, so each adds 8²/40 = 1.6. The two text cells add 0. χ² = 4(1.6) = 6.4. The degrees of freedom are (3 − 1)(2 − 1) = 2. The p-value is about 0.041.\n\n(d) Because 0.041 is less than 0.05, we reject H₀. There is convincing evidence that the proportion of people like these who keep the habit is not the same for the app, the text, and no reminder.\n\n(e) 0.60 − 0.40 = 0.20, and the standard error is √(0.6 × 0.4/80 + 0.4 × 0.6/80) = 0.077. The interval is 0.20 ± 1.96(0.077), or about (0.048, 0.352). Every plausible difference is greater than 0, so there is convincing evidence that a greater proportion of people like these keep the habit with the app than with no reminder.\n\n(f) Yes. The treatments were assigned at random, so the groups should be alike in other ways, and the difference can be attributed to the app. But the volunteers were not a random sample of all adults, so the conclusion applies only to people like them.",
     "alternateModel": "In (a), you may write the hypotheses with symbols: H₀: p₁ = p₂ = p₃, and Hₐ: at least one of them is different. Define each p.",
     "commonErrors": [
       "Calling it a test for independence. The researchers made the groups.",
@@ -503,6 +503,6 @@
     ],
     "title": "Which reminder works?",
     "headline": "Use a chi-square test on an experiment, and then compare two of the groups.",
-    "prompt": "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are made up for practice.)"
+    "prompt": "Researchers want to know if reminders help people to keep a new habit. They assign 240 volunteers at random to three groups of 80: an app, a daily text message, or no reminder. After 8 weeks, they record who has kept the habit. (The data are hypothetical.)"
   }
 }

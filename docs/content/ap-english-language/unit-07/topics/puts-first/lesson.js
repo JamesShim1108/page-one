@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("7.2", {
   summary:
-    "“Ask not what your country can do for you.” Take the most famous sentence of 1961 apart, and see what holds it up.",
+    "How sentence structure emphasizes ideas, examined in Kennedy’s inaugural address.",
   minutes: 9,
   learningGoals: [
     "7.B (STL-1) Explain how writers create, combine, and place independent and dependent clauses to show relationships between and among ideas.",

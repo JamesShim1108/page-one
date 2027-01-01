@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -255,7 +255,7 @@
       "concept": "meaning",
       "difficulty": "easy",
       "skill": "representations",
-      "prompt": "Which statement is the meaning of lim x→5 f(x) = 8?",
+      "prompt": "Which of the following statements is the meaning of lim x→5 f(x) = 8?",
       "choices": [
         "f(5) = 8",
         "As x gets close to 5, f(x) gets close to 8.",
@@ -353,9 +353,9 @@
         "h(2.9) = h(3.1), because the two sides must agree"
       ],
       "correctAnswer": 0,
-      "explanation": "This is what the limit statement says. The point x = 3 itself is left out.",
+      "explanation": "This is what the limit statement says. The point x = 3 itself is excluded.",
       "choiceExplanations": [
-        "This is what the limit statement says. The point x = 3 itself is left out.",
+        "This is what the limit statement says. The point x = 3 itself is excluded.",
         "The limit does not determine the value at x = 3.",
         "The limit can exist even when h(3) is undefined.",
         "Both values are near 10, but they do not have to be equal."
@@ -375,7 +375,7 @@
       "concept": "one-sided-notation",
       "difficulty": "medium",
       "skill": "justification",
-      "prompt": "For a function f, lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 5. Which statement is true?",
+      "prompt": "For a function f, lim x→1⁻ f(x) = 2 and lim x→1⁺ f(x) = 5. Which of the following statements is true?",
       "choices": [
         "lim x→1 f(x) = 3.5",
         "lim x→1 f(x) = 5",
@@ -387,7 +387,7 @@
       "choiceExplanations": [
         "Averaging the two sides does not give a limit.",
         "The right side alone does not determine the two-sided limit.",
-        "The one-sided limits say nothing about f(1).",
+        "The one-sided limits do not address f(1).",
         "The one-sided limits are different, so there is no single value that f(x) approaches."
       ],
       "nearMissIndex": 2,
@@ -415,7 +415,7 @@
       "correctAnswer": 1,
       "explanation": "Near x = 2, but not at it, f(x) = x + 1. Those values approach 3.",
       "choiceExplanations": [
-        "This is f(2), the value at the point and not the limit.",
+        "This is f(2), the value at the point rather than the limit.",
         "Near x = 2, but not at it, f(x) = x + 1. Those values approach 3.",
         "This averages 3 and 9.",
         "Both sides approach the same value, so the limit exists."
@@ -435,7 +435,7 @@
       "concept": "one-sided-notation",
       "difficulty": "hard",
       "skill": "notation",
-      "prompt": "The population of a colony, in thousands, t days after a study begins is P(t). Which statement means “as the time approaches 10 days from below, the population approaches 40 thousand”?",
+      "prompt": "The population of a colony, in thousands, t days after a study begins is P(t). Which of the following statements means “as the time approaches 10 days from below, the population approaches 40 thousand”?",
       "choices": [
         "lim t→40⁻ P(t) = 10",
         "P(10⁻) = 40",
@@ -465,7 +465,7 @@
       "concept": "meaning",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "Functions f and g satisfy f(x) = g(x) for every x except x = 7. If lim x→7 f(x) = 3, which statement must be true?",
+      "prompt": "Functions f and g satisfy f(x) = g(x) for every x except x = 7. If lim x→7 f(x) = 3, which of the following statements must be true?",
       "choices": [
         "lim x→7 g(x) = 3",
         "g(7) = 3",
@@ -473,9 +473,9 @@
         "f(7) = 3"
       ],
       "correctAnswer": 0,
-      "explanation": "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are too.",
+      "explanation": "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are as well.",
       "choiceExplanations": [
-        "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are too.",
+        "A limit uses only inputs near 7 and never 7 itself. Near 7 the two functions are identical, so their limits are as well.",
         "The functions may differ at 7, and a limit gives no information about g(7).",
         "The values at 7 have no effect on either limit.",
         "The limit does not determine f(7)."

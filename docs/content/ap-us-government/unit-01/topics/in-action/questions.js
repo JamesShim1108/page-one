@@ -48,7 +48,7 @@ export const bank = build("1.9", [
       ],
       [
         "States run the science programs of the national government.",
-        "The phrase is about policy and not about science.",
+        "The phrase concerns policy rather than science.",
       ],
       [
         "States have the same policies, so that results can be compared.",
@@ -100,7 +100,7 @@ export const bank = build("1.9", [
     "limits-on-washington",
     1,
     "medium",
-    "Congress passes a health program that states must help to run. Some states carry it out quickly, and others move slowly. What does this show about federalism?",
+    "Congress passes a health program that states must help to run. Some states carry it out quickly, and others move slowly. What does this demonstrate about federalism?",
     [
       ["Results of a national policy can differ from state to state.", null],
       [
@@ -151,10 +151,7 @@ export const bank = build("1.9", [
         "A state builds a new highway with money that it raised itself.",
         "No national policy is slowed here.",
       ],
-      [
-        "Voters in one city elect a new mayor.",
-        "This has nothing to do with national policy.",
-      ],
+      ["Voters in one city elect a new mayor.", "This is unrelated to national policy."],
       [
         "A president gives a speech that supports a bill.",
         "A speech does not show delay.",
@@ -163,13 +160,13 @@ export const bank = build("1.9", [
     ],
     "C",
     "The courts are a second door, and opponents used it to delay the rule.",
-    "Look for a second part of government that stands in the way of the first.",
+    "Identify a second part of government that stands in the way of the first.",
   ),
   question(
     "many-doors",
     5,
     "hard",
-    "Which statement gives the strongest counterargument to the claim that many access points are good for democracy?",
+    "Which of the following statements gives the strongest counterargument to the claim that many access points are good for democracy?",
     [
       [
         "Access points let small groups have a voice in some places.",
@@ -177,7 +174,7 @@ export const bank = build("1.9", [
       ],
       [
         "Access points exist at both the national level and the state level, and in cities.",
-        "This is a fact and not an argument against the claim.",
+        "This is a fact rather than an argument against the claim.",
       ],
       [
         "Groups with more money can use every door, so they may gain more influence than others.",
@@ -185,11 +182,11 @@ export const bank = build("1.9", [
       ],
       [
         "Access points were created by the Constitution’s division of power.",
-        "This says where they come from and not whether they are good.",
+        "This says where they come from rather than whether they are good.",
       ],
     ],
     "A",
     "It gives a reason that many access points could make influence less equal.",
-    "A counterargument has to push against the claim and give a reason.",
+    "A counterargument must push against the claim and give a reason.",
   ),
 ]);

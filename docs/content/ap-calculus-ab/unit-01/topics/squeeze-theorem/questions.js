@@ -16,7 +16,7 @@ export const bank = build("1.8", [
       ],
     ],
     "D",
-    "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does too.",
+    "As x→2, 4x − 4 approaches 4 and x² approaches 4. By the squeeze theorem, f(x) does as well.",
     "The theorem gives a limit even when the formula for f is unknown.",
   ),
   question(
@@ -32,7 +32,7 @@ export const bank = build("1.8", [
     ],
     "B",
     "Pull out the constant: (1/6) · (sin x)/x approaches (1/6)(1) = 1/6.",
-    "The 6 is in the denominator, so it stays there.",
+    "The 6 is in the denominator, so it remains there.",
   ),
   question(
     "the-theorem",
@@ -50,7 +50,7 @@ export const bank = build("1.8", [
     ],
     "C",
     "Since −1 ≤ sin(1/x) ≤ 1 and x² ≥ 0, −x² ≤ x² sin(1/x) ≤ x². Both bounds approach 0.",
-    "The sine can be negative, so the lower bound has to be negative too.",
+    "The sine can be negative, so the lower bound must be negative as well.",
   ),
   question(
     "two-famous-limits",
@@ -59,13 +59,13 @@ export const bank = build("1.8", [
     "What is lim x→0 sin(7x)/(2x)?",
     [
       ["1", "The angle 7x and the denominator 2x do not match."],
-      ["2/7", "This turns the fraction upside down."],
+      ["2/7", "This inverts the fraction."],
       ["14", "This multiplies 7 and 2 instead of dividing."],
       ["7/2", null],
     ],
     "B",
     "Rewrite as (7/2) · sin(7x)/(7x). The second factor approaches 1.",
-    "Build 7x under the sine, and see what constant is left over.",
+    "Build 7x under the sine, and see what constant remains.",
   ),
   question(
     "conditions",
@@ -78,7 +78,7 @@ export const bank = build("1.8", [
       ["The squeeze theorem gives no conclusion.", null],
       [
         "The limit does not exist.",
-        "The limit might exist. The bounds are just not tight enough to show it.",
+        "The limit might exist. The bounds are simply not tight enough to show it.",
       ],
     ],
     "D",
@@ -89,7 +89,7 @@ export const bank = build("1.8", [
     "conditions",
     3,
     "medium",
-    "To show lim x→0 x cos(1/x) = 0, a student writes −x ≤ x cos(1/x) ≤ x for all x near 0. What is wrong?",
+    "To show lim x→0 x cos(1/x) = 0, a student writes −x ≤ x cos(1/x) ≤ x for all x near 0. What is the error?",
     [
       ["The inequality is reversed when x is negative, so |x| should be used.", null],
       [
@@ -101,13 +101,13 @@ export const bank = build("1.8", [
         "Cosine always is.",
       ],
       [
-        "Nothing is wrong.",
+        "There is no error.",
         "For x = −0.1, the inequality says 0.1 ≤ −0.1, which is false in the outer terms.",
       ],
     ],
     "D",
     "Multiplying by a negative number reverses an inequality. The correct bounds are −|x| ≤ x cos(1/x) ≤ |x|.",
-    "The conclusion is right, but an exam reader needs an inequality that is true on both sides of 0.",
+    "The conclusion is correct, but an exam reader needs an inequality that is true on both sides of 0.",
   ),
   question(
     "two-famous-limits",

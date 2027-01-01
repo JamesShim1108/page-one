@@ -2,7 +2,7 @@ import { chances, lesson as build, section, sort, table } from "../../../kit.js"
 
 export const lesson = build("2.10", {
   summary:
-    "Count the successes in a fixed number of tries, and one formula does the rest.",
+    "How to calculate probabilities, the mean, and the standard deviation for a binomial distribution.",
   minutes: 9,
   learningGoals: [
     "2.10.A Justify whether a random variable is binomial.",

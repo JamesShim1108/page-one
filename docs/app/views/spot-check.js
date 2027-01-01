@@ -45,12 +45,12 @@ export function spotCheckView(question) {
     <p class="spot-check-prompt"><span>Check yourself</span>${esc(question.prompt)}</p>
     <div class="spot-check-choices">${question.choices.map((choice, index) => `<button type="button" data-spot-choice="${index}">${esc(choice)}</button>`).join("")}</div>
     <p class="spot-check-note" aria-live="polite" data-spot-note></p>
-    <template>${esc(question.explanation)}${question.returns ? " You will see this one again in the topic quiz." : ""}</template>
+    <template>${esc(question.explanation)}${question.returns ? " This question also appears in the topic quiz." : ""}</template>
   </div>`;
 }
 
 export function recallView(takeaway) {
-  return `<details class="recall"><summary>Pause. What was the main point? <span>Say it, then check.</span></summary><p class="note">${takeaway}</p></details>`;
+  return `<details class="recall"><summary>What is the main point of this section? <span>Summarize it, then check.</span></summary><p class="note">${takeaway}</p></details>`;
 }
 
 // One listener serves every lesson, because sections are redrawn with the page.
@@ -112,7 +112,7 @@ export function installSpotChecks(root) {
       note.textContent = box.querySelector("template").content.textContent;
     } else {
       button.disabled = true;
-      note.textContent = "Not that one. Look back at the section, then try again.";
+      note.textContent = "Incorrect. Review the section, and then try again.";
     }
   });
 }

@@ -1,7 +1,7 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.1", {
-  summary: "How to differentiate a function inside another function.",
+  summary: "How to differentiate composite functions with the chain rule.",
   minutes: 11,
   learningGoals: [
     "FUN-3.C Calculate derivatives of compositions of differentiable functions.",

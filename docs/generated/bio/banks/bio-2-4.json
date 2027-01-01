@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -197,7 +197,7 @@
       "title": "Cell Structure and Function",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      "summary": "The structure and function of the organelles, traced through the synthesis and secretion of a protein."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Membrane Permeability",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Oxygen strolls through. Sodium cannot, though it is smaller than sugar. Here is why."
+    "summary": "Why the plasma membrane allows some substances to cross and excludes others."
   },
   "framework": null,
-  "contentRevision": "14cf4077a8511e6e",
+  "contentRevision": "7b3dafbb1e646d56",
   "questions": [
     {
       "id": "bio-2-4-q01",
@@ -255,7 +255,7 @@
         "It is very large and polar."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for small and nonpolar.",
+      "distinguisher": "Identify small and nonpolar.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -269,7 +269,7 @@
       "concept": "walls",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Which is a job of the cell wall in plants?",
+      "prompt": "Which is a function of the cell wall in plants?",
       "choices": [
         "Making ATP for the cell",
         "Keeping the cell from bursting",
@@ -299,7 +299,7 @@
       "concept": "why",
       "difficulty": "easy",
       "skill": "concept-explanation",
-      "prompt": "Why is it hard for ions to cross a membrane without help?",
+      "prompt": "Why is it difficult for ions to cross a membrane without help?",
       "choices": [
         "They are attracted to water and not to the hydrophobic tails.",
         "They are too large to fit between the phospholipids.",
@@ -315,7 +315,7 @@
         "Many cells have no wall, and walls let ions pass."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Think about charge first, and size second.",
+      "distinguisher": "Consider charge first, and size second.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -392,7 +392,7 @@
       "concept": "who-crosses",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which claim do the data best support?",
+      "prompt": "Which of the following claims do the data best support?",
       "choices": [
         "Size is the only thing that affects how fast a substance crosses.",
         "Charge slows a substance more than large size does.",
@@ -455,7 +455,7 @@
       "concept": "why",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A drug must enter cells without using any transport protein. Which kind of molecule should its designers aim for?",
+      "prompt": "A drug must enter cells without using any transport protein. Which type of molecule should its designers aim for?",
       "choices": [
         "Small and nonpolar",
         "Large and polar",
@@ -485,7 +485,7 @@
       "concept": "walls",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "Plant cells and animal cells are placed in pure water. The animal cells burst, and the plant cells do not. Which explanation is best?",
+      "prompt": "Plant cells and animal cells are placed in pure water. The animal cells burst, and the plant cells do not. Which explanation is most accurate?",
       "choices": [
         "Water cannot pass through the wall of a plant cell.",
         "Plant cells have no solutes, so no water enters.",
@@ -501,7 +501,7 @@
         "Water crosses in both directions."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Water enters both kinds of cells. What happens next?",
+      "distinguisher": "Water enters both types of cells. What happens next?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

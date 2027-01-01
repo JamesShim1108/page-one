@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.10", {
-  summary: "Something pushes, something pulls, and plenty of things get in the way.",
+  summary:
+    "How push and pull factors, intervening obstacles, and intervening opportunities influence migration.",
   minutes: 7,
   learningGoals: [
     "2.10 (IMP-2.C) Explain how different causal factors encourage migration.",

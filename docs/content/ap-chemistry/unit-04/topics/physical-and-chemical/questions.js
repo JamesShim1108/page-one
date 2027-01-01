@@ -20,7 +20,7 @@ export const bank = build("4.4", [
     [
       [
         "The O–H bonds break, and H₂ and O₂ form.",
-        "This happens when water is split and not when it boils.",
+        "This occurs when water is split rather than when it boils.",
       ],
       [
         "The molecules gain electrons and become ions.",
@@ -34,7 +34,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "Boiling overcomes the forces between molecules. Each molecule is still H₂O.",
-    "The bubbles are H₂O gas and not hydrogen and oxygen.",
+    "The bubbles are H₂O gas rather than hydrogen and oxygen.",
   ),
   question(
     "bonds-or-forces",
@@ -55,7 +55,7 @@ export const bank = build("4.4", [
     "dissolving",
     6,
     "easy",
-    "Which statement supports the claim that dissolving NaCl in water is a physical change?",
+    "Which of the following statements supports the claim that dissolving NaCl in water is a physical change?",
     [
       [
         "Ionic bonds between Na⁺ and Cl⁻ are broken.",
@@ -69,7 +69,7 @@ export const bank = build("4.4", [
         "The solution conducts electricity, but the solid does not.",
         "This is a change in a property, which could support the other side.",
       ],
-      ["Evaporating the water gives back solid NaCl.", null],
+      ["Evaporating the water returns solid NaCl.", null],
     ],
     "B",
     "If the same substance can be recovered by evaporation, no new substance was made.",
@@ -79,7 +79,7 @@ export const bank = build("4.4", [
     "bonds-or-forces",
     4,
     "medium",
-    "One of the two processes is boiling, and the other is breaking the molecules apart into atoms. Which statement is best supported by the data?",
+    "One of the two processes is boiling, and the other is breaking the molecules apart into atoms. Which of the following statements is best supported by the data?",
     [
       [
         "Process 1 is boiling, because forces between molecules are weaker than bonds.",
@@ -119,7 +119,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "I₂ molecules are nonpolar, so dispersion forces hold the solid together.",
-    "Ask what the gas is made of. If the molecules are whole, no bonds were broken.",
+    "Determine what the gas is made of. If the molecules are whole, no bonds were broken.",
   ),
   question(
     "bonds-or-forces",
@@ -143,7 +143,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "Heat can overcome forces between molecules or break bonds. Only the second makes new substances.",
-    "Judge by what happens to the molecules and not by whether heat is used.",
+    "Judge by what happens to the molecules rather than by whether heat is used.",
   ),
   question(
     "dissolving",
@@ -189,11 +189,11 @@ export const bank = build("4.4", [
       ],
       [
         "The mixture has a different volume from the volume of the water alone.",
-        "A change in volume also happens in physical mixtures.",
+        "A change in volume also occurs in physical mixtures.",
       ],
     ],
     "A",
     "The claim needs a reason about bonds. Strong attractions between Mg²⁺ and Cl⁻ are broken, and new ones form.",
-    "The exam gives credit for reasoning about particles and not for how the mixture looks.",
+    "The exam gives credit for reasoning about particles rather than for how the mixture looks.",
   ),
 ]);

@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.10", {
   summary:
-    "Jobs, bank insurance, pensions, and a fight with the Supreme Court. The New Deal did not end the Depression, but it changed what Americans expect from their government.",
+    "How the New Deal responded to the Depression, and how it changed expectations of the federal government.",
   minutes: 10,
   goals: [
     "Sort New Deal programs into relief, recovery, and reform.",

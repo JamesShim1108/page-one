@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.3", {
-  summary:
-    "Shells, silver, cigarettes, and numbers on a screen have all been money. What do they share?",
+  summary: "The functions of money, and how the money supply is measured.",
   minutes: 7,
   learningGoals: [
     "MEA-3.C Define money and its functions, and calculate measures of money.",

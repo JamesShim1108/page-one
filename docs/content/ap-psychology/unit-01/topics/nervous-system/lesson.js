@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.2", {
   summary:
-    "How the nervous system is organized, and which branch is at work when you jump at a noise, digest lunch, or raise your hand.",
+    "How the nervous system is organized, and how its divisions regulate voluntary and involuntary activity.",
   minutes: 9,
   learningGoals: [
     "1.2.A Differentiate among the subsystems of the human nervous system and their functions.",

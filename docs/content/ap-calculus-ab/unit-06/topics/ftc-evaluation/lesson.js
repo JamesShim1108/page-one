@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("6.7", {
-  summary:
-    "How to find an exact integral by subtracting two values of an antiderivative.",
+  summary: "How to evaluate a definite integral with an antiderivative.",
   minutes: 11,
   learningGoals: [
     "FUN-6.B Evaluate definite integrals analytically using the Fundamental Theorem of Calculus.",

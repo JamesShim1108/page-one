@@ -1,8 +1,7 @@
 import { graph, lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.8", {
-  summary:
-    "Add acid to pure water, and the pH crashes. Add it to a buffer, and almost nothing happens.",
+  summary: "How a buffer resists changes in pH when an acid or a base is added.",
   minutes: 6,
   learningGoals: [
     "8.8.A Explain the relationship between the ability of a buffer to stabilize pH and the reactions that occur when an acid or a base is added to a buffered solution.",

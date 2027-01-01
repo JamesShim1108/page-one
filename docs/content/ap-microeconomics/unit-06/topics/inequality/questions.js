@@ -65,7 +65,7 @@ export const bank = build("6.5", [
       ["One household has all of the income.", "This would be 1."],
       ["Every household has the same income.", null],
       ["The country has no wealthy people.", "They could all be equally rich."],
-      ["Nobody in the country has any income.", "The number shows how income is shared."],
+      ["No one in the country has any income.", "The number shows how income is shared."],
     ],
     "A",
     "With perfect equality, the Lorenz curve lies on the line, and the gap is zero.",
@@ -84,7 +84,7 @@ export const bank = build("6.5", [
       ["They are equal, because both curves end at 100%", "All Lorenz curves end there."],
       [
         "It depends on which country is richer.",
-        "The curve shows shares and not amounts.",
+        "The curve shows shares rather than amounts.",
       ],
       ["L, because its curve is further from the line", null],
     ],
@@ -97,7 +97,7 @@ export const bank = build("6.5", [
     "measure",
     2,
     "medium",
-    "What share of income goes to the poorest 80% of households in country L?",
+    "What share of income is received by the poorest 80% of households in country L?",
     [
       ["About 40%", null],
       ["About 70%", "This is country K."],
@@ -113,14 +113,14 @@ export const bank = build("6.5", [
     "taxes",
     3,
     "medium",
-    "Everyone pays $300 a year for a road tax. What kind of tax is it?",
+    "Everyone pays $300 a year for a road tax. What type of tax is it?",
     [
       [
         "Proportional, because everyone pays the same",
         "The dollars are the same, but the share of income is not.",
       ],
       [
-        "Progressive, because rich people can pay it easily",
+        "Progressive, because wealthy people can pay it easily",
         "Compare the shares of income.",
       ],
       ["Regressive, because it takes a larger share of a low income", null],
@@ -137,7 +137,7 @@ export const bank = build("6.5", [
     "taxes",
     2,
     "medium",
-    "Noor earns $40,000 and pays $6,000 in taxes. Eli earns $90,000 and pays $11,700. What kind of tax system is this?",
+    "Noor earns $40,000 and pays $6,000 in taxes. Eli earns $90,000 and pays $11,700. What type of tax system is this?",
     [
       ["Progressive, because Eli pays $5,700 more", "Dollars do not decide it."],
       ["Proportional, because both pay less than a fifth", "Find the two percentages."],
@@ -152,7 +152,7 @@ export const bank = build("6.5", [
     "sources",
     1,
     "medium",
-    "What does the theory of competitive factor markets say about pay?",
+    "What does the theory of competitive factor markets predict about pay?",
     [
       [
         "All workers earn the same, because they work the same hours.",
@@ -184,7 +184,7 @@ export const bank = build("6.5", [
       ["Differences in marginal product", "They do the same work equally well."],
     ],
     "D",
-    "The pay differs for a reason that has nothing to do with productivity.",
+    "The pay differs for a reason that is unrelated to productivity.",
     "Does the difference come from what they can do?",
   ),
   question(
@@ -199,7 +199,7 @@ export const bank = build("6.5", [
         "Poor households gained, but so did rich ones.",
       ],
       [
-        "The Gini stays the same, but the curve shifts up.",
+        "The Gini remains the same, but the curve shifts up.",
         "Both come from the same shares.",
       ],
       [

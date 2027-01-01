@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.2", {
-  summary: "How to write an equation that shows only the particles that change.",
+  summary: "How to write net ionic equations.",
   minutes: 12,
   learningGoals: [
     "4.2.A Represent changes in matter with a balanced chemical or net ionic equation.",

@@ -14,7 +14,7 @@ export const bank = build("5.3", [
     ],
     "A",
     "The first-order equation, ln[A]ₜ = −kt + ln[A]₀, is the equation of a line.",
-    "Which order goes with a logarithm?",
+    "Which order corresponds to a logarithm?",
   ),
   question(
     "half-life",
@@ -59,7 +59,7 @@ export const bank = build("5.3", [
     ],
     "D",
     "For second order, 1/[X] rises along a line with slope k.",
-    "Which order goes with 1/[X]?",
+    "Which order corresponds to 1/[X]?",
   ),
   question(
     "equations",
@@ -80,7 +80,7 @@ export const bank = build("5.3", [
     "half-life",
     3,
     "medium",
-    "[A] falls from 0.80 to 0.40 M in 15 min and from 0.40 to 0.20 M in the next 15 min. What does this show?",
+    "[A] falls from 0.80 to 0.40 M in 15 min and from 0.40 to 0.20 M in the next 15 min. What does this demonstrate?",
     [
       ["The reaction is zeroth order.", "Then the second half would take less time."],
       ["The reaction is first order.", null],
@@ -117,7 +117,7 @@ export const bank = build("5.3", [
     [
       ["0.023 min⁻¹", null],
       ["0.0048 min⁻¹", "This uses 75% left. 25% is left."],
-      ["0.046 min⁻¹", "Two half-lives have passed and not four."],
+      ["0.046 min⁻¹", "Two half-lives have passed rather than four."],
       ["0.0116 min⁻¹", "This treats 60 minutes as one half-life."],
     ],
     "C",

@@ -23,7 +23,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-1-14"],
       choiceExplanations: [
         "6a = 12 gives a = 2.",
-        "The zeros are right, but this gives p(0) = 6.",
+        "The zeros are correct, but this gives p(0) = 6.",
         "The signs are reversed, giving zeros at 2, −1, and −3.",
         "a is found from 6a = 12, not set equal to 12. This gives p(0) = 72.",
       ],
@@ -47,7 +47,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "c = 5, a + b + 5 = 9, and 4a + 2b + 5 = 15. So a + b = 4 and 2a + b = 5, which give a = 1 and b = 3.",
+        "c = 5, a + b + 5 = 9, and 4a + 2b + 5 = 15. Therefore, a + b = 4 and 2a + b = 5, which give a = 1 and b = 3.",
       sourceIds: ["ced", "ced-topic-1-14"],
       choiceExplanations: [
         "a + b = 5 ≠ 4, so this does not pass through (1, 9).",
@@ -170,7 +170,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "A(n) = 3 + 120/n, and 120/n approaches 0 as n increases without bound. So the average cost per poster gets arbitrarily close to $3.",
+        "A(n) = 3 + 120/n, and 120/n approaches 0 as n increases without bound. Therefore, the average cost per poster gets arbitrarily close to $3.",
       sourceIds: ["ced", "ced-topic-1-14"],
       choiceExplanations: [
         "A(120) = 4, not 3. The value 3 is approached, not reached.",
@@ -257,7 +257,7 @@ export const bank = {
         "The vertex of a quadratic is halfway between its zeros, 0 and 20, so p = 10. R(10) = 10(40) = 400. The maximum revenue is $400 at a price of $10.",
       sourceIds: ["ced", "ced-topic-1-14"],
       choiceExplanations: [
-        "The input (price) and output (revenue) are swapped.",
+        "The input (price) and output (revenue) are interchanged.",
         "p = 20 is a zero, where the revenue is $0.",
         "R(10) = 10(80 − 40) = 400, not 800.",
         "The vertex is at p = 10, and R(10) = 400.",

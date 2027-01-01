@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.2", {
   summary:
-    "How bodies change from before birth through old age, and what that means for behavior.",
+    "How physical development from the prenatal period through adulthood affects behavior.",
   minutes: 10,
   learningGoals: [
     "3.2.A Explain how physical development before birth applies to behavior and mental processes.",

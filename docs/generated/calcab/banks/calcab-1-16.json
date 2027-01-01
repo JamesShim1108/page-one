@@ -4,12 +4,12 @@
     "id": "calcab",
     "title": "AP Calculus AB",
     "shortTitle": "AP Calculus AB",
-    "description": "Study how things change and how change adds up, with graphs you can move and reasons for every rule.",
+    "description": "Study rates of change and accumulation through interactive graphs and a justification for every rule.",
     "status": "ready",
     "period": "Limits, derivatives, and integrals",
     "subject": "Math",
     "order": 5,
-    "previewDescription": "Learn limits, derivatives, and integrals, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study limits, derivatives, and integrals, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcab-1-practice",
@@ -331,7 +331,7 @@
         "Let f(x) = x³ − 2x − 5. f is a polynomial, so it is continuous. f(2) = −1 and f(3) = 16, and 0 is between them."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for a sign change from one endpoint to the other.",
+      "distinguisher": "Identify a sign change from one endpoint to the other.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -441,11 +441,11 @@
       "choiceExplanations": [
         "The IVT does not give the value of c.",
         "The function does not have to be decreasing.",
-        "0 is an output here and not an input.",
+        "0 is an output here rather than an input.",
         "Without continuity, the theorem cannot be used, even if the conclusion happens to be true."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "An existence theorem lets you conclude that c exists without finding it.",
+      "distinguisher": "An existence theorem allows you to conclude that c exists without finding it.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -459,7 +459,7 @@
       "concept": "using-it",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "f and g are continuous on [0, 3], with f(0) = 5, f(3) = 2, g(0) = 1, and g(3) = 6. Which statement must be true?",
+      "prompt": "f and g are continuous on [0, 3], with f(0) = 5, f(3) = 2, g(0) = 1, and g(3) = 6. Which of the following statements must be true?",
       "choices": [
         "f(c) = g(c) for some c in (0, 3)",
         "f(c) = 0 for some c in (0, 3)",
@@ -489,7 +489,7 @@
       "concept": "statement",
       "difficulty": "hard",
       "skill": "justification",
-      "prompt": "f is continuous on [−2, 6], f(−2) = 3, and f(6) = 3. Which statement must be true?",
+      "prompt": "f is continuous on [−2, 6], f(−2) = 3, and f(6) = 3. Which of the following statements must be true?",
       "choices": [
         "f(c) = 0 for some c in (−2, 6), by the IVT",
         "f(x) = 3 for all x in [−2, 6], because the two endpoints match",
@@ -497,11 +497,11 @@
         "f is not continuous on [−2, 6], because f(−2) = f(6)"
       ],
       "correctAnswer": 2,
-      "explanation": "There are no numbers strictly between 3 and 3, so the theorem says nothing about other values.",
+      "explanation": "There are no numbers strictly between 3 and 3, so the theorem does not address other values.",
       "choiceExplanations": [
         "Nothing shows that f goes as low as 0.",
         "The function can move away from 3 and come back.",
-        "There are no numbers strictly between 3 and 3, so the theorem says nothing about other values.",
+        "There are no numbers strictly between 3 and 3, so the theorem does not address other values.",
         "A continuous function can have equal values at two inputs."
       ],
       "nearMissIndex": 1,

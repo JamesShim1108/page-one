@@ -1,7 +1,8 @@
 import { firm, lesson as build, order, section, sketch, table } from "../../../kit.js";
 
 export const lesson = build("3.7", {
-  summary: "Thousands of wheat farms, one price, and nobody in charge of it.",
+  summary:
+    "How perfectly competitive firms and markets behave in the short run and the long run.",
   minutes: 14,
   learningGoals: [
     "PRD-3.A Define the characteristics of perfect competition, explain how firms and the market reach equilibrium, and calculate profit or loss.",

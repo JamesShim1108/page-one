@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Parametric Equations, Polar Coordinates, and Vector-Valued Functions",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Follow curves that loop and turn: slopes, lengths, motion in the plane, and areas in polar form.",
+    "description": "Analyze parametric, polar, and vector-valued functions, including slope, arc length, motion in the plane, and polar area.",
     "quizzes": [
       {
         "id": "calcbc-9-practice",
@@ -248,7 +248,7 @@
       "title": "Defining and Differentiating Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+      "summary": "How to define a curve parametrically and find the slope of its tangent line."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -280,7 +280,7 @@
       "title": "Defining and Differentiating Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A graph shows where something went. Parametric equations also show when, because x and y each depend on time."
+      "summary": "How to define a curve parametrically and find the slope of its tangent line."
     },
     {
       "id": "calcbc-9-2",
@@ -291,7 +291,7 @@
       "title": "Second Derivatives of Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "The second derivative has one famous trap: you must divide by dx/dt again."
+      "summary": "How to find the second derivative of a function defined parametrically."
     },
     {
       "id": "calcbc-9-3",
@@ -302,7 +302,7 @@
       "title": "Finding Arc Lengths of Curves Given by Parametric Equations",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Arc length again, and this time the formula is easier to remember than the old one."
+      "summary": "How to find the arc length of a curve defined by parametric equations."
     },
     {
       "id": "calcbc-9-4",
@@ -313,7 +313,7 @@
       "title": "Defining and Differentiating Vector-Valued Functions",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A vector-valued function is a parametric curve in new clothes. Its derivative is an arrow that points where the path is going."
+      "summary": "How to define and differentiate vector-valued functions."
     },
     {
       "id": "calcbc-9-5",
@@ -324,7 +324,7 @@
       "title": "Integrating Vector-Valued Functions",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Know the velocity and one position, and you can find every other position. You need one constant for each direction."
+      "summary": "How to integrate vector-valued functions and determine position from velocity and an initial condition."
     },
     {
       "id": "calcbc-9-6",
@@ -335,7 +335,7 @@
       "title": "Solving Motion Problems Using Parametric and Vector-Valued Functions",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "This topic is a free-response favorite. A particle moves in the plane, and you say where, how fast, and how far."
+      "summary": "How to find the position, speed, acceleration, and total distance of a particle moving in the plane."
     },
     {
       "id": "calcbc-9-7",
@@ -346,7 +346,7 @@
       "title": "Defining Polar Coordinates and Differentiating in Polar Form",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Polar coordinates give a direction and a distance. To find a slope, turn them back into x and y."
+      "summary": "How to differentiate functions given in polar coordinates."
     },
     {
       "id": "calcbc-9-8",
@@ -357,7 +357,7 @@
       "title": "Finding the Area of a Polar Region or the Area Bounded by a Single Polar Curve",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Area under a graph is made of rectangles. Area inside a polar curve is made of pizza slices."
+      "summary": "How to find the area of a region bounded by a polar curve."
     },
     {
       "id": "calcbc-9-9",
@@ -368,7 +368,7 @@
       "title": "Finding the Area of the Region Bounded by Two Polar Curves",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "Outer minus inner is back. The new part is deciding which curve is outside, and between which angles."
+      "summary": "How to find the area of a region bounded by two polar curves."
     }
   ]
 }

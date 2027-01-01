@@ -57,11 +57,11 @@ export const bank = build("2.2", [
         "Availability heuristic",
         "They are not relying on a vivid example that comes to mind.",
       ],
-      ["Functional fixedness", "This is about seeing objects only in their usual use."],
+      ["Functional fixedness", "This concerns seeing objects only in their usual use."],
     ],
     "C",
     "Each birth is a separate event, so three daughters do not make a son more likely.",
-    "They are misreading a pattern of chance and not judging by how easily an example comes to mind.",
+    "They are misreading a pattern of chance rather than judging by how easily an example comes to mind.",
   ),
   question(
     "solving-problems",
@@ -107,7 +107,7 @@ export const bank = build("2.2", [
         "Priming",
         "Both groups read about the same treatment. What changed was the wording of the facts.",
       ],
-      ["Mental set", "Nobody was relying on a strategy that had worked before."],
+      ["Mental set", "No one was relying on a strategy that had worked before."],
       [
         "Divergent thinking",
         "The adults chose an option and did not generate many ideas.",
@@ -171,7 +171,7 @@ export const bank = build("2.2", [
     "solving-problems",
     4,
     "hard",
-    "Eli reads that a man is shy, tidy, and loves poetry. He concludes that the man is more likely to be a poetry professor than a truck driver. Which argument best explains why his conclusion may be wrong?",
+    "Eli reads that a man is shy, tidy, and loves poetry. He concludes that the man is more likely to be a poetry professor than a truck driver. Which argument best explains why his conclusion may be incorrect?",
     [
       [
         "Shy people cannot become professors, so the description does not fit the job.",
@@ -198,7 +198,7 @@ export const bank = build("2.2", [
     "planning-and-creating",
     1,
     "hard",
-    "Every day after school, Jun lists his assignments, puts them in order, and resists checking his messages until he finishes the first one. Which ability do these behaviors show most directly?",
+    "Every day after school, Jun lists his assignments, arranges them in order, and resists checking his messages until he finishes the first one. Which ability do these behaviors illustrate most directly?",
     [
       ["Executive functions", null],
       ["Functional fixedness", "This is a barrier to creative use of objects."],
@@ -207,6 +207,6 @@ export const bank = build("2.2", [
     ],
     "C",
     "Planning, organizing, and holding back an impulse are executive functions.",
-    "Look for goal-directed control. Nothing here involves changing a category.",
+    "Identify goal-directed control. Nothing here involves changing a category.",
   ),
 ]);

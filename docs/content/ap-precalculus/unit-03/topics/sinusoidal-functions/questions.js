@@ -274,7 +274,7 @@ export const bank = {
         "Rotational symmetry about the origin makes a function odd, not even.",
       ],
       nearMissIndex: 0,
-      distinguisher: "Odd goes with the origin; even goes with the y-axis.",
+      distinguisher: "Odd corresponds to the origin; even corresponds to the y-axis.",
     },
     {
       id: "precalculus-3-5-q10",

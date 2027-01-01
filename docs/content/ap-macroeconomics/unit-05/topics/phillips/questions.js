@@ -78,7 +78,7 @@ export const bank = build("5.2", [
     "medium",
     "Vale is at point A. Then its firms become very optimistic and invest much more. What happens in the short run?",
     [
-      ["SRPC shifts right.", "This happens when production costs rise."],
+      ["SRPC shifts right.", "This occurs when production costs rise."],
       ["LRPC shifts left.", "The natural rate has not changed."],
       ["The economy moves from A to B.", null],
       ["The economy moves from A to C.", "This would follow a fall in AD."],
@@ -104,7 +104,7 @@ export const bank = build("5.2", [
     ],
     "B",
     "SRAS shifts left, so inflation and unemployment both rise.",
-    "Can both get worse if you stay on the same curve?",
+    "Can both worsen if you stay on the same curve?",
   ),
   question(
     "long",
@@ -121,7 +121,7 @@ export const bank = build("5.2", [
       ["It stays, because policy moves along it.", "Expectations change over time."],
     ],
     "A",
-    "Workers ask for higher wages, which raises costs. Each rate of unemployment now goes with more inflation.",
+    "Workers ask for higher wages, which raises costs. Each rate of unemployment now corresponds to more inflation.",
     "What do workers learn from several years of inflation?",
   ),
   question(

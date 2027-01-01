@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
-  summary:
-    "Your coffee is still, and it is also moving at 250 meters per second. It depends on who measures.",
+  summary: "How the motion of an object depends on the reference frame of the observer.",
   minutes: 6,
   learningGoals: [
     "1.4.A Describe the reference frame of an observer.",

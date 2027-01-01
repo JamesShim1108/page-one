@@ -47,7 +47,7 @@ export const bank = build("4.10", [
       ],
       [
         "The president should decide each issue by executive order.",
-        "This gives the government more control, and not less.",
+        "This gives the government more control, not less.",
       ],
     ],
     "B",
@@ -67,7 +67,7 @@ export const bank = build("4.10", [
       ["Conservative, because it calls for local control", null],
       [
         "Libertarian, because it calls for an end to public schools",
-        "The speaker wants local control of schools, and not an end to them.",
+        "The speaker wants local control of schools, not an end to them.",
       ],
       [
         "Liberal, because it says that needs differ from place to place",
@@ -76,7 +76,7 @@ export const bank = build("4.10", [
     ],
     "C",
     "Conservatives tend to prefer that states and communities decide such questions.",
-    "Ask who would run the schools in the speaker’s plan.",
+    "Determine who would run the schools in the speaker’s plan.",
     standards,
   ),
   question(
@@ -101,7 +101,7 @@ export const bank = build("4.10", [
     ],
     "B",
     "The ruling returned the issue to “the people and their elected representatives.”",
-    "Ask who holds the power after the ruling.",
+    "Determine who holds the power after the ruling.",
   ),
   question(
     "in-the-courts",
@@ -111,12 +111,12 @@ export const bank = build("4.10", [
     [
       ["Rule of law", "They are not speaking of equal treatment by courts."],
       ["Equality of outcome", "They do not promise equal results."],
-      ["Popular sovereignty", "This is about the source of government power."],
+      ["Popular sovereignty", "This concerns the source of government power."],
       ["Individualism", null],
     ],
     "C",
     "They want each family to make its own choice.",
-    "Think of the value that puts personal choice first.",
+    "Consider the value that puts personal choice first.",
   ),
   question(
     "over-time",
@@ -191,6 +191,6 @@ export const bank = build("4.10", [
     ],
     "C",
     "Both reject national control, but one would hand the power to states and the other to individuals.",
-    "Ask who would hold the power if each one won.",
+    "Determine who would hold the power if each one won.",
   ),
 ]);

@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.11", {
-  summary: "The Court has the last word, unless someone else finds another one.",
+  summary: "How other branches and the public can limit the power of the Supreme Court.",
   minutes: 7,
   learningGoals: [
     "2.11.A Explain how the exercise of judicial review can lead to debate about the Supreme Court’s power.",

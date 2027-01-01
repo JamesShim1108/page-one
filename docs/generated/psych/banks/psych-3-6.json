@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Development and Learning",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Follow people from before birth to old age, and find out how signals, consequences, and models teach us what to do.",
+    "description": "Trace development across the lifespan, and examine how conditioning and observation produce learning.",
     "quizzes": [
       {
         "id": "psych-3-practice",
@@ -205,7 +205,7 @@
       "title": "Themes and Methods in Developmental Psychology",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "The big questions about how people change, and two ways to study them."
+      "summary": "The major themes of developmental psychology, and the use of cross-sectional and longitudinal research."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Social-Emotional Development Across the Lifespan",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "How relationships, culture, and questions about identity shape people through life."
+    "summary": "How attachment, parenting, culture, and identity influence social and emotional development."
   },
   "framework": null,
-  "contentRevision": "55ba93eb3986c284",
+  "contentRevision": "0c0759a682106a75",
   "questions": [
     {
       "id": "psych-3-6-q01",
@@ -252,7 +252,7 @@
         "An authoritarian parent gives orders without explaining or listening.",
         "A permissive parent sets few rules.",
         "Clear rules together with reasons and warmth are the signs of authoritative parenting.",
-        "This is an attachment style and not a parenting style."
+        "This is an attachment style rather than a parenting style."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The two names look alike. The authoritarian parent says, “Because I said so.”",
@@ -269,7 +269,7 @@
       "concept": "parenting-attachment",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "A toddler cries when her father leaves, runs to him when he returns, and soon goes back to her blocks. Which attachment style does she show?",
+      "prompt": "A toddler cries when her father leaves, runs to him when he returns, and soon goes back to her blocks. Which attachment style does she display?",
       "choices": [
         "Secure",
         "Avoidant",
@@ -285,7 +285,7 @@
         "A disorganized child shows no clear pattern."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look at the reunion. Crying when a parent leaves is normal for a secure child.",
+      "distinguisher": "Consider the reunion. Crying when a parent leaves is normal for a secure child.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -299,7 +299,7 @@
       "concept": "peers",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Dana has a small stain on her shirt and is sure that the whole school will notice. What is this an example of?",
+      "prompt": "Dana has a small stain on her shirt and is sure that the entire school will notice. Of which concept is this an example?",
       "choices": [
         "The personal fable",
         "Parallel play",
@@ -342,7 +342,7 @@
         "Lee does not deal with the factory directly.",
         "The exosystem holds settings that the child is not part of but that still affect the child.",
         "This is a link between two parts of Lee’s own circle, such as home and school.",
-        "This is about time and major life changes and not about a workplace."
+        "This concerns time and major life changes rather than a workplace."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Lee never goes to the factory, but its decision changes his life.",
@@ -419,7 +419,7 @@
       "concept": "parenting-attachment",
       "difficulty": "medium",
       "skill": "data-interpretation",
-      "prompt": "Which conclusion do the data in the table best support?",
+      "prompt": "Which of the following conclusions do the data in the table best support?",
       "choices": [
         "The monkeys preferred whichever mother gave milk.",
         "Contact comfort mattered more to the monkeys than food did.",
@@ -431,7 +431,7 @@
       "choiceExplanations": [
         "They stayed with the cloth mother even when the wire one gave milk.",
         "When the wire mother gave the milk, the monkeys still spent 16 hours a day with the cloth one.",
-        "They still went to the mother that gave milk. The table shows time and not need.",
+        "They still went to the mother that gave milk. The table shows time rather than need.",
         "The table does not show amounts of milk."
       ],
       "nearMissIndex": 0,
@@ -472,7 +472,7 @@
       "concept": "peers",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Two toddlers sit in the same sandbox. Each fills a bucket and does not talk to the other. Which kind of play is this?",
+      "prompt": "Two toddlers sit in the same sandbox. Each fills a bucket and does not talk to the other. Which type of play is this?",
       "choices": [
         "Pretend play",
         "The personal fable",
@@ -502,7 +502,7 @@
       "concept": "psychosocial-stages",
       "difficulty": "hard",
       "skill": "concept-application",
-      "prompt": "At 24, Jo has finished college, shares an apartment, changes jobs often, and does not yet feel like a full adult. Jo’s aunt says, “At your age I was married.” Which two concepts does this show?",
+      "prompt": "At 24, Jo has finished college, shares an apartment, changes jobs often, and does not yet feel like a full adult. Jo’s aunt says, “At your age I was married.” Which two concepts does this illustrate?",
       "choices": [
         "Foreclosure and the imaginary audience",
         "Emerging adulthood and the social clock",
@@ -532,7 +532,7 @@
       "concept": "identity",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A study finds that adults with four or more adverse childhood experiences are more likely to have heart disease. Which statement is the best interpretation?",
+      "prompt": "A study finds that adults with four or more adverse childhood experiences are more likely to have heart disease. Which of the following statements is the best interpretation?",
       "choices": [
         "Everyone with four or more such experiences will develop heart disease.",
         "Heart disease in adults causes stressful childhoods.",
@@ -540,11 +540,11 @@
         "Childhood experiences have no effect on physical health."
       ],
       "correctAnswer": 2,
-      "explanation": "The finding compares groups. It shows a difference in risk and not what will happen to any one person.",
+      "explanation": "The finding compares groups. It shows a difference in risk rather than what will happen to any one person.",
       "choiceExplanations": [
         "A higher risk is not a certainty.",
         "The childhood events came first.",
-        "The finding compares groups. It shows a difference in risk and not what will happen to any one person.",
+        "The finding compares groups. It shows a difference in risk rather than what will happen to any one person.",
         "The study found a relationship with heart disease."
       ],
       "nearMissIndex": 0,

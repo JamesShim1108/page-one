@@ -471,10 +471,10 @@ export const bank = {
         "After the defeats, Qing officials started arsenals and shipyards in the 1860s to learn from Western military technology.",
       sourceIds: ["ced-topic-6-5"],
       choiceExplanations: [
-        "The Meiji Restoration took place in Japan.",
+        "The Meiji Restoration occurred in Japan.",
         "The 1911 revolution came decades later and had many other causes.",
         "After the defeats, Qing officials started arsenals and shipyards in the 1860s to learn from Western military technology.",
-        "The Boxer Rebellion came in 1899, and was a rejection of foreign influence and not a program of adopting technology.",
+        "The Boxer Rebellion came in 1899, and was a rejection of foreign influence rather than a program of adopting technology.",
       ],
       nearMissIndex: 0,
       distinguisher:

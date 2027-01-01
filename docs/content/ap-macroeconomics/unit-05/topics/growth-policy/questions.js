@@ -94,7 +94,7 @@ export const bank = build("5.7", [
       ["A higher tax on wages", "This gives people less reason to work."],
       ["Cheaper child care", null],
       ["A larger budget deficit", "This tends to raise interest rates."],
-      ["Research on new medicines", "This is about technology and health."],
+      ["Research on new medicines", "This concerns technology and health."],
     ],
     "A",
     "Parents who could not work before can now take jobs, so more labor is available.",
@@ -104,7 +104,7 @@ export const bank = build("5.7", [
     "check",
     2,
     "medium",
-    "A student writes, “Lower interest rates raise real GDP, so the central bank can make the economy grow faster for good.” What is wrong?",
+    "A student writes, “Lower interest rates raise real GDP, so the central bank can permanently increase the rate of economic growth.” What is the error?",
     [
       ["Lower interest rates reduce real GDP.", "In the short run, they raise it."],
       ["Central banks do not affect interest rates.", "They do."],

@@ -2,7 +2,7 @@ import { graph, lesson as build, order, section, sort, table } from "../../../ki
 
 export const lesson = build("9.6", {
   summary:
-    "This topic is a free-response favorite. A particle moves in the plane, and you say where, how fast, and how far.",
+    "How to find the position, speed, acceleration, and total distance of a particle moving in the plane.",
   minutes: 8,
   learningGoals: [
     "FUN-8.B Determine values for positions and rates of change in problems involving planar motion.",

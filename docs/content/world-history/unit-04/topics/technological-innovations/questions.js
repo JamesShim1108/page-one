@@ -135,7 +135,7 @@ export const bank = {
       ],
       nearMissIndex: 2,
       distinguisher:
-        "Borrowing is right, but the tools came from Afro-Eurasia, not the Americas.",
+        "The reference to borrowing is accurate, but the tools came from Afro-Eurasia, not the Americas.",
     },
     {
       id: "world-4-1-q06",
@@ -161,7 +161,7 @@ export const bank = {
       ],
       nearMissIndex: 1,
       distinguisher:
-        "A wide loop is right, but the volta do mar was an Atlantic technique for returning from Africa.",
+        "The reference to a wide loop is accurate, but the volta do mar was an Atlantic technique for returning from Africa.",
     },
     {
       id: "world-4-1-t01",
@@ -189,7 +189,7 @@ export const bank = {
       ],
       nearMissIndex: 3,
       distinguisher:
-        "The borrowing is right, but nothing in the passage says the tools were lost; Europeans built on them.",
+        "The borrowing is accurate, but nothing in the passage says the tools were lost; Europeans built on them.",
       stimulusId: "original-navigation-technology",
       stimulusBlocks: [excerpts.originalNavTech],
     },
@@ -249,7 +249,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Earlier networks are right, but before 1492 they linked Afro-Eurasia, not the Americas and Asia.",
+        "The reference to earlier networks is accurate, but before 1492 they linked Afro-Eurasia, not the Americas and Asia.",
       stimulusId: "original-navigation-technology",
       stimulusBlocks: [excerpts.originalNavTech],
     },

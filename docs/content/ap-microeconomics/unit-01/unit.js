@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 12–15%",
   status: "ready",
   description:
-    "Start with scarcity, and learn to think in opportunity costs and in one more.",
+    "Examine scarcity, opportunity cost, and marginal analysis as the foundations of economic decision-making.",
   quizzes: [
     {
       id: "micro-1-practice",

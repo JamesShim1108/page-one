@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.8", {
-  summary: "The weakest branch on paper gave itself the last word.",
+  summary:
+    "How Article III, Federalist No. 78, and Marbury v. Madison established the power of the judicial branch.",
   minutes: 7,
   learningGoals: [
     "2.8.A Explain the principle of judicial review and how it checks the power of other branches and state governments.",

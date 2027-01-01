@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.11", {
   summary:
-    "A population’s variety is its savings account. You find out how much is in it when something goes wrong.",
+    "How genetic variation affects a population’s ability to survive environmental change.",
   minutes: 6,
   learningGoals: [
     "7.11.A Explain how the genetic diversity of a species or population affects its ability to withstand environmental pressures.",
@@ -18,7 +18,7 @@ export const lesson = build("7.11", {
       [
         "In the 1840s, most of the potatoes in Ireland were of one variety, grown from pieces of other potatoes. A plant grown from a piece is a copy. When a disease arrived that could kill one, it could kill nearly all. About a million people died.",
         table(
-          "Grain lost to a fungus (made up for practice)",
+          "Grain lost to a fungus (hypothetical data)",
           ["Field", "Planted with", "Loss ±2 SE"],
           [
             ["1", "one variety", "81% ±6"],

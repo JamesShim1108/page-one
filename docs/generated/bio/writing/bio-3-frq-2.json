@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cellular Energetics",
     "period": "AP Exam weighting 12–16%",
     "status": "ready",
-    "description": "How enzymes speed up reactions, how plants store the energy of light, and how every cell gets energy out of food.",
+    "description": "Explain how enzymes catalyze reactions, how photosynthesis stores light energy, and how cellular respiration releases energy from food.",
     "quizzes": [
       {
         "id": "bio-3-practice",
@@ -165,7 +165,7 @@
       "title": "Enzymes",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "Your cells do in a thousandth of a second what would take years without help."
+      "summary": "How enzymes lower activation energy and speed up biological reactions."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -282,39 +282,39 @@
         "field": "a",
         "label": "(a) Role",
         "points": 1,
-        "guidance": "Earn the point for saying that protons flow down the gradient through ATP synthase, and this drives the making of ATP."
+        "guidance": "Earn the point for stating that protons flow down the gradient through ATP synthase, and this drives the making of ATP."
       },
       {
         "id": "b-p1",
         "field": "b",
         "label": "(b) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that the gradient is reduced, so fewer protons pass through ATP synthase."
+        "guidance": "Earn the point for stating that the gradient is reduced, so fewer protons pass through ATP synthase."
       },
       {
         "id": "c-p1",
         "field": "c",
         "label": "(c) Prediction",
         "points": 1,
-        "guidance": "Earn the point for saying that it will rise."
+        "guidance": "Earn the point for stating that it will rise."
       },
       {
         "id": "d-p1",
         "field": "d",
         "label": "(d) Justification",
         "points": 1,
-        "guidance": "Earn the point for saying that energy that would have been stored in ATP is released as heat."
+        "guidance": "Earn the point for stating that energy that would have been stored in ATP is released as heat."
       }
     ],
     "modelResponse": "(a) Protons are more concentrated outside the matrix. They flow back in through ATP synthase, and the flow provides the energy to make ATP from ADP and phosphate.\n\n(b) DNP lets protons go back into the matrix by another route. The gradient becomes weaker, and fewer protons pass through ATP synthase, so less ATP is made for each glucose.\n\n(c) The person’s body temperature will rise.\n\n(d) The electron transport chain keeps running and releasing energy from food. Because the energy of the gradient is not stored in ATP, it is released as heat. This overheating is what made the drug deadly.",
-    "alternateModel": "In (d), you can compare DNP with the protein that hibernating animals use to stay warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
+    "alternateModel": "In (d), you can compare DNP with the protein that hibernating animals use to remain warm. Both let protons pass without making ATP. The animal can control its protein, and a person cannot control the drug.",
     "commonErrors": [
-      "Saying that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
-      "Saying that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",
+      "Stating that DNP stops the electron transport chain. It does the reverse: the chain runs faster.",
+      "Stating that ATP synthase pumps protons. In a mitochondrion, protons flow through it down their gradient.",
       "Predicting a temperature in (c) with no link to energy in (d)."
     ],
     "title": "A leaky membrane",
-    "headline": "Follow the effect of a lost gradient through a mitochondrion.",
+    "headline": "Trace the effect of a lost gradient through a mitochondrion.",
     "prompt": "In the 1930s, some people took a drug called DNP to lose weight. DNP carries protons across the inner membrane of a mitochondrion, so that they do not pass through ATP synthase. The drug was banned after it caused deaths."
   }
 }

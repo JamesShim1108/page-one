@@ -81,7 +81,7 @@ export const bank = build("5.4", [
     [
       ["9 kg·m²", "This is the value about the center of the rod."],
       ["36 kg·m²", "One of the balls is on the axis, so it adds nothing."],
-      ["6 kg·m²", "This leaves out the square on the distance."],
+      ["6 kg·m²", "This omits the square on the distance."],
       ["18 kg·m²", null],
     ],
     "C",
@@ -115,12 +115,12 @@ export const bank = build("5.4", [
     "medium",
     "A skater spins with her arms out and then pulls them in. What happens to her mass and her rotational inertia?",
     [
-      ["Both get smaller.", "Her mass does not change."],
+      ["Both become smaller.", "Her mass does not change."],
       [
-        "Her mass gets smaller, and her rotational inertia stays the same.",
+        "Her mass becomes smaller, and her rotational inertia remains the same.",
         "The opposite is true.",
       ],
-      ["Her mass stays the same, and her rotational inertia gets smaller.", null],
+      ["Her mass remains the same, and her rotational inertia becomes smaller.", null],
       [
         "Neither of them changes.",
         "Her arms are closer to the axis, so r is smaller for them.",

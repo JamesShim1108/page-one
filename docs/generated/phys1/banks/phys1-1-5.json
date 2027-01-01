@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinematics",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Describe motion with signs, graphs, and three equations, along a line and through the air.",
+    "description": "Describe one- and two-dimensional motion with vectors, graphs, and the kinematic equations.",
     "quizzes": [
       {
         "id": "phys1-1-practice",
@@ -189,7 +189,7 @@
       "title": "Scalars and Vectors in One Dimension",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "Some quantities are only a size. Others also point somewhere, and in one dimension a plus or minus sign does the pointing."
+      "summary": "How to distinguish scalars from vectors, and how to add vectors in one dimension."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -220,10 +220,10 @@
     "title": "Vectors and Motion in Two Dimensions",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Sideways and up-and-down do not talk to each other. That one fact solves every projectile problem."
+    "summary": "How to analyze projectile motion by separating it into horizontal and vertical components."
   },
   "framework": null,
-  "contentRevision": "428d0b2d205e3c57",
+  "contentRevision": "a8e4a2321944393d",
   "questions": [
     {
       "id": "phys1-1-5-q01",
@@ -261,7 +261,7 @@
       "concept": "separate",
       "difficulty": "easy",
       "skill": "questioning-and-argument",
-      "prompt": "At the same moment, one ball is dropped and another is thrown horizontally at 15 m/s from the same height. Ignore air resistance. Which one reaches the level ground first?",
+      "prompt": "At the same moment, one ball is dropped and another is thrown horizontally at 15 m/s from the same height. Air resistance is negligible. Which one reaches the level ground first?",
       "choices": [
         "The dropped ball, because its path is shorter",
         "The thrown ball, because it is faster",
@@ -321,7 +321,7 @@
       "concept": "solve",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "A ball is thrown at an angle from level ground. Ignore air resistance. What is true at the highest point of its path?",
+      "prompt": "A ball is thrown at an angle from level ground. Air resistance is negligible. What is true at the highest point of its path?",
       "choices": [
         "Its velocity is zero.",
         "Its acceleration is zero.",
@@ -332,12 +332,12 @@
       "explanation": "At the top v_y = 0, but v_x has not changed. The acceleration is 10 m/s² down at every point.",
       "choiceExplanations": [
         "Only the vertical part is zero.",
-        "Gravity acts during the whole flight.",
+        "Gravity acts during the entire flight.",
         "At the top v_y = 0, but v_x has not changed. The acceleration is 10 m/s² down at every point.",
         "The velocity is horizontal there, and the acceleration is down."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look at the two components one at a time.",
+      "distinguisher": "Consider the two components one at a time.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -443,7 +443,7 @@
         "This adds 12 and 5. Perpendicular components do not add like that.",
         "v_x = 12 m/s and v_y = 10 × 0.50 = 5.0 m/s. The speed is √(12² + 5.0²) = 13 m/s.",
         "This is only the vertical part.",
-        "This leaves out the vertical velocity."
+        "This omits the vertical velocity."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Combine the two components with the Pythagorean theorem.",
@@ -502,7 +502,7 @@
       "choiceExplanations": [
         "t = √(2h/g), so 4 times the height gives twice the time. The horizontal speed is the same, so the distance doubles.",
         "The time depends on the square root of the height.",
-        "Squaring the height goes the wrong way. Solve h = ½gt² for t.",
+        "Squaring the height is the reverse of the correct step. Solve h = ½gt² for t.",
         "A higher cliff gives more time, so the ball goes farther."
       ],
       "nearMissIndex": 1,

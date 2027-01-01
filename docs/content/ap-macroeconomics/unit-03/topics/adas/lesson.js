@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sketch, sort } from "../../../kit.js";
 
 export const lesson = build("3.5", {
-  summary: "Three curves, three pictures. Learn to draw each one in under a minute.",
+  summary:
+    "How to represent short-run and long-run equilibrium, and recessionary and inflationary gaps.",
   minutes: 9,
   learningGoals: [
     "MOD-2.E Define the short run and the long run.",

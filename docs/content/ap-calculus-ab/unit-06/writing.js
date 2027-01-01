@@ -4,10 +4,10 @@ import { frq, graph, table } from "../kit.js";
 export const writingQuizzes = [
   frq(6, 1, {
     title: "A leaking tank",
-    headline: "Use a table of rates to estimate an integral, and say what it means.",
+    headline: "Use a table of rates to estimate an integral, and interpret its meaning.",
     kind: "Rate in and rate out, from a table",
     prompt:
-      "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data were made up for practice.",
+      "Water leaks out of a tank at a rate of R(t) liters per hour, where t is measured in hours. R is differentiable and strictly decreasing for 0 ≤ t ≤ 12. Selected values of R are in the table. The data are hypothetical.",
     blocks: [
       table(
         "Rate at which water leaks out",
@@ -61,7 +61,7 @@ export const writingQuizzes = [
         points: [
           [
             "Setup",
-            "Earn the point for 100 + ∫[0, 12] E(t) dt − ∫[0, 12] R(t) dt, or the same thing with numbers.",
+            "Earn the point for 100 + ∫[0, 12] E(t) dt − ∫[0, 12] R(t) dt, or the numerical equivalent.",
           ],
           ["Antiderivative", "Earn the point for t³/72 + t."],
           [
@@ -70,15 +70,15 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "The amount is 100 + ∫[0, 12] (t²/24 + 1) dt − ∫[0, 12] R(t) dt. An antiderivative of E is t³/72 + t, and its value goes from 0 to 24 + 12 = 36. So the amount is about 100 + 36 − 66 = 70 liters.",
+          "The amount is 100 + ∫[0, 12] (t²/24 + 1) dt − ∫[0, 12] R(t) dt. An antiderivative of E is t³/72 + t, and its value goes from 0 to 24 + 12 = 36. Therefore, the amount is about 100 + 36 − 66 = 70 liters.",
         review: ["6.7", "net-change", "Start value plus change"],
       },
     ],
     alternate:
-      "In (b), you can also say that every rectangle of a right sum lies below the graph of a decreasing function.",
+      "In (b), you can also state that every rectangle of a right sum lies below the graph of a decreasing function.",
     errors: [
       "Using a width of 3 for every subinterval. The widths are 2, 3, 4, and 3.",
-      "Saying “underestimate, because it is decreasing” without saying that R is what decreases.",
+      "Saying “underestimate, because it is decreasing” without stating that R is what decreases.",
       "Leaving the units or the time interval out of the interpretation in part (c).",
       "Forgetting the 100 liters that were in the tank at the start.",
     ],
@@ -132,7 +132,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for x = 0 and x = 4."],
           [
             "Reason",
-            "Earn the point for saying that g′ = f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4.",
+            "Earn the point for stating that g′ = f changes from increasing to decreasing at x = 0 and from decreasing to increasing at x = 4.",
           ],
         ],
         answer:
@@ -165,17 +165,17 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for h′(1) = f(1) · 2 = 2."],
         ],
         answer:
-          "By the Fundamental Theorem and the chain rule, h′(x) = f(x²) · 2x. So h′(1) = f(1) · 2 = 1 · 2 = 2.",
+          "By the Fundamental Theorem and the chain rule, h′(x) = f(x²) · 2x. Therefore, h′(1) = f(1) · 2 = 1 · 2 = 2.",
         review: ["6.4", "chain", "When the upper limit is a function"],
       },
     ],
     alternate:
-      "In (c), you can say that g increases on [−2, 2] and decreases on [2, 6], because f changes from positive to negative at x = 2. So the minimum must be at an endpoint.",
+      "In (c), you can state that g increases on [−2, 2] and decreases on [2, 6], because f changes from positive to negative at x = 2. Therefore, the minimum must be at an endpoint.",
     errors: [
       "Giving g(−2) = 2. The integral goes from 0 back to −2, so its sign changes.",
       "Adding 2π in part (a), although the semicircle is below the axis.",
       "Giving x = 2 as a point of inflection. f changes sign there, so g has a maximum.",
-      "Leaving out the factor 2x in part (d).",
+      "Omitting the factor 2x in part (d).",
     ],
   }),
 ];

@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Differentiation: Definition and Fundamental Properties",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Define the derivative as a limit, see it as a slope, and learn the rules that let you find it quickly.",
+    "description": "Define the derivative as a limit, interpret it as a slope, and apply the basic differentiation rules.",
     "quizzes": [
       {
         "id": "calcbc-2-practice",
@@ -221,10 +221,10 @@
     "title": "Derivatives of cos x, sin x, eˣ, and ln x",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Four derivatives to know by heart, and how to spot a derivative hiding inside a limit."
+    "summary": "Four derivatives to memorize, and how to recognize a limit that represents a derivative."
   },
   "framework": null,
-  "contentRevision": "f94400fb25837e37",
+  "contentRevision": "f7718431cff6592e",
   "questions": [
     {
       "id": "calcbc-2-7-q01",
@@ -333,7 +333,7 @@
       "explanation": "This is f′(π) for f(x) = sin x, which is cos π = −1.",
       "choiceExplanations": [
         "This is f′(π) for f(x) = sin x, which is cos π = −1.",
-        "sin π = 0, but the limit is a derivative and not a value of sine.",
+        "sin π = 0, but the limit is a derivative rather than a value of sine.",
         "The derivative of sine at π is cos π, which is −1.",
         "Sine is differentiable everywhere, so this limit exists."
       ],
@@ -392,13 +392,13 @@
       "correctAnswer": 3,
       "explanation": "Since ln e = 1, this is f′(e) for f(x) = ln x. f′(x) = 1/x gives 1/e.",
       "choiceExplanations": [
-        "The numerator approaches 0, but the denominator does too.",
+        "The numerator approaches 0, but the denominator does as well.",
         "This is ln e, the value being subtracted.",
-        "The derivative of ln x is 1/x, so the input goes in the denominator.",
+        "The derivative of ln x is 1/x, so the input belongs in the denominator.",
         "Since ln e = 1, this is f′(e) for f(x) = ln x. f′(x) = 1/x gives 1/e."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "After you recognize f′(e), use 1/x and not x.",
+      "distinguisher": "After you recognize f′(e), use 1/x rather than x.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -424,7 +424,7 @@
       "choiceExplanations": [
         "This line passes through (0, 0), but the graph passes through (0, 1).",
         "At x = 0 the height is e⁰ = 1 and the slope is e⁰ = 1.",
-        "This line is tangent to y = eˣ at x = 1 and not at x = 0.",
+        "This line is tangent to y = eˣ at x = 1 rather than at x = 0.",
         "The slope at 0 is e⁰ = 1, not 0."
       ],
       "nearMissIndex": 0,

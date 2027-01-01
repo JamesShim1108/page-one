@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("8.1", {
-  summary: "The numbers are tiny, so chemists use a logarithm. That is all that pH is.",
+  summary:
+    "How to calculate pH and pOH, and how they relate to the autoionization of water.",
   minutes: 7,
   learningGoals: [
     "8.1.A Calculate the values of pH and pOH, based on Kw and the concentration of all species present in a neutral solution of water.",

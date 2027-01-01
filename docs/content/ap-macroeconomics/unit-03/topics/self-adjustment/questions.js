@@ -25,7 +25,7 @@ export const bank = build("3.7", [
     "An economy has a recessionary gap, and the government does nothing. What closes the gap in the long run?",
     [
       [
-        "AD shifts right because people get tired of saving.",
+        "AD shifts right because people become tired of saving.",
         "In this model, AD does not move by itself.",
       ],
       ["SRAS shifts right because wages fall.", null],
@@ -46,12 +46,15 @@ export const bank = build("3.7", [
         "They will fall, because output is too high.",
         "High output means that workers are in demand.",
       ],
-      ["They will stay the same for good.", "They are sticky only in the short run."],
+      [
+        "They will remain the same permanently.",
+        "They are sticky only in the short run.",
+      ],
       [
         "They will fall to the natural rate.",
         "The natural rate is a rate of unemployment.",
       ],
-      ["They will rise, because workers are hard to find.", null],
+      ["They will rise, because workers are difficult to find.", null],
     ],
     "B",
     "Output is above full employment, so unemployment is below the natural rate, and firms compete for workers.",
@@ -122,8 +125,8 @@ export const bank = build("3.7", [
     "medium",
     "Why do many economists not want to wait for self-adjustment in a deep recession?",
     [
-      ["It works only when prices are rising.", "It works from both kinds of gap."],
-      ["Wages fall slowly, so unemployment can stay high for years.", null],
+      ["It works only when prices are rising.", "It works from both types of gap."],
+      ["Wages fall slowly, so unemployment can remain high for years.", null],
       ["It moves LRAS to the left.", "The model says that LRAS stays."],
       ["It always leads to high inflation.", "Out of a recession, prices end lower."],
     ],

@@ -28,7 +28,7 @@ export const bank = build("4.4", [
     "layers",
     1,
     "easy",
-    "In which layer does almost all weather happen?",
+    "In which layer does almost all weather occur?",
     [
       ["The troposphere", null],
       ["The stratosphere", "This layer is above the weather and is very dry."],
@@ -37,7 +37,7 @@ export const bank = build("4.4", [
     ],
     "B",
     "The lowest layer holds most of the air and nearly all of the water vapor.",
-    "Airplanes often fly near the bottom of the stratosphere to stay above storms.",
+    "Airplanes often fly near the bottom of the stratosphere to remain above storms.",
   ),
   question(
     "layers",
@@ -46,7 +46,7 @@ export const bank = build("4.4", [
     "Where is the ozone layer that protects life from ultraviolet light?",
     [
       ["In the troposphere", "Ozone here is a pollutant."],
-      ["In the exosphere", "There is hardly any gas here."],
+      ["In the exosphere", "There is almost no gas here."],
       ["In the stratosphere", null],
       ["In the mesosphere", "This layer is above the ozone layer."],
     ],
@@ -67,7 +67,7 @@ export const bank = build("4.4", [
     ],
     "D",
     "The temperature stops falling at about 15 km and then starts to rise. That change marks the boundary between the two layers.",
-    "Look for the height at which the trend turns.",
+    "Identify the height at which the trend turns.",
     balloon,
   ),
   question(
@@ -91,8 +91,8 @@ export const bank = build("4.4", [
       ["Ozone there absorbs ultraviolet light.", null],
     ],
     "A",
-    "Ozone takes in the energy of UV light and releases it as heat.",
-    "If distance from the sun were the cause, the troposphere would also get warmer with height.",
+    "Ozone absorbs the energy of UV light and releases it as heat.",
+    "If distance from the sun were the cause, the troposphere would also become warmer with height.",
   ),
   question(
     "layers",
@@ -105,7 +105,7 @@ export const bank = build("4.4", [
         "It falls by 3.6°C per km.",
         "This uses −50 + 14 = −36. The change is 14 − (−50) = 64.",
       ],
-      ["It falls by 5.0°C per km.", "This leaves out the starting temperature of 14°C."],
+      ["It falls by 5.0°C per km.", "This omits the starting temperature of 14°C."],
       ["It falls by 64°C per km.", "This is the total change over 10 km."],
     ],
     "B",
@@ -124,11 +124,11 @@ export const bank = build("4.4", [
         "Nitrogen and oxygen absorb almost no heat.",
       ],
       [
-        "The student is wrong, because CO₂ makes up nearly as much of the air as oxygen.",
+        "The student is incorrect, because CO₂ makes up nearly as much of the air as oxygen.",
         "Oxygen is 21%, about 500 times as much.",
       ],
       [
-        "The student is wrong, because CO₂ absorbs heat that nitrogen and oxygen do not.",
+        "The student is incorrect, because CO₂ absorbs heat that nitrogen and oxygen do not.",
         null,
       ],
       [
@@ -138,7 +138,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "What matters is how a gas acts with heat radiation. A small amount of a strong absorber has a large effect.",
-    "The number is right. The conclusion drawn from it is wrong.",
+    "The number is correct. The conclusion drawn from it is incorrect.",
   ),
   question(
     "layers",
@@ -153,7 +153,7 @@ export const bank = build("4.4", [
       ["It has no gas high up that absorbs ultraviolet light.", null],
       [
         "It has much more ozone than Earth does.",
-        "Ozone would make a layer that gets warmer with height.",
+        "Ozone would make a layer that becomes warmer with height.",
       ],
       [
         "It is heated only from the top of its atmosphere.",
@@ -161,7 +161,7 @@ export const bank = build("4.4", [
       ],
     ],
     "C",
-    "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only get colder with distance from the ground.",
+    "On Earth, ozone creates the warm part of the stratosphere. Without such a gas, the air would only become colder with distance from the ground.",
     "Match the cause with the shape: no rise in temperature means no absorber in the middle.",
   ),
 ]);

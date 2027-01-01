@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Exploring One-Variable Data and Collecting Data",
     "period": "AP Exam weighting 20–30%",
     "status": "ready",
-    "description": "Describe one variable at a time with graphs and numbers, and then learn to collect data that you can trust.",
+    "description": "Describe distributions of one variable with graphs and summary statistics, and learn to collect data through sound study design.",
     "quizzes": [
       {
         "id": "stats-1-practice",
@@ -221,7 +221,7 @@
       "title": "Introducing Statistics: What Can We Learn from Data?",
       "period": "Unit 1",
       "status": "ready",
-      "summary": "What a statistical study is, and what makes a question worth asking of data."
+      "summary": "How statistical questions guide the collection and analysis of data."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -252,10 +252,10 @@
     "title": "Comparisons of the Distributions for One Quantitative Variable",
     "period": "Unit 1",
     "status": "ready",
-    "summary": "Compare two groups with comparing words, and compare two values with z-scores."
+    "summary": "How to compare distributions, and how to use z-scores to compare values."
   },
   "framework": null,
-  "contentRevision": "642d4b23ce2fbb2a",
+  "contentRevision": "8340e894266c2710",
   "questions": [
     {
       "id": "stats-1-9-q01",
@@ -598,9 +598,9 @@
       "correctAnswer": 3,
       "explanation": "The sign gives the side, and the number gives the distance in standard deviations.",
       "choiceExplanations": [
-        "A z-score counts standard deviations and not units.",
+        "A z-score counts standard deviations rather than units.",
         "The value itself can be positive.",
-        "A z-score is a distance and not a ratio.",
+        "A z-score is a distance rather than a ratio.",
         "The sign gives the side, and the number gives the distance in standard deviations."
       ],
       "nearMissIndex": 0,
@@ -631,7 +631,7 @@
         "The longest time does not help if many fail early.",
         "The minimum for brand Q is 20 hours. About 25% of brand P lasted 20 hours or less.",
         "About a quarter of brand P lasted 20 hours or less.",
-        "A longer box means more variation and not longer life."
+        "A longer box means more variation rather than longer life."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Match the statistic to what the buyer needs.",
@@ -989,7 +989,7 @@
         "A boxplot does not show the mean."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for a word such as greater, less, more, or same.",
+      "distinguisher": "Identify a word such as greater, less, more, or same.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -1268,7 +1268,7 @@
       "concept": "z-scores",
       "difficulty": "hard",
       "skill": "analyze-data",
-      "prompt": "The heights of a kind of plant have a mean of 40 cm. A plant that is 52 cm tall has a z-score of 1.5. How tall is a plant with a z-score of −2?",
+      "prompt": "The heights of a type of plant have a mean of 40 cm. A plant that is 52 cm tall has a z-score of 1.5. How tall is a plant with a z-score of −2?",
       "choices": [
         "28 cm",
         "38 cm",
@@ -1278,9 +1278,9 @@
       "correctAnswer": 3,
       "explanation": "1.5 standard deviations is 12 cm, so one is 8 cm. Then 40 − 2(8) = 24.",
       "choiceExplanations": [
-        "This goes down by 12, which is 1.5 standard deviations and not 2.",
+        "This decreases by 12, which is 1.5 standard deviations rather than 2.",
         "This subtracts 2 cm instead of 2 standard deviations.",
-        "This goes down by one standard deviation, 8 cm.",
+        "This decreases by one standard deviation, 8 cm.",
         "1.5 standard deviations is 12 cm, so one is 8 cm. Then 40 − 2(8) = 24."
       ],
       "nearMissIndex": 0,

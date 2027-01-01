@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.4", {
-  summary: "Location, place, flows, and why the world feels smaller than it is.",
+  summary:
+    "The major spatial concepts, including location, place, flows, distance decay, and time-space compression.",
   minutes: 8,
   learningGoals: [
     "1.4 (PSO-1.A) Define major geographic concepts that illustrate spatial relationships.",

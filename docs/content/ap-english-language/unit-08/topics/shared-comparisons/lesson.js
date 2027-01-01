@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("8.1", {
   summary:
-    "A good comparison starts in the reader’s own kitchen. A bad one starts in the writer’s.",
+    "How effective comparisons draw on the knowledge and experience of an audience.",
   minutes: 9,
   learningGoals: [
     "1.B (RHS-1) Explain how an argument demonstrates understanding of an audience’s beliefs, values, or needs.",

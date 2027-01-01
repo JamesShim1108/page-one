@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("7.7", {
   summary:
-    "The steel mill closes in Ohio. The same year, a factory opens near Ho Chi Minh City. The two events are parts of one story.",
+    "How deindustrialization, outsourcing, and the new international division of labor changed the world economy.",
   minutes: 9,
   learningGoals: [
     "PSO-7.A Explain causes and geographic consequences of recent economic changes such as the increase in international trade, deindustrialization, and growing interdependence in the world economy.",
@@ -18,7 +18,7 @@ export const lesson = build("7.7", {
       [
         "Deindustrialization is the loss of factory jobs in a region. In the 1950s, Detroit, Pittsburgh, and Sheffield were built around factories. Then companies found cheaper labor abroad, and machines replaced many of the workers who were left.",
         table(
-          "Jobs in one city (made up for practice)",
+          "Jobs in one city (hypothetical data)",
           ["Year", "Total jobs", "In factories", "In services", "Other"],
           [
             ["1970", "310,000", "46%", "48%", "6%"],

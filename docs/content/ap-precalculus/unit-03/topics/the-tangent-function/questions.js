@@ -198,7 +198,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-8"],
       choiceExplanations: [
         "Sine divided by cosine.",
-        "−4/3 is cosine divided by sine, upside down.",
+        "−4/3 is cosine divided by sine, inverted.",
         "Sine is negative and cosine is positive, so the ratio is negative.",
         "−3/5 is sin θ itself.",
       ],
@@ -225,7 +225,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-8"],
       choiceExplanations: [
         "Dividing by a small number, such as 0.1, gives a quotient larger than 1.",
-        "tan θ = sin θ/cos θ, not the other way around.",
+        "tan θ = sin θ/cos θ, not the reverse.",
         "tan θ keeps increasing past π/4 on the way to the asymptote at π/2.",
         "Near the asymptotes, tan θ is unbounded.",
       ],

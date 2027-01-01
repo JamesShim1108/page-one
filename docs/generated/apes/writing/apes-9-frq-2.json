@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Global Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Explain the changes that affect the whole planet: ozone, climate, oceans, and the loss of species.",
+    "description": "Explain changes that affect the entire planet, including ozone depletion, climate change, ocean acidification, and the loss of biodiversity.",
     "quizzes": [
       {
         "id": "apes-9-practice",
@@ -209,7 +209,7 @@
       "title": "Stratospheric Ozone Depletion",
       "period": "Unit 9",
       "status": "ready",
-      "summary": "A layer of gas 20 kilometers up keeps sunlight from killing you. In the 1980s, scientists found a hole in it."
+      "summary": "How stratospheric ozone protects life on Earth, and what causes its depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -307,7 +307,7 @@
       {
         "id": "b1",
         "label": "Part (b) (i)",
-        "prompt": "(b) (i) Identify the kind of species that the grass is, and describe one trait that helps it to spread.",
+        "prompt": "(b) (i) Identify the type of species that the grass is, and describe one trait that helps it to spread.",
         "required": true,
         "rows": 4,
         "placeholder": "Answer the verb in the question. Show the setup for calculations.",
@@ -392,7 +392,7 @@
         "field": "a3",
         "label": "(a) (iii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that it cannot switch to other food, or cannot live in the small patches that are left."
+        "guidance": "Earn the point for stating that it cannot switch to other food, or cannot live in the small patches that are left."
       },
       {
         "id": "b1-p1",
@@ -413,7 +413,7 @@
         "field": "b2",
         "label": "(b) (ii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying how the method stops growth or spread."
+        "guidance": "Earn the point for stating how the method stops growth or spread."
       },
       {
         "id": "c1-p1",
@@ -438,15 +438,15 @@
       }
     ],
     "modelResponse": "(a) (i) Habitat fragmentation.\n\n(a) (ii) The highway would split the 90 lynx into two groups. Each would breed only within itself, so genetic diversity would fall.\n\n(a) (iii) It eats almost only hares. If hares become scarce, the lynx has no other food, and its numbers fall as well.\n\n(b) (i) It is an invasive species. It grows quickly, and nothing in this forest eats it.\n\n(b) (ii) Workers could mow the grass each year before it makes seeds. Without new seeds, it could not spread farther, and native plants could return.\n\n(c) (i) 30,000 × 12 km × 0.20 kg/km = 72,000 kg a day. 72,000 × 250 = 18,000,000 kg a year. ÷ 1,000 = 18,000 metric tons.\n\n(d) (i) The state could build wide bridges covered with soil and trees, so that lynx could cross and the two groups could mix.",
-    "alternateModel": "In (d1), moving the highway to the edge of the forest also earns the point, because the forest would stay in one piece.",
+    "alternateModel": "In (d1), moving the highway to the edge of the forest also earns the point, because the forest would remain in one piece.",
     "commonErrors": [
       "Writing “deforestation” in (a1). The question asks about breaking a habitat into pieces.",
-      "Naming a trait in (a3) without saying why it matters.",
+      "Naming a trait in (a3) without explaining why it matters.",
       "Writing “remove it” in (b2) with no method.",
       "Leaving the answer to (c1) in kilograms."
     ],
     "title": "A highway through the forest",
-    "headline": "Explain threats to a species, do the math on emissions, and weigh a plan.",
+    "headline": "Explain threats to a species, calculate emissions, and evaluate a plan.",
     "prompt": "A state plans a highway through 20,000 hectares of forest, where 90 lynx live. Lynx eat almost only hares, and each one needs a large area. Along the first section of the road, a fast-growing grass from another continent has begun to replace the plants that hares eat. The highway would cut the daily drive of 30,000 commuters by 12 km each."
   }
 }

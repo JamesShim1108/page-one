@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Spring Forces",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Pull twice as far, and it pulls back twice as hard."
+    "summary": "How Hooke’s law describes the force exerted by an ideal spring."
   },
   "framework": null,
-  "contentRevision": "e35df0570768bf89",
+  "contentRevision": "f327e1ee1917e903",
   "questions": [
     {
       "id": "phys1-2-8-q01",
@@ -379,7 +379,7 @@
       "concept": "hooke",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Which statement about the two springs is supported by the graph?",
+      "prompt": "Which of the following statements about the two springs is supported by the graph?",
       "choices": [
         "Spring B is stiffer, because its line goes farther to the right.",
         "The springs are equally stiff, because both lines start at the origin.",
@@ -463,7 +463,7 @@
       "choices": [
         "At the point farthest to the right, where the block turns around",
         "At the point farthest to the left, where the spring is shortest",
-        "Nowhere, because the block never stops for good",
+        "Nowhere, because the block never stops permanently",
         "At the relaxed position, where the block is moving"
       ],
       "correctAnswer": 3,
@@ -489,10 +489,10 @@
       "concept": "direction",
       "difficulty": "medium",
       "skill": "questioning-and-argument",
-      "prompt": "Why can you not use v² = v₀² + 2aΔx with one value of a for a block that is pushed by a spring as the spring expands?",
+      "prompt": "Why can v² = v₀² + 2aΔx not be applied with a single value of a to a block that is pushed by a spring as the spring expands?",
       "choices": [
         "The block has no acceleration while it touches the spring.",
-        "The spring force changes as the spring expands, so the acceleration does too.",
+        "The spring force changes as the spring expands, so the acceleration does as well.",
         "The mass of the block changes as it moves.",
         "The equation works only for objects that fall."
       ],
@@ -501,7 +501,7 @@
       "choiceExplanations": [
         "The spring pushes it, so it accelerates.",
         "The push shrinks as the spring expands. The three equations need a constant acceleration.",
-        "The mass stays the same.",
+        "The mass remains the same.",
         "It works for any constant acceleration."
       ],
       "nearMissIndex": 0,
@@ -519,7 +519,7 @@
       "concept": "hooke",
       "difficulty": "medium",
       "skill": "mathematical-routines",
-      "prompt": "A force of 12 N stretches a spring by 4 cm. How far does a force of 30 N stretch it? Assume that the spring stays ideal.",
+      "prompt": "A force of 12 N stretches a spring by 4 cm. How far does a force of 30 N stretch it? Assume that the spring remains ideal.",
       "choices": [
         "22 cm",
         "7.5 cm",

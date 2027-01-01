@@ -23,12 +23,12 @@ export const items = [
       ["die down", null],
       [
         "move inland",
-        "The text describes the storm’s sounds as they fade, and not the direction of the storm.",
+        "The text describes the storm’s sounds as they fade, not the direction of the storm.",
       ],
       ["grow stronger", "The next sentence says that the “storm-tones died away.”"],
       ["change color", "The color in the text comes from the setting sun."],
     ],
-    "Right after the storm begins to “abate,” its sounds have “died away” and the forests are “hushed.” So the storm is getting weaker.",
+    "Right after the storm begins to “abate,” its sounds have “died away” and the forests are “hushed.” So the storm is becoming weaker.",
   ),
   item(
     "002",
@@ -106,10 +106,10 @@ export const items = [
       ["ordinary", "“Although” calls for praise that balances the word “not.”"],
       [
         "dangerous",
-        "“Although” leads us to expect a compliment and not a second complaint.",
+        "“Although” leads us to expect a compliment rather than a second complaint.",
       ],
     ],
-    "“Although” sets the experts’ view against the fact that the inventions could not be used. The word must be a compliment that goes with “suggestive.”",
+    "“Although” sets the experts’ view against the fact that the inventions could not be used. The word must be a compliment that is consistent with “suggestive.”",
   ),
   item(
     "006",
@@ -119,7 +119,7 @@ export const items = [
     meaning("uniform"),
     "C",
     [
-      ["official", "The kindness comes from neighbors and not from an office."],
+      ["official", "The kindness comes from neighbors rather than from an office."],
       ["consistent", null],
       [
         "matching in dress",
@@ -143,12 +143,12 @@ export const items = [
       ["ancient", "The age of the information is never raised."],
       [
         "reliable",
-        "“However” calls for a weakness that the “habit of priceless value” makes up for.",
+        "“However” calls for a weakness that the “habit of priceless value” compensates for.",
       ],
       ["scanty", null],
       [
         "complete",
-        "If the information were complete, the habit would have nothing to make up for.",
+        "If the information were complete, the habit would have nothing to compensate for.",
       ],
     ],
     "“However” introduces a drawback: even if the boy has learned few facts, he has gained a habit of “priceless value.” The word must mean “small in amount.”",
@@ -163,7 +163,7 @@ export const items = [
     [
       [
         "recent",
-        "The two revivals took place in the same period and had “the same agency.”",
+        "The two revivals occurred in the same period and had “the same agency.”",
       ],
       [
         "valuable",
@@ -172,7 +172,7 @@ export const items = [
       ["difficult", "Nothing in the text compares how hard the two revivals were."],
       ["conspicuous", null],
     ],
-    "The revival of science is “very commonly forgotten,” but it was just as important. So it was less noticeable, though “not less momentous.”",
+    "The revival of science is “very commonly forgotten,” but it was just as important. Therefore, it was less noticeable, though “not less momentous.”",
   ),
   item(
     "009",
@@ -186,11 +186,11 @@ export const items = [
       ["insulting", "The text praises the teaching of these languages."],
       [
         "entertaining",
-        "Huxley’s reason is “full knowledge” of science and not pleasure.",
+        "Huxley’s reason is “full knowledge” of science rather than pleasure.",
       ],
       ["mysterious", "The languages are “made accessible,” so they are not hidden."],
     ],
-    "Students who want “full knowledge in any department of science” must have these languages. So the languages are something that they cannot do without.",
+    "Students who want “full knowledge in any department of science” must have these languages. Therefore, the languages are something that they cannot do without.",
   ),
   item(
     "010",
@@ -256,7 +256,7 @@ export const items = [
       ],
       [
         "To show that desks were once made with greater care than they are now",
-        "The desks are criticized for their purpose and not for how they are made.",
+        "The desks are criticized for their purpose rather than for how they are made.",
       ],
     ],
     "The dealer’s remark about desks “for listening” turns, in the last sentence, into “the story of the traditional education.”",

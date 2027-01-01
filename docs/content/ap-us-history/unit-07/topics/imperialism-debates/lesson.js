@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("7.2", {
   summary:
-    "Should a nation born in a revolt against an empire have an empire of its own? Americans argued about it for years, and both sides quoted the past.",
+    "How Americans debated overseas expansion, and the arguments that imperialists and anti-imperialists made.",
   minutes: 9,
   goals: [
     "Explain the arguments for overseas expansion.",

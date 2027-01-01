@@ -33,7 +33,7 @@ export const bank = build("2.1", [
     ],
     "C",
     "Genetic diversity is variation among members of the same species. All of the plants are corn.",
-    "Ask whether the variation is within one species or among several.",
+    "Determine whether the variation is within one species or among several.",
   ),
   question(
     "why-it-matters",
@@ -63,7 +63,7 @@ export const bank = build("2.1", [
     "three-levels",
     5,
     "medium",
-    "Which statement about the plots in the table is correct?",
+    "Which of the following statements about the plots in the table is correct?",
     [
       ["They have the same species richness, but Plot Y has greater evenness.", null],
       [
@@ -91,22 +91,22 @@ export const bank = build("2.1", [
     "A large forest is divided by roads into small pieces. Which species is most likely to disappear first?",
     [
       [
-        "A mouse that eats many different kinds of seeds and insects",
+        "A mouse that eats many different types of seeds and insects",
         "It is a generalist with a small territory.",
       ],
       [
         "A crow that also lives in farms and towns",
         "It is a generalist that uses other habitats.",
       ],
-      ["An owl that hunts one kind of vole over a wide area", null],
+      ["An owl that hunts one type of vole over a wide area", null],
       [
         "A weed that grows along the edges of roads",
         "The roads create more of its habitat.",
       ],
     ],
     "A",
-    "The owl is a specialist and needs a lot of space, so it faces both kinds of risk.",
-    "Look for a narrow diet and a large territory together.",
+    "The owl is a specialist and needs a large amount of space, so it faces both types of risk.",
+    "Identify a narrow diet and a large territory together.",
   ),
   question(
     "why-it-matters",
@@ -145,7 +145,7 @@ export const bank = build("2.1", [
     ],
     "B",
     "The total is 60 + 25 + 15 = 100, and 60/100 = 60%.",
-    "Divide by all of the insects and not by the number of groups.",
+    "Divide by all of the insects rather than by the number of groups.",
   ),
   question(
     "habitat-loss",
@@ -160,7 +160,7 @@ export const bank = build("2.1", [
       ],
       [
         "Feed the bobcats on each side of the road",
-        "Food may keep them alive, but the two groups would still be cut off from each other.",
+        "Food may keep them alive, but the two groups would still be isolated from each other.",
       ],
       [
         "Move all of the bobcats to the smaller side of the forest",
@@ -191,7 +191,7 @@ export const bank = build("2.1", [
       ],
       [
         "Plant 6 genetic types in every plot, and heat the plots by different amounts",
-        "This tests the amount of heat and not genetic diversity.",
+        "This tests the amount of heat rather than genetic diversity.",
       ],
     ],
     "D",

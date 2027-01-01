@@ -10,7 +10,7 @@ export const unit = {
   period: "Multiple-choice weighting 15–18% with Units 3 and 9",
   status: "ready",
   description:
-    "Read scenes from Macbeth and The Great Gatsby. Watch a man argue against himself and lose, and learn when to doubt a charming narrator.",
+    "Read scenes from Macbeth and The Great Gatsby. Analyze internal conflict in a soliloquy, and evaluate the reliability of a narrator.",
   quizzes: [
     {
       id: "lit-6-practice",

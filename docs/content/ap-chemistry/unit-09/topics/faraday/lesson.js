@@ -1,7 +1,8 @@
 import { lesson as build, order, section, sort } from "../../../kit.js";
 
 export const lesson = build("9.11", {
-  summary: "Count the electrons, and you can weigh the metal.",
+  summary:
+    "How to apply Faraday’s law to relate current, time, and mass in electrolysis.",
   minutes: 7,
   learningGoals: [
     "9.11.A Calculate the amount of charge flow based on changes in the amounts of reactants and products in an electrochemical cell.",

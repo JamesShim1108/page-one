@@ -225,7 +225,7 @@ export const bank = {
         "Eastern European states came under Soviet-backed governments.",
         "Western leaders saw Soviet-backed governments in Eastern Europe as a threat.",
         "The Communist Party ruled the Soviet Union until 1991.",
-        "Soviet troops stayed in Eastern Europe for decades.",
+        "Soviet troops remained in Eastern Europe for decades.",
       ],
       nearMissIndex: 3,
       distinguisher:

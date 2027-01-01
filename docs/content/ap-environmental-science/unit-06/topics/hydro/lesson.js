@@ -1,7 +1,8 @@
 import { image, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.9", {
-  summary: "A dam makes electricity without smoke. It also turns a river into a lake.",
+  summary:
+    "How dams and tides generate electricity, and the environmental effects of hydroelectric power.",
   minutes: 6,
   learningGoals: [
     "ENG-3.L Describe the use of hydroelectricity in power generation.",

@@ -20,7 +20,7 @@ export const bank = build("1.9", [
     "energy-and-matter",
     1,
     "easy",
-    "Which statement about ecosystems is correct?",
+    "Which of the following statements about ecosystems is correct?",
     [
       ["Energy flows through, and matter is recycled.", null],
       [
@@ -31,7 +31,7 @@ export const bank = build("1.9", [
         "Both energy and matter are recycled.",
         "Energy that leaves as heat cannot return to producers as food.",
       ],
-      ["Neither energy nor matter is recycled.", "Atoms are used again and again."],
+      ["Neither energy nor matter is recycled.", "Atoms are used repeatedly."],
     ],
     "C",
     "Energy enters as light and leaves as heat. Atoms move from the environment to organisms and back.",
@@ -65,17 +65,17 @@ export const bank = build("1.9", [
     "levels",
     2,
     "medium",
-    "A bear eats berries, salmon, and moths. Which statement about the bear is correct?",
+    "A bear eats berries, salmon, and moths. Which of the following statements about the bear is correct?",
     [
       ["It is only a primary consumer.", "It also eats animals."],
       ["It feeds at more than one trophic level.", null],
       [
-        "It is a decomposer, because it eats many kinds of food.",
+        "It is a decomposer, because it eats many types of food.",
         "Decomposers break down dead matter into nutrients.",
       ],
       [
         "It is a producer when it eats berries.",
-        "Eating a plant makes it a consumer and not a producer.",
+        "Eating a plant makes it a consumer rather than a producer.",
       ],
     ],
     "A",
@@ -103,7 +103,7 @@ export const bank = build("1.9", [
       ],
     ],
     "D",
-    "Fungi and bacteria break down complex molecules, and producers can absorb what they release.",
+    "Fungi and bacteria decompose complex molecules, and producers can absorb what they release.",
     "“Break down” does not mean “destroy.” Every atom is still there.",
   ),
   question(
@@ -119,7 +119,7 @@ export const bank = build("1.9", [
     ],
     "B",
     "Zooplankton are the primary consumers, and the herring that eat them are the secondary consumers.",
-    "Start counting consumers from the first animal and not from the producer.",
+    "Start counting consumers from the first animal rather than from the producer.",
   ),
   question(
     "energy-and-matter",
@@ -129,7 +129,7 @@ export const bank = build("1.9", [
     [
       [
         "Energy is recycled by decomposers, so the sun is not needed.",
-        "Decomposers recycle matter and not energy.",
+        "Decomposers recycle matter rather than energy.",
       ],
       [
         "Energy is created at each trophic level by the organisms that live there, so it is not lost.",
@@ -145,8 +145,8 @@ export const bank = build("1.9", [
       ],
     ],
     "C",
-    "By the first law of thermodynamics, energy is conserved. It leaves the food web as heat, so new energy has to come in.",
-    "“Lost to the food web” is right, and “destroyed” is wrong.",
+    "By the first law of thermodynamics, energy is conserved. It leaves the food web as heat, so new energy must come in.",
+    "“Lost to the food web” is correct, and “destroyed” is incorrect.",
   ),
   question(
     "energy-and-matter",

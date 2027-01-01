@@ -6,7 +6,7 @@ export const writingQuizzes = [
   frq(3, 1, {
     title: "A price taker with a profit",
     headline:
-      "Draw the market and one firm side by side, and then let the long run happen.",
+      "Graph the market and one firm side by side, and then show the long-run adjustment.",
     kind: "Long question",
     prompt:
       "Umbrellas are sold in a perfectly competitive, constant-cost industry. A typical firm is maximizing its profit and is earning a positive economic profit in the short run. (The industry is made up for practice.)",
@@ -47,7 +47,7 @@ export const writingQuizzes = [
         ],
         answer:
           "Yes. The firm produces where P = MR = MC, so price equals marginal cost.",
-        review: ["3.7", "efficient", "Two kinds of efficient"],
+        review: ["3.7", "efficient", "Two types of efficient"],
       },
       {
         id: "c1",
@@ -68,7 +68,7 @@ export const writingQuizzes = [
         points: [
           [
             "Long-run result",
-            "Earn the point for saying that the price falls to the lowest ATC and that economic profit falls to zero.",
+            "Earn the point for stating that the price falls to the lowest ATC and that economic profit falls to zero.",
           ],
         ],
         answer:
@@ -77,23 +77,23 @@ export const writingQuizzes = [
       },
       {
         id: "d1",
-        ask: "Suppose instead that the firm’s yearly license fee goes up while it is still earning a profit. What happens to its short-run output? Explain.",
+        ask: "Suppose instead that the firm’s yearly license fee increases while it is still earning a profit. What happens to its short-run output? Explain.",
         points: [
           [
             "Fixed cost",
             "Earn the point for it does not change, because the fee is a fixed cost and does not affect marginal cost or marginal revenue.",
           ],
         ],
-        answer: "It stays at qf. The fee is a fixed cost, so MC and MR do not change.",
+        answer: "It remains at qf. The fee is a fixed cost, so MC and MR do not change.",
         review: ["3.5", "fixed", "What a fixed cost cannot do"],
       },
       {
         id: "e1",
-        ask: "After the industry reaches long-run equilibrium, the demand for umbrellas falls for good. In the short run, firms keep producing. What must be true of the market price, average total cost, and average variable cost?",
+        ask: "After the industry reaches long-run equilibrium, the demand for umbrellas falls permanently. In the short run, firms keep producing. What must be true of the market price, average total cost, and average variable cost?",
         points: [
           [
             "Loss with production",
-            "Earn the point for saying that the price is below average total cost and at least as high as average variable cost.",
+            "Earn the point for stating that the price is below average total cost and at least as high as average variable cost.",
           ],
         ],
         answer:
@@ -115,7 +115,7 @@ export const writingQuizzes = [
       },
     ],
     alternate:
-      "In (b), you can also say that the marginal benefit of the last unit, shown by the price, equals its marginal cost.",
+      "In (b), you can also state that the marginal benefit of the last unit, shown by the price, equals its marginal cost.",
     errors: [
       "Drawing a downward-sloping demand curve for the firm.",
       "Reading the profit at the lowest point of ATC in place of at qf.",
@@ -125,10 +125,10 @@ export const writingQuizzes = [
   }),
   frq(3, 2, {
     title: "One day at the lamp workshop",
-    headline: "Fill in the costs, and decide how much to make at two different prices.",
+    headline: "Complete a cost table, and determine output at two different prices.",
     kind: "Short question",
     prompt:
-      "The table shows the daily costs of a lamp workshop that sells in a perfectly competitive market. (The numbers are made up for practice.)",
+      "The table shows the daily costs of a lamp workshop that sells in a perfectly competitive market. (The numbers are hypothetical.)",
     blocks: [
       table(
         "Daily costs of a lamp workshop",

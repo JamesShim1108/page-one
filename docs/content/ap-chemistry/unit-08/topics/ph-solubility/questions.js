@@ -39,11 +39,11 @@ export const bank = build("8.11", [
     [
       ["It decreases, because OH⁻ is a common ion.", null],
       [
-        "It stays the same, because Ksp is constant.",
+        "It remains the same, because Ksp is constant.",
         "Ksp is constant, but the solubility is not.",
       ],
       ["It increases, because the solution is basic.", "More OH⁻ pushes the other way."],
-      ["It increases, because Na⁺ is soluble.", "Na⁺ does not matter here."],
+      ["It increases, because Na⁺ is soluble.", "Na⁺ is not relevant here."],
     ],
     "B",
     "The added OH⁻ shifts the equilibrium toward the solid.",
@@ -53,12 +53,12 @@ export const bank = build("8.11", [
     "which",
     1,
     "medium",
-    "How can you predict whether a salt MX dissolves better in acid?",
+    "How can it be predicted whether a salt MX is more soluble in acid?",
     [
       ["Ask whether M⁺ is a metal.", "It almost always is."],
       [
         "Ask whether Ksp is greater than 1.",
-        "This tells you whether it is soluble in water.",
+        "This indicates whether it is soluble in water.",
       ],
       ["Ask whether HX is a weak acid. If it is, MX dissolves better.", null],
       [
@@ -78,7 +78,7 @@ export const bank = build("8.11", [
     [
       ["Ca²⁺ reacts with H⁺.", "They repel each other."],
       ["The Ksp of enamel rises in acid.", "It is constant at a given temperature."],
-      ["Sugar reacts with the enamel.", "The question is about the acid."],
+      ["Sugar reacts with the enamel.", "The question concerns the acid."],
       ["H⁺ reacts with PO₄³⁻ and OH⁻ in the solid.", null],
     ],
     "A",
@@ -122,18 +122,18 @@ export const bank = build("8.11", [
     "which",
     6,
     "hard",
-    "A white solid is either AgCl or Ag₂CO₃. How could you tell them apart with HNO₃?",
+    "A white solid is either AgCl or Ag₂CO₃. How could HNO₃ be used to distinguish between them?",
     [
-      ["Ag₂CO₃ dissolves and gives off CO₂.", null],
+      ["Ag₂CO₃ dissolves and releases CO₂.", null],
       [
         "Both dissolve, but only AgCl turns yellow.",
         "AgCl does not dissolve better in acid.",
       ],
       ["Neither one changes.", "One of them has a basic ion."],
-      ["AgCl dissolves and gives off a gas.", "Cl⁻ does not react with H⁺."],
+      ["AgCl dissolves and releases a gas.", "Cl⁻ does not react with H⁺."],
     ],
     "C",
-    "CO₃²⁻ + 2 H⁺ → CO₂ + H₂O. AgCl stays as a solid.",
+    "CO₃²⁻ + 2 H⁺ → CO₂ + H₂O. AgCl remains as a solid.",
     "Which one has a basic ion?",
   ),
 ]);

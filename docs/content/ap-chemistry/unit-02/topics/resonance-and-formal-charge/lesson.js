@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.6", {
-  summary: "What to do when more than one Lewis diagram is possible.",
+  summary:
+    "How to use resonance and formal charge when more than one Lewis diagram is possible.",
   minutes: 10,
   learningGoals: [
     "2.6.A Represent a molecule with a Lewis diagram that accounts for resonance between equivalent structures or that uses formal charge to select between nonequivalent structures.",

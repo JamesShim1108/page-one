@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Analytical Applications of Differentiation",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Use derivatives to prove where a function peaks, dips, and bends, to sketch graphs, and to find the best possible value in a real problem.",
+    "description": "Use derivatives to justify extrema, concavity, and points of inflection, to sketch graphs, and to solve optimization problems.",
     "quizzes": [
       {
         "id": "calcbc-5-practice",
@@ -206,7 +206,7 @@
       "title": "Using the Mean Value Theorem",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "How an average rate of change guarantees an instantaneous one."
+      "summary": "How the mean value theorem relates an average rate of change to an instantaneous one."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -237,10 +237,10 @@
     "title": "Introduction to Optimization Problems",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "How to turn a “greatest” or “least” question into a function of one variable."
+    "summary": "How to express an optimization problem as a function of one variable."
   },
   "framework": null,
-  "contentRevision": "bda39333f3b7d303",
+  "contentRevision": "7f4c8befe8d4e7a4",
   "lesson": {
     "schemaVersion": 1,
     "id": "calcbc-5-10",
@@ -459,7 +459,7 @@
       "fiveable-5",
       "albert-5"
     ],
-    "summary": "How to turn a “greatest” or “least” question into a function of one variable.",
+    "summary": "How to express an optimization problem as a function of one variable.",
     "minutes": 10,
     "learningGoals": [
       "FUN-4.B Calculate minimum and maximum values in applied contexts or analysis of functions."

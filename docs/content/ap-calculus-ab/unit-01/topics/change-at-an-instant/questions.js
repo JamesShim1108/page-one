@@ -40,7 +40,7 @@ export const bank = build("1.1", [
       ],
       [
         "The area under the graph from a to b",
-        "Area comes from accumulating values and not from dividing two changes.",
+        "Area comes from accumulating values rather than from dividing two changes.",
       ],
       ["The slope of the secant line through x = a and x = b", null],
     ],
@@ -66,7 +66,7 @@ export const bank = build("1.1", [
       ],
     ],
     "D",
-    "As h gets close to 0, 6 + h gets close to 6. That is the instantaneous rate.",
+    "As h approaches 0, 6 + h approaches 6. That is the instantaneous rate.",
     "h never equals 0. The question is what 6 + h approaches as h shrinks.",
   ),
   question(
@@ -103,7 +103,7 @@ export const bank = build("1.1", [
       ],
       [
         "The numerator should be f(4) + f(4)",
-        "Rates of change use differences and not sums.",
+        "Rates of change use differences rather than sums.",
       ],
       [
         "The student should have used x = 0 as the second input",
@@ -137,7 +137,7 @@ export const bank = build("1.1", [
     "shrinking-intervals",
     4,
     "medium",
-    "The temperature of an oven, in degrees Fahrenheit, t minutes after it is turned on is T(t). Which statement describes an instantaneous rate of change?",
+    "The temperature of an oven, in degrees Fahrenheit, t minutes after it is turned on is T(t). Which of the following statements describes an instantaneous rate of change?",
     [
       [
         "The oven warmed by 120 degrees in the first 4 minutes.",
@@ -150,23 +150,23 @@ export const bank = build("1.1", [
       ["At t = 4, the oven was warming at 22 degrees per minute.", null],
       [
         "At t = 4, the oven was at 190 degrees.",
-        "This is a temperature at an instant and not a rate.",
+        "This is a temperature at an instant rather than a rate.",
       ],
     ],
     "B",
     "An instantaneous rate belongs to a single time and has units of degrees per minute.",
-    "Look for one time together with rate units.",
+    "Identify one time together with rate units.",
   ),
   question(
     "shrinking-intervals",
     3,
     "hard",
-    "For a function g, the average rates of change from x = 2 to x = 2 + h are 4.1, 4.01, and 4.001 for h = 0.1, 0.01, and 0.001. For h = −0.1, −0.01, and −0.001, they are 3.9, 3.99, and 3.999. Which conclusion is best supported?",
+    "For a function g, the average rates of change from x = 2 to x = 2 + h are 4.1, 4.01, and 4.001 for h = 0.1, 0.01, and 0.001. For h = −0.1, −0.01, and −0.001, they are 3.9, 3.99, and 3.999. Which of the following conclusions is best supported?",
     [
       ["The instantaneous rate of change of g at x = 2 is about 4.", null],
       [
         "The value of g(2) is about 4.",
-        "The numbers given are rates of change and not values of g.",
+        "The numbers given are rates of change rather than values of g.",
       ],
       [
         "The instantaneous rate of change cannot be estimated, because the two sides differ.",

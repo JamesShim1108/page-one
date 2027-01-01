@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.15", {
-  summary:
-    "Put the branches together, and see why policy is slow to make and hard to kill.",
+  summary: "How the branches interact to make and carry out policy.",
   minutes: 6,
   learningGoals: [
     "2.15.A Explain the extent to which governmental branches can hold the bureaucracy accountable given the competing interests of Congress, the president, and the federal courts.",

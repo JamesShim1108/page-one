@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -193,7 +193,7 @@
       "title": "Plate Tectonics",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "What happens where plates meet, and how to find it on a map."
+      "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -216,10 +216,10 @@
     "title": "Watersheds",
     "period": "Unit 4",
     "status": "ready",
-    "summary": "Where water goes after it falls, and what it carries along."
+    "summary": "How a watershed directs runoff, and which characteristics affect the movement of water within it."
   },
   "framework": null,
-  "contentRevision": "4f0ead04d77981c3",
+  "contentRevision": "698f28ce98175f36",
   "questions": [
     {
       "id": "apes-4-6-q01",
@@ -270,7 +270,7 @@
         "Water flows downhill on each side of a ridge, or divide.",
         "The coast is where water leaves a watershed.",
         "Water does not follow political borders.",
-        "The river is in the middle of a watershed and not at its edge."
+        "The river is in the middle of a watershed rather than at its edge."
       ],
       "nearMissIndex": 2,
       "distinguisher": "Imagine a roof. The ridge at the top decides which side the rain runs down.",
@@ -317,7 +317,7 @@
       "concept": "runoff-or-infiltration",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which statement is best supported by the data for the two watersheds?",
+      "prompt": "Which of the following statements is best supported by the data for the two watersheds?",
       "choices": [
         "Watershed J is more likely to flood quickly after a storm.",
         "Watershed K sent more water to its river in less time.",
@@ -437,7 +437,7 @@
       "choices": [
         "Watershed 1 has more erosion and faster runoff.",
         "Watershed 1 has more infiltration and less runoff.",
-        "Watershed 2 has more erosion, because water stays there longer.",
+        "Watershed 2 has more erosion, because water remains there longer.",
         "There is no difference, because the rainfall is the same."
       ],
       "correctAnswer": 0,
@@ -449,7 +449,7 @@
         "Slope affects how fast the water moves."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Ask how much time the water has to soak in.",
+      "distinguisher": "Determine how much time the water has to soak in.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -473,7 +473,7 @@
       "correctAnswer": 2,
       "explanation": "Less extra fertilizer on the fields means that less of it washes into the streams that feed the lake.",
       "choiceExplanations": [
-        "This treats a result and not the source.",
+        "This treats a result rather than the source.",
         "This keeps the fertilizer in the lake.",
         "Less extra fertilizer on the fields means that less of it washes into the streams that feed the lake.",
         "This avoids the problem and does not solve it."
@@ -503,7 +503,7 @@
       "correctAnswer": 1,
       "explanation": "Similar areas act as controls, and measurements before planting show how each stream was at the start.",
       "choiceExplanations": [
-        "There is nothing to compare it with.",
+        "There is no basis for comparison.",
         "Similar areas act as controls, and measurements before planting show how each stream was at the start.",
         "These differ in many ways besides the trees.",
         "Nitrogen cannot be seen, and opinions are not measurements."

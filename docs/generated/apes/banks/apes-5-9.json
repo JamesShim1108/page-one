@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Land and Water Use",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and how each could do less harm.",
+    "description": "Explain how farming, forestry, fishing, mining, and cities use land and water, and evaluate more sustainable practices.",
     "quizzes": [
       {
         "id": "apes-5-practice",
@@ -273,7 +273,7 @@
       "title": "The Tragedy of the Commons",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One extra cow helps the family that owns it. If every family adds one, the pasture dies."
+      "summary": "How individual use of shared resources can lead to their depletion."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -304,10 +304,10 @@
     "title": "Impacts of Mining",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "To get the copper for one car, a mine may have to move many tons of rock. Most of it has to go somewhere."
+    "summary": "How surface and subsurface mining extract resources and affect the environment."
   },
   "framework": null,
-  "contentRevision": "4cdbb9a4f1b6c8f9",
+  "contentRevision": "22969adf99ec046f",
   "questions": [
     {
       "id": "apes-5-9-q01",
@@ -345,7 +345,7 @@
       "concept": "words",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "Which list puts the materials in the order that a surface mine deals with them?",
+      "prompt": "Which list gives the order in which a surface mine removes or processes these materials?",
       "choices": [
         "Slag, tailings, ore, overburden",
         "Tailings, ore, overburden, slag",
@@ -416,7 +416,7 @@
       "explanation": "The reaction forms sulfuric acid, which can kill fish and dissolve toxic metals.",
       "choiceExplanations": [
         "Salt is not the problem here.",
-        "This is a different kind of pollution.",
+        "This is a different type of pollution.",
         "The reaction forms sulfuric acid, which can kill fish and dissolve toxic metals.",
         "No one does this on purpose."
       ],
@@ -447,7 +447,7 @@
       "choiceExplanations": [
         "This may come from 0.4 × 100.",
         "This may come from the 0.4 alone. Divide 1 by 0.004.",
-        "This would be right for ore with 0.5% copper.",
+        "This would be correct for ore with 0.5% copper.",
         "1 ÷ 0.004 = 250 tons."
       ],
       "nearMissIndex": 0,
@@ -499,9 +499,9 @@
       "skill": "data-analysis",
       "prompt": "What trend does the table show?",
       "choices": [
-        "As the ore gets poorer, each ton of copper takes less energy.",
-        "As the ore gets poorer, each ton of copper takes more energy.",
-        "As the ore gets richer, each ton of copper takes more energy.",
+        "As the ore becomes poorer, each ton of copper takes less energy.",
+        "As the ore becomes poorer, each ton of copper takes more energy.",
+        "As the ore becomes richer, each ton of copper takes more energy.",
         "The energy for each ton of copper does not change."
       ],
       "correctAnswer": 1,
@@ -509,7 +509,7 @@
       "choiceExplanations": [
         "The energy rises from 20 to 72 GJ.",
         "The share of copper falls from 2.0% to 0.4%, and more rock must be dug and crushed for each ton.",
-        "The ore gets poorer.",
+        "The ore becomes poorer.",
         "It more than triples."
       ],
       "nearMissIndex": 3,
@@ -564,7 +564,7 @@
         "Coal near the surface forms again each year.",
         "Underground mining is cheaper than surface mining.",
         "The coal that is easy to reach near the surface is running out.",
-        "Coal sinks deeper as it gets older."
+        "Coal sinks deeper as it becomes older."
       ],
       "correctAnswer": 2,
       "explanation": "Companies take the cheapest coal first. What remains is deeper and costs more to reach.",

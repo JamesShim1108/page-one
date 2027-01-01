@@ -24,7 +24,7 @@ export const items = [
       ],
       [
         "Each senior in a band had higher attendance than each senior who was not.",
-        "An average describes a group and not each person in it.",
+        "An average describes a group rather than each person in it.",
       ],
     ],
     near: "A",
@@ -54,7 +54,7 @@ export const items = [
       ],
       [
         "Reminder texts guarantee that any patient of this clinic will miss fewer visits.",
-        "The result is about averages and guarantees nothing for one patient.",
+        "The result concerns averages and guarantees nothing for one patient.",
       ],
       [
         "Reminder texts cause this clinic’s patients, on average, to miss fewer of their visits.",
@@ -167,7 +167,7 @@ export const items = [
     ],
     near: "C",
     explanation:
-      "Subtract and add the margin of error: 54 − 4 = 50 and 54 + 4 = 58. The range is a set of plausible values for the whole city, not for the sample.",
+      "Subtract and add the margin of error: 54 − 4 = 50 and 54 + 4 = 58. The range is a set of plausible values for the entire city, not for the sample.",
     verification: {
       kind: "predicate",
       variables: ["a", "b", "p"],
@@ -351,7 +351,7 @@ export const items = [
     options: [
       ["5/13", "This is sin D, which equals sin A."],
       ["5/12", "This is tan D, the opposite side over the adjacent side."],
-      ["13/12", "This is the hypotenuse over the adjacent side, which is upside down."],
+      ["13/12", "This is the hypotenuse over the adjacent side, which is inverted."],
       ["12/13", null],
     ],
     near: "A",
@@ -367,7 +367,7 @@ export const items = [
     acceptedAnswers: ["13"],
     compute: "(90 - 10 - 15) / (2 + 3)",
     explanation:
-      "When the sine of one acute angle equals the cosine of another, the angles add to 90°. So 5x + 25 = 90, and x = 13.",
+      "When the sine of one acute angle equals the cosine of another, the angles add to 90°. Therefore, 5x + 25 = 90, and x = 13.",
   }),
   typed("021", "right-triangles-trig", "easy", {
     stem: "The two legs of a right triangle have lengths of 20 and 21. What is the length of the hypotenuse?",
@@ -473,7 +473,7 @@ export const items = [
     options: [
       ["66π", null],
       ["57π", "This includes only one of the two circular ends."],
-      ["48π", "This is the area of the side and leaves out both circular ends."],
+      ["48π", "This is the area of the side and omits both circular ends."],
       ["33π", "This uses πrh for the side and includes only one end."],
     ],
     near: "C",

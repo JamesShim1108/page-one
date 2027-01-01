@@ -1,8 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary:
-    "Some of the president’s powers are written down. Many of the most useful ones are not.",
+  summary: "How presidents use formal and informal powers to pursue a policy agenda.",
   minutes: 8,
   learningGoals: ["2.4.A Explain how the president can implement a policy agenda."],
   bigIdea:

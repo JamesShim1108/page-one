@@ -18,7 +18,7 @@ export const bank = {
         "log₄ (2·32) = log₄ 64 = 3.",
         "The product property multiplies the arguments; it does not add them.",
         "log₄ 16 = 2, which divides 32 by 2 instead of multiplying.",
-        "8 = 2³ uses the wrong base.",
+        "8 = 2³ uses the incorrect base.",
       ],
       nearMissIndex: 1,
       distinguisher: "Add logarithms by multiplying their arguments.",
@@ -35,7 +35,7 @@ export const bank = {
       explanation: "The power property for logarithms states that log_b xⁿ = n log_b x.",
       sourceIds: ["ced", "ced-topic-2-12"],
       choiceExplanations: [
-        "The power applies to the input, not to the whole logarithm.",
+        "The power applies to the input, not to the entire logarithm.",
         "log₇ 5x = log₇ 5 + log₇ x, which is different.",
         "log₇ x⁵ = 5 log₇ x.",
         "The exponent becomes a coefficient, not an added constant.",
@@ -138,7 +138,8 @@ export const bank = {
       concept: "change-of-base",
       difficulty: "Core",
       skill: "describe",
-      prompt: "Which statement about f(x) = log₉ x and g(x) = log₃ x is true?",
+      prompt:
+        "Which of the following statements about f(x) = log₉ x and g(x) = log₃ x is true?",
       choices: [
         "f(x) = g(x) − 2 for all x > 0",
         "f(x) = (1/2) g(x) for all x > 0",

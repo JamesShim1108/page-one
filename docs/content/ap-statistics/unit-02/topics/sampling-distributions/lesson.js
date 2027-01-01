@@ -1,8 +1,7 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.12", {
-  summary:
-    "Take a sample, find its mean, and do it again. The means form a bell, even if the data do not.",
+  summary: "How the central limit theorem describes the distribution of sample means.",
   minutes: 8,
   learningGoals: [
     "2.12.A Describe a sampling distribution, and use the central limit theorem.",

@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Regression Analysis",
     "period": "AP Exam weighting 10–20%",
     "status": "ready",
-    "description": "Two numbers for each person: scatterplots, correlation, and the line that fits best.",
+    "description": "Analyze relationships between two quantitative variables through scatterplots, correlation, and least-squares regression.",
     "quizzes": [
       {
         "id": "stats-5-practice",
@@ -189,7 +189,7 @@
       "title": "Graphical Representations Between Two Quantitative Variables",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+      "summary": "How to represent and describe the relationship between two quantitative variables."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -221,7 +221,7 @@
       "title": "Graphical Representations Between Two Quantitative Variables",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "One dot for each person, placed by two numbers. A cloud of dots can answer questions that no average can."
+      "summary": "How to represent and describe the relationship between two quantitative variables."
     },
     {
       "id": "stats-5-2",
@@ -232,7 +232,7 @@
       "title": "Correlation",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "A single number between −1 and 1. It says a great deal, and people make it say too much."
+      "summary": "How to interpret correlation, and what its limitations are."
     },
     {
       "id": "stats-5-3",
@@ -243,7 +243,7 @@
       "title": "Linear Regression Models",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Give the line an x, and it gives you a guess. Know when the guess is worth having."
+      "summary": "How to use a linear model to make predictions, and how to recognize extrapolation."
     },
     {
       "id": "stats-5-4",
@@ -254,7 +254,7 @@
       "title": "Residuals",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Every point has a story about how wrong the line was. Read them all together, and they tell you whether to use a line at all."
+      "summary": "How to use residuals to determine whether a linear model is appropriate."
     },
     {
       "id": "stats-5-5",
@@ -265,7 +265,7 @@
       "title": "Least-Squares Regression",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Many lines could run through a cloud of points. One of them has the smallest total of squared mistakes, and that is the one we use."
+      "summary": "How to find and interpret the least-squares regression line."
     }
   ]
 }

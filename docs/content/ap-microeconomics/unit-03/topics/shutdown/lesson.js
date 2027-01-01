@@ -1,8 +1,7 @@
 import { graph, lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.6", {
-  summary:
-    "A restaurant that loses money every night may still be right to open tonight.",
+  summary: "When a firm should produce, shut down, enter a market, or exit it.",
   minutes: 11,
   learningGoals: [
     "PRD-2.A Explain when a firm should produce in the short run, and when it should enter or leave a market in the long run.",

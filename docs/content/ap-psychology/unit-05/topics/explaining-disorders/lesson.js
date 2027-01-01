@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.3", {
-  summary: "How psychologists decide what counts as a disorder, and how they explain it.",
+  summary: "How psychologists define, diagnose, and explain psychological disorders.",
   minutes: 11,
   learningGoals: [
     "5.3.A Describe approaches used to define behaviors and mental processes as psychological disorders.",

@@ -1,4 +1,4 @@
-# Weak spots
+# Areas to improve
 
 `#/weak-spots?course=<id>&topic=<id>` has a tab for each topic of a course, and for each domain of a PSAT or SAT test. A tab names the sections that need the most work and offers a practice test made only of questions that the student has missed. It needs no content of its own: new courses and topics appear by themselves.
 

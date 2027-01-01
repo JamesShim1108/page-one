@@ -47,7 +47,7 @@ export const bank = build("1.4", [
       ],
       [
         "It stops plants from carrying out photosynthesis.",
-        "Plants still take in CO₂, but not fast enough to keep up.",
+        "Plants still absorb CO₂, but not fast enough to keep up.",
       ],
       [
         "It turns oxygen into carbon.",
@@ -62,7 +62,7 @@ export const bank = build("1.4", [
     "biological-exchange",
     1,
     "medium",
-    "Which statement about plants and carbon is correct?",
+    "Which of the following statements about plants and carbon is correct?",
     [
       [
         "Plants carry out photosynthesis but not respiration.",
@@ -86,11 +86,11 @@ export const bank = build("1.4", [
     "fast-and-slow",
     5,
     "medium",
-    "In one year a forest takes in 900 kg of carbon by photosynthesis and releases 820 kg by respiration and decomposition. Which statement is correct?",
+    "In one year a forest takes in 900 kg of carbon by photosynthesis and releases 820 kg by respiration and decomposition. Which of the following statements is correct?",
     [
       [
         "The forest is a source of 80 kg of carbon.",
-        "A source releases more than it takes in.",
+        "A source releases more than it absorbs.",
       ],
       [
         "The forest is a sink for 1,720 kg of carbon.",
@@ -100,7 +100,7 @@ export const bank = build("1.4", [
       ["The forest is a sink for 80 kg of carbon.", null],
     ],
     "A",
-    "900 − 820 = 80 kg more was taken in than released, so the forest is a sink.",
+    "900 − 820 = 80 kg more was absorbed than released, so the forest is a sink.",
     "Compare what goes in with what comes out. More in means a sink.",
   ),
   question(
@@ -122,7 +122,7 @@ export const bank = build("1.4", [
     ],
     "C",
     "Burial keeps the carbon away from oxygen and decomposers, so heat and pressure can change it over millions of years.",
-    "Oxygen helps decomposers. To store carbon, their work has to be stopped.",
+    "Oxygen helps decomposers. To store carbon, their work must be stopped.",
   ),
   question(
     "fossil-carbon",
@@ -135,12 +135,12 @@ export const bank = build("1.4", [
         null,
       ],
       [
-        "Trees do not take in any CO₂ until they are fully grown, which can take a hundred years or even more.",
+        "Trees do not absorb any CO₂ until they are fully grown, which can take a hundred years or even more.",
         "Young trees also carry out photosynthesis.",
       ],
       [
-        "Trees release more CO₂ than they take in during their whole lives.",
-        "A growing tree takes in more than it releases, which is how it gains mass.",
+        "Trees release more CO₂ than they absorb during their whole lives.",
+        "A growing tree absorbs more than it releases, which is how it gains mass.",
       ],
       [
         "Trees can absorb only the CO₂ that comes from other plants.",
@@ -175,7 +175,7 @@ export const bank = build("1.4", [
       ],
     ],
     "D",
-    "Plants take in a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
+    "Plants absorb a great deal of CO₂ while they grow. In winter many plants lose their leaves, but respiration and decomposition continue.",
     "Decomposers do work faster in warm weather, but photosynthesis outweighs them in summer.",
   ),
 ]);

@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Aquatic and Terrestrial Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Follow pollution through water, soil, food chains, and people, and learn how to read a dose-response curve.",
+    "description": "Trace pollutants through water, soil, food chains, and human populations, and interpret dose-response curves.",
     "quizzes": [
       {
         "id": "apes-8-practice",
@@ -247,7 +247,7 @@
       "title": "Sources of Pollution",
       "period": "Unit 8",
       "status": "ready",
-      "summary": "You can point at a pipe. You cannot point at a thousand lawns."
+      "summary": "How to distinguish point sources of pollution from nonpoint sources."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -285,7 +285,7 @@
     "stimulusBlocks": [
       {
         "type": "table",
-        "caption": "One day in July (data made up for practice)",
+        "caption": "One day in July (hypothetical data)",
         "columns": [
           "Place",
           "Phosphorus (mg/L)",
@@ -332,7 +332,7 @@
       {
         "id": "a1",
         "label": "Part (a) (i)",
-        "prompt": "(a) (i) Identify the kind of source, point or nonpoint, that the sewage plant is.",
+        "prompt": "(a) (i) Identify the type of source, point or nonpoint, that the sewage plant is.",
         "required": true,
         "rows": 4,
         "placeholder": "Answer the verb in the question. Show the setup for calculations.",
@@ -484,35 +484,35 @@
         "field": "b1",
         "label": "(b) (i) Evidence",
         "points": 1,
-        "guidance": "Earn the point for saying that phosphorus rises from 0.05 to 0.95 mg/L below the outlet."
+        "guidance": "Earn the point for stating that phosphorus rises from 0.05 to 0.95 mg/L below the outlet."
       },
       {
         "id": "b2-p1",
         "field": "b2",
         "label": "(b) (ii) Explanation",
         "points": 1,
-        "guidance": "Earn the point for saying that bacteria hardly change, from 30 to 35 per 100 mL."
+        "guidance": "Earn the point for stating that bacteria hardly change, from 30 to 35 per 100 mL."
       },
       {
         "id": "c1-p1",
         "field": "c1",
         "label": "(c) (i) Bloom",
         "points": 1,
-        "guidance": "Earn the point for saying that phosphorus causes algae to grow and that they die and sink."
+        "guidance": "Earn the point for stating that phosphorus causes algae to grow and that they die and sink."
       },
       {
         "id": "c1-p2",
         "field": "c1",
         "label": "(c) (i) Decay",
         "points": 1,
-        "guidance": "Earn the point for saying that bacteria or decomposers use up oxygen as they break down the algae."
+        "guidance": "Earn the point for stating that bacteria or decomposers use up oxygen as they break down the algae."
       },
       {
         "id": "c2-p1",
         "field": "c2",
         "label": "(c) (ii) Effect",
         "points": 1,
-        "guidance": "Earn the point for saying that fish or other animals suffocate or have to leave."
+        "guidance": "Earn the point for stating that fish or other animals suffocate or have to leave."
       },
       {
         "id": "d1-p1",
@@ -522,7 +522,7 @@
         "guidance": "Earn the point for a step that keeps nutrients out, such as trees along the banks, less fertilizer on farms and lawns, or a ban on phosphates in detergents."
       }
     ],
-    "modelResponse": "(a) (i) It is a point source.\n\n(a) (ii) The place 1 km above the outlet, because the water there has not been affected by the plant.\n\n(a) (iii) The students could take three samples at each place every week from May to September and use the means.\n\n(b) (i) Tertiary treatment is missing. Phosphorus rises from 0.05 mg/L above the outlet to 0.95 mg/L below it, and tertiary treatment would have removed it.\n\n(b) (ii) The number of bacteria is almost the same above and below the outlet, 30 and 35 per 100 mL, so few living bacteria leave the plant.\n\n(c) (i) Phosphorus makes algae grow quickly. When they die, they sink, and bacteria break them down. The bacteria use up the dissolved oxygen near the bottom.\n\n(c) (ii) Fish cannot get enough oxygen at 1.4 mg/L, so they die or move away from the deep water.\n\n(d) (i) Farmers could plant strips of trees and grass beside the river to take up nutrients from their fields.",
+    "modelResponse": "(a) (i) It is a point source.\n\n(a) (ii) The place 1 km above the outlet, because the water there has not been affected by the plant.\n\n(a) (iii) The students could take three samples at each place every week from May to September and use the means.\n\n(b) (i) Tertiary treatment is missing. Phosphorus rises from 0.05 mg/L above the outlet to 0.95 mg/L below it, and tertiary treatment would have removed it.\n\n(b) (ii) The number of bacteria is almost the same above and below the outlet, 30 and 35 per 100 mL, so few living bacteria leave the plant.\n\n(c) (i) Phosphorus makes algae grow quickly. When they die, they sink, and bacteria break them down. The bacteria use up the dissolved oxygen near the bottom.\n\n(c) (ii) Fish cannot obtain enough oxygen at 1.4 mg/L, so they die or move away from the deep water.\n\n(d) (i) Farmers could plant strips of trees and grass beside the river to take up nutrients from their fields.",
     "alternateModel": "In (d1), a new wetland where the river enters the lake would also earn the point, because its plants take up phosphorus.",
     "commonErrors": [
       "Choosing the lake as the control in (a2).",
@@ -531,7 +531,7 @@
       "Giving a step in (d1) that adds oxygen but leaves the nutrients."
     ],
     "title": "Upstream and downstream of a town",
-    "headline": "Read data on a river, explain them, and design a better study.",
+    "headline": "Interpret data on a river, explain them, and design a better study.",
     "prompt": "Students tested a river above and below the outlet of a town’s sewage plant on one day in July. The plant uses primary and secondary treatment and then disinfects the water. Farther downstream, a lake has a bloom of algae each summer."
   }
 }

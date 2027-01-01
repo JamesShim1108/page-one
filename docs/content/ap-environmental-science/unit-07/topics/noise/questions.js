@@ -30,7 +30,7 @@ export const bank = build("7.8", [
       ["Smoke from loud machines", "This is air pollution."],
     ],
     "C",
-    "The level has to be high enough to do harm.",
+    "The level must be high enough to do harm.",
     "When does a sound become a problem?",
   ),
   question(

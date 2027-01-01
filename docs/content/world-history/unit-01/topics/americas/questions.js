@@ -10,7 +10,8 @@ export const bank = {
       concept: "americas-maya",
       difficulty: "Apply",
       skill: "developments",
-      prompt: "Which statement best describes Maya political organization?",
+      prompt:
+        "Which of the following statements best describes Maya political organization?",
       choices: [
         "Rival city-states shared cultural traditions until Mayapan united them into an empire",
         "A single Maya emperor ruled all cities from Tenochtitlan after 1325",
@@ -62,9 +63,9 @@ export const bank = {
       ],
       choiceExplanations: [
         "Using existing leaders saved the cost of direct rule, while the threat of force kept tribute flowing.",
-        "Most local rulers stayed in their own communities.",
+        "Most local rulers remained in their own communities.",
         "Tribute went to the alliance; that was its purpose.",
-        "Local delivery is right, but force remained essential to the system.",
+        "The reference to local delivery is accurate, but force remained essential to the system.",
       ],
       nearMissIndex: 3,
       distinguisher: "Indirect rule worked because force backed it.",
@@ -127,7 +128,7 @@ export const bank = {
         },
       ],
       choiceExplanations: [
-        "Rotating labor is right, but the Inca did not use coined money.",
+        "The reference to rotating labor is accurate, but the Inca did not use coined money.",
         "Communities owed periods of work to the state, which built and supplied the empire.",
         "Mit'a was a rotating obligation, not permanent relocation.",
         "Inca obligations were met mainly through labor, not silver payments.",
@@ -162,7 +163,7 @@ export const bank = {
         "Andean transport relied on people and llamas, not wheeled carts.",
         "Roads, runners, and knotted-cord records let officials manage people and resources over long distances.",
         "These tools existed precisely to connect regions to the center.",
-        "Coordination is right, but khipus were knotted cords, not alphabetic writing.",
+        "The reference to coordination is accurate, but khipus were knotted cords, not alphabetic writing.",
       ],
       nearMissIndex: 3,
       distinguisher: "Infrastructure plus record keeping equals coordination.",
@@ -419,7 +420,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Resentment is right, but the Mexica remained in power until the Spanish and their Indigenous allies attacked after 1519.",
+        "The reference to resentment is accurate, but the Mexica remained in power until the Spanish and their Indigenous allies attacked after 1519.",
       stimulusId: "original-mexica-tribute",
       stimulusBlocks: [excerpts.originalMexicaTribute],
     },
@@ -614,7 +615,8 @@ export const bank = {
       concept: "americas-inca",
       difficulty: "Core",
       skill: "claims-evidence",
-      prompt: "Which statement about Inca governance is best supported by the passage?",
+      prompt:
+        "Which of the following statements about Inca governance is best supported by the passage?",
       choices: [
         "Gold and silver coins financed the roads and storehouses of the empire",
         "Officials relied on an alphabetic script to record decisions and laws",

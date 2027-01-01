@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.1", {
-  summary:
-    "Add up everything that a country makes in a year. The hard part is to count each thing only once.",
+  summary: "How to define and calculate gross domestic product.",
   minutes: 11,
   learningGoals: [
     "MEA-1.A Define GDP and its components with the circular flow diagram, and calculate nominal GDP.",

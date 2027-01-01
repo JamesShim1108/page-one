@@ -32,26 +32,27 @@ export const items = [
     near: "A",
     values: ["6 / 2", ["6", "R(11, 2)", "3", "0"]],
     explanation:
-      "The left side is 2kx + 10. When 2k = 6, the x terms cancel and leave 10 = 11, which is never true. So k = 3.",
+      "The left side is 2kx + 10. When 2k = 6, the x terms cancel and leave 10 = 11, which is never true. Therefore, k = 3.",
   }),
   typed("003", "linear-equations-two", "medium", {
     stem: "A line in the xy-plane passes through the points (2, 7) and (6, −1). What is the y-coordinate of its y-intercept?",
     acceptedAnswers: ["11"],
     compute: "7 + 2 * (8 / 4)",
     explanation:
-      "The slope is (−1 − 7)/(6 − 2) = −2. From x = 2 back to x = 0, y goes up by 4, from 7 to 11.",
+      "The slope is (−1 − 7)/(6 − 2) = −2. From x = 2 back to x = 0, y increases by 4, from 7 to 11.",
   }),
   choice("004", "linear-equations-two", "hard", {
     stem: "The line that passes through (3, k) and (k, 12) has a slope of 2, where k is a constant. What is the value of k?",
     options: [
       ["6", null],
-      ["18", "This is 3k and not k."],
+      ["18", "This is 3k rather than k."],
       ["2", "This is the slope."],
       ["9", "This is the difference between 12 and 3."],
     ],
     near: "B",
     values: ["(12 + 2 * 3) / 3", ["6", "18", "2", "9"]],
-    explanation: "(12 − k)/(k − 3) = 2 gives 12 − k = 2k − 6. So 3k = 18, and k = 6.",
+    explanation:
+      "(12 − k)/(k − 3) = 2 gives 12 − k = 2k − 6. Therefore, 3k = 18, and k = 6.",
   }),
   choice("005", "linear-functions", "medium", {
     stem: "A tank holds 480 liters of water and is drained at a constant rate. After 6 minutes, 390 liters are left. How many minutes does it take to empty the full tank?",
@@ -71,7 +72,7 @@ export const items = [
     acceptedAnswers: ["37"],
     compute: "5 + (17 - 5) / (5 - 2) * 8",
     explanation:
-      "f(f(2)) is f(5), so f(5) = 17. The slope is (17 − 5)/(5 − 2) = 4. From x = 2 to x = 10, f goes up by 8(4) = 32, so f(10) = 37.",
+      "f(f(2)) is f(5), so f(5) = 17. The slope is (17 − 5)/(5 − 2) = 4. From x = 2 to x = 10, f increases by 8(4) = 32, so f(10) = 37.",
   }),
   choice("007", "linear-systems", "medium", {
     stem: "Three coffees and two muffins cost $17.50. Two coffees and three muffins cost $16.25. What is the total cost of one coffee and one muffin?",
@@ -79,7 +80,7 @@ export const items = [
       ["$4.00", "This is the cost of one coffee."],
       ["$6.75", null],
       ["$1.25", "This is how much more a coffee costs than a muffin."],
-      ["$8.44", "This divides $33.75 by 4 and not by 5."],
+      ["$8.44", "This divides $33.75 by 4 rather than by 5."],
     ],
     near: "A",
     values: ["(17.5 + 16.25) / 5", ["4", "6.75", "1.25", "8.44"]],
@@ -91,13 +92,13 @@ export const items = [
     acceptedAnswers: ["35"],
     compute: "4 * 15 / 6 + 10 * 15 / 6",
     explanation:
-      "The second equation has to be the first one times 15/6 = 2.5. So a = 10 and b = 25, and a + b = 35.",
+      "The second equation must be the first one times 15/6 = 2.5. Therefore, a = 10 and b = 25, and a + b = 35.",
   }),
   choice("009", "linear-inequalities", "medium", {
     stem: "An elevator can carry at most 1,200 pounds. Three workers with a total weight of 540 pounds want to take up boxes that weigh 45 pounds each. What is the greatest number of boxes that they can take in one trip?",
     options: [
       ["15", "Fifteen boxes weigh 675 pounds, and only 660 are left."],
-      ["26", "This leaves out the weight of the workers."],
+      ["26", "This omits the weight of the workers."],
       ["12", "This divides the weight of the workers by 45."],
       ["14", null],
     ],
@@ -111,7 +112,7 @@ export const items = [
     acceptedAnswers: ["4"],
     compute: "(11 + 4) / 3 - 1",
     explanation:
-      "A value of y exists only if x − 4 < −2x + 11, or x < 5. When x = 4, y has to be between 0 and 3, and y = 1 works. So the greatest x is 4.",
+      "A value of y exists only if x − 4 < −2x + 11, or x < 5. When x = 4, y must be between 0 and 3, and y = 1 works. Therefore, the greatest x is 4.",
   }),
 
   // ---------- Advanced math ----------
@@ -120,7 +121,10 @@ export const items = [
     options: [
       ["1/3", "You cannot cancel x² or divide single terms of a sum."],
       ["(x + 2)/(x + 6)", null],
-      ["(x − 2)/(x − 6)", "The top factors as (x − 6)(x + 2) and not as (x + 6)(x − 2)."],
+      [
+        "(x − 2)/(x − 6)",
+        "The top factors as (x − 6)(x + 2) rather than as (x + 6)(x − 2).",
+      ],
       ["(4x + 12)/36", "This cancels x² from the top and the bottom."],
     ],
     near: "C",
@@ -154,12 +158,12 @@ export const items = [
     stem: "The equation 3x² − 12x + c = 0 has exactly one real solution, where c is a constant. What is the value of c?",
     acceptedAnswers: ["12"],
     compute: "12 ** 2 / (4 * 3)",
-    explanation: "The discriminant has to be 0: 144 − 4(3)(c) = 0, so c = 12.",
+    explanation: "The discriminant must be 0: 144 − 4(3)(c) = 0, so c = 12.",
   }),
   choice("015", "nonlinear-equations", "hard", {
     stem: "The line y = 2x + k meets the parabola y = x² − 4x + 5 at exactly one point, where k is a constant. What is the value of k?",
     options: [
-      ["4", "Check the sign: 5 − k has to be 9."],
+      ["4", "Check the sign: 5 − k must be 9."],
       ["−4", null],
       ["14", "This adds 9 to 5 where it should be subtracted."],
       ["1", "This is the smallest value of y on the parabola."],
@@ -190,7 +194,7 @@ export const items = [
     near: "A",
     verification: idea("B"),
     explanation:
-      "When t goes up by 4, the exponent goes up by 1, and the population is multiplied by 1.06.",
+      "When t increases by 4, the exponent increases by 1, and the population is multiplied by 1.06.",
   }),
   typed("018", "nonlinear-functions", "hard", {
     stem: "The function f is defined by f(x) = (x − 3)(x + 9). What is the minimum value of f?",
@@ -202,7 +206,7 @@ export const items = [
   choice("019", "nonlinear-functions", "hard", {
     stem: "The graph of the quadratic function f passes through (2, 0) and (10, 0), and its minimum value is −32. What is the value of f(0)?",
     options: [
-      ["20", "This leaves out the leading coefficient, 2."],
+      ["20", "This omits the leading coefficient, 2."],
       ["−40", "The parabola opens upward, so it is above the x-axis at x = 0."],
       ["32", "The vertex is at x = 6, so f(0) does not match it."],
       ["40", null],
@@ -244,7 +248,7 @@ export const items = [
     stem: "After a discount of 15%, a jacket costs $51. What was its original price?",
     options: [
       ["$58.65", "This adds 15% of $51, but the discount was 15% of the original price."],
-      ["$66.00", "This adds 15 dollars and not 15%."],
+      ["$66.00", "This adds 15 dollars rather than 15%."],
       ["$60.00", null],
       ["$43.35", "This takes another 15% off."],
     ],
@@ -270,7 +274,7 @@ export const items = [
     near: "C",
     values: ["8 * 14 - 7 * 12", ["2", "16", "26", "28"]],
     explanation:
-      "The eight numbers add up to 112, and the seven add up to 84. The difference is 28.",
+      "The eight numbers total 112, and the seven total 84. The difference is 28.",
   }),
   choice("026", "one-variable-data", "hard", {
     stem: "A teacher adds 5 points to every score on a quiz. How do the mean and the standard deviation of the scores change?",
@@ -289,7 +293,7 @@ export const items = [
     near: "A",
     verification: idea("B"),
     explanation:
-      "The whole set slides up by 5. Its center moves, but the distances between the scores stay the same.",
+      "The entire set slides up by 5. Its center moves, but the distances between the scores remain the same.",
   }),
   choice("027", "two-variable-data", "medium", {
     stem: "The line of best fit for a set of data is y = 1.8x + 12. One of the data points is (15, 36). Which statement about this point is true?",
@@ -303,7 +307,7 @@ export const items = [
         "The actual value of y is 24 more than the line predicts.",
         "This subtracts only the 12.",
       ],
-      ["The point is on the line.", "At x = 15, the line is at 39 and not at 36."],
+      ["The point is on the line.", "At x = 15, the line is at 39 rather than at 36."],
     ],
     near: "B",
     verification: idea("A"),
@@ -351,7 +355,7 @@ export const items = [
     options: [
       [
         "Exactly 38% of all voters in the city support the plan.",
-        "A sample gives an estimate and not an exact value.",
+        "A sample gives an estimate rather than an exact value.",
       ],
       [
         "It is plausible that from 34% to 42% of all voters in the city support the plan.",
@@ -374,7 +378,7 @@ export const items = [
   choice("032", "inference", "hard", {
     stem: "A company says that at least half of its customers use its app. In a random sample of customers, 43% use it, with a margin of error of 3%. What does the sample suggest about the claim?",
     options: [
-      ["The claim is proved to be true.", "The whole range, 40% to 46%, is below half."],
+      ["The claim is proved to be true.", "The entire range, 40% to 46%, is below half."],
       ["The claim is doubtful, though it has not been proved false.", null],
       [
         "The claim is proved to be false.",
@@ -407,7 +411,7 @@ export const items = [
       ],
       [
         "Better sleep causes people to drink green tea.",
-        "This is a claim about a cause too.",
+        "This is a claim about a cause as well.",
       ],
     ],
     near: "A",
@@ -420,7 +424,7 @@ export const items = [
     options: [
       [
         "Only the 150 plants that got the fertilizer",
-        "A random sample lets you say something about more plants than these.",
+        "A random sample allows you to say something about more plants than these.",
       ],
       ["All tomato plants everywhere", "The sample came from only one farm."],
       [
@@ -466,14 +470,14 @@ export const items = [
     stem: "In triangle ABC, point D is on side AB and point E is on side AC, and segment DE is parallel to segment BC. AD = 6, DB = 9, and DE = 8. What is the length of BC?",
     options: [
       ["20", null],
-      ["12", "This uses the ratio 9/6, but the whole side, AB, is 15."],
+      ["12", "This uses the ratio 9/6, but the entire side, AB, is 15."],
       ["17", "This adds DB to DE."],
       ["16", "This doubles DE, but D is not the midpoint."],
     ],
     near: "B",
     values: ["8 * (6 + 9) / 6", ["20", "12", "17", "16"]],
     explanation:
-      "Triangles ADE and ABC are similar, and AB/AD = 15/6. So BC = 8(15/6) = 20.",
+      "Triangles ADE and ABC are similar, and AB/AD = 15/6. Therefore, BC = 8(15/6) = 20.",
   }),
   choice("039", "right-triangles-trig", "medium", {
     stem: "In a right triangle, angle A is acute and sin A = 8/17. What is the value of tan A?",
@@ -498,7 +502,7 @@ export const items = [
   choice("041", "circles", "medium", {
     stem: "What is the radius of the circle in the xy-plane with the equation x² + y² + 6x − 10y = 2?",
     options: [
-      ["36", "This is r² and not r."],
+      ["36", "This is r² rather than r."],
       ["6", null],
       ["√2", "Complete the squares before you read the radius."],
       ["12", "This is the diameter."],
@@ -513,6 +517,6 @@ export const items = [
     acceptedAnswers: ["6"],
     compute: "2 * Math.sqrt(45 * 360 / 72) * 72 / 360",
     explanation:
-      "72° is 1/5 of the circle, so the whole area is 225π, and the radius is 15. The arc is 1/5 of 30π, which is 6π.",
+      "72° is 1/5 of the circle, so the entire area is 225π, and the radius is 15. The arc is 1/5 of 30π, which is 6π.",
   }),
 ];

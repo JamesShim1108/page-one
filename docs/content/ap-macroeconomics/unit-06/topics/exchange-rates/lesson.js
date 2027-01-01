@@ -1,7 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.2", {
-  summary: "How much is a dollar worth? You can answer only in someone else’s money.",
+  summary: "How to express and calculate exchange rates between currencies.",
   minutes: 8,
   learningGoals: [
     "MKT-5.A Define the exchange rate, appreciation, and depreciation, and calculate the value of one currency in another.",

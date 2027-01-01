@@ -42,14 +42,14 @@ export const bank = build("5.8", [
     ],
     "A",
     "Reyes wins North and South: 20 + 15 = 35.",
-    "Find the winner of each state, and add up the electors.",
+    "Find the winner of each state, and total the electors.",
     result,
   ),
   question(
     "electoral-college",
     3,
     "medium",
-    "Which statement about the election is correct?",
+    "Which of the following statements about the election is correct?",
     [
       ["Hall won more votes from the people but fewer electors.", null],
       [
@@ -85,7 +85,7 @@ export const bank = build("5.8", [
       ["Electors choose the nominee.", "Electors vote after the general election."],
     ],
     "A",
-    "In November, the candidate has to reach a wider group.",
+    "In November, the candidate must reach a wider group.",
     "Who votes in each of the two contests?",
   ),
   question(
@@ -112,20 +112,20 @@ export const bank = build("5.8", [
     "medium",
     "How does winner-take-all affect where presidential candidates campaign?",
     [
-      ["They spend equal time in every state.", "Most states get few visits."],
+      ["They spend equal time in every state.", "Most states receive few visits."],
       ["They focus on states where the race is close.", null],
       [
         "They visit only the states with the most people.",
-        "Large states that are not close get little attention.",
+        "Large states that are not close receive little attention.",
       ],
       [
-        "They stay in the states that they are sure to win.",
+        "They remain in the states that they are sure to win.",
         "Extra votes there earn no more electors.",
       ],
     ],
     "A",
     "A small change in votes can move all of a swing state’s electors.",
-    "Where could one more visit change who gets the electors?",
+    "Where could one more visit change who receives the electors?",
   ),
   question(
     "debate",
@@ -148,7 +148,7 @@ export const bank = build("5.8", [
       ],
     ],
     "D",
-    "Each state gets two electors for its senators, whatever its size.",
+    "Each state receives two electors for its senators, whatever its size.",
     "Equality means that each vote counts the same.",
   ),
   question(
@@ -163,7 +163,7 @@ export const bank = build("5.8", [
       ],
       [
         "The president must leave office before the campaign begins.",
-        "Presidents stay in office while they run.",
+        "Presidents remain in office while they run.",
       ],
       [
         "The president gains more electors because of holding the office.",
@@ -176,6 +176,6 @@ export const bank = build("5.8", [
     ],
     "A",
     "Holding the office brings attention, and it also brings responsibility for what has happened.",
-    "Think of one advantage and one cost of holding the office.",
+    "Consider one advantage and one cost of holding the office.",
   ),
 ]);

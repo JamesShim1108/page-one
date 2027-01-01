@@ -2,7 +2,7 @@ import { excerpts, image, lesson as build, section, sort, table } from "../../..
 
 export const lesson = build("1.4", {
   summary:
-    "Someone is telling you this. Find out who, how close they are, and what they cannot see.",
+    "How to identify a narrator, point of view, and the limits of a narrator’s knowledge.",
   minutes: 9,
   learningGoals: [
     "4.A (NAR-1) Identify and describe the narrator or speaker of a text.",

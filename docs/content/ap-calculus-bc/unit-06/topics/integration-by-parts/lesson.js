@@ -1,7 +1,8 @@
 import { graph, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.11", {
-  summary: "How to undo the product rule. This topic is on the BC Exam only.",
+  summary:
+    "How to integrate by parts, the reverse of the product rule. This topic is on the BC Exam only.",
   minutes: 14,
   learningGoals: [
     "FUN-6.E.a Determine indefinite integrals that require integration by parts.",

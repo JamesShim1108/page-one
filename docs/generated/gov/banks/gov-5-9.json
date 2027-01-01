@@ -4,12 +4,12 @@
     "id": "gov",
     "title": "AP U.S. Government and Politics",
     "shortTitle": "AP U.S. Government",
-    "description": "See how the Constitution divides power, and why people still argue about where the lines are.",
+    "description": "Examine how the Constitution divides power and why the limits of that power remain contested.",
     "status": "ready",
     "period": "Power, rights, and participation",
     "subject": "Social sciences",
     "order": 11,
-    "previewDescription": "Read the founding documents, compare Supreme Court cases, and practice the arguments the AP Exam asks for."
+    "previewDescription": "Analyze the foundational documents, compare Supreme Court cases, and practice the arguments required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Political Participation",
     "period": "AP Exam weighting 20–27%",
     "status": "ready",
-    "description": "Who votes and why, how parties and interest groups work, and what money and media do to elections.",
+    "description": "Examine voter participation, political parties, interest groups, and the influence of money and media on elections.",
     "quizzes": [
       {
         "id": "gov-5-practice",
@@ -221,7 +221,7 @@
       "title": "Voting Rights and Models of Voting Behavior",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Who may vote, how that changed, and four ways that voters make up their minds."
+      "summary": "How constitutional amendments expanded voting rights, and how models explain voting behavior."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -268,10 +268,10 @@
     "title": "Congressional Elections",
     "period": "Unit 5",
     "status": "ready",
-    "summary": "Many Americans say that Congress does a bad job. Then they send the same people back."
+    "summary": "How congressional elections operate, and why incumbents have an advantage."
   },
   "framework": null,
-  "contentRevision": "88d7fc7ff3f98af4",
+  "contentRevision": "0e4bd2f52c1a8bde",
   "questions": [
     {
       "id": "gov-5-9-q01",
@@ -309,7 +309,7 @@
       "concept": "midterms",
       "difficulty": "easy",
       "skill": "data-analysis",
-      "prompt": "Which statement is supported by the table?",
+      "prompt": "Which of the following statements is supported by the table?",
       "choices": [
         "The president’s party lost seats in every midterm shown.",
         "Republicans gain seats in midterms, whoever the president is.",
@@ -322,7 +322,7 @@
         "It gained in 1998 and 2002.",
         "They lost seats in 2006, 2018, and 2026.",
         "It lost seats in seven of the nine.",
-        "They go up and down."
+        "They fluctuate."
       ],
       "nearMissIndex": 3,
       "distinguisher": "Count the minus signs.",
@@ -407,7 +407,7 @@
       "correctAnswer": 3,
       "explanation": "This is casework, one of the advantages of an incumbent.",
       "choiceExplanations": [
-        "It has nothing to do with bills.",
+        "It is unrelated to bills.",
         "The limits are the same.",
         "Districts are set after the census.",
         "This is casework, one of the advantages of an incumbent."
@@ -469,7 +469,7 @@
       "choiceExplanations": [
         "The person at the top of the ballot helps the others.",
         "This is free mail.",
-        "This is about drawing districts.",
+        "This concerns drawing districts.",
         "This is judging a past record."
       ],
       "nearMissIndex": 3,
@@ -519,10 +519,10 @@
       "skill": "data-analysis",
       "prompt": "A student claims, “The president’s party loses seats in midterms only when a Democrat is president.” What does the table show?",
       "choices": [
-        "The claim is right, because the largest loss came under a Democrat.",
-        "The claim is right, because Republicans gained seats in 2002.",
+        "The claim is correct, because the largest loss came under a Democrat.",
+        "The claim is correct, because Republicans gained seats in 2002.",
         "The claim cannot be tested with this table.",
-        "The claim is wrong, because Republican presidents’ party lost seats in 2006, 2018, and 2026."
+        "The claim is incorrect, because Republican presidents’ party lost seats in 2006, 2018, and 2026."
       ],
       "correctAnswer": 3,
       "explanation": "One case against it is enough to disprove an “only” claim, and there are three.",
@@ -533,7 +533,7 @@
         "One case against it is enough to disprove an “only” claim, and there are three."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for losses under a Republican president.",
+      "distinguisher": "Identify losses under a Republican president.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 7–9%",
   status: "ready",
   description:
-    "Follow energy into and out of a system, measure it in a cup, and calculate it from bonds, tables, and other reactions.",
+    "Trace energy into and out of a system, measure it by calorimetry, and calculate enthalpy changes from bond energies, enthalpies of formation, and Hess’s law.",
   quizzes: [
     {
       id: "chem-6-practice",

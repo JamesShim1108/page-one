@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("1.12", {
-  summary: "Four ways that a sample can lean, and why a larger one does not help.",
+  summary:
+    "The sources of bias in sampling, and why a larger sample does not correct them.",
   minutes: 7,
   learningGoals: ["1.12.A Identify potential sources of bias in sampling methods."],
   bigIdea:

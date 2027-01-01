@@ -17,9 +17,9 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-13"],
       choiceExplanations: [
         "cos(2π/3) is negative, so x is negative.",
-        "This swaps cosine and sine values; x = r cos θ.",
+        "This interchanges cosine and sine values; x = r cos θ.",
         "x = r cos θ = −2 and y = r sin θ = 2√3.",
-        "This swaps the coordinates and their signs.",
+        "This interchanges the coordinates and their signs.",
       ],
       nearMissIndex: 0,
       distinguisher: "x uses cosine; the angle is in Quadrant II.",
@@ -57,7 +57,7 @@ export const bank = {
       choices: ["(2, π/6)", "(2, 7π/6)", "(2, −π/6)", "(−2, 7π/6)"],
       correctAnswer: 1,
       explanation:
-        "A negative r points opposite the terminal ray of π/6, which is the direction π/6 + π = 7π/6. So the point is 2 units along the ray of 7π/6.",
+        "A negative r points opposite the terminal ray of π/6, which is the direction π/6 + π = 7π/6. Therefore, the point is 2 units along the ray of 7π/6.",
       sourceIds: ["ced", "ced-topic-3-13"],
       choiceExplanations: [
         "(2, π/6) is on the terminal ray of π/6, the opposite side of the origin.",

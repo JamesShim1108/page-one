@@ -1,7 +1,7 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.3", {
-  summary: "Try to sell tickets to a fireworks show in an open field.",
+  summary: "How public and private goods differ in rivalry and excludability.",
   minutes: 8,
   learningGoals: [
     "POL-3.C Define rival and excludable goods, and explain how these traits affect behavior.",

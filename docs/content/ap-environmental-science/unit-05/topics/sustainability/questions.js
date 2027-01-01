@@ -17,7 +17,7 @@ export const bank = build("5.12", [
     "idea",
     1,
     "easy",
-    "Which statement describes sustainability?",
+    "Which of the following statements describes sustainability?",
     [
       [
         "Using resources as fast as possible before they run out",
@@ -40,16 +40,16 @@ export const bank = build("5.12", [
     "easy",
     "What is the sustainable yield of a resource?",
     [
-      ["The price of the resource when it becomes scarce", "This is about markets."],
+      ["The price of the resource when it becomes scarce", "This concerns markets."],
       [
-        "The largest amount that can be taken in one year",
-        "This could use up the whole supply.",
+        "The largest amount that can be absorbed one year",
+        "This could use up the entire supply.",
       ],
       ["The amount that is wasted during harvest", "Yield is what is taken for use."],
       ["The amount that can be taken without reducing the supply", null],
     ],
     "B",
-    "If you take only what is added each year, the supply stays the same.",
+    "If you take only what is added each year, the supply remains the same.",
     "Compare it to living on the interest from savings.",
   ),
   question(
@@ -79,7 +79,7 @@ export const bank = build("5.12", [
       ["The number of native species is stable.", "This is a good sign."],
       [
         "Farmers grow the same amount of food with less water.",
-        "This is a good sign too.",
+        "This is a good sign as well.",
       ],
       ["The water table falls each year.", null],
       [
@@ -89,7 +89,7 @@ export const bank = build("5.12", [
     ],
     "A",
     "A falling water table means that people take groundwater faster than it is refilled.",
-    "Look for a supply that is shrinking.",
+    "Identify a supply that is shrinking.",
   ),
   question(
     "idea",
@@ -115,8 +115,8 @@ export const bank = build("5.12", [
     [
       ["50,900 m³", "This adds the difference and should subtract it."],
       ["49,720 m³", null],
-      ["48,210 m³", "This leaves out the growth."],
-      ["51,820 m³", "This leaves out the harvest."],
+      ["48,210 m³", "This omits the growth."],
+      ["51,820 m³", "This omits the harvest."],
     ],
     "C",
     "50,310 + 1,510 − 2,100 = 49,720 m³.",
@@ -135,7 +135,7 @@ export const bank = build("5.12", [
       ["89,600 fish", "This is the population after a year of growth."],
     ],
     "A",
-    "80,000 × 0.12 = 9,600. If people catch this many, the population stays at 80,000.",
+    "80,000 × 0.12 = 9,600. If people catch this many, the population remains at 80,000.",
     "How many fish are added in one year?",
   ),
   question(

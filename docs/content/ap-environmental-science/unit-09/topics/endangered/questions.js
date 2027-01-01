@@ -36,7 +36,7 @@ export const bank = build("9.9", [
     [
       ["Opening a wildlife refuge to mining", "This destroys habitat."],
       ["Allowing trade in ivory", "This encourages poaching."],
-      ["Draining a marsh to stop floods", "This destroys habitat too."],
+      ["Draining a marsh to stop floods", "This destroys habitat as well."],
       ["Making poaching a crime", null],
     ],
     "A",
@@ -95,7 +95,7 @@ export const bank = build("9.9", [
     ],
     "A",
     "It fell from 8,000 to 1,000 adults in 20 years. If its marsh is lost, so is the species.",
-    "Look at the trend and the range.",
+    "Consider the trend and the range.",
     three,
   ),
   question(
@@ -127,7 +127,7 @@ export const bank = build("9.9", [
     ],
     "B",
     "It is a treaty among countries. It limits the buying and selling of listed plants and animals.",
-    "Think of ivory and parrots that cross borders.",
+    "Consider ivory and parrots that cross borders.",
   ),
   question(
     "protect",

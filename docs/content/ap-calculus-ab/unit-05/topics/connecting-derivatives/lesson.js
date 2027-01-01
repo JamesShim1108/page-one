@@ -1,7 +1,7 @@
 import { graph, lesson as build, section, table, sort } from "../../../kit.js";
 
 export const lesson = build("5.9", {
-  summary: "How the key features of f, f′, and f″ line up.",
+  summary: "How the key features of f, f′, and f″ are related.",
   minutes: 10,
   learningGoals: [
     "FUN-4.A Justify conclusions about the behavior of a function based on the behavior of its derivatives.",

@@ -53,7 +53,7 @@ export const bank = {
         "Armies grew.",
       ],
       nearMissIndex: 1,
-      distinguisher: "The naval race between Germany and Britain took place in Europe.",
+      distinguisher: "The naval race between Germany and Britain occurred in Europe.",
     },
     {
       id: "world-7-2-q03",
@@ -87,7 +87,8 @@ export const bank = {
       concept: "long-term-causes",
       difficulty: "Apply",
       skill: "argumentation",
-      prompt: "Which claim about the causes of World War I is most defensible?",
+      prompt:
+        "Which of the following claims about the causes of World War I is most defensible?",
       choices: [
         "Several interacting causes turned a crisis into a general war",
         "The assassination alone caused the war",
@@ -253,7 +254,7 @@ export const bank = {
       prompt: "The passage best supports the claim that the war spread quickly because",
       choices: [
         "Serbia attacked every great power",
-        "the assassination took place in Paris",
+        "the assassination occurred in Paris",
         "alliances and war plans drew in the great powers",
         "all powers wanted to protect Austria-Hungary",
       ],
@@ -263,7 +264,7 @@ export const bank = {
       sourceIds: ["ced-topic-7-2"],
       choiceExplanations: [
         "Serbia did not attack them.",
-        "It took place in Sarajevo.",
+        "It occurred in Sarajevo.",
         "Commitments and plans brought in Russia, Germany, France, and Britain.",
         "Russia backed Serbia.",
       ],

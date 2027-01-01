@@ -118,7 +118,7 @@ export const items = [
       ],
       [
         "It states a common belief about bees and then presents observations that prove it wrong.",
-        "The text begins with a question and not with a belief that it goes on to reject.",
+        "The text begins with a question rather than with a belief that it goes on to reject.",
       ],
     ],
     "The question is “whom does the queen-bee obey?” The answer runs from her food to the workers to the flowers, and then outward to “an unknown power” that rules bees and people alike.",
@@ -133,7 +133,7 @@ export const items = [
     [
       [
         "To describe the methods that students use when they cram",
-        "Cramming is defined in one sentence, but the text is about whether it works.",
+        "Cramming is defined in one sentence, but the text concerns whether it works.",
       ],
       [
         "To argue that cramming is dishonest and should be punished",
@@ -172,7 +172,7 @@ export const items = [
         "The questions make a point about the strength of gravitation, and their answers are plain.",
       ],
     ],
-    "The text begins with the idea that gravitation is stupendous, gives the moon and the earth as examples, and then says that the force is tiny unless one of the bodies is enormous.",
+    "The text begins with the idea that gravitation is stupendous, gives the moon and the earth as examples, and then says that the force is very small unless one of the bodies is enormous.",
   ),
 
   // ---------- Central ideas and details ----------
@@ -261,7 +261,7 @@ export const items = [
     [
       [
         "Maps of Africa and Australia contain many errors that astronomers have noticed.",
-        "The text mentions blank spaces on those maps and not errors.",
+        "The text mentions blank spaces on those maps rather than errors.",
       ],
       [
         "The surface of the moon is known more completely than parts of the earth are.",
@@ -328,11 +328,11 @@ export const items = [
       ],
       [
         "Annie Allen won a Pulitzer Prize in 1950.",
-        "This names the book and not the poet who wrote it.",
+        "This names the book rather than the poet who wrote it.",
       ],
       [
         "Like many other writers, Brooks spent most of her life in one city, and that city appears in many of the poems that she published during her career.",
-        "This does not say who Brooks was or why she matters, and it leaves out her first name.",
+        "This does not say who Brooks was or why she matters, and it omits her first name.",
       ],
       [
         "Brooks’s 1950 prize was for Annie Allen, which came out before many of her other poems.",
@@ -357,7 +357,7 @@ export const items = [
     [
       [
         "The Suez Canal opened in 1869, whereas the Panama Canal did not open until 1914.",
-        "This is a difference in age and not in how the canals work.",
+        "This is a difference in age rather than in how the canals work.",
       ],
       [
         "Both the Suez Canal and the Panama Canal let ships pass from one large body of water to another.",
@@ -433,7 +433,7 @@ export const items = [
       ],
       [
         "Jacob Lawrence completed The Migration Series in 1941, and its panels are numbered from 1 to 60.",
-        "The numbering is how the panels were split and not why.",
+        "The numbering is how the panels were split rather than why.",
       ],
     ],
     "The goal asks for a reason. Both museums wanted the series, so they agreed to share it.",
@@ -493,7 +493,7 @@ export const items = [
     [
       [
         "In particular,",
-        "The second sentence describes an older definition and not a detail of the new one.",
+        "The second sentence describes an older definition rather than a detail of the new one.",
       ],
       ["Consequently,", "The older definition did not result from the newer one."],
       ["Since then,", "The phrase “had been based” refers to a time before 1967."],

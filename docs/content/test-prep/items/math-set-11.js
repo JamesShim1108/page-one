@@ -90,7 +90,7 @@ export const items = [
       choicePoints: { A: [0, 0], B: [0, 1], C: [1, 0], D: [1, 1] },
     },
     explanation:
-      "Every student has the same chance of being chosen, so no kind of student is favored.",
+      "Every student has the same chance of being chosen, so no type of student is favored.",
   }),
   choice("004", "statistical-claims", "hard", {
     stem: "In a study, 1,500 adults were chosen at random from all adults in a country. Each was asked whether they own a dog and how many minutes they walk on a typical day. Dog owners walked 22 more minutes, on average, than the others did. Which change to the study would be needed in order to conclude that owning a dog causes people to walk more?",
@@ -129,7 +129,7 @@ export const items = [
       ],
       [
         "The course has no effect, because the people were volunteers.",
-        "Volunteers limit who the result applies to, and not whether there was an effect.",
+        "Volunteers limit who the result applies to, not whether there was an effect.",
       ],
       [
         "The first group typed faster than the second before the course.",
@@ -161,7 +161,7 @@ export const items = [
     options: [
       [
         "Every employee’s trip takes between 25 and 31 minutes.",
-        "The margin of error is about the mean and not about each person.",
+        "The margin of error concerns the mean rather than each person.",
       ],
       [
         "It is plausible that the mean trip for all employees is between 25 and 31 minutes.",
@@ -185,7 +185,7 @@ export const items = [
       choicePoints: { A: [0, 25, 31], B: [1, 25, 31], C: [1, 28, 28], D: [1, 0, 28] },
     },
     explanation:
-      "The margin of error gives a range of plausible values for the mean of the whole group: 28 − 3 to 28 + 3.",
+      "The margin of error gives a range of plausible values for the mean of the entire group: 28 − 3 to 28 + 3.",
   }),
   typed("008", "inference", "medium", {
     stem: "A random sample of 160 of the 2,400 seats in a stadium was inspected. Of those inspected, 7.5% needed repair. Based on the sample, what is the best estimate of the number of seats in the stadium that do not need repair?",
@@ -349,7 +349,7 @@ export const items = [
       ["Decreasing exponential", null],
       [
         "Decreasing linear",
-        "The dollars lost each year would have to be the same, and here they get smaller.",
+        "The dollars lost each year would have to be the same, and here they become smaller.",
       ],
       ["Increasing exponential", "The value falls each year."],
       ["Increasing linear", "The value falls each year, and by different amounts."],
@@ -390,7 +390,7 @@ export const items = [
     options: [
       ["b = 1.80a", "This gives a in terms of b with the letters switched."],
       ["b = 0.20a", "This treats 180% as 80% less."],
-      ["b = a/0.80", "This divides by 0.80 and not by 1.80."],
+      ["b = a/0.80", "This divides by 0.80 rather than by 1.80."],
       ["b = a/1.80", null],
     ],
     near: "A",
@@ -481,7 +481,7 @@ export const items = [
       ["40x + 65y ≤ 1,800 and y ≤ 10", "“At least 10” means 10 or more."],
       [
         "65x + 40y ≤ 1,800 and x ≥ 10",
-        "This switches the weights of the two kinds of crates.",
+        "This switches the weights of the two types of crates.",
       ],
     ],
     near: "C",
@@ -518,7 +518,7 @@ export const items = [
     stem: "The equation a(x − 6) = 3x + b is true for every value of x, where a and b are constants. What is the value of b?",
     options: [
       ["−18", null],
-      ["−6", "This leaves out the multiplication by a."],
+      ["−6", "This omits the multiplication by a."],
       ["3", "This is the value of a."],
       ["18", "Distributing a to −6 gives a negative number."],
     ],
@@ -542,7 +542,7 @@ export const items = [
     options: [
       ["−8", "This uses 6 steps of −3 from x = 1, and there are only 5."],
       ["−5", null],
-      ["1", "This subtracts 9 again, although x rises by 5 and not by 3."],
+      ["1", "This subtracts 9 again, although x rises by 5 rather than by 3."],
       ["7", "This moves only one step of −3 from 10."],
     ],
     near: "C",
@@ -620,9 +620,9 @@ export const items = [
     options: [
       [
         "(5, 5)",
-        "Replacing x with x + 3 moves a graph to the left and not to the right.",
+        "Replacing x with x + 3 moves a graph to the left rather than to the right.",
       ],
-      ["(−1, 7)", "Subtracting 1 moves the graph down and not up."],
+      ["(−1, 7)", "Subtracting 1 moves the graph down rather than up."],
       ["(5, 7)", "Both moves are in the wrong direction."],
       ["(−1, 5)", null],
     ],
@@ -644,7 +644,7 @@ export const items = [
       ["(x − 3)/(x + 2)", null],
       [
         "−9/(5x + 6)",
-        "The x² terms are not factors of the whole numerator and denominator, so they do not cancel.",
+        "The x² terms are not factors of the entire numerator and denominator, so they do not cancel.",
       ],
       ["(x − 3)/(x + 3)", "This cancels x + 3 on top and x + 2 on the bottom."],
     ],
@@ -711,7 +711,7 @@ export const items = [
     stem: "A cylinder has a radius of r and a height of h. A second cylinder has twice the radius and half the height. The volume of the second cylinder is how many times the volume of the first?",
     options: [
       ["1", "The doubling would cancel the halving only if the radius were not squared."],
-      ["4", "This leaves out the change in height."],
+      ["4", "This omits the change in height."],
       ["2", null],
       ["8", "This cubes the 2, and only the radius is doubled."],
     ],

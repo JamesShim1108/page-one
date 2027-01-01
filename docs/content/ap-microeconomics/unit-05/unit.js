@@ -9,7 +9,8 @@ export const unit = {
   title: "Factor Markets",
   period: "AP Exam weighting 10–13%",
   status: "ready",
-  description: "Turn the market around: firms buy, people sell, and a wage is a price.",
+  description:
+    "Examine markets for labor and other resources, in which firms are buyers and households are sellers.",
   quizzes: [
     {
       id: "micro-5-practice",

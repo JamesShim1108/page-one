@@ -68,7 +68,7 @@ export const bank = {
       ],
       correctAnswer: 1,
       explanation:
-        "(x − 2)(x − 3) = x² − 5x + 6, and x² − 5x + 7 − (x² − 5x + 6) = 1. So x² − 5x + 7 = (x − 2)(x − 3) + 1.",
+        "(x − 2)(x − 3) = x² − 5x + 6, and x² − 5x + 7 − (x² − 5x + 6) = 1. Therefore, x² − 5x + 7 = (x − 2)(x − 3) + 1.",
       sourceIds: ["ced", "ced-topic-1-11"],
       choiceExplanations: [
         "The remainder is what is left after subtracting (x − 2)(x − 3), not the constant term of the dividend.",
@@ -121,7 +121,7 @@ export const bank = {
         "15 is the remainder.",
       ],
       nearMissIndex: 2,
-      distinguisher: "The whole quotient, constant included, is the asymptote.",
+      distinguisher: "The entire quotient, constant included, is the asymptote.",
     },
     {
       id: "precalculus-1-11-q06",
@@ -147,7 +147,7 @@ export const bank = {
         "Row 3 with a = 2x and b = −1 gives 8x³ − 12x² + 6x − 1.",
       ],
       nearMissIndex: 1,
-      distinguisher: "Raise the whole term 2x to each power, and keep the sign of b.",
+      distinguisher: "Raise the entire term 2x to each power, and keep the sign of b.",
     },
     {
       id: "precalculus-1-11-q07",
@@ -256,7 +256,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "For long-run behavior, pick the form that separates out the term approaching 0.",
+        "For long-run behavior, choose the form that separates out the term approaching 0.",
     },
   ],
   quizzes: [

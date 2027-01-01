@@ -14,7 +14,7 @@ export const bank = build("7.12", [
     ],
     "D",
     "F⁻ is a common ion, and it pushes the equilibrium toward the solid.",
-    "Look for Ca²⁺ or F⁻.",
+    "Identify Ca²⁺ or F⁻.",
   ),
   question(
     "idea",
@@ -50,9 +50,9 @@ export const bank = build("7.12", [
     "calculate",
     4,
     "medium",
-    "Why may you use 0.10 M for [Cl⁻] when AgCl dissolves in 0.10 M NaCl?",
+    "Why is it reasonable to use 0.10 M for [Cl⁻] when AgCl dissolves in 0.10 M NaCl?",
     [
-      ["AgCl does not make any Cl⁻.", "It makes a tiny amount."],
+      ["AgCl does not make any Cl⁻.", "It makes a very small amount."],
       ["NaCl is not very soluble.", "It dissolves completely."],
       ["The Cl⁻ from AgCl is far too little to matter.", null],
       ["Ag⁺ uses up all of the Cl⁻ from AgCl.", "The ions are in solution together."],
@@ -68,12 +68,9 @@ export const bank = build("7.12", [
     "How do the Ksp and the solubility of PbI₂ change when KI is added to the solution?",
     [
       ["Both become smaller.", "Ksp depends only on temperature."],
-      [
-        "Ksp becomes smaller, and the solubility stays the same.",
-        "It is the other way around.",
-      ],
+      ["Ksp becomes smaller, and the solubility remains the same.", "It is the reverse."],
       ["Neither one changes.", "The common ion lowers the solubility."],
-      ["Ksp stays the same, and the solubility becomes smaller.", null],
+      ["Ksp remains the same, and the solubility becomes smaller.", null],
     ],
     "A",
     "The product of the ion concentrations is constant, so with more I⁻ there can be less Pb²⁺.",
@@ -119,7 +116,7 @@ export const bank = build("7.12", [
     "In a solution of NaCl, the molar solubility of AgCl is 3.6 × 10⁻⁹ M. Ksp is 1.8 × 10⁻¹⁰. What is the concentration of NaCl?",
     [
       ["0.050 M", null],
-      ["20 M", "Divide Ksp by the solubility, and not the other way around."],
+      ["20 M", "Divide Ksp by the solubility, not the reverse."],
       ["1.3 × 10⁻⁵ M", "This is the solubility in pure water."],
       ["0.020 M", "Check the powers of 10: 1.8 × 10⁻¹⁰ ÷ 3.6 × 10⁻⁹."],
     ],

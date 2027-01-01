@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("6.4", {
-  summary:
-    "Weigh it, warm it, read the thermometer. With one short equation, you can count joules.",
+  summary: "How to calculate heat transfer with calorimetry data and q = mcΔT.",
   minutes: 9,
   learningGoals: [
     "6.4.A Calculate the heat q absorbed or released by a system undergoing heating/cooling based on the amount of the substance, the heat capacity, and the change in temperature.",

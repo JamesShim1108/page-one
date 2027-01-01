@@ -4,12 +4,12 @@
     "id": "chem",
     "title": "AP Chemistry",
     "shortTitle": "AP Chemistry",
-    "description": "Explain what matter does by what its particles do, with spectra to read and reasons for every trend.",
+    "description": "Explain the properties and behavior of matter in terms of its particles, using spectra, data, and periodic trends.",
     "status": "ready",
     "period": "Matter, particles, and energy",
     "subject": "Science",
     "order": 8,
-    "previewDescription": "Connect atoms to the matter you can see, and practice explaining why instead of memorizing what."
+    "previewDescription": "Connect atomic structure to observable properties, and practice explaining chemical behavior rather than memorizing facts."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Kinetics",
     "period": "AP Exam weighting 7–9%",
     "status": "ready",
-    "description": "Measure how fast reactions go, find rate laws from data, and explain the speed with collisions, energy, and mechanisms.",
+    "description": "Measure reaction rates, determine rate laws from data, and explain rates through collisions, activation energy, and mechanisms.",
     "quizzes": [
       {
         "id": "chem-5-practice",
@@ -225,7 +225,7 @@
       "title": "Reaction Rates",
       "period": "Unit 5",
       "status": "ready",
-      "summary": "Chemistry tells you what a reaction makes. Kinetics tells you how long you will have to wait."
+      "summary": "How to express reaction rate, and which factors affect it."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,7 +278,7 @@
       {
         "id": "a1",
         "label": "Part (a) (i)",
-        "prompt": "(a) (i) Show that the steps add up to the overall reaction.",
+        "prompt": "(a) (i) Show that the steps sum to the overall reaction.",
         "required": true,
         "rows": 4,
         "placeholder": "Show your work with units, or explain in one or two sentences.",
@@ -327,7 +327,7 @@
         "field": "a1",
         "label": "(a) (i) Sum",
         "points": 1,
-        "guidance": "Earn the point for adding the steps and canceling O to get 2 O₃ → 3 O₂."
+        "guidance": "Earn the point for adding the steps and canceling O to obtain 2 O₃ → 3 O₂."
       },
       {
         "id": "b1-p1",
@@ -359,7 +359,7 @@
       "Taking the orders from the overall equation."
     ],
     "title": "Ozone in two steps",
-    "headline": "Remove an intermediate from a rate law.",
+    "headline": "Eliminate an intermediate from a rate law.",
     "prompt": "The reaction 2 O₃ → 3 O₂ may happen in two steps: (1) O₃ ⇌ O₂ + O, fast and reversible; (2) O₃ + O → 2 O₂, slow."
   }
 }

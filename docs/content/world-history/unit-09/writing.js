@@ -342,7 +342,7 @@ export const writingQuizzes = [
       "A different strong essay could argue that the sharpest divide was between colonized or developing countries and industrial powers, grouping Documents 1, 3, and 4 as nationalist programs that used economic policy to escape foreign control and Documents 2, 5, 6, and 7 as arguments among the great powers about planning and markets.",
     commonErrors: [
       "Treating Gandhi's call for hand-spinning as a demand for government ownership; he wanted Indians to boycott British cloth and produce their own.",
-      "Generalizing about the whole world after 1945 from three American presidential speeches without outside evidence from other regions.",
+      "Generalizing about the entire world after 1945 from three American presidential speeches without outside evidence from other regions.",
       "Claiming that government's role simply grew or simply shrank throughout the century.",
       "Quoting speeches without noting that political speakers have purposes and audiences.",
     ],

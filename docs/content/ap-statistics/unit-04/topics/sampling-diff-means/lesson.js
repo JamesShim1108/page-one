@@ -1,8 +1,7 @@
 import { lesson as build, order, section, table } from "../../../kit.js";
 
 export const lesson = build("4.6", {
-  summary:
-    "Subtract two means, and the uncertainty in both comes along. It adds up. It never cancels.",
+  summary: "How to describe the sampling distribution of a difference in sample means.",
   minutes: 6,
   learningGoals: [
     "4.6.A Calculate the mean and standard deviation of a sampling distribution for the difference between two sample means.",

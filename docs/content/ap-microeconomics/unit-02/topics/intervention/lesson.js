@@ -2,7 +2,7 @@ import { lesson as build, market, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.8", {
   summary:
-    "Governments can hold a price down, prop it up, or put a wedge into it. Someone always pays.",
+    "How price controls, taxes, and subsidies affect market outcomes and efficiency.",
   minutes: 15,
   learningGoals: [
     "POL-1.A Define price controls, quantity controls, taxes, and subsidies, and explain and calculate their effects.",

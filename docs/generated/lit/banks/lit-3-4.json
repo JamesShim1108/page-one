@@ -4,13 +4,13 @@
     "id": "lit",
     "title": "AP English Literature and Composition",
     "shortTitle": "AP English Literature",
-    "description": "Read stories, poems, and plays closely, and say what their details do.",
+    "description": "Read fiction, poetry, and drama closely, and explain how literary details create meaning.",
     "status": "ready",
     "period": "Fiction, poetry, and drama",
     "subject": "English",
     "sourceReview": "ced_review",
     "order": 15,
-    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and learn how each one works."
+    "previewDescription": "Read stories by Chopin, Mansfield, and Joyce and poems by Shakespeare, Dickinson, and Dunbar, and analyze how each work creates meaning."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Longer Fiction or Drama I",
     "period": "Multiple-choice weighting 15–18% with Units 6 and 9",
     "status": "ready",
-    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Follow a character through a whole work, and learn to write the essay that gives you no passage.",
+    "description": "Read scenes from Frankenstein, Great Expectations, A Doll’s House, and Trifles. Trace a character through a complete work, and learn to write the literary argument essay, which provides no passage.",
     "quizzes": [
       {
         "id": "lit-3-practice",
@@ -166,7 +166,7 @@
       "title": "Characters and Expectations",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "A long work teaches you to expect something from a character, and then it tests you."
+      "summary": "How a longer work establishes a character’s motives and complicates them over time."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -197,10 +197,10 @@
     "title": "Events and Conflicts",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "How to explain why an event matters, and what is really fighting with what."
+    "summary": "How to explain the significance of an event and the nature of a conflict."
   },
   "framework": null,
-  "contentRevision": "59a232adc4d801b6",
+  "contentRevision": "495f6f7c7f0dc0a0",
   "questions": [
     {
       "id": "lit-3-4-q01",
@@ -254,7 +254,7 @@
         "No window is mentioned."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The answer is in the stage direction and not in a speech.",
+      "distinguisher": "The answer is in the stage direction rather than in a speech.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -282,7 +282,7 @@
       "concept": "values",
       "difficulty": "easy",
       "skill": "structure",
-      "prompt": "Which statement names the values in a conflict?",
+      "prompt": "Which of the following statements names the values in a conflict?",
       "choices": [
         "The captain does not get along with the doctor.",
         "The captain and the doctor have a long argument about the crew in chapter 9.",
@@ -298,7 +298,7 @@
         "It says what each person cares about most, and it shows why they cannot agree."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Look for something that each side believes in.",
+      "distinguisher": "Identify something that each side believes in.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -320,15 +320,15 @@
         "It gives the men the evidence that they needed."
       ],
       "correctAnswer": 1,
-      "explanation": "Before this, they were only guessing. Now they hold a possible motive, and they have to decide what to do with it.",
+      "explanation": "Before this, they were only guessing. Now they hold a possible motive, and they must decide what to do with it.",
       "choiceExplanations": [
         "It suggests the opposite.",
-        "Before this, they were only guessing. Now they hold a possible motive, and they have to decide what to do with it.",
+        "Before this, they were only guessing. Now they hold a possible motive, and they must decide what to do with it.",
         "The cat is an excuse that they make up.",
         "The men never see it."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Ask what the women can no longer say after this moment.",
+      "distinguisher": "Determine what the women can no longer say after this moment.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -416,7 +416,7 @@
         "The men hear nothing of the kind."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "What she leaves out matters more than what she says.",
+      "distinguisher": "What she omits matters more than what she says.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -500,11 +500,11 @@
       "choiceExplanations": [
         "It is Victor who offers a fight.",
         "The words “justice,” “bound by ties,” and “thy Adam” move the question from who is stronger to who has failed in a duty.",
-        "He talks about duty and not about science.",
+        "He talks about duty rather than about science.",
         "He does say that men hate the wretched, but his case against Victor is a special one."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for the words that a judge might use.",
+      "distinguisher": "Identify the words that a judge might use.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -532,7 +532,7 @@
       "concept": "crossing",
       "difficulty": "hard",
       "skill": "literary-argument",
-      "prompt": "Which claim about the bird is the strongest?",
+      "prompt": "Which of the following claims about the bird is the strongest?",
       "choices": [
         "The bird is a symbol that Glaspell uses to make her play more interesting to the audience.",
         "The bird is a symbol of freedom, because birds are able to fly wherever they like.",
@@ -543,7 +543,7 @@
       "explanation": "It keeps the ordinary meaning, a clue, and adds a second one that comes from the details of this house.",
       "choiceExplanations": [
         "It does not say what the bird means.",
-        "This bird lived in a cage. The claim is about birds in general.",
+        "This bird lived in a cage. The claim concerns birds in general.",
         "It keeps the ordinary meaning, a clue, and adds a second one that comes from the details of this house.",
         "This repeats the plot."
       ],

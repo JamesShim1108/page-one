@@ -116,7 +116,7 @@ export function lessonPage(data, quizController) {
     <aside class="lesson-nav" aria-label="Lesson sections">
       <details class="reading-nav-disclosure" open><summary>On this page</summary><div class="reading-nav-links">${sections.map(([id, label]) => navLink(id, label)).join("")}</div></details>${entry()}
       ${quiz ? `<p class="nav-note">${quiz.questionIds.length} questions, untimed</p>` : ""}
-      ${quiz && !offlineReading ? link(`/weak-spots?course=${encodeURIComponent(lesson.courseId)}&topic=${encodeURIComponent(lesson.id)}`, "Weak spots in this topic", "text-link") : ""}
+      ${quiz && !offlineReading ? link(`/weak-spots?course=${encodeURIComponent(lesson.courseId)}&topic=${encodeURIComponent(lesson.id)}`, "Areas to improve in this topic", "text-link") : ""}
       ${data.hasBook && !offlineReading ? link(`/book/${encodeURIComponent(lesson.courseId)}?topic=${encodeURIComponent(lesson.id)}`, "This topic in your book", "text-link") : ""}
       <details class="reading-settings-disclosure"><summary>Reading settings</summary>${readingSettingsPanel(data.readingPreferences, { compact: true })}</details>
       <p id="reading-position-status" class="muted" role="status" aria-live="polite"></p>
@@ -127,7 +127,7 @@ export function lessonPage(data, quizController) {
       ${conceptHelp(data.glossary, definitionTrigger)}${returnLink || reviewLink || searchLink ? `<div class="actions">${returnLink}${reviewLink}${searchLink}</div>` : ""}
     </header>
     <p class="big-idea reading-copy">${reading(lesson.bigIdea)}</p>
-    <details class="lesson-goals"><summary>${esc(lesson.labels?.goals || "What you should be able to explain")}</summary>
+    <details class="lesson-goals"><summary>${esc(lesson.labels?.goals || "Learning objectives")}</summary>
       <ul>${lesson.learningGoals.map((goal) => `<li>${esc(goal)}</li>`).join("")}</ul>
       ${lesson.readingGuide?.objectives ? `<small>Unit ${unit.number} learning objectives ${esc(lesson.readingGuide.objectives)}</small>` : ""}
     </details>
@@ -139,7 +139,7 @@ export function lessonPage(data, quizController) {
     ${
       hasTerms
         ? `<section class="lesson-section reading-copy" id="terms" data-reading-section="terms">${sectionHeading(route, "terms", "Key terms", "section", lesson.vocabulary.map((term) => term.term).join(", "))}
-      <label class="terms-cover"><input type="checkbox" data-terms-cover> Quiz yourself: cover the definitions</label>
+      <label class="terms-cover"><input type="checkbox" data-terms-cover> Self-test: hide the definitions</label>
       <dl class="terms">${lesson.vocabulary.map((term) => `<div class="term-row"><dt>${esc(term.term)}</dt><dd tabindex="-1">${esc(term.definition)}${term.source ? ` <cite class="term-source">${esc(term.source)}</cite>` : ""}</dd></div>`).join("")}</dl>
     </section>`
         : ""
@@ -151,12 +151,12 @@ export function lessonPage(data, quizController) {
       ${quick && quizController ? `<p class="muted">${quick.questionIds.length} short questions before the topic quiz.</p><div class="quick-shell" id="quick-shell">${quizController.quickView(quick)}</div>` : offlineReading ? '<div class="practice-unavailable" role="status"><p>Quick practice is available online when you reconnect.</p></div>' : '<div class="practice-unavailable" role="status"><p>Practice could not load while this lesson was opening.</p><button type="button" class="btn secondary" data-action="retry-load">Try again</button></div>'}
     </section>
     <section class="quiz-invite"><h2>Topic quiz</h2>
-      ${quiz ? `<p>${quiz.questionIds.length} questions, with the reason after each answer.</p>` : ""}${entry()}
+      ${quiz ? `<p>${quiz.questionIds.length} questions, each with an explanation.</p>` : ""}${entry()}
     </section>
     ${writingInvite(unit, { offlineReading })}
-    <details class="lesson-tools"><summary>Print, share, or report a mistake</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}
+    <details class="lesson-tools"><summary>Print, share, or report an error</summary><div>${link(`/print?course=${encodeURIComponent(lesson.courseId)}&kind=lesson&topic=${encodeURIComponent(lesson.id)}`, "Print lesson", "btn secondary")}
       ${sharePanel({ path: route, title: lesson.title, label: "Share this lesson. It opens the lesson without private work." })}
-      ${reportButton({ ...reportContext, type: "lesson", itemId: lesson.id, title: lesson.title, path: route, label: "Report a mistake in this lesson" })}</div></details>
+      ${reportButton({ ...reportContext, type: "lesson", itemId: lesson.id, title: lesson.title, path: route, label: "Report an error in this lesson" })}</div></details>
     <details class="sources" id="reading-disclosure-sources" data-reading-disclosure="sources"><summary>About this lesson &amp; references</summary>
       <p>Original study notes and questions, informed by course readings.</p><ul>${sourceList(sources)}</ul>
       <p>The questions are original. Study scenarios are written for practice; they are not historical quotations.</p>

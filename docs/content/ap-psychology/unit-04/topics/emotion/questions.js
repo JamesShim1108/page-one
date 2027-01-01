@@ -22,13 +22,13 @@ export const bank = build("4.7", [
       ["A display rule", null],
       [
         "The facial-feedback hypothesis",
-        "This is about expressions that affect feelings.",
+        "This concerns expressions that affect feelings.",
       ],
       ["A self-fulfilling prophecy", "This is a belief that makes itself come true."],
     ],
     "A",
     "It is a norm about when an emotion may be shown.",
-    "The rule is about showing anger and not about feeling it.",
+    "The rule is about showing anger rather than about feeling it.",
   ),
   question(
     "broaden-and-build",
@@ -40,7 +40,7 @@ export const bank = build("4.7", [
         "They focus attention on one threat.",
         "This is what negative emotions such as fear do.",
       ],
-      ["They return the body to balance.", "This is about drive reduction."],
+      ["They return the body to balance.", "This concerns drive reduction."],
       ["They widen thinking and help build lasting resources.", null],
       [
         "They are shown in the same way in all cultures.",
@@ -61,9 +61,9 @@ export const bank = build("4.7", [
       ["Display rules", "No norm about showing emotion is involved."],
       [
         "The broaden-and-build theory",
-        "Nothing here shows wider thinking or new resources.",
+        "The information provided does not show wider thinking or new resources.",
       ],
-      ["The bystander effect", "This is about helping when others are present."],
+      ["The bystander effect", "This concerns helping when others are present."],
     ],
     "B",
     "The expression on the face seems to have changed the feeling.",
@@ -97,7 +97,7 @@ export const bank = build("4.7", [
     "body-and-mind",
     1,
     "medium",
-    "After running up the stairs, Sol’s heart is beating fast. He sees a friend smiling at him and decides that he must be excited to see her. Which idea does this show?",
+    "After running up the stairs, Sol’s heart is beating fast. He sees a friend smiling at him and decides that he must be excited to see her. Which idea does this illustrate?",
     [
       ["An emotion depends on a bodily reaction and on how a person labels it.", null],
       [
@@ -115,13 +115,13 @@ export const bank = build("4.7", [
     ],
     "C",
     "His heart was fast because of the stairs, but he used the situation to give the feeling a name.",
-    "Look for the moment when the person explains the body’s reaction. That is the label.",
+    "Identify the moment when the person explains the body’s reaction. That is the label.",
   ),
   question(
     "culture",
     3,
     "medium",
-    "Which conclusion do the results in the table support?",
+    "Which of the following conclusions do the results in the table support?",
     [
       [
         "Emotions are expressed in the same way everywhere.",
@@ -139,14 +139,14 @@ export const bank = build("4.7", [
     ],
     "A",
     "Both groups did much better than chance with foreign faces, but both did best with their own.",
-    "Two facts have to fit: better than 17%, and better with one’s own group.",
+    "Two facts must fit: better than 17%, and better with one’s own group.",
     faces,
   ),
   question(
     "culture",
     1,
     "medium",
-    "A compliment in front of the whole class makes one student proud and another embarrassed, because they grew up with different ideas about standing out. What differs here?",
+    "A compliment in front of the entire class makes one student proud and another embarrassed, because they grew up with different ideas about standing out. What differs here?",
     [
       [
         "The display rule for pride",
@@ -161,7 +161,7 @@ export const bank = build("4.7", [
     ],
     "A",
     "The same event is an elicitor of pride for one student and of embarrassment for the other.",
-    "Ask whether the feeling itself is different or only its expression.",
+    "Determine whether the feeling itself is different or only its expression.",
   ),
   question(
     "broaden-and-build",
@@ -176,7 +176,7 @@ export const bank = build("4.7", [
       ],
       [
         "Whether each person recognizes fear in a photograph of a face",
-        "This is about recognizing emotion.",
+        "This concerns recognizing emotion.",
       ],
       [
         "How much each person liked the actors who were in the film",
@@ -227,11 +227,11 @@ export const bank = build("4.7", [
       ],
       [
         "Actors are better than other people at showing an emotion on purpose.",
-        "This is about skill and not about culture.",
+        "This concerns skill rather than culture.",
       ],
       [
         "Children cry more often than adults do in nearly every place studied.",
-        "This is about age, and the pattern is the same across places.",
+        "This concerns age, and the pattern is the same across places.",
       ],
     ],
     "C",

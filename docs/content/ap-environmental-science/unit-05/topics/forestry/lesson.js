@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("5.17", {
   summary:
-    "Sometimes the best way to protect a forest is to cut some of it. Sometimes it is to set it on fire.",
+    "How sustainable forestry, including selective cutting and prescribed burns, protects forests.",
   minutes: 6,
   learningGoals: ["STB-1.G Describe methods for mitigating human impact on forests."],
   bigIdea:

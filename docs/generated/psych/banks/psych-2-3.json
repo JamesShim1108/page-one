@@ -4,12 +4,12 @@
     "id": "psych",
     "title": "AP Psychology",
     "shortTitle": "AP Psychology",
-    "description": "Study behavior and mental processes the way psychologists do: with biology, careful research, and evidence.",
+    "description": "Study behavior and mental processes through biological foundations, research methods, and scientific evidence.",
     "status": "ready",
     "period": "Behavior and mental processes",
     "subject": "Science",
     "order": 7,
-    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice judging the research behind each idea."
+    "previewDescription": "Explore the brain, thinking, development, social behavior, and health, and practice evaluating the research that supports each concept."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cognition",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find out how people perceive, think, remember, and forget, and use what you learn to study better.",
+    "description": "Examine perception, thinking, memory, and forgetting, and apply the findings to effective study.",
     "quizzes": [
       {
         "id": "psych-2-practice",
@@ -189,7 +189,7 @@
       "title": "Perception",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "How the brain turns sensations into a meaningful world, and why it sometimes gets that world wrong."
+      "summary": "How the brain organizes and interprets sensory information, and why perceptual errors occur."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -212,10 +212,10 @@
     "title": "Introduction to Memory",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "The kinds of memory you have, the biology behind them, and three models of how memory works."
+    "summary": "The types of memory, their biological basis, and three models of how memory functions."
   },
   "framework": null,
-  "contentRevision": "f66f6146e08db344",
+  "contentRevision": "059226fca226cd8b",
   "questions": [
     {
       "id": "psych-2-3-q01",
@@ -253,7 +253,7 @@
       "concept": "types",
       "difficulty": "easy",
       "skill": "concept-application",
-      "prompt": "Which of these is an example of implicit memory?",
+      "prompt": "Which of the following is an example of implicit memory?",
       "choices": [
         "Naming the capital of Texas",
         "Describing your last vacation",
@@ -261,11 +261,11 @@
         "Listing the planets in order"
       ],
       "correctAnswer": 2,
-      "explanation": "Riding a bicycle is a skill that shows in what you do and is hard to explain in words.",
+      "explanation": "Riding a bicycle is a skill that shows in what you do and is difficult to explain in words.",
       "choiceExplanations": [
         "This is a fact that you can state, so it is semantic and explicit.",
         "This is an event that you can describe, so it is episodic and explicit.",
-        "Riding a bicycle is a skill that shows in what you do and is hard to explain in words.",
+        "Riding a bicycle is a skill that shows in what you do and is difficult to explain in words.",
         "This is general knowledge that you can state."
       ],
       "nearMissIndex": 3,
@@ -313,7 +313,7 @@
       "concept": "multi-store",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Your friend says something while you are reading. You ask “What?” and then realize that you know what was said before your friend repeats it. Which kind of memory made this possible?",
+      "prompt": "A friend speaks to Maya while she is reading. Maya asks “What?” but then realizes what was said before the friend repeats it. Which type of memory made this possible?",
       "choices": [
         "Echoic memory",
         "Iconic memory",
@@ -321,10 +321,10 @@
         "Semantic memory"
       ],
       "correctAnswer": 0,
-      "explanation": "Echoic memory keeps sounds for a few seconds, long enough for you to go back to what you heard.",
+      "explanation": "Echoic memory keeps sounds for a few seconds, long enough for Maya to return to what she heard.",
       "choiceExplanations": [
-        "Echoic memory keeps sounds for a few seconds, long enough for you to go back to what you heard.",
-        "This holds images and not sounds.",
+        "Echoic memory keeps sounds for a few seconds, long enough for Maya to return to what she heard.",
+        "This holds images rather than sounds.",
         "This is for things to be done in the future.",
         "This holds facts in long-term memory."
       ],
@@ -343,7 +343,7 @@
       "concept": "biology",
       "difficulty": "medium",
       "skill": "concept-application",
-      "prompt": "Which statement best describes long-term potentiation?",
+      "prompt": "Which of the following statements best describes long-term potentiation?",
       "choices": [
         "The brain grows new lobes as a person learns",
         "A neuron sends its signal in both directions at once",
@@ -353,13 +353,13 @@
       "correctAnswer": 3,
       "explanation": "Repeated activation makes the receiving neuron respond more strongly, which is thought to be a basis of learning.",
       "choiceExplanations": [
-        "Learning changes connections between neurons and not the number of lobes.",
+        "Learning changes connections between neurons rather than the number of lobes.",
         "Signals cross a synapse from one neuron to the next.",
         "This describes sensory or short-term memory.",
         "Repeated activation makes the receiving neuron respond more strongly, which is thought to be a basis of learning."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "The word “long-term” is about a lasting change in a synapse and not about how long one signal lasts.",
+      "distinguisher": "The word “long-term” is about a lasting change in a synapse rather than about how long one signal lasts.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -438,9 +438,9 @@
       "explanation": "If students expected a test, they might think about meaning in every group, and the types of question would no longer differ in depth.",
       "choiceExplanations": [
         "If students expected a test, they might think about meaning in every group, and the types of question would no longer differ in depth.",
-        "How students were told about the test has nothing to do with how they were chosen.",
+        "How students were told about the test is unrelated to how they were chosen.",
         "A surprise test is not easier.",
-        "Leaving out information makes a debriefing more important."
+        "Omitting information makes a debriefing more important."
       ],
       "nearMissIndex": 3,
       "distinguisher": "The surprise controls how students process the words. Ethics still requires telling them afterward.",
@@ -489,10 +489,10 @@
         "It must be retrieved from long-term memory"
       ],
       "correctAnswer": 1,
-      "explanation": "Attention selects a small part of what the senses pick up. The rest fades within seconds.",
+      "explanation": "Attention selects a small part of what the senses detect. The rest fades within seconds.",
       "choiceExplanations": [
         "Rehearsal keeps information in short-term memory.",
-        "Attention selects a small part of what the senses pick up. The rest fades within seconds.",
+        "Attention selects a small part of what the senses detect. The rest fades within seconds.",
         "This can help with long-term storage, but it is not needed at this step.",
         "Retrieval moves information in the other direction."
       ],
@@ -511,7 +511,7 @@
       "concept": "types",
       "difficulty": "hard",
       "skill": "argumentation",
-      "prompt": "A patient cannot remember any event from the past year, but he learned to play a new song on the piano during that year and still plays it well. Which claim does this evidence support best?",
+      "prompt": "A patient cannot remember any event from the past year, but he learned to play a new song on the piano during that year and still plays it well. Which of the following claims does this evidence support best?",
       "choices": [
         "Procedural memories are always stronger than episodic memories are.",
         "The patient is pretending to have forgotten the past year.",
@@ -552,12 +552,12 @@
       "explanation": "Two tasks that need the same part interfere with each other. Tasks that use different parts can be done together more easily.",
       "choiceExplanations": [
         "Drawing a floor plan takes attention, and the model explains the difference by its parts.",
-        "The issue is whether two tasks share a part and not which part is larger.",
+        "The issue is whether two tasks share a part rather than which part is larger.",
         "Two tasks that need the same part interfere with each other. Tasks that use different parts can be done together more easily.",
         "Iconic memory is a brief sensory store for images."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "Look for the shared part. The model predicts trouble when two tasks need the same one.",
+      "distinguisher": "Identify the shared part. The model predicts trouble when two tasks need the same one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

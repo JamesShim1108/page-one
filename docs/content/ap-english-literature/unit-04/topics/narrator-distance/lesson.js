@@ -1,8 +1,7 @@
 import { excerpts, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("4.4", {
-  summary:
-    "One narrator is standing much too close. The other will not get out of her chair. Both are telling you more than they mean to.",
+  summary: "How narrative distance and unreliable narration shape a story.",
   minutes: 10,
   learningGoals: [
     "4.A (NAR-1) Identify and describe the narrator or speaker of a text.",

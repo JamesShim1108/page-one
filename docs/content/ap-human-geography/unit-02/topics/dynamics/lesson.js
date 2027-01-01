@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
   summary:
-    "Births, deaths, and moves. Three things change a population, and a little arithmetic tracks them.",
+    "How fertility, mortality, and migration determine population growth and decline.",
   minutes: 7,
   learningGoals: [
     "2.4 (IMP-2.A) Explain factors that account for contemporary and historical trends in population growth and decline.",

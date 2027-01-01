@@ -26,7 +26,7 @@ export const bank = build("1.2", [
       ["Residents’ stories about how their town has changed", null],
     ],
     "B",
-    "Stories are descriptions and not numbers.",
+    "Stories are descriptions rather than numbers.",
     "Ask if you could put it on a number line.",
   ),
   question(
@@ -50,14 +50,14 @@ export const bank = build("1.2", [
     "easy",
     "A geographer walks through a market, counts the stalls, and talks with sellers. What is this called?",
     [
-      ["Remote sensing", "She is in the place and not looking from far away."],
+      ["Remote sensing", "She is in the place rather than looking from far away."],
       ["Fieldwork", null],
       ["Map projection", "This is a way to draw the globe on a flat map."],
-      ["A cartogram", "This is a kind of map."],
+      ["A cartogram", "This is a type of map."],
     ],
     "A",
     "Fieldwork is collecting data in the place itself.",
-    "Ask where the geographer is standing.",
+    "Determine where the geographer is standing.",
   ),
   question(
     "technology",
@@ -108,7 +108,7 @@ export const bank = build("1.2", [
     "medium",
     "Why might a census count too few people in some places?",
     [
-      ["Some people, such as those without a fixed home, are hard to reach.", null],
+      ["Some people, such as those without a fixed home, are difficult to reach.", null],
       [
         "A census uses only satellite images.",
         "A census asks people or households directly.",
@@ -119,12 +119,12 @@ export const bank = build("1.2", [
       ],
       [
         "Numbers are always less accurate than interviews.",
-        "Neither kind of data is always better.",
+        "Neither type of data is always better.",
       ],
     ],
     "B",
     "People who move often, or who fear the government, may be missed.",
-    "Ask who would be hard to find or unlikely to answer.",
+    "Determine who would be hard to find or unlikely to answer.",
   ),
   question(
     "two-kinds",
@@ -143,11 +143,11 @@ export const bank = build("1.2", [
       ["Interview people who live nearby about the park", null],
       [
         "Compare the size of the park with that of other parks",
-        "Size may matter, but this does not tell you what people think.",
+        "Size may matter, but this does not indicate what people think.",
       ],
     ],
     "A",
-    "Qualitative data can show reasons, such as fear of crime or a road that is hard to cross.",
+    "Qualitative data can show reasons, such as fear of crime or a road that is difficult to cross.",
     "The question is “why,” so choose data that can answer it.",
   ),
   question(
@@ -158,7 +158,7 @@ export const bank = build("1.2", [
     [
       [
         "The exact year in which the factory closed",
-        "The street shows that it closed and not when.",
+        "The street shows that it closed rather than when.",
       ],
       [
         "Several groups live or shop there, and the area’s economy has probably changed",

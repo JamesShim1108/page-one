@@ -136,10 +136,10 @@ export const bank = build("5.5", [
       ["Highways are capital too, and they may add more than is lost.", null],
       ["Government borrowing always lowers interest rates.", "It tends to raise them."],
       ["Private investment does not affect growth.", "It adds to the capital stock."],
-      ["Crowding out happens only with tax cuts.", "Any borrowing can cause it."],
+      ["Crowding out occurs only with tax cuts.", "Any borrowing can cause it."],
     ],
     "D",
     "The effect on growth depends on what the borrowed money builds as well as on the private investment that is given up.",
-    "What kind of resource is a highway?",
+    "What type of resource is a highway?",
   ),
 ]);

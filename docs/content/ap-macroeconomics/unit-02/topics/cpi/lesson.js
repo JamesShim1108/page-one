@@ -1,8 +1,7 @@
 import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.4", {
-  summary:
-    "To measure inflation, buy the same basket of goods every year, and keep the receipts.",
+  summary: "How to calculate the consumer price index and the rate of inflation.",
   minutes: 11,
   learningGoals: [
     "MEA-1.F Define the CPI and inflation, and calculate the CPI, the inflation rate, and changes in real variables.",

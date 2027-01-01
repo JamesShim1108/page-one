@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.7", {
   summary:
-    "Continents drift, mussels ride in on ships, and lakes are fed until they choke. Here is how whole ecosystems change.",
+    "How invasive species, human activity, and geological events change ecosystems.",
   minutes: 9,
   learningGoals: [
     "8.7.A Explain the interaction between the environment and random or preexisting variations in populations.",
@@ -30,7 +30,7 @@ export const lesson = build("8.7", {
       [
         "An invasive species is one that spreads in a new place and does harm. It has often left its predators, parasites, and diseases behind. Zebra mussels came to the Great Lakes in the 1980s in the water that ships carry. They cover everything, and they filter out the food that native animals need.",
         table(
-          "Lakes with and without zebra mussels (made up for practice)",
+          "Lakes with and without zebra mussels (hypothetical data)",
           ["Lakes", "Native mussels per square meter ±2 SE"],
           [
             ["With zebra mussels", "6 ±2"],

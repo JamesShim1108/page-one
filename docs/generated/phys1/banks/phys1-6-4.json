@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Energy and Momentum of Rotating Systems",
     "period": "AP Exam weighting 5–8%",
     "status": "ready",
-    "description": "Give spinning things energy and momentum, race them down a ramp, and send them into orbit.",
+    "description": "Apply energy and angular momentum to rotating, rolling, and orbiting systems.",
     "quizzes": [
       {
         "id": "phys1-6-practice",
@@ -217,7 +217,7 @@
       "title": "Rotational Kinetic Energy",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "A flywheel that spins in place goes nowhere and still holds a lot of energy."
+      "summary": "How to calculate the kinetic energy of a rotating system."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -248,10 +248,10 @@
     "title": "Conservation of Angular Momentum",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Pull your arms in on a spinning chair, and you speed up. Nobody pushed you."
+    "summary": "How to apply conservation of angular momentum."
   },
   "framework": null,
-  "contentRevision": "55241a1a2cef456e",
+  "contentRevision": "3aa9a46411db6d3a",
   "questions": [
     {
       "id": "phys1-6-4-q01",
@@ -275,7 +275,7 @@
         "The angular momentum is the same, not the angular velocity."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Iω stays the same.",
+      "distinguisher": "Iω remains the same.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -291,10 +291,10 @@
       "skill": "questioning-and-argument",
       "prompt": "A skater pulls in her arms and spins faster. What happens to her rotational kinetic energy?",
       "choices": [
-        "It stays the same, because her angular momentum is conserved.",
+        "It remains the same, because her angular momentum is conserved.",
         "It falls, because her rotational inertia falls.",
-        "It stays the same, because no torque acts on her.",
-        "It grows, because her muscles do work as she pulls her arms in."
+        "It remains the same, because no torque acts on her.",
+        "It increases, because her muscles do work as she pulls her arms in."
       ],
       "correctAnswer": 3,
       "explanation": "K = L²/(2I). With the same L and a smaller I, K is larger. The energy comes from her muscles.",
@@ -353,13 +353,13 @@
       "choices": [
         "It grows, because the platform turns faster.",
         "It falls, because the child is closer to the center.",
-        "It stays the same, because no outside torque acts.",
+        "It remains the same, because no outside torque acts.",
         "It grows, because the child does work."
       ],
       "correctAnswer": 2,
       "explanation": "The forces between the child and the platform are internal. The total L is constant.",
       "choiceExplanations": [
-        "The platform does turn faster, but I gets smaller.",
+        "The platform does turn faster, but I becomes smaller.",
         "The child’s share falls, and the platform’s share grows.",
         "The forces between the child and the platform are internal. The total L is constant.",
         "The work changes the kinetic energy."
@@ -425,7 +425,7 @@
         "Nothing acts on it."
       ],
       "nearMissIndex": 3,
-      "distinguisher": "Look for a push from outside, away from the axis.",
+      "distinguisher": "Identify a push from outside, away from the axis.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -447,11 +447,11 @@
         "2.4 rad/s"
       ],
       "correctAnswer": 2,
-      "explanation": "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+      "explanation": "The person adds 50(4) = 200 kg·m². Therefore, 200(3) = 400ω, and ω = 1.5 rad/s.",
       "choiceExplanations": [
         "This multiplies the person’s inertia by 2. For a small object, I = mr².",
         "This uses mr, without the square on r.",
-        "The person adds 50(4) = 200 kg·m². So 200(3) = 400ω, and ω = 1.5 rad/s.",
+        "The person adds 50(4) = 200 kg·m². Therefore, 200(3) = 400ω, and ω = 1.5 rad/s.",
         "This adds the mass to the inertia."
       ],
       "nearMissIndex": 0,
@@ -481,7 +481,7 @@
       "choiceExplanations": [
         "The string has no torque about the hole, so mrv is constant: 0.60(2.0) = 0.40v, and v = 3.0 m/s.",
         "The string pulls partly along the motion while the radius shrinks.",
-        "This squares the ratio of the radii. That would be right for ω, not for v.",
+        "This squares the ratio of the radii. That would be correct for ω, not for v.",
         "Pulling the puck inward does work on it, so it speeds up."
       ],
       "nearMissIndex": 3,

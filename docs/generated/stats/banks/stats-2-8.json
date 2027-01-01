@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Probability, Random Variables, and Probability Distributions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Find links between two categories, put numbers on chance, and meet the two distributions that the rest of the course depends on.",
+    "description": "Examine associations between categorical variables, calculate probabilities, and study the distributions on which the rest of the course depends.",
     "quizzes": [
       {
         "id": "stats-2-practice",
@@ -229,7 +229,7 @@
       "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Two questions, one table, and three graphs that show if the answers go together."
+      "summary": "How to use two-way tables and graphs to determine whether two categorical variables are associated."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -260,10 +260,10 @@
     "title": "Introduction to Random Variables and Probability Distributions",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Turn a chance event into a number, and list how likely each number is."
+    "summary": "How to represent the probability distribution of a discrete random variable."
   },
   "framework": null,
-  "contentRevision": "a86c0a6c70376b6e",
+  "contentRevision": "9bafba83d30ba090",
   "questions": [
     {
       "id": "stats-2-8-q01",
@@ -287,7 +287,7 @@
         "This is the sum of the other four."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "What must all of the probabilities add up to?",
+      "distinguisher": "What must all of the probabilities sum to?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -349,7 +349,7 @@
         "This is not a number."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Look for something that you count.",
+      "distinguisher": "Identify something that you count.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -517,7 +517,7 @@
       "concept": "what-is-it",
       "difficulty": "medium",
       "skill": "interpret-results",
-      "prompt": "A game pays $5 if a die shows a 6 and nothing if it does not. Let W be the amount paid. Which statement about W is correct?",
+      "prompt": "A game pays $5 if a die shows a 6 and nothing if it does not. Let W be the amount paid. Which of the following statements about W is correct?",
       "choices": [
         "W has six possible values, one for each side of the die.",
         "W has two possible values, 0 and 5, that are not equally likely.",
@@ -529,7 +529,7 @@
       "choiceExplanations": [
         "W is the amount paid, and only two amounts are possible.",
         "P(W = 5) = 1/6, and P(W = 0) = 5/6.",
-        "This is just what makes it random.",
+        "This is simply what makes it random.",
         "Only one side of the six pays."
       ],
       "nearMissIndex": 3,

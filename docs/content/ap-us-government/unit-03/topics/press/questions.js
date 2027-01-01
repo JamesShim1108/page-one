@@ -19,7 +19,7 @@ export const bank = build("3.4", [
       ["A government order that stops publication", null],
       [
         "A promise by editors to check every fact",
-        "This is good practice and not an act of government.",
+        "This is good practice rather than an act of government.",
       ],
       ["A law that lets reporters hide their sources", "This is a shield law."],
     ],
@@ -36,7 +36,7 @@ export const bank = build("3.4", [
       ["The newspapers could print the Pentagon Papers.", null],
       [
         "The newspapers had to pay for libel.",
-        "Nobody claimed that the papers were false.",
+        "No one claimed that the papers were false.",
       ],
       [
         "The government could stop the papers until the war was over.",
@@ -128,7 +128,7 @@ export const bank = build("3.4", [
     "pentagon-papers",
     2,
     "hard",
-    "In a new case, the government asks a judge to stop a paper from printing the names of spies who are working overseas now. How could it best distinguish the Pentagon Papers case?",
+    "In a new case, the government asks a judge to prohibit a newspaper from publishing the names of spies who are working overseas now. How could it best distinguish the Pentagon Papers case?",
     [
       [
         "The Pentagon Papers were printed by a newspaper, and so is this story.",
@@ -139,7 +139,7 @@ export const bank = build("3.4", [
         null,
       ],
       [
-        "The Pentagon Papers were secret, and the names of the spies are secret too.",
+        "The Pentagon Papers were secret, and the names of the spies are secret as well.",
         "This is also a similarity.",
       ],
       [
@@ -149,7 +149,7 @@ export const bank = build("3.4", [
     ],
     "C",
     "The Court did not say that prior restraint is never allowed. A direct and immediate harm might meet the burden.",
-    "Look for a difference that bears on the harm.",
+    "Identify a difference that bears on the harm.",
   ),
   question(
     "still-limits",
@@ -163,7 +163,7 @@ export const bank = build("3.4", [
       ],
       [
         "Newspapers employ many people, and so the economy depends on them.",
-        "This is about jobs and not about democracy.",
+        "This concerns jobs rather than democracy.",
       ],
       [
         "Reporters are experts, so they should decide which policies are best.",

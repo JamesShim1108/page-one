@@ -83,7 +83,7 @@ export const bank = {
       ],
       nearMissIndex: 0,
       distinguisher:
-        "Many abolitionists were driven by religious conviction, so religion cannot be left out.",
+        "Many abolitionists were driven by religious conviction, so religion cannot be excluded.",
     },
     {
       id: "world-5-1-q04",

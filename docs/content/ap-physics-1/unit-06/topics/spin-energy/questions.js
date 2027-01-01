@@ -53,7 +53,7 @@ export const bank = build("6.1", [
     ],
     "D",
     "Each part has a speed rω, so each part has kinetic energy. The sum is ½Iω².",
-    "Does every part of the wheel stay in place?",
+    "Does every part of the wheel remain in place?",
   ),
   question(
     "formula",
@@ -82,8 +82,8 @@ export const bank = build("6.1", [
     "medium",
     "A 2 kg disk moves at 3 m/s and spins at 10 rad/s. Its rotational inertia about its center is 0.04 kg·m². What is its total kinetic energy?",
     [
-      ["9 J", "This leaves out the spin."],
-      ["2 J", "This leaves out the motion of the center of mass."],
+      ["9 J", "This omits the spin."],
+      ["2 J", "This omits the motion of the center of mass."],
       ["7 J", "The two parts add. They do not cancel."],
       ["11 J", null],
     ],
@@ -99,7 +99,7 @@ export const bank = build("6.1", [
     [
       [
         "Just as fast, because the bucket loses the same potential energy",
-        "The same energy now has to be shared with the pulley.",
+        "The same energy now must be shared with the pulley.",
       ],
       ["Slower, because part of the energy goes into the spin", null],
       [
@@ -121,8 +121,8 @@ export const bank = build("6.1", [
     "medium",
     "A wheel has 200 J of rotational kinetic energy at 20 rad/s. What is its rotational inertia?",
     [
-      ["0.50 kg·m²", "This leaves out the factor of 2."],
-      ["20 kg·m²", "This leaves out the square on the angular velocity."],
+      ["0.50 kg·m²", "This omits the factor of 2."],
+      ["20 kg·m²", "This omits the square on the angular velocity."],
       ["1.0 kg·m²", null],
       ["10 kg·m²", "This divides the energy by the angular velocity."],
     ],
@@ -134,12 +134,12 @@ export const bank = build("6.1", [
     "total",
     2,
     "hard",
-    "A 1 kg bucket hangs from a string around a pulley with I = 0.02 kg·m² and R = 0.10 m. The bucket is let go and falls 1.5 m. How fast is it then?",
+    "A 1 kg bucket hangs from a string around a pulley with I = 0.02 kg·m² and R = 0.10 m. The bucket is released and falls 1.5 m. How fast is it then?",
     [
       ["3.2 m/s", null],
       ["2.2 m/s", "Check I/R²: 0.02/0.01 = 2 kg."],
       ["10 m/s", "The energy equation gives v² = 10, not v = 10."],
-      ["5.5 m/s", "This leaves out the energy of the pulley."],
+      ["5.5 m/s", "This omits the energy of the pulley."],
     ],
     "D",
     "mgh = ½mv² + ½I(v/R)². 15 = ½v²(1 + 2), so v² = 10, and v = 3.2 m/s.",

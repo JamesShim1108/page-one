@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort } from "../../../kit.js
 
 export const lesson = build("5.1", {
   summary:
-    "How each paragraph earns its place: a claim, evidence, and the sentence that says what the evidence means.",
+    "How a body paragraph uses a claim, evidence, and commentary to support a thesis.",
   minutes: 9,
   learningGoals: [
     "5.A (REO-1) Describe the line of reasoning and explain whether it supports an argument’s overarching thesis.",

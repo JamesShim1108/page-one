@@ -45,7 +45,7 @@ export const bank = {
       choiceExplanations: [
         "2 is the change in r; divide by the change in θ, π/2.",
         "Change in r over change in θ.",
-        "π/4 is the change in θ over the change in r, upside down.",
+        "π/4 is the change in θ over the change in r, inverted.",
         "1 would require the change in θ to equal the change in r.",
       ],
       nearMissIndex: 0,
@@ -71,7 +71,7 @@ export const bank = {
       sourceIds: ["ced", "ced-topic-3-15"],
       choiceExplanations: [
         "Signed radius per radian.",
-        "That holds only if r stays positive; for negative r, a decreasing r moves away from the origin.",
+        "That holds only if r remains positive; for negative r, a decreasing r moves away from the origin.",
         "The rate is radius per radian, not radians per radius.",
         "The rate describes r against θ, not the slope of the polar curve.",
       ],
@@ -99,7 +99,7 @@ export const bank = {
       choiceExplanations: [
         "A decreasing r means a decreasing distance only when r is positive.",
         "r is negative on this interval: r(π) = −1.",
-        "Negative alone does not decide; the direction of change matters too.",
+        "Negative alone does not decide; the direction of change matters as well.",
         "r goes from 0 down to −1, so |r| goes from 0 up to 1.",
       ],
       nearMissIndex: 0,
@@ -116,7 +116,7 @@ export const bank = {
       choices: ["θ = π/8", "θ = π/2", "θ = π/4", "θ = π/3"],
       correctAnswer: 2,
       explanation:
-        "r is positive and changes from increasing to decreasing where sin(2θ) is largest, at 2θ = π/2. So θ = π/4, where r = 3, is relatively farthest from the origin.",
+        "r is positive and changes from increasing to decreasing where sin(2θ) is largest, at 2θ = π/2. Therefore, θ = π/4, where r = 3, is relatively farthest from the origin.",
       sourceIds: ["ced", "ced-topic-3-15"],
       choiceExplanations: [
         "At π/8, r = 2 + √2/2 ≈ 2.71, still increasing.",
@@ -142,7 +142,7 @@ export const bank = {
         "The average rate of change is 0.6/(π/6) = 3.6/π ≈ 1.146 per radian. π/4 is π/12 past π/6, so f(π/4) ≈ 2.4 + (3.6/π)(π/12) = 2.4 + 0.3 = 2.7.",
       sourceIds: ["ced", "ced-topic-3-15"],
       choiceExplanations: [
-        "0.6 is the change in r over the whole interval.",
+        "0.6 is the change in r over the entire interval.",
         "2.4 + (rate)(π/12) = 2.7.",
         "1.146 is the average rate of change, not an estimate of f(π/4).",
         "3.3 adds the change past the end of the interval.",
@@ -200,7 +200,7 @@ export const bank = {
       difficulty: "Core",
       skill: "describe",
       prompt:
-        "The polar function r = 3 − 2 cos θ changes from decreasing to increasing at θ = 0, and r > 0 for all θ. What does this tell you about the point on the graph with θ = 0?",
+        "The polar function r = 3 − 2 cos θ changes from decreasing to increasing at θ = 0, and r > 0 for all θ. What does this indicate about the point on the graph with θ = 0?",
       choices: [
         "It is relatively farthest from the origin.",
         "It is relatively closest to the origin.",
@@ -227,10 +227,10 @@ export const bank = {
       difficulty: "Core",
       skill: "support-conclusions",
       prompt:
-        "For r = 2 + 2 cos θ, a student uses the average rate of change of r over 0 ≤ θ ≤ π/2 to estimate r at θ = π/4 and gets 3. Which of the following is the best statement about the estimate?",
+        "For r = 2 + 2 cos θ, a student uses the average rate of change of r over 0 ≤ θ ≤ π/2 to estimate r at θ = π/4 and obtains 3. Which of the following is the best statement about the estimate?",
       choices: [
         "It is exact, because the average rate of change gives the rate at every θ.",
-        "It is wrong, because an average rate of change cannot be used to estimate values.",
+        "It is incorrect, because an average rate of change cannot be used to estimate values.",
         "It is reasonable but not exact; r(π/4) = 2 + √2 ≈ 3.41, because r does not change at a constant rate.",
         "It should be 4 − 4/π ≈ 2.73, using a change in θ of 1 radian.",
       ],
@@ -239,7 +239,7 @@ export const bank = {
         "The rate is (2 − 4)/(π/2) = −4/π, so the estimate is 4 + (−4/π)(π/4) = 3. The average rate of change can be used to estimate values within the interval, but the actual value is 2 + 2 cos(π/4) = 2 + √2 ≈ 3.41.",
       sourceIds: ["ced", "ced-topic-3-15"],
       choiceExplanations: [
-        "An average rate describes the whole interval, not each point in it.",
+        "An average rate describes the entire interval, not each point in it.",
         "Average rates of change can be used to estimate values of the function within the interval.",
         "Estimate 3, actual about 3.41.",
         "π/4 − 0 = π/4, not 1.",

@@ -1,7 +1,8 @@
 import { image, lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("8.11", {
-  summary: "Clean water leaves the plant because billions of bacteria had lunch there.",
+  summary:
+    "How primary, secondary, and tertiary treatment remove contaminants from sewage.",
   minutes: 6,
   learningGoals: ["STB-3.N Describe best practices in sewage treatment."],
   bigIdea:

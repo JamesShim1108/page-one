@@ -27,7 +27,7 @@ export const bank = build("2.4", [
     ],
     "B",
     "The probabilities add to 1, and 1 − (0.45 + 0.38 + 0.12) = 0.05.",
-    "What must all four add up to?",
+    "What must the four values sum to?",
     blood,
   ),
   question(
@@ -42,7 +42,7 @@ export const bank = build("2.4", [
       ],
       ["1/2", null],
       ["1/6", "There is more than one A."],
-      ["1/26", "The letter is chosen from the word and not from the alphabet."],
+      ["1/26", "The letter is chosen from the word rather than from the alphabet."],
     ],
     "A",
     "Three of the six letters are A: 3/6 = 1/2.",
@@ -54,8 +54,8 @@ export const bank = build("2.4", [
     "easy",
     "Which number could NOT be a probability?",
     [
-      ["0", "This is an event that never happens."],
-      ["1", "This is an event that always happens."],
+      ["0", "This is an event that never occurs."],
+      ["1", "This is an event that always occurs."],
       ["0.003", "This is small but allowed."],
       ["1.2", null],
     ],
@@ -91,7 +91,7 @@ export const bank = build("2.4", [
     ],
     "A",
     "There are 3 ways to get 10, 2 ways to get 11, and 1 way to get 12: 6/36 = 1/6.",
-    "Count pairs of dice and not sums.",
+    "Count pairs of dice rather than sums.",
   ),
   question(
     "rules",
@@ -101,7 +101,7 @@ export const bank = build("2.4", [
     [
       ["0.83", "This is the probability of having one of them."],
       ["0.17", null],
-      ["0.12", "This leaves out type AB."],
+      ["0.12", "This omits type AB."],
       ["0.55", "This is the probability of not having type O."],
     ],
     "C",
@@ -116,18 +116,21 @@ export const bank = build("2.4", [
     "A student says, “A person either wins the lottery or does not, so the probability of winning is 1/2.” What is the best response?",
     [
       [
-        "The student is right, because there are two outcomes.",
+        "The student is correct, because there are two outcomes.",
         "Two outcomes do not have to be equally likely.",
       ],
       [
-        "The student is wrong, because the probability must be 0.",
+        "The student is incorrect, because the probability must be 0.",
         "It is very small but not 0.",
       ],
       [
-        "The student is wrong, because the outcomes cannot be listed.",
+        "The student is incorrect, because the outcomes cannot be listed.",
         "They can be listed.",
       ],
-      ["The student is wrong, because the two outcomes are not equally likely.", null],
+      [
+        "The student is incorrect, because the two outcomes are not equally likely.",
+        null,
+      ],
     ],
     "C",
     "Counting outcomes works only when each one has the same chance.",

@@ -3,7 +3,7 @@ import { section, sort, table, topicLesson } from "../../../kit.js";
 
 export const lesson = topicLesson("6.11", {
   summary:
-    "A minister, a novelist, a printer in San Francisco, and a million women with a pledge card each had a plan to fix the Gilded Age.",
+    "How religious leaders, writers, economists, and women’s organizations proposed to reform Gilded Age society.",
   minutes: 8,
   goals: [
     "Compare the main critics of industrial capitalism and their plans.",

@@ -62,7 +62,7 @@ export const problems = [
         );
         const coefficient = r.pick([2, 3, 4, 5]);
         choicePart = part(
-          `For which of these values of b is f(x) = ${coefficient} log_b x NOT in the general form of a logarithmic function?`,
+          `For which of the following values of b is f(x) = ${coefficient} log_b x NOT in the general form of a logarithmic function?`,
           ask.choice("Not in general form:", r.shuffle([bad, ...good]), bad),
         );
         choiceSolution = `The base of a logarithmic function in general form must satisfy b > 0 and b ≠ 1. ${bad} breaks that rule, and the other values do not.`;
@@ -74,7 +74,7 @@ export const problems = [
         );
         const base = r.pick([2, 3, 5, 10]);
         choicePart = part(
-          `For which of these values of a is f(x) = a ${logWord(base)} x NOT in the general form of a logarithmic function?`,
+          `For which of the following values of a is f(x) = a ${logWord(base)} x NOT in the general form of a logarithmic function?`,
           ask.choice("Not in general form:", r.shuffle([bad, ...good]), bad),
         );
         choiceSolution =
@@ -543,7 +543,7 @@ export const problems = [
         solution: [
           `The point (${ask1}, ${b ** ask1}) is on the graph of g, so (${b ** ask1}, ${ask1}) is on the graph of f. Then f(${b ** ask1}) = ${ask1}.`,
           `The point (${ask2}, ${b ** ask2}) is on the graph of g, so f(${b ** ask2}) = ${ask2}.`,
-          `The graph of g has the horizontal asymptote y = 0. Reflecting over the line y = x swaps the roles of x and y, so the graph of f has the vertical asymptote x = 0.`,
+          `The graph of g has the horizontal asymptote y = 0. Reflecting over the line y = x interchanges the roles of x and y, so the graph of f has the vertical asymptote x = 0.`,
         ],
         data: { b, marked, ask1, ask2 },
       });

@@ -10,7 +10,7 @@ export const unit = {
   period: "AP Exam weighting 18–23%",
   status: "ready",
   description:
-    "Banks, bonds, and interest rates: how money is made and how a central bank steers the economy.",
+    "Examine banks, bonds, and interest rates, including how money is created and how a central bank influences the economy.",
   quizzes: [
     {
       id: "macro-4-practice",

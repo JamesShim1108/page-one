@@ -28,12 +28,12 @@ export const bank = build("3.1", [
       ["It lowers the activation energy.", null],
       [
         "It makes the products hold less energy.",
-        "The energy of the products stays the same.",
+        "The energy of the products remains the same.",
       ],
     ],
     "A",
     "With a lower hill to climb, more molecules can react each second.",
-    "Think about what has to happen before a reaction can start.",
+    "Consider what has to happen before a reaction can start.",
   ),
   question(
     "fit",
@@ -75,7 +75,7 @@ export const bank = build("3.1", [
     "hill",
     5,
     "medium",
-    "Which statement do the data best support?",
+    "Which of the following statements do the data best support?",
     [
       ["The enzyme made the reaction release more energy.", "It is 20 in both rows."],
       ["The enzyme lowered only the activation energy.", null],
@@ -89,7 +89,7 @@ export const bank = build("3.1", [
       ],
     ],
     "C",
-    "The activation energy fell from 75 to 25, and the energy released stayed at 20.",
+    "The activation energy fell from 75 to 25, and the energy released remained at 20.",
     "Compare the two rows, one column at a time.",
     rates,
   ),
@@ -99,13 +99,16 @@ export const bank = build("3.1", [
     "medium",
     "The active site of an enzyme has several negatively charged R groups. Which substrate is most likely to bind there?",
     [
-      ["One with a positive charge in the right place", null],
-      ["One with a negative charge in the right place", "Like charges repel each other."],
+      ["One with a positive charge in the correct place", null],
+      [
+        "One with a negative charge in the correct place",
+        "Like charges repel each other.",
+      ],
       ["One that is entirely nonpolar", "It would not be drawn to a charged site."],
       ["One that is much larger than the site", "It would not fit."],
     ],
     "B",
-    "Opposite charges attract, and the shape has to match as well.",
+    "Opposite charges attract, and the shape must match as well.",
     "Shape is only half of the match.",
   ),
   question(
@@ -119,22 +122,22 @@ export const bank = build("3.1", [
         "The enzyme is stiff, like a lock.",
         "This is the older picture. The enzyme moves.",
       ],
-      ["The cell chooses which enzyme to make.", "This is about controlling genes."],
+      ["The cell chooses which enzyme to make.", "This concerns controlling genes."],
       ["The enzyme shifts its shape as the substrate binds.", null],
     ],
     "B",
-    "The active site closes a little around the substrate, as a glove does around a hand.",
+    "The active site closes slightly around the substrate, as a glove does around a hand.",
     "What moves when the two meet?",
   ),
   question(
     "check",
     6,
     "hard",
-    "A mutation changes one amino acid that is far from the active site, and the enzyme stops working. What is the best explanation?",
+    "A mutation changes one amino acid that is far from the active site, and the enzyme ceases functioning. What is the best explanation?",
     [
       ["Every amino acid in an enzyme touches the substrate.", "Only a few do."],
       [
-        "A mutation always destroys the whole protein.",
+        "A mutation always destroys the entire protein.",
         "Many mutations have little effect.",
       ],
       [
@@ -147,7 +150,7 @@ export const bank = build("3.1", [
       ],
     ],
     "B",
-    "The active site is made by the folding of the whole chain. A change in one place can move parts that are far away.",
+    "The active site is made by the folding of the entire chain. A change in one place can move parts that are far away.",
     "What decides the shape of the active site?",
   ),
   question(

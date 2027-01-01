@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Atmospheric Pollution",
     "period": "AP Exam weighting 7–10%",
     "status": "ready",
-    "description": "Trace what we put into the air, how it changes there, and what we can do about it.",
+    "description": "Trace the sources of air pollutants, their reactions in the atmosphere, and the methods used to reduce them.",
     "quizzes": [
       {
         "id": "apes-7-practice",
@@ -225,7 +225,7 @@
       "title": "Introduction to Air Pollution",
       "period": "Unit 7",
       "status": "ready",
-      "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+      "summary": "The sources and effects of primary and secondary air pollutants."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -256,10 +256,10 @@
     "title": "Introduction to Air Pollution",
     "period": "Unit 7",
     "status": "ready",
-    "summary": "Some pollutants come out of a pipe. Others are made in the sky from what came out of the pipe."
+    "summary": "The sources and effects of primary and secondary air pollutants."
   },
   "framework": null,
-  "contentRevision": "827afd7ec0f76fed",
+  "contentRevision": "7b9877e9eb5d1338",
   "questions": [
     {
       "id": "apes-7-1-q01",
@@ -305,12 +305,12 @@
         "Ozone near the ground"
       ],
       "correctAnswer": 3,
-      "explanation": "No source gives off ozone. It forms when NOₓ and VOCs react in sunlight.",
+      "explanation": "No source releases ozone. It forms when NOₓ and VOCs react in sunlight.",
       "choiceExplanations": [
         "It comes straight from the engine.",
         "It comes straight from the exhaust.",
         "It comes straight from the chimney.",
-        "No source gives off ozone. It forms when NOₓ and VOCs react in sunlight."
+        "No source releases ozone. It forms when NOₓ and VOCs react in sunlight."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Which one does nothing emit directly?",
@@ -463,7 +463,7 @@
         "This is the share that was left.",
         "(1.60 − 0.08) ÷ 1.60 × 100 = 95%.",
         "This is the decrease from 1985 to 1995.",
-        "This is the difference in µg/m³ and not a percent."
+        "This is the difference in µg/m³ rather than a percent."
       ],
       "nearMissIndex": 0,
       "distinguisher": "Divide the change by the value for 1975.",
@@ -513,7 +513,7 @@
       "concept": "law",
       "difficulty": "medium",
       "skill": "concept-explanation",
-      "prompt": "What did the Clean Air Act let the EPA do?",
+      "prompt": "What did the Clean Air Act authorize the EPA to do?",
       "choices": [
         "Close every coal mine in the country",
         "Sell clean air to other countries",
@@ -521,11 +521,11 @@
         "Pay people to buy larger cars"
       ],
       "correctAnswer": 2,
-      "explanation": "The EPA sets limits, and states and companies have to meet them.",
+      "explanation": "The EPA sets limits, and states and companies must meet them.",
       "choiceExplanations": [
         "The law does not do this.",
         "No law does this.",
-        "The EPA sets limits, and states and companies have to meet them.",
+        "The EPA sets limits, and states and companies must meet them.",
         "This is not part of the law."
       ],
       "nearMissIndex": 0,
@@ -551,15 +551,15 @@
         "Replace gasoline cars with bicycles in the town center"
       ],
       "correctAnswer": 0,
-      "explanation": "Coal is the main source of sulfur dioxide. Wind turbines release none.",
+      "explanation": "Coal is the primary source of sulfur dioxide. Wind turbines release none.",
       "choiceExplanations": [
-        "Coal is the main source of sulfur dioxide. Wind turbines release none.",
+        "Coal is the primary source of sulfur dioxide. Wind turbines release none.",
         "Wood smoke is mostly particulates and carbon monoxide.",
-        "Trees take in a little pollution but do not stop the source.",
+        "Trees absorb a little pollution but do not stop the source.",
         "Gasoline cars are a small source of SO₂."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "What is the main source of this gas?",
+      "distinguisher": "What is the primary source of this gas?",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

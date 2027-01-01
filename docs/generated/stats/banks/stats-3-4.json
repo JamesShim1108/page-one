@@ -4,12 +4,12 @@
     "id": "stats",
     "title": "AP Statistics",
     "shortTitle": "AP Statistics",
-    "description": "Turn data into careful claims, and learn when a claim goes too far. This follows the revised five-unit course for the May 2027 exam.",
+    "description": "Draw justified conclusions from data, and recognize the limits of statistical claims. This course follows the revised five-unit framework for the May 2027 exam.",
     "status": "ready",
     "period": "Data, chance, and inference",
     "subject": "Math",
     "order": 12,
-    "previewDescription": "Describe data in context, design studies that can be trusted, and explain what the results do and do not show."
+    "previewDescription": "Describe data in context, design sound studies, and explain what statistical results do and do not demonstrate."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Inference for Categorical Data: Proportions",
     "period": "AP Exam weighting 15–25%",
     "status": "ready",
-    "description": "Use a sample to say something careful about everyone: intervals, tests, the errors that they make, and chi-square.",
+    "description": "Draw conclusions about populations from samples through confidence intervals, significance tests, analysis of errors, and chi-square procedures.",
     "quizzes": [
       {
         "id": "stats-3-practice",
@@ -241,7 +241,7 @@
       "title": "Estimators",
       "period": "Unit 3",
       "status": "ready",
-      "summary": "You want a number about everyone. You have a number from some. How good is the guess?"
+      "summary": "How to use an estimator, and how to evaluate its bias and variability."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -272,10 +272,10 @@
     "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
     "period": "Unit 3",
     "status": "ready",
-    "summary": "What “95% confident” means, what it does not mean, and how to use an interval to judge a claim."
+    "summary": "How to interpret a confidence level and an interval for a proportion."
   },
   "framework": null,
-  "contentRevision": "77ffe6651cd3a37c",
+  "contentRevision": "72700b99e01752bd",
   "questions": [
     {
       "id": "stats-3-4-q01",
@@ -293,13 +293,13 @@
       "correctAnswer": 1,
       "explanation": "It is the long-run success rate of the method.",
       "choiceExplanations": [
-        "The level says nothing about the share of people sampled.",
+        "The level does not address the share of people sampled.",
         "It is the long-run success rate of the method.",
         "The interval estimates one number.",
-        "The level describes the method and not the quality of one estimate."
+        "The level describes the method rather than the quality of one estimate."
       ],
       "nearMissIndex": 2,
-      "distinguisher": "Think of many samples and not of one.",
+      "distinguisher": "Think of many samples rather than of one.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -313,7 +313,7 @@
       "concept": "use-it",
       "difficulty": "easy",
       "skill": "interpret-results",
-      "prompt": "A 95% confidence interval for p is (0.31, 0.39). Which claim do the data give convincing evidence against?",
+      "prompt": "A 95% confidence interval for p is (0.31, 0.39). Which of the following claims do the data give convincing evidence against?",
       "choices": [
         "p = 0.33",
         "p = 0.35",
@@ -356,7 +356,7 @@
         "Before you sample, the method has a 95% chance of success. Afterward, p is in the interval or it is not.",
         "No probability applies once the interval has been made.",
         "About 5% of intervals miss it.",
-        "The width does not matter here."
+        "The width is not relevant here."
       ],
       "nearMissIndex": 2,
       "distinguisher": "What moves from sample to sample: p, or the interval?",
@@ -383,7 +383,7 @@
       "correctAnswer": 2,
       "explanation": "It names the parameter, the population, and the variable.",
       "choiceExplanations": [
-        "This is about time and not about a proportion of adults.",
+        "This concerns time rather than a proportion of adults.",
         "We know the proportion in the sample exactly.",
         "It names the parameter, the population, and the variable.",
         "The interval estimates p and does not describe other samples."
@@ -413,7 +413,7 @@
       "correctAnswer": 3,
       "explanation": "“Most” means more than 0.50. The interval includes 0.47 to 0.50, so there is not convincing evidence.",
       "choiceExplanations": [
-        "The center alone is not enough. Look at the whole interval.",
+        "The center alone is not enough. Consider the entire interval.",
         "The interval also includes values above 0.50, so the claim may be true.",
         "Values below 0.50 are still plausible.",
         "“Most” means more than 0.50. The interval includes 0.47 to 0.50, so there is not convincing evidence."
@@ -443,7 +443,7 @@
       "correctAnswer": 1,
       "explanation": "About 5% miss, and 5% of 200 is 10.",
       "choiceExplanations": [
-        "5 is a percent here and not a count.",
+        "5 is a percent here rather than a count.",
         "About 5% miss, and 5% of 200 is 10.",
         "This is the percent that contain p.",
         "This is the number that contain p."
@@ -471,9 +471,9 @@
         "It has a different center, so nothing can be said."
       ],
       "correctAnswer": 0,
-      "explanation": "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it too.",
+      "explanation": "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it as well.",
       "choiceExplanations": [
-        "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it too.",
+        "The 90% interval has the same center and is narrower, so any value outside the 99% interval is outside it as well.",
         "It is narrower.",
         "It lies completely inside the 99% interval.",
         "Both are centered at p̂."
@@ -493,7 +493,7 @@
       "concept": "wrong-sentences",
       "difficulty": "hard",
       "skill": "interpret-results",
-      "prompt": "A student writes, “We are 95% confident that p̂ is between 0.40 and 0.48.” What is wrong?",
+      "prompt": "A student writes, “We are 95% confident that p̂ is between 0.40 and 0.48.” What is the error?",
       "choices": [
         "The interval should be written with percents.",
         "The student should have written “95% certain.”",
@@ -503,7 +503,7 @@
       "correctAnswer": 2,
       "explanation": "p̂ is 0.44, the center of the interval. The unknown is p.",
       "choiceExplanations": [
-        "Either form is fine.",
+        "Either form is acceptable.",
         "“Confident” is the usual word.",
         "p̂ is 0.44, the center of the interval. The unknown is p.",
         "It is chosen before."

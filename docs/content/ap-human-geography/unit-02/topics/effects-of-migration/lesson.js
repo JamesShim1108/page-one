@@ -2,7 +2,7 @@ import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("2.12", {
   summary:
-    "Every move changes two places: the one that people reach and the one that they leave.",
+    "The political, economic, and cultural effects of migration on places of origin and destination.",
   minutes: 6,
   learningGoals: [
     "2.12 (IMP-2.E) Explain historical and contemporary geographic effects of migration.",

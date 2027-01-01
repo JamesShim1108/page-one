@@ -1,7 +1,8 @@
 import { lesson as build, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.10", {
-  summary: "Why some substances mix and others stay apart.",
+  summary:
+    "Why some substances are miscible or soluble in one another and others are not.",
   minutes: 7,
   learningGoals: [
     "3.10.A Explain the relationship between the solubility of ionic and molecular compounds in aqueous and nonaqueous solvents, and the intermolecular interactions between particles.",

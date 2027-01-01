@@ -206,18 +206,18 @@ export const bank = build("6.2", [
     "combine",
     4,
     "hard",
-    "Three sources agree with your position, and a fourth raises a serious problem. Which plan makes the strongest essay?",
+    "Three sources support a writer’s position, and a fourth raises a serious objection. Which plan would produce the strongest essay?",
     [
       [
-        "Use the three that agree with you, and trust that no reader will look at the fourth.",
+        "Use the three that agree, and trust that no reader will look at the fourth.",
         "Readers of the exam have seen all of them.",
       ],
       [
-        "Let the fourth source raise the hardest question about your claim, and use the other three to answer it.",
+        "Let the fourth source raise the hardest question about the claim, and use the other three to answer it.",
         null,
       ],
       [
-        "Change your position to match the fourth source, since a problem always outweighs agreement.",
+        "Change the position to match the fourth source, since a problem always outweighs agreement.",
         "A problem may be answered.",
       ],
       [
@@ -226,8 +226,8 @@ export const bank = build("6.2", [
       ],
     ],
     "A",
-    "The source that disagrees with you can do more for your essay than the ones that agree. It gives you something to argue with.",
-    "How could you turn your enemy into a helper?",
+    "The source that disagrees can do more for the essay than the ones that agree. It gives the writer something to argue with.",
+    "How could an opposing source help the argument?",
   ),
   question(
     "revise",

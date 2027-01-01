@@ -2,7 +2,7 @@ import { lesson as build, order, section, sort, table } from "../../../kit.js";
 
 export const lesson = build("3.3", {
   summary:
-    "Language, religion, ethnicity, and gender give a place its feel. They can also pull a country together or apart.",
+    "How language, religion, ethnicity, and gender shape places and contribute to unity and division.",
   minutes: 6,
   learningGoals: [
     "PSO-3.D Explain patterns and landscapes of language, religion, ethnicity, and gender.",

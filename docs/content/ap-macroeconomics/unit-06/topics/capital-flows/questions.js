@@ -60,7 +60,7 @@ export const bank = build("6.6", [
       ["Demand shifts left, and the real rate falls.", "Borrowers have not changed."],
       [
         "Demand shifts right, and the real rate rises.",
-        "Foreign savers are lenders and not borrowers.",
+        "Foreign savers are lenders rather than borrowers.",
       ],
     ],
     "D",
@@ -149,7 +149,7 @@ export const bank = build("6.6", [
     "bank",
     2,
     "hard",
-    "A small country wants a weaker currency to help its exporters, and it also wants high interest rates to fight inflation. Why is this hard?",
+    "A small country wants a weaker currency to help its exporters, and it also wants high interest rates to fight inflation. Why is this difficult to achieve?",
     [
       ["High interest rates draw in capital, which makes its currency stronger.", null],
       [

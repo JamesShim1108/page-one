@@ -4,12 +4,12 @@
     "id": "apes",
     "title": "AP Environmental Science",
     "shortTitle": "AP Environmental Science",
-    "description": "Follow energy, water, and nutrients through living systems, and weigh what people change.",
+    "description": "Trace energy, water, and nutrients through living systems, and evaluate the effects of human activity.",
     "status": "ready",
     "period": "Ecosystems, resources, and people",
     "subject": "Science",
     "order": 9,
-    "previewDescription": "Trace matter and energy through ecosystems, and practice the math and explanations the AP Exam asks for."
+    "previewDescription": "Trace matter and energy through ecosystems, and practice the calculations and explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Earth Systems and Resources",
     "period": "AP Exam weighting 10–15%",
     "status": "ready",
-    "description": "Look at the moving ground, the soil, the air, and the water, and find out why it rains where it does.",
+    "description": "Examine plate tectonics, soil, the atmosphere, and watersheds, and explain global patterns of climate and precipitation.",
     "quizzes": [
       {
         "id": "apes-4-practice",
@@ -193,7 +193,7 @@
       "title": "Plate Tectonics",
       "period": "Unit 4",
       "status": "ready",
-      "summary": "What happens where plates meet, and how to find it on a map."
+      "summary": "How plate boundaries produce mountains, earthquakes, and volcanoes, and how to locate them on a map."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -223,7 +223,7 @@
     "stimulusBlocks": [
       {
         "type": "table",
-        "caption": "Results of one trial (data made up for practice)",
+        "caption": "Results of one trial (hypothetical data)",
         "columns": [
           "Cover",
           "Runoff (L)",
@@ -386,7 +386,7 @@
       {
         "id": "d2",
         "label": "Part (d) (ii)",
-        "prompt": "(d) (ii) Propose one practice that a farmer on this hillside could use to reduce erosion, other than planting grass on the whole field.",
+        "prompt": "(d) (ii) Propose one practice that a farmer on this hillside could use to reduce erosion, other than planting grass on the entire field.",
         "required": true,
         "rows": 4,
         "placeholder": "Answer the verb in the question. Show the setup for calculations.",
@@ -405,14 +405,14 @@
         "field": "a1",
         "label": "(a) (i) Independent variable",
         "points": 1,
-        "guidance": "Earn the point for the kind of ground cover."
+        "guidance": "Earn the point for the type of ground cover."
       },
       {
         "id": "a2-p1",
         "field": "a2",
         "label": "(a) (ii) Constant",
         "points": 1,
-        "guidance": "Earn the point for the slope, the mass or kind of soil, the volume of water, the speed of pouring, or the kind of tray."
+        "guidance": "Earn the point for the slope, the mass or type of soil, the volume of water, the speed of pouring, or the type of tray."
       },
       {
         "id": "a3-p1",
@@ -447,7 +447,7 @@
         "field": "b2",
         "label": "(b) (ii) Relationship",
         "points": 1,
-        "guidance": "Earn the point for saying that the trays with more runoff lost more soil, with a reference to the data."
+        "guidance": "Earn the point for stating that the trays with more runoff lost more soil, with a reference to the data."
       },
       {
         "id": "c-p1",
@@ -471,16 +471,16 @@
         "guidance": "Earn the point for a realistic practice, such as cover crops, leaving stems after harvest, terraces, plowing along the contour, or a strip of trees beside the river."
       }
     ],
-    "modelResponse": "(a) (i) The independent variable is the kind of ground cover.\n\n(a) (ii) The students kept the slope constant at 15° for each tray.\n\n(a) (iii) The students could test five trays with each kind of cover and find the mean, because a single trial could be affected by chance.\n\n(a) (iiii) The control group is the tray of bare soil, which has no cover.\n\n(b) (i) (240 − 12) ÷ 240 × 100% = 95%.\n\n(b) (ii) As runoff increased, so did the soil lost. The bare tray had the most of both, 1.5 L and 240 g, and the grass tray had the least of both, 0.6 L and 12 g.\n\n(c) The roots of the grass hold the soil particles together. The blades also slow the water, so more of it soaks in and less is left to carry soil away.\n\n(d) (i) Soil in the water makes it cloudy. Less sunlight reaches the plants in the river, so they carry out less photosynthesis and produce less food and oxygen for other organisms.\n\n(d) (ii) The farmer could build terraces, which are flat steps cut into the slope. They slow the water and give it time to soak in.",
+    "modelResponse": "(a) (i) The independent variable is the type of ground cover.\n\n(a) (ii) The students kept the slope constant at 15° for each tray.\n\n(a) (iii) The students could test five trays with each type of cover and find the mean, because a single trial could be affected by chance.\n\n(a) (iiii) The control group is the tray of bare soil, which has no cover.\n\n(b) (i) (240 − 12) ÷ 240 × 100% = 95%.\n\n(b) (ii) As runoff increased, so did the soil lost. The bare tray had the most of both, 1.5 L and 240 g, and the grass tray had the least of both, 0.6 L and 12 g.\n\n(c) The roots of the grass hold the soil particles together. The blades also slow the water, so more of it soaks in and less is left to carry soil away.\n\n(d) (i) Soil in the water makes it cloudy. Less sunlight reaches the plants in the river, so they carry out less photosynthesis and produce less food and oxygen for other organisms.\n\n(d) (ii) The farmer could build terraces, which are flat steps cut into the slope. They slow the water and give it time to soak in.",
     "alternateModel": "In (b) (i), you can also find that 12 ÷ 240 = 5% of the soil loss remains, so the decrease is 95%.",
     "commonErrors": [
       "Naming the soil lost as the independent variable. It is what the students measured, so it is the dependent variable.",
       "Dividing by 12 in part (b) (i). A percent decrease uses the starting value.",
-      "Writing only “the roots help” in part (c). Say what the roots do.",
+      "Writing only “the roots help” in part (c). Explain what the roots do.",
       "Answering part (d) (i) with an effect on the hillside and not on the river."
     ],
     "title": "What keeps soil on a hillside?",
-    "headline": "Read an experiment on erosion, improve it, and connect it to a river.",
+    "headline": "Interpret an experiment on erosion, improve its design, and relate it to a river.",
     "prompt": "Students want to know how ground cover affects erosion. They fill three identical trays with 5.0 kg of the same soil and set each at a slope of 15°. One tray is left bare, one is covered with dead leaves, and one has living grass. The students pour 2.0 L of water on each tray at the same speed, collect the water that runs off, and measure the mass of the soil in it."
   }
 }

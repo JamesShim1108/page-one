@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Integration and Accumulation of Change",
     "period": "AP Exam weighting 15–20%",
     "status": "ready",
-    "description": "Add up a changing rate to get a total, see why integrals and derivatives undo each other, and build every method that BC uses to find an exact answer.",
+    "description": "Interpret accumulation as a definite integral, connect integrals and derivatives through the Fundamental Theorem, and develop all of the integration techniques required for BC.",
     "quizzes": [
       {
         "id": "calcbc-6-practice",
@@ -250,7 +250,7 @@
       "title": "Exploring Accumulations of Change",
       "period": "Unit 6",
       "status": "ready",
-      "summary": "Why the area under a rate graph tells you how much something changed."
+      "summary": "How the area under a rate graph represents accumulated change."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -289,10 +289,10 @@
     "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
     "period": "Unit 6",
     "status": "ready",
-    "summary": "Why the derivative of an area function is the function you started with."
+    "summary": "How the fundamental theorem of calculus relates accumulation functions to derivatives."
   },
   "framework": null,
-  "contentRevision": "e7d2ffffa3064d87",
+  "contentRevision": "174dd8fe0fce1031",
   "questions": [
     {
       "id": "calcbc-6-4-q01",
@@ -372,7 +372,7 @@
       "choiceExplanations": [
         "This is the derivative of √(9 + t²) at 4.",
         "This subtracts f(0) = 3. The starting point does not matter.",
-        "This leaves out the square root.",
+        "This omits the square root.",
         "g′(x) = √(9 + x²), so g′(4) = √25 = 5."
       ],
       "nearMissIndex": 1,
@@ -400,10 +400,10 @@
       "correctAnswer": 2,
       "explanation": "Put x² in for t, and multiply by the derivative of x², which is 2x.",
       "choiceExplanations": [
-        "This leaves out the derivative of the upper limit.",
+        "This omits the derivative of the upper limit.",
         "This takes the derivative of ln and puts in x².",
         "Put x² in for t, and multiply by the derivative of x², which is 2x.",
-        "The input of ln should be the whole upper limit, x²."
+        "The input of ln should be the entire upper limit, x²."
       ],
       "nearMissIndex": 0,
       "distinguisher": "The upper limit is a function of x, so the chain rule adds a factor.",
@@ -436,7 +436,7 @@
         "This subtracts values of f. That is not how to take a derivative."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "As x increases, the interval [x, 3] gets shorter. That is why a minus sign appears.",
+      "distinguisher": "As x increases, the interval [x, 3] becomes shorter. That is why a minus sign appears.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -514,7 +514,7 @@
       "explanation": "The integral has derivative sin(x³) and equals 0 at x = 2. Adding 7 makes F(2) = 7 and does not change the derivative.",
       "choiceExplanations": [
         "This gives F(7) = 2. The 2 and the 7 have traded places.",
-        "The derivative is right, but F(2) is 0 here.",
+        "The derivative is correct, but F(2) is 0 here.",
         "The integral has derivative sin(x³) and equals 0 at x = 2. Adding 7 makes F(2) = 7 and does not change the derivative.",
         "The derivative of this is 3x² sin(x³). It has an extra factor."
       ],

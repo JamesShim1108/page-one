@@ -76,7 +76,7 @@ export const bank = build("1.5", [
     "the-bargains",
     3,
     "medium",
-    "Which statement about the table is correct?",
+    "Which of the following statements about the table is correct?",
     [
       [
         "West has more people for each senator than East does.",
@@ -155,11 +155,11 @@ export const bank = build("1.5", [
       ],
       [
         "How to choose electors for the president",
-        "The debate has nothing to do with elections.",
+        "The debate is unrelated to elections.",
       ],
       [
         "How to divide seats in the House of Representatives",
-        "The debate is about privacy and security.",
+        "The debate concerns privacy and security.",
       ],
     ],
     "B",

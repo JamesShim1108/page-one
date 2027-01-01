@@ -52,8 +52,8 @@ export const bank = build("3.13", [
     "easy",
     "Which test does the Court use for a government policy that sorts people by race?",
     [
-      ["Clear and present danger", "This is about speech."],
-      ["Substantial disruption", "This is about student speech."],
+      ["Clear and present danger", "This concerns speech."],
+      ["Substantial disruption", "This concerns student speech."],
       [
         "Reasonable basis",
         "This is a light test for laws that do not sort by race or sex.",
@@ -106,14 +106,14 @@ export const bank = build("3.13", [
       ],
     ],
     "C",
-    "On this view, the clause protects each person and not groups.",
+    "On this view, the clause protects each person rather than groups.",
     "“Color-blind” means that the law does not see race.",
   ),
   question(
     "the-debate",
     3,
     "medium",
-    "Which conclusion do the data support?",
+    "Which of the following conclusions do the data support?",
     [
       ["Most people in every age group say yes.", "No group reaches 50 percent."],
       [
@@ -156,7 +156,7 @@ export const bank = build("3.13", [
     "the-cases",
     1,
     "hard",
-    "After 2023, a college wants a class with many kinds of students. Which step is most clearly allowed?",
+    "After 2023, a college wants a class with many types of students. Which step is most clearly allowed?",
     [
       [
         "Adding points for applicants of certain races",

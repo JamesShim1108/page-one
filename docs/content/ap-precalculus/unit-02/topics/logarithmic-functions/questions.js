@@ -89,7 +89,7 @@ export const bank = {
       concept: "monotonic",
       difficulty: "Quick check",
       skill: "describe",
-      prompt: "For h(x) = −3 log₂ x, which statement is true?",
+      prompt: "For h(x) = −3 log₂ x, which of the following statements is true?",
       choices: [
         "h is increasing, and its graph is concave down.",
         "h is decreasing, and its graph is concave up.",
@@ -133,7 +133,7 @@ export const bank = {
       ],
       correctAnswer: 2,
       explanation:
-        "The outputs increase by 1 each time. Adding 3 to the inputs gives 1, 3, 9, 27, which are proportional with ratio 3. So k(x) = log₃ (x + 3). Check: k(24) = log₃ 27 = 3.",
+        "The outputs increase by 1 each time. Adding 3 to the inputs gives 1, 3, 9, 27, which are proportional with ratio 3. Therefore, k(x) = log₃ (x + 3). Check: k(24) = log₃ 27 = 3.",
       sourceIds: ["ced", "ced-topic-2-11"],
       choiceExplanations: [
         "log₃ x is undefined at x = −2 and x = 0.",

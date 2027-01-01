@@ -9,7 +9,7 @@ export const bank = build("3.4", [
     [
       ["1/√(1 − x²)", "This is the derivative of arcsin x."],
       ["1/(1 + x²)", null],
-      ["sec² x", "This is the derivative of tan x and not of its inverse."],
+      ["sec² x", "This is the derivative of tan x rather than of its inverse."],
       ["1/(1 − x²)", "The denominator is a sum."],
     ],
     "A",
@@ -38,7 +38,7 @@ export const bank = build("3.4", [
     "If f(x) = arctan(3x), what is f′(x)?",
     [
       ["3/(1 + 9x²)", null],
-      ["3/(1 + 3x²)", "The whole inside is squared: (3x)² = 9x²."],
+      ["3/(1 + 3x²)", "The entire inside is squared: (3x)² = 9x²."],
       ["1/(1 + 9x²)", "The derivative of the inside, 3, is missing."],
       ["3/(1 + x²)", "The inside, 3x, must replace x in the denominator."],
     ],
@@ -69,7 +69,7 @@ export const bank = build("3.4", [
     [
       ["2/√(1 − x²)", "The two derivatives have opposite signs."],
       ["0", null],
-      ["π/2", "This is the value of the function and not its derivative."],
+      ["π/2", "This is the value of the function rather than its derivative."],
       ["1", "Neither derivative simplifies to a constant other than 0 when added."],
     ],
     "A",
@@ -95,7 +95,7 @@ export const bank = build("3.4", [
     "derive-arcsine",
     3,
     "hard",
-    "To differentiate y = arcsin x, a student writes sin y = x and gets dy/dx = 1/cos y. Why can cos y be replaced by √(1 − x²) and not by −√(1 − x²)?",
+    "To differentiate y = arcsin x, a student writes sin y = x and obtains dy/dx = 1/cos y. Why can cos y be replaced by √(1 − x²) and not by −√(1 − x²)?",
     [
       ["y is between −π/2 and π/2, where cosine is not negative", null],
       [
@@ -104,7 +104,7 @@ export const bank = build("3.4", [
       ],
       [
         "A square root always equals the number that was squared",
-        "√(a²) = |a|, so the sign has to be checked.",
+        "√(a²) = |a|, so the sign must be checked.",
       ],
       [
         "Cosine is never negative for any angle at all",
@@ -113,7 +113,7 @@ export const bank = build("3.4", [
     ],
     "D",
     "Arcsine gives angles from −π/2 to π/2. Cosine is positive or 0 for all of them, so the positive root is correct.",
-    "The reason is the range of arcsine and not a fact about every angle.",
+    "The reason is the range of arcsine rather than a fact about every angle.",
   ),
   question(
     "with-the-chain-rule",
@@ -124,7 +124,7 @@ export const bank = build("3.4", [
       ["1", "This is the derivative of eˣ at 0. Divide it by 1 + (e⁰)²."],
       ["π/4", "This is the height of the graph at x = 0."],
       ["1/2", null],
-      ["1/(1 + e)", "At x = 0, (eˣ)² = 1 and not e."],
+      ["1/(1 + e)", "At x = 0, (eˣ)² = 1 rather than e."],
     ],
     "A",
     "y′ = eˣ/(1 + e^(2x)). At x = 0 this is 1/(1 + 1) = 1/2.",

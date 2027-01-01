@@ -4,12 +4,12 @@
     "id": "phys1",
     "title": "AP Physics 1",
     "shortTitle": "AP Physics 1",
-    "description": "Predict what moving things will do, and say why, with graphs to slide, forces to draw, and very little to memorize.",
+    "description": "Predict and explain the motion of objects and fluids with interactive graphs, force diagrams, and conservation laws.",
     "status": "ready",
     "period": "Motion, forces, and energy",
     "subject": "Science",
     "order": 17,
-    "previewDescription": "Describe motion with graphs, explain it with forces, and check it with energy and momentum."
+    "previewDescription": "Describe motion with graphs, explain it with forces, and analyze it with energy and momentum."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Force and Translational Dynamics",
     "period": "AP Exam weighting 18–23%",
     "status": "ready",
-    "description": "Name every force, draw it, add them up, and predict the motion, from ramps to orbits.",
+    "description": "Identify and diagram forces, determine the net force, and predict motion in systems ranging from inclines to orbits.",
     "quizzes": [
       {
         "id": "phys1-2-practice",
@@ -247,7 +247,7 @@
       "title": "Systems and Center of Mass",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "You decide what counts as “the thing.” A good choice can turn a page of algebra into one line."
+      "summary": "How to define a system, and how to locate its center of mass."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -278,10 +278,10 @@
     "title": "Gravitational Force",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Every mass pulls on every other mass. What a bathroom scale shows is something else."
+    "summary": "How to calculate gravitational force, and how to distinguish weight from apparent weight."
   },
   "framework": null,
-  "contentRevision": "cd5957e8e4450b10",
+  "contentRevision": "5c67f63474a6ad9e",
   "questions": [
     {
       "id": "phys1-2-6-q01",
@@ -330,8 +330,8 @@
       "explanation": "g = GM/r². The mass gives a factor of 2, and the radius gives a factor of 1/4: 10 × 2/4 = 5 N/kg.",
       "choiceExplanations": [
         "The radius is squared, so the two changes do not cancel.",
-        "This leaves out the larger radius.",
-        "This leaves out the larger mass.",
+        "This omits the larger radius.",
+        "This omits the larger mass.",
         "g = GM/r². The mass gives a factor of 2, and the radius gives a factor of 1/4: 10 × 2/4 = 5 N/kg."
       ],
       "nearMissIndex": 0,
@@ -360,7 +360,7 @@
       "explanation": "F_N − 600 = 60(2), so F_N = 720 N.",
       "choiceExplanations": [
         "F_N − 600 = 60(2), so F_N = 720 N.",
-        "This would be right for an acceleration of 2 m/s² downward.",
+        "This would be correct for an acceleration of 2 m/s² downward.",
         "This is the net force on the person.",
         "This is the weight. The scale also has to accelerate the person."
       ],
@@ -482,7 +482,7 @@
         "Square the distance, and measure from the center.",
         "This uses 2 radii. Add the radius of Earth to the height.",
         "The distance from the center is 1 + 2 = 3 radii, and 1/3² = 1/9.",
-        "The distance from the center is 3 radii, but it has to be squared."
+        "The distance from the center is 3 radii, but it must be squared."
       ],
       "nearMissIndex": 3,
       "distinguisher": "How far is the satellite from the center of Earth?",
@@ -499,7 +499,7 @@
       "concept": "apparent",
       "difficulty": "hard",
       "skill": "questioning-and-argument",
-      "prompt": "You stand on a scale in an elevator that is moving down. The scale reads more than your weight. What is the elevator doing?",
+      "prompt": "A person stands on a scale in an elevator that is moving downward. The scale reading is greater than the person’s weight. Which statement describes the motion of the elevator?",
       "choices": [
         "Slowing down as it moves down",
         "Moving down at a constant speed",
@@ -510,12 +510,12 @@
       "explanation": "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
       "choiceExplanations": [
         "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
-        "Then the scale would read exactly your weight.",
+        "Then the scale would read exactly the person’s weight.",
         "Then the scale would read zero.",
         "Then the acceleration is down, and the scale would read less."
       ],
       "nearMissIndex": 1,
-      "distinguisher": "The reading tells you the direction of the acceleration.",
+      "distinguisher": "The reading indicates the direction of the acceleration.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"

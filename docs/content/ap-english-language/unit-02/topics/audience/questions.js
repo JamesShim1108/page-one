@@ -13,7 +13,7 @@ export const bank = build("2.1", [
       ["Logos", "No data or chain of reasoning is given."],
       ["Ethos", null],
       ["Pathos", "It may cause fear, but it works because of who is speaking."],
-      ["Exigence", "This is part of the rhetorical situation and not an appeal."],
+      ["Exigence", "This is part of the rhetorical situation rather than an appeal."],
     ],
     "C",
     "The years of experience give us a reason to trust the speaker.",
@@ -32,7 +32,7 @@ export const bank = build("2.1", [
       ["The place where a speech is given", "This belongs to the context."],
       [
         "The weakest point of the case that the other side makes",
-        "This is something to attack and not to share.",
+        "This is something to attack rather than to share.",
       ],
       ["A belief that the writer and the audience share", null],
     ],
@@ -44,12 +44,12 @@ export const bank = build("2.1", [
     "know-them",
     2,
     "easy",
-    "A student wants a store owner to put up a bicycle rack. Which reason best fits the owner’s needs?",
+    "A student wants a store owner to put up a bicycle rack. Which reason best addresses the owner’s needs?",
     [
       ["More customers will be able to stop and shop.", null],
       [
         "Bicycles are fun to ride on sunny afternoons.",
-        "This matters to riders and not to a store.",
+        "This matters to riders rather than to a store.",
       ],
       ["The student has always wanted a place to park.", "This is the student’s need."],
       [
@@ -58,8 +58,8 @@ export const bank = build("2.1", [
       ],
     ],
     "C",
-    "A store owner needs sales, so the reason has to lead there.",
-    "Ask what the audience wants, and not what the writer wants.",
+    "A store owner needs sales, so the reason must lead there.",
+    "Determine what the audience wants, not what the writer wants.",
   ),
   question(
     "watch-one",
@@ -80,7 +80,7 @@ export const bank = build("2.1", [
     ],
     "B",
     "Employers in the 1890s feared strikes, so he names a benefit that they would value.",
-    "Ask what this audience was worried about.",
+    "Determine what this audience was worried about.",
     atlanta,
   ),
   question(
@@ -138,7 +138,7 @@ export const bank = build("2.1", [
     [
       ["Sentence 3", null],
       ["Sentence 1", "This names the subject and gives no reason."],
-      ["Sentence 2", "This is about the writer’s feelings."],
+      ["Sentence 2", "This concerns the writer’s feelings."],
       ["Sentence 5", "This does not matter to the council’s decision."],
     ],
     "C",
@@ -179,12 +179,12 @@ export const bank = build("2.1", [
       ],
       [
         "I will be very upset if the library is closed on Sundays.",
-        "This is about the writer’s own feelings.",
+        "This concerns the writer’s own feelings.",
       ],
     ],
     "D",
     "“We all want” puts the writer and the council on the same side.",
-    "Look for common ground.",
+    "Identify common ground.",
     library,
   ),
   question(
@@ -212,7 +212,7 @@ export const bank = build("2.1", [
     ],
     "A",
     "It names a choice, says what it does to this audience, and links it to his purpose.",
-    "Look for a choice and an effect on particular people.",
+    "Identify a choice and an effect on particular people.",
     atlanta,
   ),
 ]);

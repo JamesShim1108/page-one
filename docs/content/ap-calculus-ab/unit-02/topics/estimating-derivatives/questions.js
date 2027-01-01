@@ -9,7 +9,7 @@ export const bank = build("2.3", [
     [
       ["5", null],
       ["11/3", "This uses x = 2 and x = 5. A closer input on the right is x = 3."],
-      ["14/5", "This averages over the whole table."],
+      ["14/5", "This averages over the entire table."],
       ["13/2", "This averages the two outputs f(2) and f(3)."],
     ],
     "B",
@@ -39,7 +39,7 @@ export const bank = build("2.3", [
       ],
       [
         "Every 5 minutes, the amount of water increases by 3 liters.",
-        "The 5 is a time and not a length of time.",
+        "The 5 is a time rather than a length of time.",
       ],
       [
         "At t = 5 minutes, the amount of water is increasing at 3 liters per minute.",
@@ -94,7 +94,7 @@ export const bank = build("2.3", [
     "Values of f are f(1.9) = 3.7, f(2) = 4.0, and f(2.1) = 4.5. Using f(1.9) and f(2.1), which is the estimate of f′(2)?",
     [
       ["0.8", "This is the change in output. Divide it by the change in input, 0.2."],
-      ["8", "The distance from 1.9 to 2.1 is 0.2 and not 0.1."],
+      ["8", "The distance from 1.9 to 2.1 is 0.2 rather than 0.1."],
       ["4", null],
       ["0.25", "This divides the change in x by the change in f."],
     ],
@@ -111,7 +111,7 @@ export const bank = build("2.3", [
       ["f′(4.5), f′(3), f′(1)", null],
       [
         "f′(1), f′(4.5), f′(3)",
-        "This orders the heights of the graph and not its slopes.",
+        "This orders the heights of the graph rather than its slopes.",
       ],
       [
         "f′(3), f′(4.5), f′(1)",
@@ -161,7 +161,7 @@ export const bank = build("2.3", [
     ],
     "B",
     "(8.005547 − 8)/0.001 ≈ 5.547.",
-    "A tiny change in output over a tiny change in input can be a large rate.",
+    "A very small change in output over a very small change in input can be a large rate.",
   ),
   question(
     "from-a-table",
@@ -193,7 +193,7 @@ export const bank = build("2.3", [
       ["Dollars", "These are the units of C(x)."],
       ["Kilograms per dollar", "Output units go on top. The output is the cost."],
       ["Dollars per kilogram", null],
-      ["Dollars per day", "The input is a mass and not a time."],
+      ["Dollars per day", "The input is a mass rather than a time."],
     ],
     "B",
     "The units of a derivative are the output units per input unit.",

@@ -5,7 +5,7 @@ export const bank = build("3.12", [
     "two-equations",
     4,
     "easy",
-    "Light A has a longer wavelength than light B. Which statement is true?",
+    "Light A has a longer wavelength than light B. Which of the following statements is true?",
     [
       [
         "A has a higher frequency.",
@@ -20,7 +20,7 @@ export const bank = build("3.12", [
     ],
     "D",
     "E = hc/λ, so a larger wavelength gives a smaller energy.",
-    "Energy goes up with frequency and down with wavelength.",
+    "Energy increases with frequency and decreases with wavelength.",
   ),
   question(
     "two-equations",
@@ -41,11 +41,11 @@ export const bank = build("3.12", [
     "transitions",
     4,
     "easy",
-    "An atom gives off a photon. What has happened to one of its electrons?",
+    "An atom emits a photon. What has happened to one of its electrons?",
     [
       [
         "It has moved to a higher energy level.",
-        "This takes in energy, so a photon is absorbed.",
+        "This absorbs energy, so a photon is absorbed.",
       ],
       ["It has left the atom.", "Removing an electron takes energy."],
       [
@@ -74,7 +74,7 @@ export const bank = build("3.12", [
     ],
     "D",
     "E = hν = (6.626 × 10⁻³⁴)(5.0 × 10¹⁴) = 3.3 × 10⁻¹⁹ J.",
-    "The energy of a single photon is tiny, so the exponent must be negative.",
+    "The energy of a single photon is very small, so the exponent must be negative.",
   ),
   question(
     "two-equations",
@@ -95,7 +95,7 @@ export const bank = build("3.12", [
     "transitions",
     6,
     "medium",
-    "In an atom, the drop from level 3 to level 1 gives off light with a shorter wavelength than the drop from level 2 to level 1. Why?",
+    "In an atom, the drop from level 3 to level 1 emits light with a shorter wavelength than the drop from level 2 to level 1. Why?",
     [
       ["The gap from 3 to 1 is larger, so the photon carries more energy.", null],
       [
@@ -119,7 +119,7 @@ export const bank = build("3.12", [
     "two-equations",
     5,
     "hard",
-    "It takes 6.0 × 10⁻¹⁹ J to break one bond in a molecule. Which light can break the bond with a single photon? (hc = 1.99 × 10⁻²⁵ J·m)",
+    "It takes 6.0 × 10⁻¹⁹ J to break one bond in a molecule. Which type of light can break the bond with a single photon? (hc = 1.99 × 10⁻²⁵ J·m)",
     [
       ["Light of 500 nm", "Its photons have 4.0 × 10⁻¹⁹ J, which is not enough."],
       ["Light of 700 nm", "Its photons have 2.8 × 10⁻¹⁹ J, which is not enough."],

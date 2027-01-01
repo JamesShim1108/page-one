@@ -32,7 +32,7 @@ export const bank = build("7.3", [
     "hdi",
     1,
     "easy",
-    "Which three things make up the Human Development Index?",
+    "Which three components make up the Human Development Index?",
     [
       ["Crime, climate, and population", "None of these is included."],
       ["Trade, tourism, and taxes", "None of these is included either."],
@@ -52,7 +52,7 @@ export const bank = build("7.3", [
       ["It takes the number of people into account", null],
       ["It counts only the money that people save", "It counts income."],
       ["It never changes from one year to the next", "It changes every year."],
-      ["It leaves out all of the rich people", "It includes everyone."],
+      ["It omits all of the wealthy people", "It includes everyone."],
     ],
     "B",
     "India’s total is far larger than Norway’s, but the average Norwegian has a much higher income.",
@@ -87,7 +87,7 @@ export const bank = build("7.3", [
     [
       [
         "The total population of each country",
-        "This says nothing about who has the money.",
+        "This does not address who has the money.",
       ],
       ["The literacy rate", "This may differ, but it does not measure income."],
       ["The area of the country", "This is not related."],
@@ -140,7 +140,10 @@ export const bank = build("7.3", [
         "It has more likely fallen.",
       ],
       ["Every family now has a doctor of its own", "The data cannot show this."],
-      ["The country has become the richest in the world", "The rate does not show this."],
+      [
+        "The country has become the wealthiest in the world",
+        "The rate does not show this.",
+      ],
     ],
     "C",
     "This rate is a good sign of general conditions, since babies depend on clean water, food, and care.",

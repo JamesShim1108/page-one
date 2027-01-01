@@ -13,7 +13,7 @@ export const bank = build("1.5", [
       ],
       ["A higher price makes it worth producing more.", null],
       [
-        "Sellers have to cover higher taxes at a high price.",
+        "Sellers must cover higher taxes at a high price.",
         "Taxes would shift the curve.",
       ],
       [
@@ -50,7 +50,7 @@ export const bank = build("1.5", [
     "left",
     4,
     "easy",
-    "On a graph, a new supply curve is drawn to the left of the old one. What does this show?",
+    "On a graph, a new supply curve is drawn to the left of the old one. What does this demonstrate?",
     [
       ["A decrease in supply", null],
       [
@@ -74,7 +74,7 @@ export const bank = build("1.5", [
     "Which event shifts the supply of solar panels to the right?",
     [
       ["More homeowners want solar panels.", "This shifts demand."],
-      ["The price of solar panels goes up.", "This is a move along the curve."],
+      ["The price of solar panels increases.", "This is a move along the curve."],
       ["The government pays a subsidy to panel makers.", null],
       ["Workers in the factories win a raise.", "Higher wages shift supply to the left."],
     ],
@@ -112,7 +112,10 @@ export const bank = build("1.5", [
       ["Sell more now, which shifts supply right", "They would earn more by waiting."],
       ["Hold oil back, which shifts supply left", null],
       ["Cut today’s price to sell faster", "They have a reason to wait."],
-      ["Sell the same amount as they did before", "Expectations matter to sellers too."],
+      [
+        "Sell the same amount as they did before",
+        "Expectations matter to sellers as well.",
+      ],
     ],
     "D",
     "Oil that is kept can be sold for more next month, so less is offered today.",
@@ -122,7 +125,7 @@ export const bank = build("1.5", [
     "shift",
     1,
     "medium",
-    "Which of these is a determinant of supply but not of demand?",
+    "Which of the following is a determinant of supply but not of demand?",
     [
       [
         "The number of people who are in the market",
@@ -151,7 +154,7 @@ export const bank = build("1.5", [
       ["The price of lamps rose.", "Compare the two rows at $20."],
     ],
     "C",
-    "At $20 and at $30, the quantity is 30 lamps higher. The whole curve shifted to the right.",
+    "At $20 and at $30, the quantity is 30 lamps higher. The entire curve shifted to the right.",
     "Compare the quantities at one price.",
   ),
 ]);

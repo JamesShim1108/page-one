@@ -18,7 +18,7 @@ export const bank = build("4.4", [
     "defenses",
     1,
     "easy",
-    "After an argument with his coach, Theo goes home and yells at his little sister. Which defense mechanism is this?",
+    "After an argument with his coach, Theo returns home and yells at his younger sister. Which defense mechanism is this?",
     [
       ["Projection", "He would have to see his own anger in someone else."],
       ["Displacement", null],
@@ -33,13 +33,13 @@ export const bank = build("4.4", [
     "growth",
     1,
     "easy",
-    "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he show?",
+    "A father tells his daughter, “I am disappointed that you lied, but nothing will change how much I love you.” What does he demonstrate?",
     [
       ["Unconditional positive regard", null],
       ["Reaction formation", "He is not hiding a feeling behind its opposite."],
       [
         "A self-actualizing tendency",
-        "This is her own push to grow and not something that he gives.",
+        "This is her own push to grow rather than something that he gives.",
       ],
       ["Rationalization", "He is not making an excuse."],
     ],
@@ -51,7 +51,7 @@ export const bank = build("4.4", [
     "the-unconscious",
     1,
     "easy",
-    "A psychologist shows a client an unclear picture and asks for a story about it. What is the purpose of this kind of test?",
+    "A psychologist shows a client an unclear picture and asks for a story about it. What is the purpose of this type of test?",
     [
       [
         "To measure how quickly the client can think",
@@ -63,7 +63,7 @@ export const bank = build("4.4", [
       ],
       [
         "To give the client unconditional positive regard",
-        "This is a way of treating a person and not a test.",
+        "This is a way of treating a person rather than a test.",
       ],
       ["To bring out thoughts that the client is not aware of", null],
     ],
@@ -75,7 +75,7 @@ export const bank = build("4.4", [
     "defenses",
     1,
     "medium",
-    "Rosa cannot stand her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
+    "Rosa intensely dislikes her new neighbor. When they meet, she gives him gifts and tells him how much she admires him, and she does not realize why. Which defense mechanism is this?",
     [
       [
         "Denial",
@@ -87,7 +87,7 @@ export const bank = build("4.4", [
     ],
     "A",
     "She acts in a way that is the opposite of what she feels.",
-    "Look for behavior that is too strong and that points the wrong way.",
+    "Identify behavior that is too strong and that points in the wrong direction.",
   ),
   question(
     "defenses",
@@ -117,7 +117,7 @@ export const bank = build("4.4", [
     "the-unconscious",
     3,
     "medium",
-    "Two examiners scored the same inkblot answers. What do the results show about this test?",
+    "Two examiners scored the same inkblot answers. What do the results demonstrate about this test?",
     [
       ["It has low reliability, because the scores do not agree.", null],
       [
@@ -159,8 +159,8 @@ export const bank = build("4.4", [
       ],
     ],
     "A",
-    "Being valued only under conditions gets in the way of growth.",
-    "Look for acceptance, growth, and how a person sees himself.",
+    "Being valued only under conditions interferes with growth.",
+    "Identify acceptance, growth, and how a person sees himself.",
   ),
   question(
     "defenses",
@@ -175,13 +175,13 @@ export const bank = build("4.4", [
     ],
     "D",
     "He sees his own fault in other people.",
-    "Ask who really has the trait. If it is the speaker, think of projection.",
+    "Determine who actually has the trait. If it is the speaker, think of projection.",
   ),
   question(
     "the-unconscious",
     4,
     "hard",
-    "A critic says that psychodynamic theory is hard to test scientifically. Which example best supports the criticism?",
+    "A critic says that psychodynamic theory is difficult to test scientifically. Which example best supports the criticism?",
     [
       [
         "Some people dislike what the theory says about them.",
@@ -189,7 +189,7 @@ export const bank = build("4.4", [
       ],
       [
         "The theory was first based on work with patients.",
-        "This is about the sample. A theory can still be tested on others.",
+        "This concerns the sample. A theory can still be tested on others.",
       ],
       [
         "Newer psychodynamic psychologists disagree with some of Freud’s ideas.",
@@ -201,14 +201,14 @@ export const bank = build("4.4", [
       ],
     ],
     "B",
-    "When every possible result counts as support, no result could show that the theory is wrong.",
-    "A scientific claim must be falsifiable. Look for the example in which nothing could count against it.",
+    "When every possible result counts as support, no result could show that the theory is incorrect.",
+    "A scientific claim must be falsifiable. Identify the example in which nothing could count against it.",
   ),
   question(
     "growth",
     2,
     "hard",
-    "A researcher wants to test whether unconditional positive regard helps people grow. What is the main difficulty that she must solve first?",
+    "A researcher wants to test whether unconditional positive regard helps people grow. What is the primary methodological difficulty that must be resolved first?",
     [
       ["Finding clear ways to measure both ideas", null],
       [

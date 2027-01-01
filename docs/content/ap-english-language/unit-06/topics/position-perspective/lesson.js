@@ -2,7 +2,7 @@ import { excerpts, lesson as build, order, section, sort, table } from "../../..
 
 export const lesson = build("6.1", {
   summary:
-    "What someone thinks, where they are standing when they think it, and how much they leave out.",
+    "How to distinguish position from perspective, and how to recognize bias and the limitations of a source.",
   minutes: 9,
   learningGoals: [
     "3.A (CLE-1) Identify and explain claims and evidence within an argument.",

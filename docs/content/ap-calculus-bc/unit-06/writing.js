@@ -23,7 +23,7 @@ export const writingQuizzes = [
           ],
         ],
         answer:
-          "x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. So ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.",
+          "x² + 4x + 3 = (x + 1)(x + 3), so 4 = A(x + 3) + B(x + 1). With x = −1, 4 = 2A and A = 2. With x = −3, 4 = −2B and B = −2. Therefore, ∫ f(x) dx = 2 ln|x + 1| − 2 ln|x + 3| + C.",
         review: ["6.12", "split", "Undoing a common denominator"],
       },
       {
@@ -38,7 +38,7 @@ export const writingQuizzes = [
           ["Answer", "Earn the point for 2 ln 2, or an equal form such as ln 4."],
         ],
         answer:
-          "∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term goes to 0. The integral converges to −2 ln(1/2) = 2 ln 2.",
+          "∫[1, ∞] f(x) dx = lim[b → ∞] (2 ln((b + 1)/(b + 3)) − 2 ln(2/4)). As b → ∞, (b + 1)/(b + 3) → 1, so the first term approaches 0. The integral converges to −2 ln(1/2) = 2 ln 2.",
         review: ["6.13", "limit-form", "Writing the limit"],
       },
       {
@@ -60,7 +60,7 @@ export const writingQuizzes = [
     alternate:
       "In (a), you can combine the logarithms: 2 ln|(x + 1)/(x + 3)| + C. That form makes the limit in (b) easier to see.",
     errors: [
-      "Leaving out + C in part (a).",
+      "Omitting + C in part (a).",
       "Writing ln ∞ − ln ∞ = 0 in part (b). Combine the logarithms before you take the limit.",
       "Putting ∞ into the antiderivative instead of writing a limit.",
       "Losing the −(−1/4) at the lower limit in part (c).",

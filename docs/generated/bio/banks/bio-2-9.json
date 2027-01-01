@@ -4,12 +4,12 @@
     "id": "bio",
     "title": "AP Biology",
     "shortTitle": "AP Biology",
-    "description": "See how the shape of a molecule decides what a cell can do.",
+    "description": "Examine how molecular structure determines cellular function, from the chemistry of life through ecology.",
     "status": "ready",
     "period": "Molecules, cells, and living systems",
     "subject": "Science",
     "order": 10,
-    "previewDescription": "Connect structure to function, read data from experiments, and practice the explanations the AP Exam asks for."
+    "previewDescription": "Connect structure to function, interpret experimental data, and practice the scientific explanations required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -19,7 +19,7 @@
     "title": "Cells",
     "period": "AP Exam weighting 10–13%",
     "status": "ready",
-    "description": "What is inside a cell, why cells are small, and how a membrane decides what comes in and what stays out.",
+    "description": "Examine cell structures, the limits on cell size, and how membranes regulate the movement of substances.",
     "quizzes": [
       {
         "id": "bio-2-practice",
@@ -197,7 +197,7 @@
       "title": "Cell Structure and Function",
       "period": "Unit 2",
       "status": "ready",
-      "summary": "Follow one protein from its first bond to the outside of the cell, and you will meet most of the organelles."
+      "summary": "The structure and function of the organelles, traced through the synthesis and secretion of a protein."
     },
     "hasGuide": false,
     "writingQuizzes": [
@@ -228,10 +228,10 @@
     "title": "Cell Compartmentalization",
     "period": "Unit 2",
     "status": "ready",
-    "summary": "Why build walls inside a cell? So that you can cook and clean at the same time."
+    "summary": "How internal membranes separate incompatible processes and increase the efficiency of eukaryotic cells."
   },
   "framework": null,
-  "contentRevision": "159b764feb61dc35",
+  "contentRevision": "04d2f1b26a6580ad",
   "questions": [
     {
       "id": "bio-2-9-q01",
@@ -329,7 +329,7 @@
       "concept": "conditions",
       "difficulty": "medium",
       "skill": "data-analysis",
-      "prompt": "Which conclusion do the data best support?",
+      "prompt": "Which of the following conclusions do the data best support?",
       "choices": [
         "The enzyme works only at a pH of exactly 5.",
         "The enzyme works better as the pH rises.",
@@ -445,7 +445,7 @@
       "concept": "two-reasons",
       "difficulty": "medium",
       "skill": "argumentation",
-      "prompt": "A cell builds fatty acids in the cytosol and breaks them down in mitochondria. What would most likely happen if both took place in the same space?",
+      "prompt": "A cell builds fatty acids in the cytosol and breaks them down in mitochondria. What would most likely happen if both occurred in the same space?",
       "choices": [
         "The cell would store far more energy than before.",
         "The fatty acids would become proteins.",
@@ -461,7 +461,7 @@
         "The two processes would undo each other, and the cell would lose energy in the cycle."
       ],
       "nearMissIndex": 0,
-      "distinguisher": "Think of filling a bathtub with the drain open.",
+      "distinguisher": "Consider filling a bathtub with the drain open.",
       "distinguisherIsHint": true,
       "sourceIds": [
         "ced"
@@ -480,7 +480,7 @@
         "The pH inside rises, the enzymes slow down, and waste builds up.",
         "The pH inside falls, the enzymes speed up, and the cell divides.",
         "The pH inside rises, the enzymes speed up, and waste disappears.",
-        "The pH inside stays at 5, and nothing else changes in the cell."
+        "The pH inside remains at 5, and nothing else changes in the cell."
       ],
       "correctAnswer": 0,
       "explanation": "Fewer protons means a higher pH, and these enzymes need an acidic space.",
@@ -505,7 +505,7 @@
       "concept": "two-reasons",
       "difficulty": "hard",
       "skill": "concept-explanation",
-      "prompt": "Which statement best explains why large, complex cells are nearly always eukaryotic?",
+      "prompt": "Which of the following statements best explains why large, complex cells are nearly always eukaryotic?",
       "choices": [
         "Only eukaryotic cells contain ribosomes.",
         "Only eukaryotic cells have a plasma membrane.",
@@ -513,11 +513,11 @@
         "Eukaryotic cells do not need to exchange materials."
       ],
       "correctAnswer": 2,
-      "explanation": "A large cell has a low surface area-to-volume ratio. Inner membranes help to make up for it.",
+      "explanation": "A large cell has a low surface area-to-volume ratio. Inner membranes help to compensate for it.",
       "choiceExplanations": [
-        "Bacteria have ribosomes too.",
+        "Bacteria have ribosomes as well.",
         "Prokaryotes have one as well.",
-        "A large cell has a low surface area-to-volume ratio. Inner membranes help to make up for it.",
+        "A large cell has a low surface area-to-volume ratio. Inner membranes help to compensate for it.",
         "All cells do."
       ],
       "nearMissIndex": 3,

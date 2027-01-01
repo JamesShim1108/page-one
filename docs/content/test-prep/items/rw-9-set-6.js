@@ -32,7 +32,7 @@ export const items = [
       ],
       [
         "It describes the damage that the crab did to its own pincers.",
-        "The holes were in the tin and not in the pincers.",
+        "The holes were in the tin rather than in the pincers.",
       ],
       [
         "It suggests that the box was too weak to be a fair test.",
@@ -87,7 +87,7 @@ export const items = [
       ],
       ["much greater than I should have expected.", null],
     ],
-    "The places are close, similar, and not divided by any natural boundary, so one would expect them to be alike. Darwin says that he was surprised by how different they were.",
+    "The places are close, similar, not divided by any natural boundary, so one would expect them to be alike. Darwin says that he was surprised by how different they were.",
   ),
   item(
     "004",
@@ -104,7 +104,7 @@ export const items = [
       ],
       [
         "careful measurement",
-        "The author calls this a matter of “genius” and sympathy, and not of measuring.",
+        "The author calls this a matter of “genius” and sympathy, not of measuring.",
       ],
       [
         "strict control",

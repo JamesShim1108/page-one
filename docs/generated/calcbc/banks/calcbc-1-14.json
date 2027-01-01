@@ -5,12 +5,12 @@
     "includes": "calcab",
     "title": "AP Calculus BC",
     "shortTitle": "AP Calculus BC",
-    "description": "Everything in Calculus AB, plus parametric and polar curves, vectors, and infinite series.",
+    "description": "Study all Calculus AB content, together with parametric and polar curves, vector-valued functions, and infinite series.",
     "status": "ready",
     "period": "Limits, derivatives, integrals, and series",
     "subject": "Math",
     "order": 6,
-    "previewDescription": "Learn the AB topics and the extra BC ones, and practice justifying answers the way the AP Exam asks."
+    "previewDescription": "Study the AB topics and the additional BC topics, and practice the written justifications required on the AP Exam."
   },
   "unit": {
     "schemaVersion": 1,
@@ -20,7 +20,7 @@
     "title": "Limits and Continuity",
     "period": "AP Exam weighting 5–10%",
     "status": "ready",
-    "description": "Use limits to describe change at an instant, breaks in a graph, and what happens far away, and prove that solutions exist.",
+    "description": "Use limits to analyze instantaneous change, discontinuities, and end behavior, and apply continuity to prove that solutions exist.",
     "quizzes": [
       {
         "id": "calcbc-1-practice",
@@ -256,7 +256,7 @@
       "concept": "notation",
       "difficulty": "easy",
       "skill": "justification",
-      "prompt": "Which statement shows that x = 7 is a vertical asymptote of the graph of f?",
+      "prompt": "Which of the following statements shows that x = 7 is a vertical asymptote of the graph of f?",
       "choices": [
         "f(7) is undefined.",
         "lim x→7 f(x) = 0",
@@ -326,7 +326,7 @@
       "correctAnswer": 3,
       "explanation": "Near −2 the numerator is close to −3. From the right, x + 2 is small and positive. Negative over positive is negative, so the limit is −∞.",
       "choiceExplanations": [
-        "This leaves out the negative sign of the numerator.",
+        "This omits the negative sign of the numerator.",
         "This compares the leading terms, which is for x→∞.",
         "This is the limit of the numerator alone.",
         "Near −2 the numerator is close to −3. From the right, x + 2 is small and positive. Negative over positive is negative, so the limit is −∞."
@@ -346,7 +346,7 @@
       "concept": "sign-analysis",
       "difficulty": "medium",
       "skill": "procedures",
-      "prompt": "Which statement describes f(x) = 5/(x − 1)² near x = 1?",
+      "prompt": "Which of the following statements describes f(x) = 5/(x − 1)² near x = 1?",
       "choices": [
         "lim x→1⁻ f(x) = −∞ and lim x→1⁺ f(x) = ∞",
         "lim x→1⁻ f(x) = ∞ and lim x→1⁺ f(x) = ∞",
@@ -417,7 +417,7 @@
       "explanation": "The notation describes unbounded growth on both sides of 3. The limit does not exist as a real number.",
       "choiceExplanations": [
         "Infinity is not a real number.",
-        "A function’s value cannot be ∞, and the limit says nothing about g(3).",
+        "A function’s value cannot be ∞, and the limit does not address g(3).",
         "This describes lim x→∞ g(x) = 3.",
         "The notation describes unbounded growth on both sides of 3. The limit does not exist as a real number."
       ],
