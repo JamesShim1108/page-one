@@ -480,6 +480,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-7-1-b1",
+      "topicId": "chem-7-1",
+      "concept": "reversible",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Water and its vapor are at equilibrium in a closed bottle. What is happening?",
+      "choices": [
+        "Evaporation and condensation have both stopped completely.",
+        "Water evaporates, and no vapor condenses.",
+        "Water evaporates and vapor condenses at the same rate.",
+        "The bottle holds equal masses of water and vapor."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Equilibrium is dynamic: the forward and reverse processes go on at equal rates.",
+      "choiceExplanations": [
+        "Both processes continue. Their effects cancel.",
+        "The amount of water would fall, and this would not be equilibrium.",
+        "Equilibrium is dynamic: the forward and reverse processes go on at equal rates.",
+        "The rates are equal. The amounts do not have to be."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Equal rates do not mean that nothing happens.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

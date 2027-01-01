@@ -158,4 +158,46 @@ export const bank = build("2.1", [
     "Unsold goods are added to inventories in the year in which they are made. When they are sold in 2026, consumption rises and inventories fall, and the two cancel.",
     "When were they produced?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "flow",
+    1,
+    "easy",
+    "In the circular flow model, where do firms pay wages, rent, interest, and profit, and to whom?",
+    [
+      ["In the factor market, to households", null],
+      [
+        "In the product market, to households",
+        "In the product market, households pay firms for goods and services.",
+      ],
+      [
+        "In the factor market, to the government",
+        "These payments go to the owners of the resources, which are households.",
+      ],
+      [
+        "In the product market, to other firms",
+        "These are payments for resources, not for finished goods.",
+      ],
+    ],
+    "B",
+    "Households own the resources and sell them to firms in the factor market.",
+    "Ask who owns labor, land, and capital.",
+    { bookOnly: true },
+  ),
+  question(
+    "value",
+    2,
+    "medium",
+    "A farmer sells milk to a dairy for $2. The dairy sells cheese to a store for $5. The store sells the cheese for $9. What is the value added by the store?",
+    [
+      ["$7", "This subtracts the price of the milk. The store paid $5 for the cheese."],
+      ["$16", "This adds all three sales and counts the milk three times."],
+      ["$9", "This is the final price, which is the total value added by all three."],
+      ["$4", null],
+    ],
+    "C",
+    "Value added is the price received minus the cost of the materials: 9 − 5 = $4.",
+    "Subtract what this seller paid for its materials.",
+    { bookOnly: true },
+  ),
 ]);

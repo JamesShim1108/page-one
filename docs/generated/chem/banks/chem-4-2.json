@@ -468,6 +468,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-4-2-b1",
+      "topicId": "chem-4-2",
+      "concept": "charge",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A student writes Zn(s) + Ag⁺(aq) → Zn²⁺(aq) + Ag(s). What is wrong with this equation?",
+      "choices": [
+        "Silver should form Ag²⁺.",
+        "The atoms are not balanced.",
+        "The total charge is 1+ on the left and 2+ on the right.",
+        "The total charge is not 0."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The balanced equation is Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), with a charge of 2+ on both sides.",
+      "choiceExplanations": [
+        "Silver ions gain electrons here and become silver metal.",
+        "There is one zinc and one silver on each side.",
+        "The balanced equation is Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), with a charge of 2+ on both sides.",
+        "The charge does not have to be 0. It has to be the same on both sides."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "After the atoms, add up the charge on each side.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
     }
   ],
   "quizzes": [

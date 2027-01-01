@@ -194,4 +194,30 @@ export const bank = build("2.2", [
     "People add to the demand where they arrive, and they take pupils and customers from the place that they leave.",
     "Trace the effect at each end of the move.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "both-ways",
+    3,
+    "medium",
+    "Country A has 90 million people and uses 900 units of energy. Country B has 10 million people and uses 300 units. Which statement is true?",
+    [
+      ["Country A uses more in total, and Country B uses more per person.", null],
+      [
+        "Country A uses more in total and more per person.",
+        "Country A uses 10 units per million people, and Country B uses 30.",
+      ],
+      [
+        "Country B uses more in total and more per person.",
+        "300 is less than 900, so Country A has the greater total.",
+      ],
+      [
+        "Both countries use the same amount per person.",
+        "Divide each total by the population: the results are 10 and 30.",
+      ],
+    ],
+    "B",
+    "900 ÷ 90 = 10, and 300 ÷ 10 = 30 units per million people.",
+    "Separate the total from the amount for each person.",
+    { bookOnly: true },
+  ),
 ]);

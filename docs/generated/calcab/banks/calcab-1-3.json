@@ -744,6 +744,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcab-1-3-b1",
+      "topicId": "calcab-1-3",
+      "concept": "scale",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A calculator graph of f looks like one unbroken line near x = 2. Which step best tests whether lim x→2 f(x) exists?",
+      "choices": [
+        "Conclude that the limit exists, because the line on the screen is unbroken",
+        "Widen the window to see more of the graph",
+        "Zoom in, and compute f at inputs close to 2 on both sides",
+        "Read f(2) from the graph and use it as the limit"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A graph gives only an estimate. Zooming in and checking values on both sides can show a break that the first window hides.",
+      "choiceExplanations": [
+        "The screen can hide a hole or a small jump.",
+        "A wider window hides more detail near x = 2.",
+        "A graph gives only an estimate. Zooming in and checking values on both sides can show a break that the first window hides.",
+        "The value at x = 2 does not decide the limit there."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "A calculator joins the points that it plots, even across a small break.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

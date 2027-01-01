@@ -496,6 +496,66 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-1-12-b1",
+      "topicId": "stats-1-12",
+      "concept": "convenience",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "A student wants to estimate how long the students at her school study each week. She asks the first 30 people who leave the library. What is the main problem?",
+      "choices": [
+        "The sample is too small, because a school has many more students.",
+        "Library users were easy to reach, and they may study more than others.",
+        "She used a stratified sample.",
+        "She should have asked only her friends."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Chance did not choose the sample, and the place where she asked favors students who study more.",
+      "choiceExplanations": [
+        "A larger sample chosen in the same way would have the same bias.",
+        "Chance did not choose the sample, and the place where she asked favors students who study more.",
+        "A stratified sample takes random samples from groups. Chance played no part here.",
+        "This would be another convenience sample."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask who had no chance to be chosen.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
+    },
+    {
+      "id": "stats-1-12-b2",
+      "topicId": "stats-1-12",
+      "concept": "convenience",
+      "difficulty": "easy",
+      "skill": "collect-data",
+      "prompt": "Which of these is a convenience sample?",
+      "choices": [
+        "A computer picks 50 names at random from a list of members.",
+        "A researcher picks 5 classes at random and surveys everyone in them.",
+        "A researcher takes every 10th name on a list after a random start.",
+        "An interviewer asks the people who stand nearest to her in a mall."
+      ],
+      "correctAnswer": 3,
+      "explanation": "A convenience sample takes the people who are easiest to reach. Chance plays no part.",
+      "choiceExplanations": [
+        "This is a simple random sample.",
+        "This is a cluster sample, and chance chose the classes.",
+        "This is a systematic random sample.",
+        "A convenience sample takes the people who are easiest to reach. Chance plays no part."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the method that does not use chance.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

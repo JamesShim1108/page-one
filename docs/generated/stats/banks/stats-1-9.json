@@ -1291,6 +1291,36 @@
       ],
       "skillLabel": "Analyze data",
       "skillCode": "3"
+    },
+    {
+      "id": "stats-1-9-b1",
+      "topicId": "stats-1-9",
+      "concept": "same-statistic",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "Two bus companies recorded their trip times. Which sentence compares them properly?",
+      "choices": [
+        "The median time for Company A, 24 minutes, is greater than the median for Company B, 18 minutes.",
+        "Company A has a median of 24 minutes, and Company B has an IQR of 6 minutes, which is much smaller.",
+        "Company A has a median of 24 minutes. Company B has a median of 18 minutes.",
+        "The median time for Company A is greater than the mean time for Company B."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A comparison uses the same statistic for both groups and says which one is greater.",
+      "choiceExplanations": [
+        "A comparison uses the same statistic for both groups and says which one is greater.",
+        "A center cannot be compared with a spread.",
+        "This lists two values but does not use a comparing word.",
+        "This compares two different statistics."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look for the same statistic twice and a word such as “greater.”",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

@@ -614,6 +614,36 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-5-10-b1",
+      "topicId": "apes-5-10",
+      "concept": "salt",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "How does saltwater intrusion differ from salinization?",
+      "choices": [
+        "Intrusion is caused by rain, and salinization is caused by melting ice.",
+        "Intrusion leaves salt in farm soil, and salinization brings seawater into an aquifer.",
+        "Intrusion brings seawater into an aquifer, and salinization leaves salt in farm soil.",
+        "Intrusion happens in rivers, and salinization happens in the ocean."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Pumping near a coast pulls seawater into the aquifer. Irrigation water that evaporates leaves its salt behind.",
+      "choiceExplanations": [
+        "Pumping causes the first, and evaporating irrigation water causes the second.",
+        "The two definitions are switched.",
+        "Pumping near a coast pulls seawater into the aquifer. Irrigation water that evaporates leaves its salt behind.",
+        "Intrusion affects groundwater near a coast, and salinization affects irrigated soil."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask where the salt ends up.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

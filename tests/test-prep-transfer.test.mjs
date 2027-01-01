@@ -79,6 +79,6 @@ test("clearing removes every PSAT/SAT record and nothing else", () => {
   const storage = practiced(["q-1"]);
   storage.setItem("page-one:test-prep:full:sat", "{}");
   storage.setItem("another-site", "keep");
-  assert.equal(clearTestPrep(storage), 3);
+  assert.equal(clearTestPrep(storage), 4);
   assert.deepEqual([...storage.map.keys()], ["another-site"]);
 });

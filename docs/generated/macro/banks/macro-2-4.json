@@ -534,6 +534,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-2-4-b1",
+      "topicId": "macro-2-4",
+      "concept": "bias",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "This year’s model of a phone costs 10% more than last year’s and is twice as fast. Why might the CPI overstate inflation in this case?",
+      "choices": [
+        "It counts the phone once for each year that it is used.",
+        "It changes the basket at once when people buy the new phone.",
+        "It may not fully count the better quality.",
+        "It leaves out goods whose prices rise."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Part of the higher price pays for a better phone, so it is not all inflation.",
+      "choiceExplanations": [
+        "The CPI compares prices. It does not count years of use.",
+        "The basket is fixed for a time. It does not follow each purchase.",
+        "Part of the higher price pays for a better phone, so it is not all inflation.",
+        "It includes them, and that is how it measures inflation."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the buyer gets the same product for the higher price.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -596,6 +596,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-8-5-b1",
+      "topicId": "chem-8-5",
+      "concept": "curve",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "A weak acid HA is titrated with NaOH. Besides Na⁺ and water, what is the main species in the flask at the equivalence point?",
+      "choices": [
+        "A⁻ and extra OH⁻",
+        "Equal amounts of HA and A⁻",
+        "A⁻ only",
+        "HA only"
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the equivalence point, the base has changed all the HA into A⁻.",
+      "choiceExplanations": [
+        "Extra OH⁻ appears only after the equivalence point.",
+        "This is the half-equivalence point.",
+        "At the equivalence point, the base has changed all the HA into A⁻.",
+        "This is the start of the titration."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Place the point on the curve: start, flat part, equivalence point, or after it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -151,4 +151,30 @@ export const bank = build("10.4", [
     "The integral is a lower bound, and the first term plus the integral is an upper bound.",
     "Draw the rectangles in two ways.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "picture",
+    2,
+    "hard",
+    "Let S = Σ[n = 1, ∞] 1/n². Rectangles of width 1 and heights 1/4, 1/9, 1/16, … fit under y = 1/x² from x = 1 on, and that area is 1. What does this show?",
+    [
+      [
+        "S is equal to 1.",
+        "The rectangles do not fill the area, and the first term, 1, is not among them.",
+      ],
+      ["S is less than 2.", null],
+      [
+        "S is infinite.",
+        "The rectangles fit inside a finite area, so their total is finite.",
+      ],
+      [
+        "S is greater than 2.",
+        "The rectangles after the first add up to less than 1, not more.",
+      ],
+    ],
+    "A",
+    "The terms after the first add up to less than 1, and the first term is 1. So S converges, and S < 2.",
+    "Add the first term back after you compare the rest with the area.",
+    { bookOnly: true },
+  ),
 ]);

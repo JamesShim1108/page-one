@@ -59,7 +59,7 @@ export function createSkillPage({
   const checks = (lesson?.parts || []).map(() => ({ picked: [], solved: false }));
   const quiz = createLessonQuiz({
     items: skill && lesson ? pickQuiz(items, test, skill.id, progress) : [],
-    record: (item, correct) => store.record(item, { correct }),
+    record: (item, correct, response) => store.record(item, { correct, response }),
     done: (right, total) => finished.finishQuiz(skill.id, right, total),
     after: quizAfter,
   });
@@ -116,7 +116,7 @@ export function createSkillPage({
       ])}
       <div class="page-intro"><p class="eyebrow">${esc(skill.domainTitle)} · Lesson ${position + 1} of ${skills.length}</p><h1>${esc(skill.title)}</h1>
         ${lesson ? `<p class="tp-lesson-lead">${esc(lesson.lead)}</p>` : ""}
-        <p class="tp-lesson-facts">${levelMeter(skillLevel(progress, skill.id))}${lesson ? `<span>${lesson.minutes} minutes</span>` : ""}${lessonStatus(finished.value, skill).state === "done" ? "<span>✓ Lesson finished</span>" : ""}</p>${lesson ? contents() : practice()}</div>
+        <p class="tp-lesson-facts">${levelMeter(skillLevel(progress, skill.id))}${lesson ? `<span>${lesson.minutes} minutes</span>` : ""}${lessonStatus(finished.value, skill).state === "done" ? "<span>✓ Lesson finished</span>" : ""}${lesson && test.book ? link(`/book/${test.id}?topic=${skill.domainId}&section=${skill.id}`, "This lesson in your book", "text-link") : ""}</p>${lesson ? contents() : practice()}</div>
       ${lesson ? partsView(lesson, checks) : ""}
       <div class="tp-guide-grid" id="guide" tabindex="-1">
         <section class="tp-guide-card tp-guide-spot"><h2>Recognizing the question</h2><p>${esc(guide.spot)}</p></section>

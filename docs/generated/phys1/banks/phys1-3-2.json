@@ -533,6 +533,66 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-b1",
+      "topicId": "phys1-3-2",
+      "concept": "area",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A force on a cart points along its motion and falls steadily from 20 N to 0 over a distance of 6 m. How much work does the force do?",
+      "choices": [
+        "10 J",
+        "3.3 J",
+        "60 J",
+        "120 J"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The work is the area of a triangle: ½(6)(20) = 60 J.",
+      "choiceExplanations": [
+        "This is the average force in newtons. Multiply it by the distance.",
+        "This divides 20 N by 6 m. Work multiplies force by distance.",
+        "The work is the area of a triangle: ½(6)(20) = 60 J.",
+        "This uses 20 N for the whole distance, but the force becomes smaller."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Sketch the force against the displacement, and find the area.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-2-b2",
+      "topicId": "phys1-3-2",
+      "concept": "paths",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A box is pushed around a closed loop on a rough floor and returns to its starting point. What is the total work done by friction on the box?",
+      "choices": [
+        "Negative, because friction opposes the motion along the whole path",
+        "Zero, because friction is conservative",
+        "Positive, because friction adds thermal energy",
+        "Zero, because the displacement is zero"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Friction does negative work on every meter of the path, and a round trip does not undo it.",
+      "choiceExplanations": [
+        "Friction does negative work on every meter of the path, and a round trip does not undo it.",
+        "Friction is nonconservative.",
+        "Friction takes mechanical energy away from the box, so its work is negative.",
+        "This is true for a conservative force. The work by friction depends on the path."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask whether the force depends on the path or only on the two ends.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

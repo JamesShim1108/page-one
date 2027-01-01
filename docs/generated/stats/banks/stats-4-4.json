@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-4-4-b1",
+      "topicId": "stats-4-4",
+      "concept": "conditions",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A random sample of 40 adults is taken from a town with 6,000 adults. Which sentence properly checks the 10% condition?",
+      "choices": [
+        "40 is greater than 30.",
+        "40 is less than 10% of 6,000, which is 600.",
+        "The 40 adults were chosen at random.",
+        "The 10% condition is met."
+      ],
+      "correctAnswer": 1,
+      "explanation": "A proper check shows the numbers and the comparison.",
+      "choiceExplanations": [
+        "This is part of the check on the shape of the distribution.",
+        "A proper check shows the numbers and the comparison.",
+        "This is the randomization condition.",
+        "This names the condition but does not show the check."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Naming a condition is not the same as checking it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

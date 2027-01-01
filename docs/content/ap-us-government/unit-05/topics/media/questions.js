@@ -160,4 +160,21 @@ export const bank = build("5.12", [
     "What exactly does the student claim about readers?",
     coverage,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "forms",
+    1,
+    "medium",
+    "“The mayor lost because turnout fell in the two districts that supported her last time.” What kind of content is this sentence?",
+    [
+      ["Commentary", "The sentence does not argue that the result was good or bad."],
+      ["A political advertisement", "It does not ask anyone to vote or to give money."],
+      ["Reporting", "Reporting would say only that the mayor lost and by how much."],
+      ["Analysis", null],
+    ],
+    "C",
+    "Analysis explains why something happened.",
+    "What happened, why it happened, or what someone thinks of it?",
+    { bookOnly: true },
+  ),
 ]);

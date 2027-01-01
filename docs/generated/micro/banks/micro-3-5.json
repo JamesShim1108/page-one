@@ -586,6 +586,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-3-5-b1",
+      "topicId": "micro-3-5",
+      "concept": "fixed",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "A firm maximizes its profit at 200 units and earns $500 a month. Its monthly rent falls by $100. What is its best choice now?",
+      "choices": [
+        "200 units, for a profit of $600",
+        "More than 200 units, because the rent is lower",
+        "200 units, for a profit of $500",
+        "Fewer than 200 units, for a profit of $600"
+      ],
+      "correctAnswer": 0,
+      "explanation": "A fixed cost changes how much profit there is, but not the quantity at which it is largest.",
+      "choiceExplanations": [
+        "A fixed cost changes how much profit there is, but not the quantity at which it is largest.",
+        "Rent does not change MR or MC, so the best quantity stays the same.",
+        "The quantity is correct, but lower rent raises the profit.",
+        "MR = MC still holds at 200 units."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check whether MR or MC has changed.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

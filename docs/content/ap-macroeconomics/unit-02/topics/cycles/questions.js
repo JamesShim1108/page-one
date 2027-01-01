@@ -190,4 +190,24 @@ export const bank = build("2.7", [
     "With unemployment below the natural rate, output is above potential. Firms compete for workers and materials, which pushes prices up.",
     "Is output above or below potential?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "trend",
+    2,
+    "medium",
+    "Real GDP has passed its trough and is rising, but it is still lower than before the recession. Which phase is the economy in?",
+    [
+      ["A recession", "In a recession, output is falling. Here it is rising."],
+      ["A peak", "A peak is the highest point before output begins to fall."],
+      [
+        "Long-run equilibrium",
+        "Output is still below its earlier level, so there is probably a gap.",
+      ],
+      ["An expansion", null],
+    ],
+    "A",
+    "The phase depends on the direction of output, not on its level.",
+    "Ask whether output is rising or falling.",
+    { bookOnly: true },
+  ),
 ]);

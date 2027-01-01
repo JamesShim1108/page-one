@@ -550,6 +550,36 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-9-7-b1",
+      "topicId": "apes-9-7",
+      "concept": "human",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "A country adds crushed limestone to one bay to raise its pH. Why is this not a lasting cure for ocean acidification?",
+      "choices": [
+        "Acidification is caused by plastic and not by CO₂.",
+        "The ocean keeps taking up CO₂ as long as emissions continue.",
+        "Seawater cannot dissolve CO₂ once its pH is raised.",
+        "Limestone lowers the pH of seawater."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Only lower emissions deal with the cause. Adding limestone treats one place for a short time.",
+      "choiceExplanations": [
+        "The cause is CO₂ that dissolves in seawater.",
+        "Only lower emissions deal with the cause. Adding limestone treats one place for a short time.",
+        "It still takes up CO₂ from the air.",
+        "Limestone raises the pH, but only for a time and in one place."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask whether the step removes the cause or only the effect.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

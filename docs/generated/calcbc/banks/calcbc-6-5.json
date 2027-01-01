@@ -1080,6 +1080,36 @@
       ],
       "skillLabel": "Connecting representations",
       "skillCode": "2"
+    },
+    {
+      "id": "calcbc-6-5-b1",
+      "topicId": "calcbc-6-5",
+      "concept": "reasons",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "Let g(x) = ∫[0, x] f(t) dt. A student writes, “g is increasing on (1, 4) because the graph is above the axis.” Which reason is complete?",
+      "choices": [
+        "The area under the graph of g is positive on (1, 4).",
+        "g′ = f, and f is increasing on (1, 4).",
+        "g′ = f, and f is positive on (1, 4).",
+        "g is positive on (1, 4), so g is increasing there."
+      ],
+      "correctAnswer": 2,
+      "explanation": "g increases where its derivative is positive, and the derivative of g is f. A reason must name both functions.",
+      "choiceExplanations": [
+        "The graph shows f, and the area under f gives g.",
+        "An increasing f shows that g is concave up. It does not show that g is increasing.",
+        "g increases where its derivative is positive, and the derivative of g is f. A reason must name both functions.",
+        "A function can be positive while it decreases."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Write “g′ = f” first. Then say what f does.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

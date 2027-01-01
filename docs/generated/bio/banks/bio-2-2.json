@@ -505,6 +505,36 @@
       ],
       "skillLabel": "Statistical tests and data analysis",
       "skillCode": "5"
+    },
+    {
+      "id": "bio-2-2-b1",
+      "topicId": "bio-2-2",
+      "concept": "whole-body",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "Which statement correctly compares a mouse and an elephant?",
+      "choices": [
+        "The elephant uses more energy in total, but each gram of mouse uses more.",
+        "The mouse uses more energy in total, and each gram of mouse uses more.",
+        "The elephant uses more energy in total, and each gram of elephant uses more.",
+        "Both use the same energy for each gram of body mass."
+      ],
+      "correctAnswer": 0,
+      "explanation": "A mouse has a high ratio of surface area to volume, so it loses heat quickly and must burn more food for each gram.",
+      "choiceExplanations": [
+        "A mouse has a high ratio of surface area to volume, so it loses heat quickly and must burn more food for each gram.",
+        "The elephant is far larger, so its total is greater.",
+        "Each gram of a small animal uses more, because the animal loses heat faster.",
+        "The metabolic rate for each gram is higher in smaller animals."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Separate the total from the amount for each gram.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

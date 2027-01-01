@@ -202,4 +202,55 @@ export const bank = build("3.5", [
     "The claim is about belief. This evidence shows exactly what she believed and the moment when it failed.",
     "Match the evidence to the key word in the claim, which is “believing.”",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "prepare",
+    7,
+    "easy",
+    "Why should a student prepare three or four long works for the literary argument essay instead of forty?",
+    [
+      [
+        "Essays on other works lose points.",
+        "The score depends on the argument and the evidence, not on the title.",
+      ],
+      ["A few works that the student knows well will fit almost any prompt.", null],
+      [
+        "Notes on four works may be taken into the exam.",
+        "No notes are allowed in the exam.",
+      ],
+      [
+        "The prompt names the four works that students must use.",
+        "The prompt may suggest titles, but students may choose another work of literary merit.",
+      ],
+    ],
+    "D",
+    "The essay needs specific evidence from memory, and that comes from knowing a work well.",
+    "Ask what the essay needs: many titles or close knowledge of one.",
+    { bookOnly: true },
+  ),
+  question(
+    "prepare",
+    7,
+    "medium",
+    "A student keeps one page of notes for each long work. Which note will help most in the literary argument essay?",
+    [
+      ["A scene that you can describe closely, and the conflict that it shows", null],
+      [
+        "A critic’s opinion, copied word for word",
+        "The essay asks for your own interpretation, supported by the text.",
+      ],
+      [
+        "The year of publication and the number of chapters",
+        "These facts do not support an argument about meaning.",
+      ],
+      [
+        "The name of every character, in order of appearance",
+        "A list of names gives no evidence about what characters want or do.",
+      ],
+    ],
+    "C",
+    "The essay needs specific evidence that is tied to an idea. A scene with its conflict gives both.",
+    "Choose the note that could become a body paragraph.",
+    { bookOnly: true },
+  ),
 ]);

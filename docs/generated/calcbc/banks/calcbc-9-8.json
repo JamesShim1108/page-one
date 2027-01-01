@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Connecting representations",
       "skillCode": "2"
+    },
+    {
+      "id": "calcbc-9-8-b1",
+      "topicId": "calcbc-9-8",
+      "concept": "compute",
+      "difficulty": "hard",
+      "skill": "procedures",
+      "prompt": "What is the area inside the curve r = 2 + cos θ?",
+      "choices": [
+        "4π",
+        "9π/2",
+        "7π/2",
+        "9π"
+      ],
+      "correctAnswer": 1,
+      "explanation": "(1/2) ∫[0, 2π] (4 + 4cos θ + cos² θ) dθ = (1/2)(8π + 0 + π) = 9π/2.",
+      "choiceExplanations": [
+        "This leaves out the cos² θ term when the radius is squared.",
+        "(1/2) ∫[0, 2π] (4 + 4cos θ + cos² θ) dθ = (1/2)(8π + 0 + π) = 9π/2.",
+        "This subtracts the cos² θ term. Squaring the radius adds it.",
+        "This leaves out the 1/2 in the area formula."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Expand the square first, and then rewrite cos² θ.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -160,4 +160,24 @@ export const bank = build("2.11", [
     "He moved in stages, remained in one country, and went from the countryside to cities.",
     "Test each word in the choice against the facts.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "gray-area",
+    1,
+    "medium",
+    "A flood destroys a village, and its people move to a city in the same country. Which term fits them best?",
+    [
+      ["Asylum seekers", "Asylum seekers ask another country for protection."],
+      ["Refugees", "Refugees cross an international border."],
+      ["Internally displaced persons", null],
+      [
+        "Guest workers",
+        "Guest workers move to another country for a limited time to work.",
+      ],
+    ],
+    "B",
+    "They were forced to move, and they did not leave their country.",
+    "Ask whether anyone crossed a border.",
+    { bookOnly: true },
+  ),
 ]);

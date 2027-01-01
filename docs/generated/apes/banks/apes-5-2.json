@@ -604,6 +604,36 @@
       ],
       "skillLabel": "Concept explanation",
       "skillCode": "1"
+    },
+    {
+      "id": "apes-5-2-b1",
+      "topicId": "apes-5-2",
+      "concept": "floods",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "A company wants to harvest timber on a hillside above a town and keep the flood risk low. Which method is best?",
+      "choices": [
+        "Selective cutting, which leaves some trees to hold the soil",
+        "Clearcutting, which gives the rain more bare soil to soak into",
+        "Clearcutting, which costs the company less",
+        "Burning the slope first and then cutting"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The trees that remain slow the rain and hold the soil, so less water reaches the town at once.",
+      "choiceExplanations": [
+        "The trees that remain slow the rain and hold the soil, so less water reaches the town at once.",
+        "Bare soil absorbs less rain, so more water runs off.",
+        "The cost is lower, but the flood risk is higher.",
+        "Burning removes the cover that slows the water."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what is left on the hillside after the harvest.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

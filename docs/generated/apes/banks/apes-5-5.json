@@ -612,6 +612,66 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-5-5-b1",
+      "topicId": "apes-5-5",
+      "concept": "aquifer",
+      "difficulty": "easy",
+      "skill": "concept-explanation",
+      "prompt": "Farms pump water from an aquifer faster than rain replaces it. What happens to the water table?",
+      "choices": [
+        "It stays the same, because an aquifer refills each year.",
+        "It falls, so wells must go deeper.",
+        "It falls at first and then refills when the crops are harvested.",
+        "It rises, because irrigation water soaks back in."
+      ],
+      "correctAnswer": 1,
+      "explanation": "When more water leaves than enters, the level of the groundwater drops.",
+      "choiceExplanations": [
+        "Some aquifers took thousands of years to fill.",
+        "When more water leaves than enters, the level of the groundwater drops.",
+        "Pumping each season removes more than rain returns.",
+        "Only a part returns. Much of the water evaporates or is used by the crops."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the water going out with the water coming in.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
+    },
+    {
+      "id": "apes-5-5-b2",
+      "topicId": "apes-5-5",
+      "concept": "aquifer",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "Farmers above the Ogallala Aquifer want its water to last longer. Which change would help most?",
+      "choices": [
+        "Replacing spray irrigation with drip irrigation",
+        "Planting crops that need more water",
+        "Drilling deeper wells in the same fields",
+        "Changing from drip irrigation to flooding the fields"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Drip irrigation puts water at the roots and loses little to evaporation, so less has to be pumped.",
+      "choiceExplanations": [
+        "Drip irrigation puts water at the roots and loses little to evaporation, so less has to be pumped.",
+        "This would empty the aquifer faster.",
+        "This reaches more water, but it does not reduce the amount that is taken.",
+        "Flooding loses more water to evaporation and runoff."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "A solution has to reduce the water that is taken out.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

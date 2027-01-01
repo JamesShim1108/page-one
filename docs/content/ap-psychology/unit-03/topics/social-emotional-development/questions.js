@@ -199,4 +199,27 @@ export const bank = build("3.6", [
     "The finding compares groups. It shows a difference in risk rather than what will happen to any one person.",
     "“More likely” is about a group. Avoid choices that say “everyone” or “no.”",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "ecological-systems",
+    1,
+    "medium",
+    "A child’s mother and teacher meet to plan how to help the child read. Which system does the meeting belong to?",
+    [
+      ["Macrosystem", "This system is the wider culture, with its laws and beliefs."],
+      ["Mesosystem", null],
+      [
+        "Microsystem",
+        "The mother and the teacher are each part of it. The link between them is a different system.",
+      ],
+      [
+        "Exosystem",
+        "This system holds settings that the child is not part of, such as a parent’s job.",
+      ],
+    ],
+    "C",
+    "The mesosystem is made of the links between parts of the microsystem.",
+    "One person who knows the child is one system. A link between two of them is another.",
+    { bookOnly: true },
+  ),
 ]);

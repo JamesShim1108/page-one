@@ -580,6 +580,36 @@
       ],
       "skillLabel": "Environmental solutions",
       "skillCode": "7"
+    },
+    {
+      "id": "apes-6-11-b1",
+      "topicId": "apes-6-11",
+      "concept": "judge",
+      "difficulty": "medium",
+      "skill": "environmental-solutions",
+      "prompt": "A car with a hydrogen fuel cell gives off only water. Why might it still cause carbon dioxide emissions?",
+      "choices": [
+        "Making the hydrogen may use fossil fuels.",
+        "Hydrogen turns into carbon dioxide in the air.",
+        "The water vapor breaks down into carbon dioxide.",
+        "The fuel cell burns gasoline along with the hydrogen."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Most hydrogen is made from natural gas or with electricity, so the emissions can happen before the car is filled.",
+      "choiceExplanations": [
+        "Most hydrogen is made from natural gas or with electricity, so the emissions can happen before the car is filled.",
+        "Hydrogen contains no carbon.",
+        "Water contains no carbon either.",
+        "A fuel cell combines hydrogen and oxygen. It burns no gasoline."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at the steps before the tank is filled.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Environmental solutions",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

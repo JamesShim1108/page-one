@@ -199,4 +199,24 @@ export const bank = build("5.2", [
     "It compares the same type of election and uses similar states as a control.",
     "Identify a fair comparison: same type of election, similar states.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "vote-choice",
+    1,
+    "medium",
+    "A voter usually supports one party but chooses the other party’s candidate for governor because of her record as a mayor. Which factor decided this vote?",
+    [
+      ["Candidate characteristics", null],
+      [
+        "Demographic characteristics",
+        "The story does not mention the voter’s age, religion, race, or gender.",
+      ],
+      ["Voter turnout", "Turnout is whether people vote, not whom they choose."],
+      ["Party identification", "The voter went against the usual party."],
+    ],
+    "D",
+    "The voter trusted this candidate’s experience more than the party label.",
+    "Ask what the voter named as the reason.",
+    { bookOnly: true },
+  ),
 ]);

@@ -294,4 +294,59 @@ export const bank = topicBank("2.3", [
     d: "The family-farm choice describes New England and the middle colonies, which is why it fails for these two regions.",
     stim: excerpts.originalRegionsTable,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "plantation-colonies",
+    sub: "1.B",
+    lo: "C",
+    kc: ["KC-2.1.II.D"],
+    q: "In South Carolina and the British West Indies, enslaved Africans were often the majority of the population. Which of the following was an effect?",
+    right: "They preserved and blended African traditions in culture and religion.",
+    at: 0,
+    wrong: [
+      [
+        "They gained legal protection for their families and property.",
+        "Colonial slave codes denied these protections.",
+      ],
+      [
+        "They were able to vote in colonial assemblies.",
+        "Voting was limited, usually to white men who owned property.",
+      ],
+      [
+        "They replaced rice and sugar with small family farms.",
+        "Plantations that grew crops for export continued to dominate these economies.",
+      ],
+    ],
+    why: "Large communities of Africans developed their own forms of cultural and religious autonomy.",
+    d: "The choice about legal protection confuses cultural autonomy with rights under the law, which enslaved people did not have.",
+    near: 1,
+  },
+  {
+    id: "b2",
+    s: "self-government",
+    sub: "1.B",
+    lo: "C",
+    kc: ["KC-2.1.II.E"],
+    q: "Which of the following correctly matches a region with its form of local self-government?",
+    right: "New England, with town meetings that elected representatives",
+    at: 3,
+    wrong: [
+      [
+        "New England, with governors chosen by enslaved workers",
+        "Enslaved people had no vote in any colony.",
+      ],
+      [
+        "The southern colonies, with rule by elected Parliament members",
+        "The colonies elected no members to the British Parliament.",
+      ],
+      [
+        "The southern colonies, with town meetings that elected representatives",
+        "In the southern colonies, elite planters held local authority and dominated the assemblies.",
+      ],
+    ],
+    why: "New England towns governed themselves in meetings, and the members chose representatives to the colonial legislatures.",
+    d: "The choice about southern town meetings names the correct institution but the wrong region.",
+    near: 2,
+  },
 ]);

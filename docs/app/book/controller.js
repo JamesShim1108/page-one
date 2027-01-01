@@ -1,8 +1,8 @@
-// The book that gets shorter, for one course. The page in the address decides what shows:
-// the overview, one topic, the checks that are due, or the one-page sheet.
-import { bookState, choiceOrder, chooseQuestion, joinAnswers } from "./engine.js";
+// The book that gets shorter, for one course or one test. The page in the address decides
+// what shows: the overview, one topic, the checks that are due, or the one-page sheet.
+// `material` is the course or the test (see course-material.js and test-material.js).
+import { bookState, chooseQuestion } from "./engine.js";
 import { mountSheet, sheetPage } from "./sheet.js";
-import { bookAnswer, quizAnswers } from "./store.js";
 import {
   CHECKS_AT_ONCE,
   bookPath,
@@ -11,35 +11,34 @@ import {
   questionCard,
   topicPage,
 } from "./views.js";
+import { refreshMathKeys } from "../mathkeys/keys.js";
 import { link } from "../ui.js";
 
 export async function createBookController({
-  content,
-  data: { course, book },
-  store,
-  attemptStore,
+  material,
+  book,
   route,
   repaint = () => {},
   root = globalThis.document,
   clock = Date.now,
 }) {
-  await store.ready;
-  const quizzes = quizAnswers(attemptStore.list({ courseId: course.id }));
-  const read = () => bookState(book, joinAnswers(quizzes, store.answers), clock());
+  await material.ready;
+  const read = () => bookState(book, material.answers(), clock());
   const find = (state, key) => state.sections.find((section) => section.key === key);
   const view = route.params.get("view") || "";
   const topicId = route.params.get("topic") || "";
 
   // Questions stay on the page after an answer until the student goes on.
   const results = new Map();
+  const problems = new Map();
   const questions = new Map();
   let assets = {};
-  const keep = (bank) => {
-    for (const question of bank?.questions || []) questions.set(question.id, question);
-    Object.assign(assets, bank?.assets || {});
+  const keep = (loaded) => {
+    for (const question of loaded.questions) questions.set(question.id, question);
+    assets = { ...assets, ...loaded.assets };
   };
 
-  let lesson = null;
+  let blocks = new Map();
   let queue = [];
   let index = 0;
   async function fillQueue(only = "") {
@@ -49,44 +48,41 @@ export async function createBookController({
     index = 0;
     results.clear();
     const topics = [...new Set(queue.map((section) => section.topicId))];
-    if (!topics.length) return;
-    const { banks } = await content.sessionContent(course.id, topics);
-    banks.forEach(keep);
+    if (topics.length) keep(await material.readQuestions(topics));
   }
 
   const known = read()
     .units.flatMap((unit) => unit.topics)
-    .some((topic) => topic.id === topicId);
+    .find((topic) => topic.id === topicId);
   if (known) {
-    const page = await content.page("topic", topicId);
-    lesson = page.lesson;
-    assets = { ...page.assets };
-    keep(page.bank);
+    const loaded = await material.readTopic(topicId);
+    blocks = loaded.blocks;
+    keep(loaded);
   } else if (view === "check") await fillQueue(route.params.get("section") || "");
 
-  // The same answers always give the same question and the same order of choices, so a
-  // page can be drawn again without changing what the student sees.
+  // The same answers always give the same question, the same order of choices, and the same
+  // numbers, so a page can be drawn again without changing what the student sees.
   function ask(section) {
     const question = questions.get(chooseQuestion(section));
-    if (!question) return null;
-    const turn = section.answers.filter(
-      (answer) => answer.questionId === question.id,
-    ).length;
-    return {
-      question,
-      order: choiceOrder(question.id, question.choices.length, turn),
-    };
+    return question
+      ? {
+          ...material.kindOf(question).prepare(question, section),
+          promptId: `book-prompt-${section.id}`,
+        }
+      : null;
   }
 
   function card(section, label, actions) {
     const result = results.get(section.key);
-    const asked = result || ask(section);
+    const asked = result?.asked || ask(section);
     if (!asked)
       return `<p class="practice-unavailable" role="status">This question could not load. <button type="button" class="text-button" data-action="retry-load">Try again</button></p>`;
     return questionCard({
+      material,
       section,
       asked,
       result,
+      problem: problems.get(section.key),
       assets,
       now: clock(),
       label,
@@ -113,14 +109,14 @@ export async function createBookController({
         ]),
     );
     return topicPage({
-      course,
+      material,
       state,
       topic,
-      lesson,
+      blocks,
+      questions,
       assets,
       cards,
       now: clock(),
-      failed: store.failed,
     });
   }
 
@@ -129,7 +125,7 @@ export async function createBookController({
     const last = index === queue.length - 1;
     const next = `<button type="button" class="btn" data-book-action="next">${last ? "Finish" : "Next check"}</button>`;
     return checkPage({
-      course,
+      material,
       state,
       queue,
       index,
@@ -138,11 +134,10 @@ export async function createBookController({
         ? card(section, "Answer without looking at the page", (result) =>
             result.correct
               ? next
-              : `${next}${link(bookPath(course.id, { topic: section.topicId, section: section.id }), "Read the section", "btn secondary")}`,
+              : `${next}${link(bookPath(material.id, { topic: section.topicId, section: section.id }), "Read the section", "btn secondary")}`,
           )
         : "",
       now: clock(),
-      failed: store.failed,
     });
   }
 
@@ -150,15 +145,30 @@ export async function createBookController({
     const state = read();
     if (known) return topicView(state);
     if (view === "check") return checkView(state);
-    if (view === "sheet") return sheetPage({ course, state });
-    return overviewPage({ course, state, now: clock(), failed: store.failed });
+    if (view === "sheet") return sheetPage({ material, state });
+    return overviewPage({ material, state, now: clock() });
   }
 
-  function show(selector) {
-    repaint();
+  // On a topic page only the parts that an answer changes are drawn again. The other cards
+  // keep what the student typed, and worked examples keep the steps that are open.
+  function redraw(key = "") {
+    const live = (from, name) =>
+      [...(from.querySelectorAll?.("[data-book-live]") || [])].find(
+        (part) => part.dataset.bookLive === name,
+      );
+    if (!known || !live(root, `card:${key}`)) return repaint();
+    const fresh = root.createElement("template");
+    fresh.innerHTML = page();
+    for (const name of ["head", `margin:${key}`, `card:${key}`])
+      live(root, name)?.replaceWith(live(fresh.content, name));
+    refreshMathKeys();
+  }
+
+  function show(selector, key = "") {
+    redraw(key);
     const element = root.querySelector?.(selector);
     if (!element) return;
-    element.setAttribute("tabindex", "-1");
+    if (!element.matches("input, button")) element.setAttribute("tabindex", "-1");
     element.focus({ preventScroll: true });
     element.scrollIntoView({ block: "nearest" });
   }
@@ -168,35 +178,44 @@ export async function createBookController({
     if (!form) return false;
     event.preventDefault();
     const key = form.dataset.bookQuestion;
-    const chosen = form.querySelector('input[name="book-choice"]:checked');
-    if (!chosen || results.has(key)) return true;
+    if (results.has(key)) return true;
+    const here = `[data-book-question="${key}"]`;
     const section = find(read(), key);
     const asked = ask(section);
-    const choice = Number(chosen.value);
-    const answer = bookAnswer(asked.question, choice, clock());
+    const kind = material.kindOf(asked.question);
+    const given = kind.read(form, asked);
+    if (given === null) return true;
+    const { correct, problem } = kind.check(asked, given);
+    if (problem) {
+      problems.set(key, { given, problem });
+      show(`${here} [data-needs-fix], ${here} [role="alert"]`, key);
+      return true;
+    }
+    problems.delete(key);
     results.set(key, {
-      ...asked,
-      choice,
+      asked,
+      given,
       section,
-      correct: answer.correct,
+      correct,
       before: { right: section.right, folded: section.folded },
     });
     // The list changes at once, and the page is drawn again only if the save fails.
-    store.add(answer).then(() => {
-      if (store.failed) repaint();
+    material.save(asked.question, given, clock()).then(() => {
+      if (material.failed) redraw(key);
     });
-    show("#book-feedback");
+    show(`${here} .answer-feedback`, key);
     return true;
   }
 
   function click(event) {
+    if (material.click?.(event)) return true;
     const button = event.target.closest?.("[data-book-action]");
     if (!button) return false;
     const { bookAction, section } = button.dataset;
     if (bookAction === "print") globalThis.print();
     else if (bookAction === "again") {
       results.delete(section);
-      show(`[data-book-question="${section}"]`);
+      show(`[data-book-question="${section}"]`, section);
     } else if (bookAction === "next") {
       index += 1;
       show("h1");
@@ -210,12 +229,12 @@ export async function createBookController({
 
   return {
     title: known
-      ? `${lesson.title} · ${course.shortTitle} book`
-      : `Your ${course.shortTitle} book`,
+      ? `${known.title} · ${material.shortTitle} book`
+      : `Your ${material.shortTitle} book`,
     page,
     enhance: () =>
       view === "sheet" && !known
-        ? mountSheet(root, { course, state: read(), now: clock() })
+        ? mountSheet(root, { material, state: read(), now: clock() })
         : () => {},
     submit,
     change: () => false,

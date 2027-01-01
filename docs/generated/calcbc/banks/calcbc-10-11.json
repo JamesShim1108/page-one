@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcbc-10-11-b1",
+      "topicId": "calcbc-10-11",
+      "concept": "match",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "P₂ is the second-degree Taylor polynomial for f about x = 0. Which two values must be equal?",
+      "choices": [
+        "P₂(1) and f(1)",
+        "P₂‴(0) and f‴(0)",
+        "P₂″(0) and f″(0)",
+        "P₂′(1) and f′(1)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "P₂ matches the value, the slope, and the second derivative of f at x = 0.",
+      "choiceExplanations": [
+        "The polynomial is built to match f at the center, x = 0.",
+        "The third derivative of a second-degree polynomial is always 0.",
+        "P₂ matches the value, the slope, and the second derivative of f at x = 0.",
+        "The slopes are made to match only at the center."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check two things: the point, and how many derivatives the degree allows.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

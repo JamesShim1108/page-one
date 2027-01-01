@@ -173,4 +173,27 @@ export const bank = build("3.7", [
     "Losses drive firms out until the price is back at the lowest ATC, which has not moved.",
     "Where is the lowest ATC in the end?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "efficient",
+    1,
+    "medium",
+    "Which condition shows that a market is productively efficient?",
+    [
+      ["Price equals marginal cost.", "This is allocative efficiency."],
+      [
+        "Marginal revenue equals marginal cost.",
+        "Every firm that maximizes profit meets this condition, including a monopoly.",
+      ],
+      ["Price equals the minimum of average total cost.", null],
+      [
+        "Price is greater than average variable cost.",
+        "This tells a firm to stay open in the short run.",
+      ],
+    ],
+    "A",
+    "Productive efficiency means that the good is made at the lowest possible cost per unit.",
+    "Productive: the lowest cost. Allocative: the right amount.",
+    { bookOnly: true },
+  ),
 ]);

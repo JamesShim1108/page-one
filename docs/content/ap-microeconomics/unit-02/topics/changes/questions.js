@@ -166,4 +166,30 @@ export const bank = build("2.7", [
     "Before: Q = 8, P = 12, and ½ × 8 × 8 = 32. After: Q = 10, P = 10, and ½ × 10 × 10 = 50.",
     "Find each equilibrium first. The height of the triangle is 20 minus the price.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "size",
+    3,
+    "medium",
+    "A frost reduces the supply of a good whose demand is very elastic. What happens?",
+    [
+      ["The quantity falls a lot, and the price rises a little.", null],
+      [
+        "The price and the quantity both rise a lot.",
+        "A fall in supply lowers the quantity.",
+      ],
+      [
+        "The price rises a lot, and the quantity falls a little.",
+        "This happens when demand is inelastic.",
+      ],
+      [
+        "The price falls a little, and the quantity falls a lot.",
+        "When supply falls, the price rises.",
+      ],
+    ],
+    "C",
+    "Buyers leave quickly when the price rises, so the change falls mostly on the quantity.",
+    "Elastic demand: the quantity moves. Inelastic demand: the price moves.",
+    { bookOnly: true },
+  ),
 ]);

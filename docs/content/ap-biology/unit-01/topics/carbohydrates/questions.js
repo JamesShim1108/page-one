@@ -175,4 +175,24 @@ export const bank = build("1.4", [
     "If the microbe grows only when cellulose is there, it must be getting its carbon from cellulose.",
     "A good test leaves only one possible source of carbon.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "sugars",
+    1,
+    "medium",
+    "A starch molecule is broken down completely by adding water. What is left?",
+    [
+      [
+        "Many molecules of cellulose",
+        "Cellulose is another polysaccharide, not a monomer.",
+      ],
+      ["Many amino acids", "These come from proteins."],
+      ["Many molecules of glucose", null],
+      ["One long strand of fructose", "Breaking a polymer down separates its monomers."],
+    ],
+    "A",
+    "Starch is a polymer of glucose. Hydrolysis breaks the covalent bonds between the monomers.",
+    "Ask which monomer builds the polymer.",
+    { bookOnly: true },
+  ),
 ]);

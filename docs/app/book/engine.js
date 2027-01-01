@@ -15,6 +15,11 @@ const WAIT_DAYS = [0, 1, 7, 21];
 
 export const sectionKey = (topicId, sectionId) => `${topicId}/${sectionId}`;
 
+// "1.2, Dar al-Islam". The domains of the PSAT and SAT have no codes, and some titles
+// already start with theirs.
+export const named = (code, title, join = ", ") =>
+  !code || title.startsWith(code) ? title : `${code}${join}${title}`;
+
 const valid = (answer) =>
   typeof answer?.questionId === "string" &&
   typeof answer.section === "string" &&
@@ -22,6 +27,11 @@ const valid = (answer) =>
   Number.isFinite(answer.at) &&
   ["string", "undefined"].includes(typeof answer.picked) &&
   ["string", "undefined"].includes(typeof answer.note);
+
+// What a student chose, in quotation marks. Some choices on the SAT end with the comma or the
+// colon that they test, and a period after it would change them.
+export const quoted = (text) =>
+  /[,;:?!]$/.test(text) ? `“${text}”` : `“${text.replace(/\.$/, "")}.”`;
 
 // Joins lists of answers and drops repeats. Lines that this version cannot read are left
 // out.
@@ -155,6 +165,18 @@ export function chooseQuestion(section) {
   return section.questionIds.toSorted(
     (a, b) => (seen.get(a) || 0) - (seen.get(b) || 0),
   )[0];
+}
+
+// The version of a typed question to ask: one that the student has not seen, or the one
+// seen longest ago.
+export function chooseVariant(section, questionId, count) {
+  const seen = section.answers.filter((answer) => answer.questionId === questionId);
+  const recent = new Set(seen.slice(1 - count).map((answer) => answer.variant));
+  const turns = Array.from(
+    { length: count },
+    (_, index) => (seen.length + index) % count,
+  );
+  return turns.find((variant) => !recent.has(variant)) ?? turns[0];
 }
 
 // Choices change places each time a question comes back, so that a student cannot answer

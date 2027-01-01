@@ -163,4 +163,30 @@ export const bank = build("2.5", [
     "The government is a borrower. It repays in dollars that buy less, so those who lent to it lose.",
     "Is the government a borrower or a lender here?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "deflation",
+    1,
+    "medium",
+    "Who gains when deflation is unexpected?",
+    [
+      [
+        "A student who owes money on a fixed-rate loan",
+        "The student repays in dollars that are worth more, so this hurts.",
+      ],
+      ["A bank that made loans at a fixed rate", null],
+      [
+        "A firm that borrowed to build a factory",
+        "Its debt becomes harder to repay as its own prices fall.",
+      ],
+      [
+        "A government with a large debt at a fixed rate",
+        "The real value of its debt rises.",
+      ],
+    ],
+    "A",
+    "Lenders are repaid in dollars that buy more than they expected.",
+    "Deflation reverses the effects of inflation on borrowers and lenders.",
+    { bookOnly: true },
+  ),
 ]);

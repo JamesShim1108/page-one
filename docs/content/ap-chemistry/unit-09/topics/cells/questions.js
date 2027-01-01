@@ -146,4 +146,27 @@ export const bank = build("9.8", [
     "How many electrons does each metal need?",
     zn,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "kinds",
+    1,
+    "medium",
+    "Which statement is true of both galvanic and electrolytic cells?",
+    [
+      [
+        "The reaction is thermodynamically favored.",
+        "This is true only of a galvanic cell.",
+      ],
+      [
+        "The cell uses electricity from an outside source.",
+        "This is true only of an electrolytic cell.",
+      ],
+      ["ΔG° for the reaction is positive.", "This is true only of an electrolytic cell."],
+      ["Oxidation takes place at the anode.", null],
+    ],
+    "A",
+    "Oxidation is always at the anode, and reduction is always at the cathode.",
+    "Only one of the definitions does not change between the two kinds of cells.",
+    { bookOnly: true },
+  ),
 ]);

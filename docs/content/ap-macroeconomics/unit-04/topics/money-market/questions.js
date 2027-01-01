@@ -169,4 +169,30 @@ export const bank = build("4.5", [
     "Money demand shifts right as GDP grows. If supply shifts right by the same amount, the rate remains where it is.",
     "Demand is moving right. What must supply do?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "balance",
+    3,
+    "medium",
+    "The nominal interest rate is below its equilibrium. What happens next?",
+    [
+      [
+        "Nothing happens until the central bank acts.",
+        "The market moves by itself as people trade money for bonds.",
+      ],
+      [
+        "People buy bonds, bond prices rise, and the rate falls further.",
+        "This happens when the rate is above equilibrium.",
+      ],
+      ["People sell bonds, bond prices fall, and the rate rises.", null],
+      [
+        "People sell bonds, bond prices rise, and the rate falls.",
+        "When more people sell bonds, bond prices fall, and the rate moves the other way.",
+      ],
+    ],
+    "B",
+    "People want more money than there is, so they sell bonds to get it.",
+    "Bond prices and interest rates move in opposite directions.",
+    { bookOnly: true },
+  ),
 ]);

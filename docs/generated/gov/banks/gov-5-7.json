@@ -519,6 +519,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-5-7-b1",
+      "topicId": "gov-5-7",
+      "concept": "elections",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "An interest group wants a new law. Which condition would help it most?",
+      "choices": [
+        "The public is opposed to its position.",
+        "Its allies hold a majority and control the agenda.",
+        "Its issue has not been in the news.",
+        "A strong group with more money is organized against it."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Officials who agree with the group can choose which bills come up for a vote.",
+      "choiceExplanations": [
+        "Officials take a risk when they go against public opinion.",
+        "Officials who agree with the group can choose which bills come up for a vote.",
+        "Officials can easily ignore an issue that no one talks about.",
+        "A strong opponent can block the law."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask who decides what gets a vote.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

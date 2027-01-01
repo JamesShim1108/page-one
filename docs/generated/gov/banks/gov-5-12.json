@@ -578,6 +578,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-5-12-b1",
+      "topicId": "gov-5-12",
+      "concept": "forms",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "“The mayor lost because turnout fell in the two districts that supported her last time.” What kind of content is this sentence?",
+      "choices": [
+        "Commentary",
+        "A political advertisement",
+        "Reporting",
+        "Analysis"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Analysis explains why something happened.",
+      "choiceExplanations": [
+        "The sentence does not argue that the result was good or bad.",
+        "It does not ask anyone to vote or to give money.",
+        "Reporting would say only that the mayor lost and by how much.",
+        "Analysis explains why something happened."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "What happened, why it happened, or what someone thinks of it?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

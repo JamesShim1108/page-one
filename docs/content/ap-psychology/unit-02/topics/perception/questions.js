@@ -228,4 +228,27 @@ export const bank = build("2.1", [
     "Items that are near each other are seen as belonging together.",
     "Similarity would link all of the labels to one another. Nearness links each label to its box.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "constancy-and-movement",
+    1,
+    "easy",
+    "A row of small lights flashes on and off in order, and a viewer sees one light travel along the row. What is this an example of?",
+    [
+      ["Apparent movement", null],
+      [
+        "Sensory adaptation",
+        "This is a weaker response to a stimulus that does not change.",
+      ],
+      [
+        "Size constancy",
+        "Constancy keeps an object’s size stable as its distance changes.",
+      ],
+      ["Shape constancy", "This keeps an object’s shape stable as the angle changes."],
+    ],
+    "C",
+    "Nothing moves, but lights that flash one after another seem to travel.",
+    "Ask whether the object stayed stable or whether motion was added.",
+    { bookOnly: true },
+  ),
 ]);

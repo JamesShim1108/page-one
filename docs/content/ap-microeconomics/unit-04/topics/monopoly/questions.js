@@ -167,4 +167,58 @@ export const bank = build("4.2", [
     "The monopoly sells 10 at $20. The efficient quantity is 20. ½ × (20 − 10) × (20 − 10) = 50.",
     "Find both quantities, and then the price on demand.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "elastic",
+    3,
+    "hard",
+    "A monopoly sells at a point on its demand curve where the price elasticity is −0.5. How can it raise its profit?",
+    [
+      [
+        "Keep the price, because inelastic demand gives the most profit",
+        "MR is negative here, so selling fewer units would raise revenue.",
+      ],
+      ["Raise the price, because revenue rises and total cost falls", null],
+      [
+        "Raise the price, although revenue falls",
+        "With inelastic demand, a higher price raises revenue.",
+      ],
+      [
+        "Lower the price, because revenue rises",
+        "When demand is inelastic, a lower price reduces revenue.",
+      ],
+    ],
+    "D",
+    "A higher price raises revenue when demand is inelastic, and a smaller output costs less to make.",
+    "Use the link between elasticity and total revenue.",
+    { bookOnly: true },
+  ),
+  question(
+    "natural",
+    1,
+    "medium",
+    "Why would it be wasteful for two water companies to lay pipes to every home in the same town?",
+    [
+      [
+        "The marginal cost of serving one more home is very high.",
+        "One more home costs almost nothing. The fixed cost of the pipes is high.",
+      ],
+      [
+        "The demand for water is too elastic.",
+        "The demand for water is inelastic, and the cost is what makes this a natural monopoly.",
+      ],
+      [
+        "Two companies would charge more than one monopoly.",
+        "Competition would not raise the price. The waste is in the cost.",
+      ],
+      [
+        "Each would have a higher average total cost than one firm serving everyone.",
+        null,
+      ],
+    ],
+    "C",
+    "The large fixed cost is spread over all the homes. With two firms, each spreads it over fewer.",
+    "Think about what happens to a large fixed cost when it is paid twice.",
+    { bookOnly: true },
+  ),
 ]);

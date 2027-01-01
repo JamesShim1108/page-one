@@ -156,4 +156,21 @@ export const bank = build("1.7", [
     "The totals are 8 · 15 = 120 and 9 · 17 = 153, and 153 − 120 = 33.",
     "Turn each mean into a total.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "outliers",
+    3,
+    "medium",
+    "A data set has Q1 = 20 and Q3 = 32. By the 1.5 × IQR rule, which value is an outlier?",
+    [
+      ["45", "This is more than 1 IQR above Q3, but the rule uses 1.5 IQRs."],
+      ["52", null],
+      ["3", "The lower fence is 20 − 18 = 2, and 3 is above it."],
+      ["48", "The upper fence is 32 + 18 = 50, and 48 is below it."],
+    ],
+    "D",
+    "The IQR is 12, so the fences are 20 − 18 = 2 and 32 + 18 = 50. Only 52 is outside them.",
+    "Measure the fences from Q1 and Q3.",
+    { bookOnly: true },
+  ),
 ]);

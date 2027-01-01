@@ -586,6 +586,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-6-6-b1",
+      "topicId": "chem-6-6",
+      "concept": "source",
+      "difficulty": "medium",
+      "skill": "model-analysis",
+      "prompt": "In which equation does the reaction release heat to the surroundings?",
+      "choices": [
+        "CH₄ + 2 O₂ → CO₂ + 2 H₂O + 890 kJ",
+        "H₂O(s) + 6 kJ → H₂O(l)",
+        "CaCO₃ + 178 kJ → CaO + CO₂",
+        "N₂ + O₂ + 181 kJ → 2 NO"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Energy written on the right is a product of the reaction, so the reaction is exothermic.",
+      "choiceExplanations": [
+        "Energy written on the right is a product of the reaction, so the reaction is exothermic.",
+        "Melting takes in energy.",
+        "This reaction needs energy as if it were a reactant.",
+        "Energy on the left means that the reaction absorbs it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask on which side the energy is written.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Model analysis",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

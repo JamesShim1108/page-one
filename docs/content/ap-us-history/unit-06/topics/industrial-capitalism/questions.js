@@ -249,4 +249,32 @@ export const bank = topicBank("6.6", [
     "The “Social Darwinists” choice is plausible because some of them thought that charity helped the unfit, but they agreed that inequality was natural.",
     { ...T, r: "comparison", kc: ["KC-6.1.II.C"], lo: "E" },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "defending-and-expanding",
+    sub: "1.B",
+    lo: "E",
+    kc: ["KC-6.1.I.E.i"],
+    q: "Andrew Carnegie argued that a rich man should",
+    right: "give his fortune away for the public good while he lived",
+    at: 0,
+    wrong: [
+      [
+        "leave his whole fortune to his children",
+        "Carnegie criticized large inheritances.",
+      ],
+      [
+        "give his fortune to his workers as higher wages",
+        "Carnegie chose for himself how the money was spent. His critics said that workers should have had a say.",
+      ],
+      [
+        "pay much higher taxes, set by the government",
+        "He praised giving by the wealthy, not a larger role for government.",
+      ],
+    ],
+    why: "He accepted great inequality as the price of progress, and he said that the wealthy should use their fortunes to help the community.",
+    d: "The choice about wages also shares the money, but Carnegie wanted to give it through gifts of his own choosing.",
+    near: 2,
+  },
 ]);

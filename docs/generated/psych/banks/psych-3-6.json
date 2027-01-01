@@ -555,6 +555,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-3-6-b1",
+      "topicId": "psych-3-6",
+      "concept": "ecological-systems",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A child’s mother and teacher meet to plan how to help the child read. Which system does the meeting belong to?",
+      "choices": [
+        "Macrosystem",
+        "Mesosystem",
+        "Microsystem",
+        "Exosystem"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The mesosystem is made of the links between parts of the microsystem.",
+      "choiceExplanations": [
+        "This system is the wider culture, with its laws and beliefs.",
+        "The mesosystem is made of the links between parts of the microsystem.",
+        "The mother and the teacher are each part of it. The link between them is a different system.",
+        "This system holds settings that the child is not part of, such as a parent’s job."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "One person who knows the child is one system. A link between two of them is another.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

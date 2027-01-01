@@ -147,4 +147,30 @@ export const bank = build("9.9", [
     "Breeding in a zoo adds animals, but it does not remove the reason that they were lost.",
     "Why did the species become endangered?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "pressure",
+    1,
+    "medium",
+    "Heavy fishing removes the largest fish of a species each year. After many generations, adults are smaller. What best explains this?",
+    [
+      [
+        "Fishing caused mutations that make fish small.",
+        "Nets do not cause mutations. They affect which fish survive.",
+      ],
+      [
+        "Large fish moved to another ocean.",
+        "The fish were caught. The question describes survival, not migration.",
+      ],
+      [
+        "Each fish chose to grow less to avoid the nets.",
+        "An individual does not choose its traits. The mix of traits in the population changes.",
+      ],
+      ["Smaller fish survived and bred more often.", null],
+    ],
+    "C",
+    "Fishing is a selective pressure: it changes which individuals live long enough to breed.",
+    "Ask who was left to breed.",
+    { bookOnly: true },
+  ),
 ]);

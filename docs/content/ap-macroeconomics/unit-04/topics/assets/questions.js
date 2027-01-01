@@ -127,4 +127,30 @@ export const bank = build("4.1", [
     "More demand raises the price. The payment is fixed, so a higher price means a lower rate of return.",
     "First decide what more buyers do to the price.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "cost",
+    2,
+    "easy",
+    "Bonds pay 3% a year. What is the yearly opportunity cost of keeping $2,000 in cash?",
+    [
+      ["$60", null],
+      [
+        "$0, because cash does not lose money",
+        "You give up the interest that the bonds would have paid.",
+      ],
+      [
+        "$2,000, the amount that is held",
+        "You still have the $2,000. You give up only the interest on it.",
+      ],
+      [
+        "$2,060, the amount that the bonds would be worth",
+        "This adds the cash itself to the interest.",
+      ],
+    ],
+    "B",
+    "The interest that you give up is 0.03 × 2,000 = $60.",
+    "Ask what the next best use of the money would have earned.",
+    { bookOnly: true },
+  ),
 ]);

@@ -236,4 +236,27 @@ export const bank = build("4.3", [
     "If contact alone made things worse, then contact alone is not enough. Superordinate goals are what helped in such studies.",
     "The evidence must test contact without a shared goal.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "helping",
+    1,
+    "easy",
+    "A neighbor once helped Dana move. Now Dana feels that she should help the neighbor move. Which norm explains this?",
+    [
+      [
+        "The social responsibility norm",
+        "This norm is about helping those in need, even if they can never repay us.",
+      ],
+      ["The bystander effect", "This effect makes people less likely to help."],
+      ["The social reciprocity norm", null],
+      [
+        "Altruism",
+        "Altruism is help that expects nothing in return, and it is not a norm about returning favors.",
+      ],
+    ],
+    "A",
+    "The social reciprocity norm says that we should help those who have helped us.",
+    "Look for the favor that came first.",
+    { bookOnly: true },
+  ),
 ]);

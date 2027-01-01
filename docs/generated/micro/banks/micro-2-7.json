@@ -588,6 +588,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "micro-2-7-b1",
+      "topicId": "micro-2-7",
+      "concept": "size",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "A frost reduces the supply of a good whose demand is very elastic. What happens?",
+      "choices": [
+        "The quantity falls a lot, and the price rises a little.",
+        "The price and the quantity both rise a lot.",
+        "The price rises a lot, and the quantity falls a little.",
+        "The price falls a little, and the quantity falls a lot."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Buyers leave quickly when the price rises, so the change falls mostly on the quantity.",
+      "choiceExplanations": [
+        "Buyers leave quickly when the price rises, so the change falls mostly on the quantity.",
+        "A fall in supply lowers the quantity.",
+        "This happens when demand is inelastic.",
+        "When supply falls, the price rises."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Elastic demand: the quantity moves. Inelastic demand: the price moves.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

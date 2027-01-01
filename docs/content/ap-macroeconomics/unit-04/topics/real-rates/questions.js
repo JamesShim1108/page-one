@@ -139,4 +139,30 @@ export const bank = build("4.2", [
     "Year 1: 10 − 9 = 1%. Year 2: 4 − 1 = 3%.",
     "Find the real rate in each year.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "which",
+    4,
+    "medium",
+    "Which interest rate is on the vertical axis of the loanable funds graph, and why?",
+    [
+      [
+        "The nominal rate, because savers hold cash",
+        "The nominal rate belongs on the money market graph.",
+      ],
+      [
+        "The real rate, because the central bank sets it",
+        "The supply and demand for loanable funds set this rate.",
+      ],
+      ["The real rate, because savers and investors care about buying power", null],
+      [
+        "The nominal rate, because it leaves out inflation",
+        "The nominal rate includes expected inflation. The real rate leaves it out.",
+      ],
+    ],
+    "A",
+    "Saving and investing look years ahead, so the return after inflation is what matters.",
+    "Money market: nominal. Loanable funds: real.",
+    { bookOnly: true },
+  ),
 ]);

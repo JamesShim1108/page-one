@@ -149,4 +149,30 @@ export const bank = build("9.5", [
     "The white paper stands for ice, and the black paper stands for open water. Only the color differs.",
     "What is different between the two trays?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "effects",
+    1,
+    "medium",
+    "How does the loss of sea ice harm polar bears most directly?",
+    [
+      [
+        "The water becomes too salty for them to drink safely.",
+        "Melting ice makes seawater less salty, and bears get most of their water from food.",
+      ],
+      [
+        "The sea becomes too deep for light to reach them.",
+        "Light matters to producers such as seagrass.",
+      ],
+      ["They lose the platform from which they hunt seals.", null],
+      [
+        "The soil becomes too dry for their food to grow.",
+        "Polar bears eat seals, not plants.",
+      ],
+    ],
+    "A",
+    "Polar bears hunt and rest on sea ice, so less ice means less food.",
+    "Name the habitat that is lost, and then the species that uses it.",
+    { bookOnly: true },
+  ),
 ]);

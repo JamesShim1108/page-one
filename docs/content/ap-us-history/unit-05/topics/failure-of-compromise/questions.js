@@ -290,4 +290,33 @@ export const bank = topicBank("5.6", [
     d: "The “lawful in all states” choice is plausible because Lincoln names it, but he says it would follow if slavery's advocates succeeded in pushing it forward.",
     stim: excerpts.lincolnOttawa,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "lincoln-douglas-and-john-brown",
+    sub: "1.B",
+    lo: "G",
+    kc: ["KC-5.2.II.B.ii"],
+    q: "What effect did John Brown's raid on Harpers Ferry have on the debate over slavery?",
+    right:
+      "It convinced many white Southerners that the North meant to end slavery by force.",
+    at: 3,
+    wrong: [
+      [
+        "It led both sections to accept popular sovereignty.",
+        "The sections moved further apart after 1859.",
+      ],
+      [
+        "It convinced many white Southerners that slavery should be ended gradually.",
+        "It hardened the defense of slavery.",
+      ],
+      [
+        "It began a rebellion that freed most enslaved people in Virginia.",
+        "The raid failed, and Brown was captured and hanged.",
+      ],
+    ],
+    why: "When many Northerners honored Brown as a martyr, white Southerners saw the North as a threat.",
+    d: "The choice about ending slavery gradually names the same group of people but reverses how they reacted.",
+    near: 1,
+  },
 ]);

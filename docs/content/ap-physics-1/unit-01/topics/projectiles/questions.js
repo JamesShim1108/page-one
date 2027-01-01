@@ -167,4 +167,24 @@ export const bank = build("1.5", [
     "t = √(2h/g), so 4 times the height gives twice the time. The horizontal speed is the same, so the distance doubles.",
     "How does the fall time depend on the height?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "components",
+    2,
+    "medium",
+    "A rope pulls with a force of 100 N at an angle of 30° from the vertical. What is the vertical component? (sin 30° = 0.50 and cos 30° = 0.87)",
+    [
+      [
+        "115 N",
+        "This divides by the cosine. A component cannot be larger than the vector.",
+      ],
+      ["50 N", "This uses the sine, which gives the horizontal component here."],
+      ["87 N", null],
+      ["100 N", "This is the whole force. The vertical component is smaller."],
+    ],
+    "B",
+    "The angle is measured from the vertical, so the vertical side touches it: 100 cos 30° = 87 N.",
+    "Find which side touches the angle. That side takes the cosine.",
+    { bookOnly: true },
+  ),
 ]);

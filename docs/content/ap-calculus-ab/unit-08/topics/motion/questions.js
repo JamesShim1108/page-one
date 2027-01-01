@@ -163,4 +163,30 @@ export const bank = build("8.2", [
     "Position is greatest when the particle turns around from right to left.",
     vgraph,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "speed",
+    2,
+    "easy",
+    "At t = 5, a particle on the x-axis has v(5) = 6 and a(5) = −2. What is the particle doing at t = 5?",
+    [
+      ["Moving to the right and slowing down", null],
+      [
+        "Moving to the left and slowing down",
+        "The velocity gives the direction, and it is positive.",
+      ],
+      [
+        "Moving to the right and speeding up",
+        "The velocity and the acceleration have opposite signs.",
+      ],
+      [
+        "Moving to the left and speeding up",
+        "A negative acceleration does not mean that the particle moves to the left.",
+      ],
+    ],
+    "B",
+    "A positive velocity means motion to the right. The signs of v and a are opposite, so the speed is decreasing.",
+    "Velocity gives the direction. Compare the two signs to find the change in speed.",
+    { bookOnly: true },
+  ),
 ]);

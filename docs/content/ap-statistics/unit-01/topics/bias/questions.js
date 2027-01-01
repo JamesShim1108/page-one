@@ -166,4 +166,55 @@ export const bank = build("1.12", [
     "It gives both sides and uses no words that praise or blame.",
     "Identify words that carry an opinion.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "convenience",
+    2,
+    "medium",
+    "A student wants to estimate how long the students at her school study each week. She asks the first 30 people who leave the library. What is the main problem?",
+    [
+      [
+        "The sample is too small, because a school has many more students.",
+        "A larger sample chosen in the same way would have the same bias.",
+      ],
+      ["Library users were easy to reach, and they may study more than others.", null],
+      [
+        "She used a stratified sample.",
+        "A stratified sample takes random samples from groups. Chance played no part here.",
+      ],
+      [
+        "She should have asked only her friends.",
+        "This would be another convenience sample.",
+      ],
+    ],
+    "A",
+    "Chance did not choose the sample, and the place where she asked favors students who study more.",
+    "Ask who had no chance to be chosen.",
+    { bookOnly: true },
+  ),
+  question(
+    "convenience",
+    2,
+    "easy",
+    "Which of these is a convenience sample?",
+    [
+      [
+        "A computer picks 50 names at random from a list of members.",
+        "This is a simple random sample.",
+      ],
+      [
+        "A researcher picks 5 classes at random and surveys everyone in them.",
+        "This is a cluster sample, and chance chose the classes.",
+      ],
+      [
+        "A researcher takes every 10th name on a list after a random start.",
+        "This is a systematic random sample.",
+      ],
+      ["An interviewer asks the people who stand nearest to her in a mall.", null],
+    ],
+    "A",
+    "A convenience sample takes the people who are easiest to reach. Chance plays no part.",
+    "Look for the method that does not use chance.",
+    { bookOnly: true },
+  ),
 ]);

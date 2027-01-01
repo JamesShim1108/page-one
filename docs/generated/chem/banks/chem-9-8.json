@@ -600,6 +600,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-9-8-b1",
+      "topicId": "chem-9-8",
+      "concept": "kinds",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Which statement is true of both galvanic and electrolytic cells?",
+      "choices": [
+        "The reaction is thermodynamically favored.",
+        "The cell uses electricity from an outside source.",
+        "ΔG° for the reaction is positive.",
+        "Oxidation takes place at the anode."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Oxidation is always at the anode, and reduction is always at the cathode.",
+      "choiceExplanations": [
+        "This is true only of a galvanic cell.",
+        "This is true only of an electrolytic cell.",
+        "This is true only of an electrolytic cell.",
+        "Oxidation is always at the anode, and reduction is always at the cathode."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Only one of the definitions does not change between the two kinds of cells.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

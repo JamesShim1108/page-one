@@ -519,6 +519,66 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-7-b1",
+      "topicId": "calcbc-7-7",
+      "concept": "accumulation",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Which function satisfies dy/dx = e^(−x²) and y(0) = 3?",
+      "choices": [
+        "y = 3 + ∫[0, x] e^(−t²) dt",
+        "y = 3 + ∫[x, 0] e^(−t²) dt",
+        "y = 2 + e^(−x²)",
+        "y = ∫[3, x] e^(−t²) dt"
+      ],
+      "correctAnswer": 0,
+      "explanation": "At x = 0 the integral is 0, so y = 3. By the Fundamental Theorem, the derivative is e^(−x²).",
+      "choiceExplanations": [
+        "At x = 0 the integral is 0, so y = 3. By the Fundamental Theorem, the derivative is e^(−x²).",
+        "The limits are reversed, so the derivative is −e^(−x²).",
+        "This gives y(0) = 3, but its derivative is −2x e^(−x²).",
+        "The 3 is a value of y, so it belongs in front and not at the bottom of the integral."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The starting value goes in front, and the starting x goes at the bottom.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "calcbc-7-7-b2",
+      "topicId": "calcbc-7-7",
+      "concept": "domain",
+      "difficulty": "hard",
+      "skill": "justification",
+      "prompt": "The solution to dy/dx = 1/x with y(−1) = 2 is y = ln|x| + 2. On which interval is it the solution?",
+      "choices": [
+        "x ≤ −1",
+        "x ≠ 0",
+        "x > 0",
+        "x < 0"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The formula is undefined at x = 0, and the starting point is at x = −1, so the solution is the piece with x < 0.",
+      "choiceExplanations": [
+        "The curve continues past the starting point until x = 0.",
+        "A solution is one unbroken curve, and this set has two separate pieces.",
+        "This piece does not contain the starting point, x = −1.",
+        "The formula is undefined at x = 0, and the starting point is at x = −1, so the solution is the piece with x < 0."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Choose the one interval that contains the starting x.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

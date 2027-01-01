@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Connecting representations",
       "skillCode": "2"
+    },
+    {
+      "id": "calcbc-10-15-b1",
+      "topicId": "calcbc-10-15",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "The Maclaurin series for f begins 1 − x²/2 + x⁴/12 − ⋯. What is f⁽⁴⁾(0)?",
+      "choices": [
+        "−1",
+        "2",
+        "1/3",
+        "1/12"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The coefficient of x⁴ equals f⁽⁴⁾(0)/4!, so f⁽⁴⁾(0) = 24 · (1/12) = 2.",
+      "choiceExplanations": [
+        "This is f″(0), from the x² term.",
+        "The coefficient of x⁴ equals f⁽⁴⁾(0)/4!, so f⁽⁴⁾(0) = 24 · (1/12) = 2.",
+        "This multiplies the coefficient by 4 and not by 4!.",
+        "This is the coefficient. Multiply it by 4! to get the derivative."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The derivative is the coefficient times n!.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -153,4 +153,21 @@ export const bank = build("3.2", [
     "The fixed cost is (15 − 11) × 20 = $80, and 80 ÷ 40 = $2.",
     "Find the total fixed cost first. It is the same at 40 units.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "shift",
+    3,
+    "medium",
+    "The wage of every worker at a firm rises. Labor is the firm’s only variable input. Which of its cost curves shift up?",
+    [
+      ["Only MC", "AVC and ATC also include the wages."],
+      ["MC, AVC, and ATC", null],
+      ["MC, AVC, ATC, and AFC", "Wages are not a fixed cost, so AFC stays where it was."],
+      ["Only ATC and AFC", "This is the effect of a higher fixed cost, such as rent."],
+    ],
+    "C",
+    "Wages are a variable cost, so they change marginal cost and every average that includes variable cost.",
+    "Ask whether the cost that changed is fixed or variable.",
+    { bookOnly: true },
+  ),
 ]);

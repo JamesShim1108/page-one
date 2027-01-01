@@ -299,4 +299,32 @@ export const bank = topicBank("1.2", [
     d: "The horse transformed some Native societies, but it arrived after contact and did not cause Southwest farming.",
     stim: excerpts.originalNativeSocieties,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "mobile-west",
+    sub: "1.B",
+    lo: "B",
+    kc: ["KC-1.1.I.B"],
+    q: "Before horses arrived with Europeans, how did many peoples of the western Great Plains take bison?",
+    right: "They followed the herds on foot and used fire and drives.",
+    at: 2,
+    wrong: [
+      [
+        "They followed the herds on horses that they had tamed earlier.",
+        "Horses reached the Plains only after Europeans brought them to the Americas.",
+      ],
+      [
+        "They raised bison in pens next to their cornfields.",
+        "Bison were hunted, not kept as farm animals.",
+      ],
+      [
+        "They traded maize from the Southwest for all of their meat.",
+        "Trade took place, but hunters took bison themselves.",
+      ],
+    ],
+    why: "Hunters moved with the herds and worked together to drive bison, without horses.",
+    d: "The choice about horses describes the Plains after European contact. The question asks about the time before it.",
+    near: 0,
+  },
 ]);

@@ -478,6 +478,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-2-5-b1",
+      "topicId": "macro-2-5",
+      "concept": "deflation",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Who gains when deflation is unexpected?",
+      "choices": [
+        "A student who owes money on a fixed-rate loan",
+        "A bank that made loans at a fixed rate",
+        "A firm that borrowed to build a factory",
+        "A government with a large debt at a fixed rate"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Lenders are repaid in dollars that buy more than they expected.",
+      "choiceExplanations": [
+        "The student repays in dollars that are worth more, so this hurts.",
+        "Lenders are repaid in dollars that buy more than they expected.",
+        "Its debt becomes harder to repay as its own prices fall.",
+        "The real value of its debt rises."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Deflation reverses the effects of inflation on borrowers and lenders.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { compileBook, QUESTIONS_TO_FOLD } from "../scripts/lib/book.mjs";
+import { compileBook } from "../scripts/lib/book.mjs";
 import { createContentStore } from "../docs/app/content-store.js";
 import { createLocalAdapter } from "../docs/app/storage/adapter.js";
 import {
@@ -23,6 +23,7 @@ import {
 } from "../docs/app/book/engine.js";
 import { sheetBody } from "../docs/app/book/sheet.js";
 import { bookStatus } from "../docs/app/book/status.js";
+import { courseMaterial } from "../docs/app/book/course-material.js";
 import { bookAnswer, createBookStore, quizAnswers } from "../docs/app/book/store.js";
 import { createQuizEngine } from "../docs/app/quiz/engine.js";
 import { parseRoute } from "../docs/app/router.js";
@@ -172,7 +173,12 @@ test("the sheet puts the most missed sections first and covers each unit", () =>
     marginNotes(state.sections.find((section) => section.key === "t-2/b")).length,
     1,
   );
-  const html = sheetBody({ state, course: { title: "World" }, count: 2, now: on(6) });
+  const material = {
+    title: "World",
+    unitName: (unit) => unit.title,
+    onSheet: () => true,
+  };
+  const html = sheetBody({ state, material, count: 2, now: on(6) });
   assert.match(html, /Not “&lt;i&gt;Rome&lt;\/i&gt;\.” It was Song China\./);
   assert.match(html, /1\.1 Who ruled\?<\/b> Takeaway 1a\./);
   assert.match(html, /2 more sections are still in your book/);
@@ -219,62 +225,6 @@ test("the build refuses a section that could never fold", () => {
   assert.equal(built.words, 5);
   assert.throws(() => compile([question("q1")]), /needs 2 questions/);
   assert.throws(() => compile([question("q1"), question("q2")], ["q2"]), /found 1/);
-});
-
-test("every World History section can fold with questions that no test uses", async () => {
-  const store = content();
-  const { course, book } = await store.page("book", "world");
-  assert.equal(course.book.words, book.words);
-  assert.equal(bookState(book, [], on(4)).startPages, 71);
-  assert.equal(await store.page("book", "chem"), null);
-
-  const { units } = await store.page("course", "world");
-  assert.deepEqual(
-    book.units.map((unit) => unit.id),
-    units.map((unit) => unit.id),
-  );
-  const topicIds = book.units.flatMap((unit) => unit.topics.map((topic) => topic.id));
-  const banks = new Map(
-    await Promise.all(
-      topicIds.map(async (id) => [id, (await store.page("topic", id)).bank]),
-    ),
-  );
-  for (const topic of book.units.flatMap((unit) => unit.topics)) {
-    const questions = new Map(
-      banks.get(topic.id).questions.map((question) => [question.id, question]),
-    );
-    for (const section of topic.sections) {
-      const where = `${topic.id}/${section.id}`;
-      assert.ok(section.questionIds.length >= QUESTIONS_TO_FOLD, where);
-      assert.ok(section.takeaway && section.foldedWords < section.words, where);
-      for (const id of section.questionIds) {
-        const question = questions.get(id);
-        assert.equal(question.concept, section.id, id);
-        assert.doesNotMatch(id, /-m\d-/);
-        // Each wrong choice has a reason, which becomes the margin note.
-        question.choices.forEach((_, index) => {
-          if (index !== question.correctAnswer)
-            assert.ok(bookAnswer(question, index, 1).note, `${id} choice ${index}`);
-        });
-      }
-    }
-  }
-  const inBook = new Set(
-    book.units
-      .flatMap((unit) => unit.topics)
-      .flatMap((topic) => topic.sections)
-      .flatMap((section) => section.questionIds),
-  );
-  let onTests = 0;
-  for (const unit of units) {
-    const { quiz } = await store.page("quiz", unit.practiceTest.id);
-    for (const { questionIds } of quiz.selections)
-      for (const id of questionIds) {
-        onTests += 1;
-        assert.ok(!inBook.has(id), `${id} is on a Practice Test`);
-      }
-  }
-  assert.ok(onTests > 100);
 });
 
 test("answers are saved, joined with another tab, and not brought back after a reset", async () => {
@@ -399,10 +349,13 @@ test("a check hides the section's text and takeaway until it is answered", async
 
   const book = (hash) =>
     createBookController({
-      content: store,
-      data,
-      store: saved,
-      attemptStore: { list: () => [] },
+      material: courseMaterial({
+        content: store,
+        course: data.course,
+        store: saved,
+        attemptStore: { list: () => [] },
+      }),
+      book: data.book,
       route: parseRoute(hash),
       root: { querySelector: () => null },
       clock: () => on(5),

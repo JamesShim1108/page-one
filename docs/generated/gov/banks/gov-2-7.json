@@ -532,6 +532,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-2-7-b1",
+      "topicId": "gov-2-7",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A president speaks on national television every night for a month, but a bill still fails in Congress. Which explanation fits best?",
+      "choices": [
+        "Reaching an audience does not guarantee that it is persuaded.",
+        "Congress must pass any bill that a president supports in public.",
+        "Presidents are not allowed to speak in public about bills.",
+        "Television reaches too few people to affect politics."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The bully pulpit depends on the president’s popularity and on whether listeners change their minds.",
+      "choiceExplanations": [
+        "The bully pulpit depends on the president’s popularity and on whether listeners change their minds.",
+        "Congress is free to vote against the president.",
+        "Presidents often use the bully pulpit to support bills.",
+        "Television can reach a large audience. Reaching people is only the first step."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate being heard from being believed.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -151,4 +151,46 @@ export const bank = build("3.4", [
     "Energy: v² = 2(10)(0.45) = 9 m²/s². Then F_T − 20 = 2(9)/1.0 = 18, so F_T = 38 N.",
     "Use energy to find v², and then use the second law for a circle.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "friction",
+    2,
+    "medium",
+    "A 3 kg block slides from rest down a rough ramp that is 2 m high. Friction turns 15 J into thermal energy. What is the kinetic energy of the block at the bottom? (g = 10 m/s²)",
+    [
+      ["15 J", "This is the energy that friction removes, not what is left."],
+      ["60 J", "This is the potential energy at the top. It leaves out friction."],
+      ["75 J", "This adds the 15 J. Friction takes energy away from the motion."],
+      ["45 J", null],
+    ],
+    "B",
+    "The block starts with mgh = 3(10)(2) = 60 J, and 60 − 15 = 45 J.",
+    "Start with the potential energy, and subtract what friction takes.",
+    { bookOnly: true },
+  ),
+  question(
+    "charts",
+    1,
+    "medium",
+    "A ball is dropped from rest with 50 J of gravitational potential energy, measured from the floor. Air resistance is negligible. What does an energy bar chart show when the ball is halfway down?",
+    [
+      [
+        "0 J of kinetic and 25 J of potential energy",
+        "The missing 25 J has become kinetic energy.",
+      ],
+      ["25 J of kinetic and 25 J of potential energy", null],
+      [
+        "50 J of kinetic and 0 J of potential energy",
+        "This is the chart just before the ball reaches the floor.",
+      ],
+      [
+        "25 J of kinetic and 50 J of potential energy",
+        "The total would rise to 75 J, but no work is done from outside.",
+      ],
+    ],
+    "C",
+    "Half of the height is left, so half of the potential energy is left. The total stays at 50 J.",
+    "Check that the bars add up to the same total.",
+    { bookOnly: true },
+  ),
 ]);

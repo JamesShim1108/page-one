@@ -1,12 +1,15 @@
 // What a student has practiced, kept in this browser only. The rules are plain
 // functions over one plain object, so tests run without a browser; the store at
-// the bottom is the only part that touches localStorage.
+// the bottom is the only part that touches localStorage. It also keeps every answer
+// for the books that get shorter (see answer-list.js).
 //
 // Why it works this way (see handbook/test-prep.md for sources):
 //   - Retrieval: progress comes only from answering, never from reading.
 //   - Spacing: each correct answer pushes the next review further away; a miss
 //     brings it back soon.
 //   - Honest confidence: a correct guess does not count as knowing it.
+
+import { createAnswerList, itemAnswer } from "./answer-list.js";
 
 export const PROGRESS_KEY = "page-one:test-prep:progress";
 export const PROGRESS_VERSION = 1;
@@ -266,6 +269,7 @@ export function createProgressStore({
   };
   let value = load();
   let saved = true;
+  const list = createAnswerList({ storage });
   function save(next) {
     value = next;
     try {
@@ -285,9 +289,24 @@ export function createProgressStore({
       return saved;
     },
     now,
+    // For the books: every answer, and whether the last one reached this browser.
+    get answers() {
+      return list.read(value.items);
+    },
+    get answersSaved() {
+      return saved && list.saved;
+    },
+    addAnswer: (line) => list.add(line, value.items),
     reload: () => (value = load()),
-    record: (item, result) =>
-      save(recordAnswer(value, item, { ...result, now: result.now ?? now() })),
+    // `response` is what the student answered. A generated question never comes back, and a
+    // correct guess proves nothing, so neither one goes in the list.
+    record(item, result) {
+      const at = result.now ?? now();
+      const { correct, guessed, response } = result;
+      if (!item.generated && !(correct && guessed))
+        list.add(itemAnswer(item, { correct, response, at }), value.items);
+      return save(recordAnswer(value, item, { ...result, now: at }));
+    },
     explainMiss: (itemId, why) => save(setMissReason(value, itemId, why)),
     setTestDate: (testDate) => save(readProgress({ ...value, testDate })),
     clear: () => save(emptyProgress()),

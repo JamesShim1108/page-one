@@ -136,4 +136,27 @@ export const bank = build("6.6", [
     "Al is limiting: 1.00 mol of Al is half of the 2 mol in the equation, and 852 ÷ 2 = 426 kJ.",
     "Which reactant is depleted first?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "source",
+    4,
+    "medium",
+    "In which equation does the reaction release heat to the surroundings?",
+    [
+      ["CH₄ + 2 O₂ → CO₂ + 2 H₂O + 890 kJ", null],
+      ["H₂O(s) + 6 kJ → H₂O(l)", "Melting takes in energy."],
+      [
+        "CaCO₃ + 178 kJ → CaO + CO₂",
+        "This reaction needs energy as if it were a reactant.",
+      ],
+      [
+        "N₂ + O₂ + 181 kJ → 2 NO",
+        "Energy on the left means that the reaction absorbs it.",
+      ],
+    ],
+    "D",
+    "Energy written on the right is a product of the reaction, so the reaction is exothermic.",
+    "Ask on which side the energy is written.",
+    { bookOnly: true },
+  ),
 ]);

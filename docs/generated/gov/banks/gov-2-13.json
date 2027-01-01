@@ -528,6 +528,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "gov-2-13-b1",
+      "topicId": "gov-2-13",
+      "concept": "agencies",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A company that sells stock gives investors false information. Which agency is most likely to act?",
+      "choices": [
+        "The Department of Housing and Urban Development (HUD)",
+        "The Federal Election Commission (FEC)",
+        "The Securities and Exchange Commission (SEC)",
+        "The Environmental Protection Agency (EPA)"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The SEC makes and enforces rules for stocks and for the companies that sell them.",
+      "choiceExplanations": [
+        "This department deals with housing and cities.",
+        "This agency deals with campaign money.",
+        "The SEC makes and enforces rules for stocks and for the companies that sell them.",
+        "This agency deals with air, water, and waste."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Match the subject of the case to the agency.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

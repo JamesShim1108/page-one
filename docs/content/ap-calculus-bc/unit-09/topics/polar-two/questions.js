@@ -133,4 +133,55 @@ export const bank = build("9.9", [
     "They meet where cos θ = 1/2, at ±π/3. (1/2) ∫ (8cos² θ − 2cos θ − 1) dθ = (1/2)[3θ + 2sin 2θ − 2sin θ] from −π/3 to π/3 = π.",
     "Set them equal, square each, and use cos² θ = (1 + cos 2θ)/2.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "both",
+    2,
+    "medium",
+    "You want the area inside both of two polar curves. At each angle θ, which radius belongs in the integral?",
+    [
+      ["The smaller of the two radii", null],
+      [
+        "The average of the two radii",
+        "The region ends at one of the curves, not halfway between them.",
+      ],
+      [
+        "The larger of the two radii",
+        "This gives the area inside at least one of the curves.",
+      ],
+      [
+        "The difference between the two radii",
+        "Subtracting is for a region inside one curve and outside the other.",
+      ],
+    ],
+    "C",
+    "As you move out from the pole, the region ends at the first curve that you reach.",
+    "A point inside both curves cannot be past the nearer one.",
+    { bookOnly: true },
+  ),
+  question(
+    "choose",
+    2,
+    "medium",
+    "For which region do you subtract one polar area from another over the same angles?",
+    [
+      [
+        "Inside r = 1 + sin θ, with no other curve",
+        "One integral over a full turn gives this area.",
+      ],
+      [
+        "Inside both r = 3sin θ and r = 1 + sin θ",
+        "Here you add pieces, using the nearer curve in each.",
+      ],
+      ["Inside r = 3sin θ and outside r = 1 + sin θ", null],
+      [
+        "Inside one petal of r = cos 3θ",
+        "This region has only one curve, so there is nothing to subtract.",
+      ],
+    ],
+    "B",
+    "“Inside one and outside the other” means the outer area minus the inner area, between the angles where the curves meet.",
+    "Listen for “and outside.” It tells you to subtract.",
+    { bookOnly: true },
+  ),
 ]);

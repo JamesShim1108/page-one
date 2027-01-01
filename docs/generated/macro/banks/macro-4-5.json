@@ -632,6 +632,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-4-5-b1",
+      "topicId": "macro-4-5",
+      "concept": "balance",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The nominal interest rate is below its equilibrium. What happens next?",
+      "choices": [
+        "Nothing happens until the central bank acts.",
+        "People buy bonds, bond prices rise, and the rate falls further.",
+        "People sell bonds, bond prices fall, and the rate rises.",
+        "People sell bonds, bond prices rise, and the rate falls."
+      ],
+      "correctAnswer": 2,
+      "explanation": "People want more money than there is, so they sell bonds to get it.",
+      "choiceExplanations": [
+        "The market moves by itself as people trade money for bonds.",
+        "This happens when the rate is above equilibrium.",
+        "People want more money than there is, so they sell bonds to get it.",
+        "When more people sell bonds, bond prices fall, and the rate moves the other way."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Bond prices and interest rates move in opposite directions.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

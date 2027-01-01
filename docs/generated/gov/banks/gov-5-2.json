@@ -592,6 +592,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-5-2-b1",
+      "topicId": "gov-5-2",
+      "concept": "vote-choice",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A voter usually supports one party but chooses the other party’s candidate for governor because of her record as a mayor. Which factor decided this vote?",
+      "choices": [
+        "Candidate characteristics",
+        "Demographic characteristics",
+        "Voter turnout",
+        "Party identification"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The voter trusted this candidate’s experience more than the party label.",
+      "choiceExplanations": [
+        "The voter trusted this candidate’s experience more than the party label.",
+        "The story does not mention the voter’s age, religion, race, or gender.",
+        "Turnout is whether people vote, not whom they choose.",
+        "The voter went against the usual party."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what the voter named as the reason.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

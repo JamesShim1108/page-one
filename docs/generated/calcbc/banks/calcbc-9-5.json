@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Communication and notation",
       "skillCode": "4"
+    },
+    {
+      "id": "calcbc-9-5-b1",
+      "topicId": "calcbc-9-5",
+      "concept": "twice",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "A particle has acceleration a(t) = ⟨2, 6t⟩, v(0) = ⟨1, 0⟩, and r(0) = ⟨0, 4⟩. What is r(1)?",
+      "choices": [
+        "⟨2, 1⟩",
+        "⟨1, 5⟩",
+        "⟨2, 5⟩",
+        "⟨3, 3⟩"
+      ],
+      "correctAnswer": 2,
+      "explanation": "v(t) = ⟨1 + 2t, 3t²⟩ and r(t) = ⟨t + t², 4 + t³⟩, so r(1) = ⟨2, 5⟩.",
+      "choiceExplanations": [
+        "This leaves out the starting height of 4.",
+        "This leaves out the starting velocity of 1 in the x-direction.",
+        "v(t) = ⟨1 + 2t, 3t²⟩ and r(t) = ⟨t + t², 4 + t³⟩, so r(1) = ⟨2, 5⟩.",
+        "This is the velocity v(1)."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Integrate twice, and use one starting value each time.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

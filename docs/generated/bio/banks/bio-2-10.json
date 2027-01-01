@@ -528,6 +528,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-2-10-b1",
+      "topicId": "bio-2-10",
+      "concept": "prokaryotes",
+      "difficulty": "medium",
+      "skill": "concept-explanation",
+      "prompt": "Where is the DNA of a bacterium found?",
+      "choices": [
+        "In the nucleoid, a region with no membrane",
+        "Inside the ribosomes, where proteins are made",
+        "In the nucleus, inside a double membrane",
+        "In the mitochondria, along with its enzymes"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Prokaryotic DNA is gathered in an area called the nucleoid, which is not enclosed by a membrane.",
+      "choiceExplanations": [
+        "Prokaryotic DNA is gathered in an area called the nucleoid, which is not enclosed by a membrane.",
+        "Ribosomes read RNA. They do not hold the DNA.",
+        "Bacteria have no nucleus.",
+        "Bacteria do not have mitochondria."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Prokaryotes have regions, but usually no organelles with membranes.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept explanation",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

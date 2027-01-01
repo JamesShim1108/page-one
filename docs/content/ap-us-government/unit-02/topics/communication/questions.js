@@ -185,4 +185,30 @@ export const bank = build("2.7", [
     "It compares the two branches directly on how much attention they get.",
     "The claim is a comparison, so the evidence should be one as well.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "limits",
+    1,
+    "medium",
+    "A president speaks on national television every night for a month, but a bill still fails in Congress. Which explanation fits best?",
+    [
+      ["Reaching an audience does not guarantee that it is persuaded.", null],
+      [
+        "Congress must pass any bill that a president supports in public.",
+        "Congress is free to vote against the president.",
+      ],
+      [
+        "Presidents are not allowed to speak in public about bills.",
+        "Presidents often use the bully pulpit to support bills.",
+      ],
+      [
+        "Television reaches too few people to affect politics.",
+        "Television can reach a large audience. Reaching people is only the first step.",
+      ],
+    ],
+    "C",
+    "The bully pulpit depends on the president’s popularity and on whether listeners change their minds.",
+    "Separate being heard from being believed.",
+    { bookOnly: true },
+  ),
 ]);

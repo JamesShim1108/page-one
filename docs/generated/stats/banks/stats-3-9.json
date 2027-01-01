@@ -516,6 +516,36 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-3-9-b1",
+      "topicId": "stats-3-9",
+      "concept": "probability",
+      "difficulty": "hard",
+      "skill": "analyze-data",
+      "prompt": "The sampling distribution of p̂₁ − p̂₂ is approximately normal, with a mean of 0.06 and a standard deviation of 0.04. About how often is p̂₁ − p̂₂ less than 0?",
+      "choices": [
+        "About 50% of the time",
+        "About 93% of the time",
+        "Never, because p₁ is greater than p₂",
+        "About 7% of the time"
+      ],
+      "correctAnswer": 3,
+      "explanation": "z = (0 − 0.06)/0.04 = −1.5, and about 0.067 of a normal distribution is below −1.5.",
+      "choiceExplanations": [
+        "This would be true if the mean difference were 0.",
+        "This is how often the difference is greater than 0.",
+        "The parameters have that order, but samples vary and can reverse it.",
+        "z = (0 − 0.06)/0.04 = −1.5, and about 0.067 of a normal distribution is below −1.5."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Find the z-score of 0, and then decide which side you need.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

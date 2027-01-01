@@ -235,4 +235,32 @@ export const bank = topicBank("7.12", [
     "The “Dawes Act” choice is plausible because it also shows unfair treatment of a group, but it did not turn on wartime need.",
     { ...T, r: "comparison", kc: ["KC-7.3.III.C.i"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "incarceration",
+    sub: "1.A",
+    lo: "L",
+    kc: ["KC-7.3.III.C.i"],
+    q: "What did the Supreme Court decide in Korematsu v. United States (1944)?",
+    right: "It upheld the order that removed Japanese Americans from the West Coast.",
+    at: 0,
+    wrong: [
+      [
+        "It ruled that only people who were not citizens could be removed.",
+        "About two-thirds of those removed were citizens.",
+      ],
+      [
+        "It ordered the government to pay each survivor $20,000.",
+        "Congress did this in 1988.",
+      ],
+      [
+        "It struck down the order that removed Japanese Americans from the West Coast.",
+        "Justice Murphy wanted this result, but he was one of three who dissented.",
+      ],
+    ],
+    why: "The Court upheld the order by six votes to three.",
+    d: "The choice that the order was struck down describes the view of the three justices who dissented.",
+    near: 3,
+  },
 ]);

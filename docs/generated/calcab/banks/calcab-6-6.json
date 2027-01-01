@@ -476,6 +476,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-6-b1",
+      "topicId": "calcab-6-6",
+      "concept": "symmetry",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "Let f be a continuous odd function with ∫[0, 4] f(x) dx = 9. What is ∫[−4, 4] f(x) dx?",
+      "choices": [
+        "18",
+        "0",
+        "9",
+        "−9"
+      ],
+      "correctAnswer": 1,
+      "explanation": "An odd function has opposite signed areas on the two sides of 0, so −9 and 9 cancel.",
+      "choiceExplanations": [
+        "This doubles the integral, which is correct only for an even function.",
+        "An odd function has opposite signed areas on the two sides of 0, so −9 and 9 cancel.",
+        "This leaves out the interval from −4 to 0.",
+        "This is the integral from −4 to 0 alone."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Even functions double. Odd functions cancel.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -471,6 +471,66 @@
       ],
       "skillLabel": "Literary argument",
       "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-b1",
+      "topicId": "lit-3-5",
+      "concept": "prepare",
+      "difficulty": "easy",
+      "skill": "literary-argument",
+      "prompt": "Why should a student prepare three or four long works for the literary argument essay instead of forty?",
+      "choices": [
+        "Essays on other works lose points.",
+        "A few works that the student knows well will fit almost any prompt.",
+        "Notes on four works may be taken into the exam.",
+        "The prompt names the four works that students must use."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The essay needs specific evidence from memory, and that comes from knowing a work well.",
+      "choiceExplanations": [
+        "The score depends on the argument and the evidence, not on the title.",
+        "The essay needs specific evidence from memory, and that comes from knowing a work well.",
+        "No notes are allowed in the exam.",
+        "The prompt may suggest titles, but students may choose another work of literary merit."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what the essay needs: many titles or close knowledge of one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
+    },
+    {
+      "id": "lit-3-5-b2",
+      "topicId": "lit-3-5",
+      "concept": "prepare",
+      "difficulty": "medium",
+      "skill": "literary-argument",
+      "prompt": "A student keeps one page of notes for each long work. Which note will help most in the literary argument essay?",
+      "choices": [
+        "A scene that you can describe closely, and the conflict that it shows",
+        "A critic’s opinion, copied word for word",
+        "The year of publication and the number of chapters",
+        "The name of every character, in order of appearance"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The essay needs specific evidence that is tied to an idea. A scene with its conflict gives both.",
+      "choiceExplanations": [
+        "The essay needs specific evidence that is tied to an idea. A scene with its conflict gives both.",
+        "The essay asks for your own interpretation, supported by the text.",
+        "These facts do not support an argument about meaning.",
+        "A list of names gives no evidence about what characters want or do."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Choose the note that could become a body paragraph.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Literary argument",
+      "skillCode": "7"
     }
   ],
   "quizzes": [

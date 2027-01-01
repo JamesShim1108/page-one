@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-3-2-b1",
+      "topicId": "macro-3-2",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "A $20 billion tax cut raises total spending by less than the multiplier formula predicts. Which explanation is best?",
+      "choices": [
+        "People spent some of the money on imports.",
+        "Taxes are counted as part of GDP.",
+        "The multiplier works only for government purchases.",
+        "Tax cuts do not change consumption."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Money spent on imports leaves the country, so it does not create more income at home.",
+      "choiceExplanations": [
+        "Money spent on imports leaves the country, so it does not create more income at home.",
+        "Taxes are transfers to the government. They are not spending on output.",
+        "There is a tax multiplier too. It is smaller, but it is not zero.",
+        "Tax cuts raise disposable income, and consumption rises with it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The formula gives the largest possible effect. Look for a leak.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

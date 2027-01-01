@@ -146,4 +146,30 @@ export const bank = build("2.7", [
     "Turgor pressure makes each cell firm, and many firm cells hold up the stem.",
     "Follow the water, and then ask what it pushes against.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "regulation",
+    6,
+    "medium",
+    "A houseplant that has not been watered droops. After it is watered, it stands up again. What explains this?",
+    [
+      [
+        "The contractile vacuoles pump water out of the cells.",
+        "These are found in some freshwater protists, and pumping water out would not firm the plant.",
+      ],
+      ["Water enters the cells and restores turgor pressure.", null],
+      [
+        "The cells make new walls each time the plant is watered.",
+        "The change is in the pressure, not in the number of walls.",
+      ],
+      [
+        "Water dissolves the cell walls, so the stem can bend.",
+        "The cell walls stay whole. Water pushes against them.",
+      ],
+    ],
+    "D",
+    "Water fills the central vacuoles, and the cells push against their walls, which makes the plant firm.",
+    "Ask what pushes against the cell wall.",
+    { bookOnly: true },
+  ),
 ]);

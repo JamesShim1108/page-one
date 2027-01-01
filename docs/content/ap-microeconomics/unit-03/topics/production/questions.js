@@ -152,4 +152,30 @@ export const bank = build("3.1", [
     "Total product goes from 5 × 30 = 150 to 6 × 28 = 168, and 168 − 150 = 18.",
     "Turn both averages into totals.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "run",
+    1,
+    "medium",
+    "A bakery can hire more workers this week, but it needs a year to build a second kitchen. Which statement is true?",
+    [
+      [
+        "The long run begins after one year for every firm.",
+        "The length of the long run depends on the firm.",
+      ],
+      [
+        "This week is the long run, because labor can change.",
+        "In the long run, every input can change. The kitchen cannot change yet.",
+      ],
+      [
+        "This week is the short run, and labor is a fixed input.",
+        "Labor can change this week, so it is variable.",
+      ],
+      ["This week is the short run, and labor is a variable input.", null],
+    ],
+    "B",
+    "The kitchen is fixed, so the bakery is in the short run. Labor can change, so it is a variable input.",
+    "Look for at least one input that cannot change.",
+    { bookOnly: true },
+  ),
 ]);

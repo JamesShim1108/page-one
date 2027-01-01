@@ -133,4 +133,46 @@ export const bank = build("4.6", [
     "Tall brothers tend to have tall sisters. The samples are not independent, so work with the 30 differences.",
     "If you know a brother’s height, do you know something about his sister’s?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "center",
+    3,
+    "easy",
+    "Population 1 has a mean of 50, and population 2 has a mean of 58. What is the mean of the sampling distribution of x̄₁ − x̄₂?",
+    [
+      ["108", "This adds the means. The statistic is a difference."],
+      ["8", "This subtracts in the other order."],
+      ["−8", null],
+      ["0", "The center is 0 only if the two population means are equal."],
+    ],
+    "B",
+    "The mean of x̄₁ − x̄₂ is μ₁ − μ₂ = 50 − 58 = −8.",
+    "Keep the order that the question gives.",
+    { bookOnly: true },
+  ),
+  question(
+    "shape",
+    3,
+    "medium",
+    "Two populations are strongly skewed, and random samples of 100 and 12 are taken. Is the sampling distribution of x̄₁ − x̄₂ approximately normal?",
+    [
+      ["Not necessarily, because the second sample is small", null],
+      [
+        "No, because a difference between means is never normal",
+        "It is approximately normal when both samples are large enough.",
+      ],
+      [
+        "Yes, because the two samples have 112 values in all",
+        "Each sample is checked by itself. The sizes are not added.",
+      ],
+      [
+        "Yes, because the first sample is large",
+        "One large sample does not make up for a small one.",
+      ],
+    ],
+    "C",
+    "With skewed populations, both samples need at least 30 values. The second has only 12.",
+    "Check each sample by itself.",
+    { bookOnly: true },
+  ),
 ]);

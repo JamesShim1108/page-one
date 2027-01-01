@@ -173,4 +173,27 @@ export const bank = build("2.13", [
     "The more exact a law is, the less there is for an agency to decide.",
     "Discretion lives in the blanks. How can Congress fill them?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "agencies",
+    1,
+    "easy",
+    "A company that sells stock gives investors false information. Which agency is most likely to act?",
+    [
+      [
+        "The Department of Housing and Urban Development (HUD)",
+        "This department deals with housing and cities.",
+      ],
+      ["The Federal Election Commission (FEC)", "This agency deals with campaign money."],
+      ["The Securities and Exchange Commission (SEC)", null],
+      [
+        "The Environmental Protection Agency (EPA)",
+        "This agency deals with air, water, and waste.",
+      ],
+    ],
+    "B",
+    "The SEC makes and enforces rules for stocks and for the companies that sell them.",
+    "Match the subject of the case to the agency.",
+    { bookOnly: true },
+  ),
 ]);

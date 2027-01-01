@@ -622,6 +622,66 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-1-6-b1",
+      "topicId": "micro-1-6",
+      "concept": "sunk",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "You paid $60 for a yearly pool pass. On a cold day, should the $60 affect your decision to go?",
+      "choices": [
+        "Yes, because staying at home wastes the $60",
+        "Yes, because each visit lowers the cost per visit",
+        "No, because it is gone whether you go or not",
+        "No, because $60 is too small to matter"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The $60 is a sunk cost. Compare only the benefits and costs of going today.",
+      "choiceExplanations": [
+        "The $60 cannot be recovered by going.",
+        "The cost per visit falls, but the total that you paid stays the same.",
+        "The $60 is a sunk cost. Compare only the benefits and costs of going today.",
+        "The size is not the reason. A sunk cost of any size should be ignored."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether the cost changes with the choice.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-1-6-b2",
+      "topicId": "micro-1-6",
+      "concept": "total",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "A person’s total utility from the first five tacos is 12, 21, 27, 30, and 30. What is the marginal utility of the third taco?",
+      "choices": [
+        "6",
+        "27",
+        "9",
+        "3"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Marginal utility is the change in total utility: 27 − 21 = 6.",
+      "choiceExplanations": [
+        "Marginal utility is the change in total utility: 27 − 21 = 6.",
+        "This is the total utility of three tacos.",
+        "This is the marginal utility of the second taco.",
+        "This is the marginal utility of the fourth taco."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Subtract the total before the unit from the total after it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

@@ -148,4 +148,33 @@ export const bank = topicBank("7.8", [
     "The “federal” choice is plausible because many of them distrusted Washington, but they turned to it to win these laws.",
     { r: "comparison", lo: "I", kc: ["KC-7.2.I.D"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "quotas-1924",
+    sub: "1.B",
+    lo: "G",
+    kc: ["KC-7.2.II.A.ii"],
+    q: "Why did Congress base the quotas of 1924 on the census of 1890 and not on the census of 1910?",
+    right:
+      "In 1890, few people from southern and eastern Europe lived in the United States.",
+    at: 1,
+    wrong: [
+      [
+        "In 1890, few people from northern and western Europe lived in the United States.",
+        "Most earlier immigrants came from there, so their quotas stayed large.",
+      ],
+      [
+        "The census of 1910 had been destroyed in a fire.",
+        "The law of 1921 had used the census of 1910.",
+      ],
+      [
+        "The census of 1890 was the first to count immigrants from Mexico.",
+        "The law set no quotas for the Western Hemisphere.",
+      ],
+    ],
+    why: "An older census gave small quotas to Italy, Poland, and Russia, without naming them in the law.",
+    d: "The choice about northern and western Europe reverses the regions. Immigrants from there were the ones that the law favored.",
+    near: 0,
+  },
 ]);

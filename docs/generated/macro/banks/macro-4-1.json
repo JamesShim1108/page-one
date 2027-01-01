@@ -478,6 +478,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-4-1-b1",
+      "topicId": "macro-4-1",
+      "concept": "cost",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "prompt": "Bonds pay 3% a year. What is the yearly opportunity cost of keeping $2,000 in cash?",
+      "choices": [
+        "$60",
+        "$0, because cash does not lose money",
+        "$2,000, the amount that is held",
+        "$2,060, the amount that the bonds would be worth"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The interest that you give up is 0.03 × 2,000 = $60.",
+      "choiceExplanations": [
+        "The interest that you give up is 0.03 × 2,000 = $60.",
+        "You give up the interest that the bonds would have paid.",
+        "You still have the $2,000. You give up only the interest on it.",
+        "This adds the cash itself to the interest."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what the next best use of the money would have earned.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

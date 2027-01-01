@@ -141,4 +141,27 @@ export const bank = build("8.10", [
     "Reuse avoids nearly all of the cups. Washing them takes some water and energy, but less than making 800 new cups each day.",
     "Which plan comes first in the order of reduce, reuse, recycle?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "landfill",
+    7,
+    "easy",
+    "What can a city do with a landfill after it is full and covered with soil?",
+    [
+      ["Dig it out and refill it each year", "A closed landfill stays covered."],
+      ["Plant it and use it as a park", null],
+      [
+        "Grow vegetables on it for schools",
+        "Roots could take up harmful substances from the trash.",
+      ],
+      [
+        "Drill it for drinking water",
+        "Water that has passed through trash can be polluted.",
+      ],
+    ],
+    "C",
+    "Some closed landfills have been covered, planted, and opened as parks.",
+    "Think of a use that does not touch the trash.",
+    { bookOnly: true },
+  ),
 ]);

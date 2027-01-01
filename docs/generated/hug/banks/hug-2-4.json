@@ -588,6 +588,36 @@
       ],
       "skillLabel": "Data analysis",
       "skillCode": "3"
+    },
+    {
+      "id": "hug-2-4-b1",
+      "topicId": "hug-2-4",
+      "concept": "causes",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "More girls in a country finish secondary school than in the past. Which change is most likely to follow?",
+      "choices": [
+        "The death rate rises, because fewer people work on farms.",
+        "Neither rate changes, because schooling affects only migration.",
+        "The birth rate rises, because families have more income for children.",
+        "The birth rate falls, because women tend to marry later."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Women with more schooling tend to marry later, have more work options, and have fewer children.",
+      "choiceExplanations": [
+        "Education is linked to better health and a lower death rate.",
+        "The schooling of girls is one of the strongest causes of a lower birth rate.",
+        "As education and income rise, families usually have fewer children.",
+        "Women with more schooling tend to marry later, have more work options, and have fewer children."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Name the rate first, and then the reason.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

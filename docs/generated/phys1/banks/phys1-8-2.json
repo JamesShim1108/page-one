@@ -436,6 +436,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-8-2-b1",
+      "topicId": "phys1-8-2",
+      "concept": "shape",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "One diver is 5 m below the surface of a small pool. Another is 5 m below the surface of a large lake. Both are in fresh water. How do the water pressures on the divers compare?",
+      "choices": [
+        "The pressure is greater in the lake, because its water is denser at 5 m.",
+        "The pressure is greater in the lake, because it holds more water.",
+        "They are equal, because the depth and the density are the same.",
+        "The pressure is greater in the pool, because its walls push the water in."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The pressure from a fluid depends on its density, g, and the depth, and not on the shape of the container.",
+      "choiceExplanations": [
+        "Both have fresh water, and its density hardly changes with depth.",
+        "The total amount of water does not matter. The depth does.",
+        "The pressure from a fluid depends on its density, g, and the depth, and not on the shape of the container.",
+        "The walls do not change the pressure at a given depth."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "List what is in ρgh, and ask which of these is different.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

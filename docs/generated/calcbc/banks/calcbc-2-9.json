@@ -485,6 +485,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-2-9-b1",
+      "topicId": "calcbc-2-9",
+      "concept": "rewrite-or-not",
+      "difficulty": "easy",
+      "skill": "procedures",
+      "prompt": "For which function is the quotient rule not needed, because the function can be rewritten as a polynomial?",
+      "choices": [
+        "f(x) = (x³ + 4)/(x − 7)",
+        "f(x) = x³/(x + 4)",
+        "f(x) = 7/(x³ + 4)",
+        "f(x) = (x³ + 4)/7"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Dividing by 7 is the same as multiplying by 1/7, so f′(x) = 3x²/7.",
+      "choiceExplanations": [
+        "The bottom is not a constant, and x − 7 does not divide x³ + 4 evenly.",
+        "The bottom has two terms, so this does not simplify to a polynomial.",
+        "The constant is on top here. The bottom has two terms and cannot be divided out.",
+        "Dividing by 7 is the same as multiplying by 1/7, so f′(x) = 3x²/7."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Look at the bottom: a constant can be factored out.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

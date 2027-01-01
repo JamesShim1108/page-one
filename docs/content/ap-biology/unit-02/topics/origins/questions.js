@@ -174,4 +174,27 @@ export const bank = build("2.10", [
     "The drug fits both, which suggests that they share an origin.",
     "What must be alike if the same drug acts on both?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "prokaryotes",
+    1,
+    "medium",
+    "Where is the DNA of a bacterium found?",
+    [
+      ["In the nucleoid, a region with no membrane", null],
+      [
+        "Inside the ribosomes, where proteins are made",
+        "Ribosomes read RNA. They do not hold the DNA.",
+      ],
+      ["In the nucleus, inside a double membrane", "Bacteria have no nucleus."],
+      [
+        "In the mitochondria, along with its enzymes",
+        "Bacteria do not have mitochondria.",
+      ],
+    ],
+    "C",
+    "Prokaryotic DNA is gathered in an area called the nucleoid, which is not enclosed by a membrane.",
+    "Prokaryotes have regions, but usually no organelles with membranes.",
+    { bookOnly: true },
+  ),
 ]);

@@ -234,4 +234,49 @@ export const bank = build("1.4", [
     "When damage to one structure is followed by a loss of fear, that supports a link between the structure and fear.",
     "Evidence must connect this structure to this function.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "lower-brain",
+    1,
+    "easy",
+    "An injury to the lowest part of the brain stem stops a person’s breathing. Which structure was damaged?",
+    [
+      ["The medulla", null],
+      ["The cerebellum", "The cerebellum coordinates movement and balance."],
+      ["The reticular activating system", "This system controls alertness."],
+      [
+        "The prefrontal cortex",
+        "This area handles planning and decisions, and it is not in the brain stem.",
+      ],
+    ],
+    "B",
+    "The medulla is the lowest part of the brain stem, and it controls heartbeat and breathing.",
+    "Match the function that was lost to a structure: breathing, balance, or alertness.",
+    { bookOnly: true },
+  ),
+  question(
+    "cortex",
+    1,
+    "medium",
+    "During brain surgery, mild stimulation of one spot makes an awake patient report a touch on the hand, although nothing touched it. Which area was stimulated?",
+    [
+      [
+        "The auditory area in the temporal lobe, near the ear",
+        "This area would produce sounds.",
+      ],
+      [
+        "The visual area in the occipital lobe",
+        "This area would produce flashes of light.",
+      ],
+      [
+        "The motor cortex in the frontal lobe",
+        "Stimulating this area would move the hand.",
+      ],
+      ["The somatosensory cortex in the parietal lobe", null],
+    ],
+    "C",
+    "The somatosensory cortex, at the front of the parietal lobe, receives touch from each part of the body.",
+    "The motor cortex sends movement out. Its neighbor takes touch in.",
+    { bookOnly: true },
+  ),
 ]);

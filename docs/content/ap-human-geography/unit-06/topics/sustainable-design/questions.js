@@ -143,4 +143,30 @@ export const bank = build("6.8", [
     "A slow-growth policy can keep the character of a place and also push out people with low incomes.",
     "What happens when demand grows but supply does not?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "zoning",
+    2,
+    "medium",
+    "Which change would do most to undo the effects of older single-use zoning in a suburb?",
+    [
+      [
+        "Moving all the offices to one large park outside town",
+        "This separates the uses further.",
+      ],
+      [
+        "Widening the roads between the homes and the shops",
+        "This makes driving easier, but the uses stay apart.",
+      ],
+      [
+        "Raising the minimum lot size for houses",
+        "Larger lots spread homes out even more.",
+      ],
+      ["Allowing shops and apartments on the same block", null],
+    ],
+    "B",
+    "Mixed land use puts homes near shops, so that people can walk.",
+    "The old rules kept uses apart. Look for the change that joins them.",
+    { bookOnly: true },
+  ),
 ]);

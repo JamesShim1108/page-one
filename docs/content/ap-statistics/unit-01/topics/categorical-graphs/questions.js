@@ -180,4 +180,30 @@ export const bank = build("1.4", [
     "Doubling the height and the width multiplies the area by 4, and the eye compares areas.",
     "Work out the area and not only the height.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "no-shape",
+    4,
+    "medium",
+    "A bar chart shows which bus route each student takes. Which statement is a proper description of the chart?",
+    [
+      [
+        "The median route is Route 5.",
+        "The routes are categories, so they have no middle value.",
+      ],
+      [
+        "The distribution is skewed toward the higher route numbers.",
+        "The route numbers are only labels. Skewness does not apply.",
+      ],
+      [
+        "The distribution is roughly symmetric around Route 5.",
+        "The routes could be put in any order, so the chart has no shape.",
+      ],
+      ["Route 5 is the most common, with 12 more students than Route 2.", null],
+    ],
+    "C",
+    "For a categorical variable, describe which category is most or least common, and by how much.",
+    "Ask whether the order of the bars has a meaning.",
+    { bookOnly: true },
+  ),
 ]);

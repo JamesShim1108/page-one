@@ -237,4 +237,34 @@ export const bank = topicBank("5.12", [
     why: "Poll taxes, literacy tests, violence, and Jim Crow laws took away rights that the amendments had promised.",
     d: "The “land” choice is plausible because freed people wanted land, but the amendments did not promise it, and most freed people did not become owners.",
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "how-to-reason-about-comparison",
+    sub: "5.A",
+    r: "comparison",
+    lo: "M",
+    kc: ["KC-5.2.I"],
+    q: "A student writes, “Both the Mexican War and the Civil War changed the debate over slavery.” Which addition would make this a stronger comparison?",
+    right:
+      "An explanation of how each war changed the debate and why the results differed",
+    at: 1,
+    wrong: [
+      [
+        "A separate paragraph on each war, with no link between them",
+        "Describing each one alone leaves the comparison to the reader.",
+      ],
+      [
+        "A statement that the two wars happened in different years",
+        "This is a difference, but it explains nothing about the debate over slavery.",
+      ],
+      [
+        "A longer list of battles from each of the two wars",
+        "More facts do not explain a similarity or a difference.",
+      ],
+    ],
+    why: "A strong comparison uses one category, gives a similarity and a difference, and explains why.",
+    d: "The choice about battles adds evidence, but it does not compare anything.",
+    near: 3,
+  },
 ]);

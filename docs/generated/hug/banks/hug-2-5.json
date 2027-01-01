@@ -594,6 +594,66 @@
       ],
       "skillLabel": "Concepts and processes",
       "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-b1",
+      "topicId": "hug-2-5",
+      "concept": "epidemiological",
+      "difficulty": "easy",
+      "skill": "concepts-and-processes",
+      "prompt": "In the epidemiological transition model, in which stage are infectious disease and famine the main causes of death?",
+      "choices": [
+        "Stage 3",
+        "Stage 1",
+        "Stage 4",
+        "Stage 2"
+      ],
+      "correctAnswer": 1,
+      "explanation": "In Stage 1, disease and famine strike people of all ages, and many children die.",
+      "choiceExplanations": [
+        "In this stage, heart disease and cancer become the main causes.",
+        "In Stage 1, disease and famine strike people of all ages, and many children die.",
+        "In this stage, heart disease and cancer come later in life.",
+        "In this stage, epidemics become less common because of clean water and better food."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "The model begins with infections and ends with the diseases of old age.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
+    },
+    {
+      "id": "hug-2-5-b2",
+      "topicId": "hug-2-5",
+      "concept": "limits",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "In one country, the birth rate equals the death rate, but the population grows quickly. Why can the demographic transition model not explain this?",
+      "choices": [
+        "The model leaves out migration.",
+        "The model assumes that every population grows at the same rate.",
+        "The model leaves out the death rate.",
+        "The model applies only to countries in Stage 1."
+      ],
+      "correctAnswer": 0,
+      "explanation": "If births and deaths are equal, the growth must come from people who move in. The model does not include them.",
+      "choiceExplanations": [
+        "If births and deaths are equal, the growth must come from people who move in. The model does not include them.",
+        "Growth changes from stage to stage in the model.",
+        "The death rate is one of its two main lines.",
+        "The model covers every stage."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Besides births, what else can add people?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

@@ -167,4 +167,49 @@ export const bank = build("5.11", [
     "It links a ruling with a change in who spends and how much.",
     "Identify a ruling and its effect.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "give-or-spend",
+    1,
+    "medium",
+    "A woman spends $2 million of her own money on ads for a candidate and does not work with the campaign. Which statement describes the law?",
+    [
+      [
+        "Her spending is limited, because it helps a candidate.",
+        "Limits apply to what is given to a candidate, not to independent spending.",
+      ],
+      [
+        "Her spending is illegal, because only PACs may buy ads.",
+        "Individuals may also pay for political ads.",
+      ],
+      ["Her spending cannot be limited, because it is independent.", null],
+      [
+        "Her spending counts as a contribution to the candidate.",
+        "It would count as a contribution only if she coordinated with the campaign.",
+      ],
+    ],
+    "A",
+    "The Court treats an independent expenditure as speech. It is not given to the candidate.",
+    "Ask whether the money went to the candidate.",
+    { bookOnly: true },
+  ),
+  question(
+    "pacs",
+    1,
+    "medium",
+    "Which group may give money directly to a candidate, up to a limit?",
+    [
+      [
+        "A corporation that uses its own funds",
+        "Corporations may spend independently, but they may not give to federal candidates.",
+      ],
+      ["A nonconnected PAC", null],
+      ["A foreign company", "Foreign contributions to American campaigns are banned."],
+      ["A super PAC", "A super PAC may not give to candidates."],
+    ],
+    "D",
+    "Connected and nonconnected PACs may give to candidates up to a limit. Super PACs may not give at all.",
+    "A group with no limit on what it raises may not give to candidates.",
+    { bookOnly: true },
+  ),
 ]);

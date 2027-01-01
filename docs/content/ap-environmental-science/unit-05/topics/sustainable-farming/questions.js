@@ -153,4 +153,30 @@ export const bank = build("5.15", [
     "Healthy grass keeps the soil covered, and its roots hold the soil.",
     "What does “rotation” give to each field?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "graze",
+    1,
+    "medium",
+    "What is a drawback of no-till farming?",
+    [
+      [
+        "Soil erosion increases, because the ground is left bare.",
+        "No-till leaves plant remains that cover the soil, so erosion falls.",
+      ],
+      [
+        "The soil loses its organic matter, because plowing removes it.",
+        "No-till avoids plowing, which helps the soil keep organic matter.",
+      ],
+      [
+        "Livestock eat the crop, because the fields are not fenced.",
+        "This is a matter of fencing and not of tillage.",
+      ],
+      ["Weeds can spread, so some farmers use more herbicide.", null],
+    ],
+    "A",
+    "Plowing kills weeds. Without it, farmers often need another way to control them.",
+    "Ask what job the plow used to do.",
+    { bookOnly: true },
+  ),
 ]);

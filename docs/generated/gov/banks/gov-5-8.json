@@ -578,6 +578,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "gov-5-8-b1",
+      "topicId": "gov-5-8",
+      "concept": "incumbent",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "Which of these is an advantage that a president has when running for a second term?",
+      "choices": [
+        "Constant news coverage and a known name",
+        "A larger share of the electoral votes at the start",
+        "A rule that protects the president from debates",
+        "Freedom from blame when the economy is weak"
+      ],
+      "correctAnswer": 0,
+      "explanation": "An incumbent is known, covered, and experienced, and usually has no serious rival in the party.",
+      "choiceExplanations": [
+        "An incumbent is known, covered, and experienced, and usually has no serious rival in the party.",
+        "Electoral votes are won state by state for each candidate.",
+        "No such rule exists.",
+        "Voters often blame the president for a weak economy."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Think about what the office itself gives a candidate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

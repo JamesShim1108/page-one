@@ -183,4 +183,30 @@ export const bank = build("4.5", [
     "Weighting makes the sample match the population. Here each young person’s answer would count about twice.",
     "Compare 15% with 30%, and ask how to offset the difference.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "wording",
+    1,
+    "medium",
+    "A poll asks five questions about rising crime and then asks people to rate the mayor. What is the main problem?",
+    [
+      [
+        "The mayor’s name should not appear in a poll.",
+        "Polls often ask about officials by name.",
+      ],
+      [
+        "Questions about crime always have loaded words.",
+        "A question about crime can be neutral. The order is the problem here.",
+      ],
+      ["The order of the questions may lower the mayor’s rating.", null],
+      [
+        "The sample is too small to give a result.",
+        "Nothing is said about the size of the sample.",
+      ],
+    ],
+    "D",
+    "Earlier questions put crime in people’s minds, which can change how they answer the next one.",
+    "Look at what people were thinking about just before the question.",
+    { bookOnly: true },
+  ),
 ]);

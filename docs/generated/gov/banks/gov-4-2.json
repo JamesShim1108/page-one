@@ -556,6 +556,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-4-2-b1",
+      "topicId": "gov-4-2",
+      "concept": "globalization",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which example shows American political culture influencing another country?",
+      "choices": [
+        "American voters learn about a climate policy from Denmark.",
+        "An American city opens a market for food from many countries.",
+        "A state changes its own voting hours.",
+        "Protesters abroad quote the Declaration of Independence."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The language of rights in American documents has spread abroad. Globalization carries ideas in both directions.",
+      "choiceExplanations": [
+        "Here the influence runs from another country to the United States.",
+        "This also brings ideas and goods into the United States.",
+        "This happens inside the United States and involves no other country.",
+        "The language of rights in American documents has spread abroad. Globalization carries ideas in both directions."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask in which direction the idea travels.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

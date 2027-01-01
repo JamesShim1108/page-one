@@ -163,4 +163,27 @@ export const bank = build("6.11", [
     "Compare the two hydrogen rows.",
     buses,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "judge",
+    7,
+    "medium",
+    "A car with a hydrogen fuel cell gives off only water. Why might it still cause carbon dioxide emissions?",
+    [
+      ["Making the hydrogen may use fossil fuels.", null],
+      ["Hydrogen turns into carbon dioxide in the air.", "Hydrogen contains no carbon."],
+      [
+        "The water vapor breaks down into carbon dioxide.",
+        "Water contains no carbon either.",
+      ],
+      [
+        "The fuel cell burns gasoline along with the hydrogen.",
+        "A fuel cell combines hydrogen and oxygen. It burns no gasoline.",
+      ],
+    ],
+    "D",
+    "Most hydrogen is made from natural gas or with electricity, so the emissions can happen before the car is filled.",
+    "Look at the steps before the tank is filled.",
+    { bookOnly: true },
+  ),
 ]);

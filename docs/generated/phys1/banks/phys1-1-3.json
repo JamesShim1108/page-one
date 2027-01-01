@@ -660,6 +660,66 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-1-3-b1",
+      "topicId": "phys1-1-3",
+      "concept": "dots",
+      "difficulty": "easy",
+      "skill": "representations",
+      "prompt": "A motion diagram marks the position of a cart once every second, and the dots are evenly spaced. What can be concluded?",
+      "choices": [
+        "The cart is at rest.",
+        "The cart moves at a constant speed.",
+        "The cart slows down, because the gaps do not grow.",
+        "The cart has a constant acceleration that is not zero."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The cart covers equal distances in equal times.",
+      "choiceExplanations": [
+        "All the dots would be in one place.",
+        "The cart covers equal distances in equal times.",
+        "Gaps that shrink show slowing. Equal gaps show a steady speed.",
+        "The gaps would grow or shrink steadily."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look at how the gaps change, not at the dots.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
+    },
+    {
+      "id": "phys1-1-3-b2",
+      "topicId": "phys1-1-3",
+      "concept": "fall",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A 2 kg stone and a 6 kg stone are dropped from the same height at the same time. Air resistance is negligible. Which one lands first?",
+      "choices": [
+        "They land together, because their accelerations are equal.",
+        "The 6 kg stone, because its acceleration is 3 times as large",
+        "The 6 kg stone, because gravity pulls it harder",
+        "The 2 kg stone, because it has less inertia"
+      ],
+      "correctAnswer": 0,
+      "explanation": "In free fall, the acceleration does not depend on the mass.",
+      "choiceExplanations": [
+        "In free fall, the acceleration does not depend on the mass.",
+        "Every object in free fall has the same acceleration, about 10 m/s².",
+        "The force is 3 times as large, but so is the mass that it has to accelerate.",
+        "It has less inertia, but the force on it is smaller in the same proportion."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Use a = F/m, and compare both the force and the mass.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

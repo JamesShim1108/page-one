@@ -501,6 +501,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-1-7-b1",
+      "topicId": "gov-1-7",
+      "concept": "federalist-39",
+      "difficulty": "hard",
+      "skill": "source-analysis",
+      "prompt": "In Federalist No. 39, which part of the new government does Madison treat as national?",
+      "choices": [
+        "The ratification of the Constitution, because each state votes by itself",
+        "The state governments, because they act on the people directly",
+        "The Senate, because each state has equal votes",
+        "The House, because the people elect it by population"
+      ],
+      "correctAnswer": 3,
+      "explanation": "For Madison, “national” means that the government rests on the people directly. The House does.",
+      "choiceExplanations": [
+        "Madison calls this federal, because the states act separately.",
+        "These are not part of the national government.",
+        "Madison calls this part federal, because it represents the states as equals.",
+        "For Madison, “national” means that the government rests on the people directly. The House does."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "National: the people. Federal: the states as members.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Source analysis",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

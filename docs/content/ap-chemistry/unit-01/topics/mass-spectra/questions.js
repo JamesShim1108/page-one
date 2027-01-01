@@ -184,4 +184,24 @@ export const bank = build("1.2", [
     "The same isotopes are present in different proportions, so the weighted averages differ.",
     "Position is about which isotopes there are. Height is about how much of each.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "identify-the-element",
+    5,
+    "medium",
+    "A pure element’s mass spectrum has peaks at 79 amu (51%) and 81 amu (49%). Which element is it?",
+    [
+      [
+        "Selenium (78.97)",
+        "This is close to the lighter peak alone, not to the average.",
+      ],
+      ["Krypton (83.80)", "The average has to lie between 79 and 81."],
+      ["Bromine (79.90)", null],
+      ["Gold (196.97)", "79 is the atomic number of gold. The peaks show masses."],
+    ],
+    "A",
+    "The average is 79(0.51) + 81(0.49) = 79.98 amu, which is closest to bromine.",
+    "The average always lies between the lightest and the heaviest peak.",
+    { bookOnly: true },
+  ),
 ]);

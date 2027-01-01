@@ -163,4 +163,30 @@ export const bank = build("3.11", [
     "Random assignment allows a claim about cause. Without random sampling, it applies only to similar people.",
     "There are two questions: cause, and for whom?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "not-proof",
+    4,
+    "medium",
+    "A 95% confidence interval for p₁ − p₂ is (−0.03, 0.11). Which conclusion is justified?",
+    [
+      [
+        "The interval is wrong, because a difference cannot be negative.",
+        "A negative value means that p₂ is greater than p₁.",
+      ],
+      ["There is not convincing evidence of a difference.", null],
+      [
+        "There is convincing evidence that the proportions are equal.",
+        "The interval includes 0, but it also includes 0.11. It cannot prove equality.",
+      ],
+      [
+        "There is convincing evidence that p₁ is greater, because most of the interval is above 0.",
+        "The whole interval has to be above 0 for this conclusion.",
+      ],
+    ],
+    "C",
+    "0 is a plausible value, so a difference has not been shown. Other values are also plausible, so equality has not been shown.",
+    "Separate “no evidence of a difference” from “evidence of no difference.”",
+    { bookOnly: true },
+  ),
 ]);

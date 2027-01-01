@@ -288,4 +288,60 @@ export const bank = topicBank("5.9", [
     d: "The “Supreme Court” choice is plausible because the Court was shaping the debate over slavery, but it had not limited Lincoln's order.",
     stim: excerpts.emancipationProclamation,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "gettysburg-and-american-ideals",
+    sub: "2.A",
+    lo: "J",
+    kc: ["KC-5.3.I.C"],
+    q: "In the Gettysburg Address, Lincoln spoke of a nation “dedicated to the proposition that all men are created equal.” Why did he use these words?",
+    right:
+      "To present the war as a defense of the ideals in the Declaration of Independence",
+    at: 1,
+    wrong: [
+      [
+        "To ask the South to return under the terms of 1860",
+        "He called for “a new birth of freedom” and not for a return to the past.",
+      ],
+      [
+        "To present the war as a defense of the compromises in the Constitution",
+        "The phrase comes from the Declaration, and the Constitution had protected slavery.",
+      ],
+      [
+        "To announce that enslaved people in the Confederacy were free",
+        "The Emancipation Proclamation had done this in January 1863.",
+      ],
+    ],
+    why: "The phrase quotes the Declaration and gives the war a moral purpose beyond saving the Union.",
+    d: "The choice about the Constitution names the other founding document, but the words are from the Declaration of Independence.",
+    near: 2,
+  },
+  {
+    id: "b2",
+    s: "wartime-policies",
+    sub: "1.B",
+    lo: "J",
+    kc: ["KC-5.3.I.C"],
+    q: "Why did critics object when Lincoln suspended the writ of habeas corpus?",
+    right: "It allowed the army to hold people without a trial.",
+    at: 0,
+    wrong: [
+      [
+        "It allowed the army to draft men who could not pay a fee.",
+        "The draft law caused anger too, but it was a different policy.",
+      ],
+      [
+        "It allowed Congress to print paper money without gold.",
+        "Greenbacks came from a separate law in 1862.",
+      ],
+      [
+        "It allowed Southern states to rejoin the Union without conditions.",
+        "Habeas corpus has to do with arrests, not with Reconstruction.",
+      ],
+    ],
+    why: "The writ lets a prisoner ask a judge to review the arrest. Critics said that Lincoln had gone beyond his powers.",
+    d: "The choice about the draft names another disputed wartime policy. Habeas corpus protects people who have been arrested.",
+    near: 1,
+  },
 ]);

@@ -211,8 +211,9 @@ export function createFullTest({
     ).length;
     record.correct = correct;
     for (const item of set) {
-      const result = checkResponse(item, record.responses[item.id]);
-      if (result.answered) progress.record(item, { correct: result.correct });
+      const response = record.responses[item.id];
+      const result = checkResponse(item, response);
+      if (result.answered) progress.record(item, { correct: result.correct, response });
     }
     notice = timedOut
       ? `Time is up for ${section.title} Module ${record.moduleIndex + 1}.`

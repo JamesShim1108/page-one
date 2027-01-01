@@ -161,4 +161,30 @@ export const bank = build("2.5", [
     "Each vesicle adds membrane when it joins, and endocytosis removes about as much.",
     "What adds membrane to the surface, and what could take it away?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "balance",
+    1,
+    "medium",
+    "A poison stops the membrane of a cell from controlling what passes through it. What happens to the concentration gradients of the cell?",
+    [
+      [
+        "They stay the same, because gradients do not need a membrane.",
+        "A selective membrane is what keeps the two sides different.",
+      ],
+      [
+        "They reverse, so that the cell stores more energy.",
+        "Free diffusion removes a gradient. It does not reverse it.",
+      ],
+      [
+        "They grow larger, because nothing blocks the solutes.",
+        "Solutes spread until the concentrations are equal.",
+      ],
+      ["They disappear, and the cell dies.", null],
+    ],
+    "C",
+    "Without a selective membrane, the inside and the outside become the same, and the stored energy is lost.",
+    "Ask what keeps the inside different from the outside.",
+    { bookOnly: true },
+  ),
 ]);

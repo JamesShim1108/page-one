@@ -564,6 +564,36 @@
       ],
       "skillLabel": "Concept application",
       "skillCode": "1"
+    },
+    {
+      "id": "psych-2-3-b1",
+      "topicId": "psych-2-3",
+      "concept": "biology",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A student practices a piano passage every day. According to research on long-term potentiation, what changes in the brain?",
+      "choices": [
+        "New lobes form in the cortex to hold the memory.",
+        "Synapses used in the practice respond more strongly to the same signal.",
+        "Neurons in the passage’s pathway fire only once and then rest for the remainder of the day.",
+        "The hippocampus stores the skill as an explicit memory."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Long-term potentiation is the strengthening of a synapse through repeated use.",
+      "choiceExplanations": [
+        "The lobes do not change. The connections between neurons do.",
+        "Long-term potentiation is the strengthening of a synapse through repeated use.",
+        "Repeated firing, not rest, strengthens the synapse.",
+        "A practiced skill is procedural, and the cerebellum helps with it."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look at the connection between neurons, not at a whole structure.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

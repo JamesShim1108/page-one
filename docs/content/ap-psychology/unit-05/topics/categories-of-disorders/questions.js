@@ -299,4 +299,49 @@ export const bank = build("5.4", [
     "Being quiet is a difference in personality. A disorder needs more than that, and a trained professional must judge it.",
     "Go back to Topic 5.3: dysfunction, distress, and deviation from norms.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "before-you-start",
+    1,
+    "medium",
+    "Which main feature separates bipolar disorders from depressive disorders?",
+    [
+      [
+        "A loss of contact with reality",
+        "This is the main feature of schizophrenic spectrum disorders.",
+      ],
+      ["Periods of mania", null],
+      [
+        "Unwanted thoughts and repeated acts",
+        "This is the main feature of obsessive-compulsive and related disorders.",
+      ],
+      ["Periods of sadness", "Both categories can include these."],
+    ],
+    "D",
+    "Bipolar disorders include mania. Depressive disorders do not.",
+    "Look for a feature that only one of the two categories has.",
+    { bookOnly: true },
+  ),
+  question(
+    "trauma-and-body",
+    1,
+    "medium",
+    "After a traumatic event, a man cannot remember his own name or his past, and tests find no injury to his brain. Which disorder fits best?",
+    [
+      [
+        "Dissociative identity disorder",
+        "In this disorder, a person has two or more distinct identities.",
+      ],
+      ["Bulimia nervosa", "This is an eating disorder."],
+      [
+        "Posttraumatic stress disorder",
+        "In this disorder, the event keeps returning in flashbacks. It is not a loss of identity.",
+      ],
+      ["Dissociative amnesia", null],
+    ],
+    "C",
+    "In dissociative amnesia, a person cannot recall important facts about his or her own life.",
+    "Ask whether the memory returns too often or is blocked out.",
+    { bookOnly: true },
+  ),
 ]);

@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-2-4-b1",
+      "topicId": "phys1-2-4",
+      "concept": "one",
+      "difficulty": "medium",
+      "skill": "questioning-and-argument",
+      "prompt": "A car brakes hard, and a loose ball on the seat rolls forward. What is the best explanation?",
+      "choices": [
+        "A forward force acts on the ball when the car brakes.",
+        "The ball keeps its velocity while the car slows down.",
+        "The ball has no inertia, so it cannot stay in place.",
+        "The brakes act on the ball and the car in the same way."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Almost no net force acts on the ball, so it continues at the speed that the car had.",
+      "choiceExplanations": [
+        "No object pushes the ball forward.",
+        "Almost no net force acts on the ball, so it continues at the speed that the car had.",
+        "Inertia is the reason that the ball keeps moving.",
+        "The brakes slow the car. Almost nothing slows the ball."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Describe the motion as a person on the sidewalk would see it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

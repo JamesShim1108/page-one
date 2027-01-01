@@ -133,4 +133,30 @@ export const bank = build("4.7", [
     "Fewer degrees of freedom mean wider tails and a larger t*, so the margin of error is larger. This is the cautious choice.",
     "What happens to t* when df decreases?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "conditions",
+    3,
+    "medium",
+    "Random samples of 45 and 50 are taken from two large populations, and one graph shows some skewness. Can a two-sample t-interval be used?",
+    [
+      [
+        "No, because any skewness rules out a t-interval",
+        "With 30 or more values, the distribution of the sample mean is close to normal.",
+      ],
+      [
+        "No, because the sample sizes are different",
+        "The two sizes do not have to be equal.",
+      ],
+      [
+        "Yes, because the samples have 95 values together",
+        "The answer is yes, but each sample has to pass the check by itself.",
+      ],
+      ["Yes, because each sample has at least 30 values", null],
+    ],
+    "A",
+    "Both samples are random, each is less than 10% of its population, and each has at least 30 values.",
+    "Do every check twice, once for each sample.",
+    { bookOnly: true },
+  ),
 ]);

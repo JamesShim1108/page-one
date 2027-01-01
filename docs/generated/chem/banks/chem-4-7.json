@@ -468,6 +468,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-4-7-b1",
+      "topicId": "chem-4-7",
+      "concept": "solubility",
+      "difficulty": "easy",
+      "skill": "models",
+      "prompt": "Which list contains only ions whose salts always dissolve in water?",
+      "choices": [
+        "Na⁺, K⁺, Ag⁺, and Cl⁻",
+        "Na⁺, K⁺, NH₄⁺, and NO₃⁻",
+        "Ca²⁺, Na⁺, CO₃²⁻, and NO₃⁻",
+        "Pb²⁺, NH₄⁺, CrO₄²⁻, and NO₃⁻"
+      ],
+      "correctAnswer": 1,
+      "explanation": "All sodium, potassium, ammonium, and nitrate salts are soluble. You need to remember this rule for the exam.",
+      "choiceExplanations": [
+        "AgCl is a solid that does not dissolve.",
+        "All sodium, potassium, ammonium, and nitrate salts are soluble. You need to remember this rule for the exam.",
+        "CaCO₃ does not dissolve.",
+        "PbCrO₄ does not dissolve."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for a pair in the list that would form a solid.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

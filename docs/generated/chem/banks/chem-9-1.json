@@ -500,6 +500,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-9-1-b1",
+      "topicId": "chem-9-1",
+      "concept": "energy",
+      "difficulty": "easy",
+      "skill": "argumentation",
+      "prompt": "A sealed, rigid tank of helium is heated from 300 K to 500 K. What happens to the entropy of the gas, and why?",
+      "choices": [
+        "It increases, because the kinetic energies are spread over a wider range.",
+        "It decreases, because faster particles are more ordered.",
+        "It increases, because the gas takes up a larger volume.",
+        "It stays the same, because the number of particles does not change."
+      ],
+      "correctAnswer": 0,
+      "explanation": "At a higher temperature, there are more ways to share the energy among the particles.",
+      "choiceExplanations": [
+        "At a higher temperature, there are more ways to share the energy among the particles.",
+        "Faster particles have a wider range of energies, not more order.",
+        "The tank is rigid, so the volume stays the same.",
+        "Entropy also depends on how the energy is spread."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The volume cannot change, so think about the energy.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

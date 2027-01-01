@@ -139,4 +139,27 @@ export const bank = build("6.10", [
     "8 + 2x − x² = 9 − (x − 1)², so u = x − 1 and a = 3 in arcsin(u/a).",
     "In the arcsine form, the 1/a cancels when you factor 9 out of the root.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "which",
+    1,
+    "medium",
+    "In which integral is the numerator the derivative of the denominator, so that no long division is needed?",
+    [
+      ["∫ (x² + 3)/(x² + 1) dx", "The degrees are equal, so division comes first."],
+      [
+        "∫ (x³ + 1)/(x + 3) dx",
+        "The numerator has the higher degree, so division comes first.",
+      ],
+      ["∫ (2x + 1)/(x² + x + 3) dx", null],
+      [
+        "∫ (x² + x + 3)/(2x + 1) dx",
+        "This is reversed: the denominator is the derivative of the numerator.",
+      ],
+    ],
+    "D",
+    "The derivative of x² + x + 3 is 2x + 1, so the integral is ln|x² + x + 3| + C.",
+    "Differentiate the bottom, and compare it with the top.",
+    { bookOnly: true },
+  ),
 ]);

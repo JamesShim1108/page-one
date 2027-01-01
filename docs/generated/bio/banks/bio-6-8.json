@@ -676,6 +676,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-6-8-b1",
+      "topicId": "bio-6-8",
+      "concept": "read",
+      "difficulty": "medium",
+      "skill": "representing-data",
+      "prompt": "The same gene is sequenced in four species. Compared with species W, species X has 3 different bases, species Y has 11, and species Z has 27. Which conclusion is best supported?",
+      "choices": [
+        "W is most closely related to X.",
+        "X and Z are the same species.",
+        "Y is the ancestor of W.",
+        "W is most closely related to Z."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Fewer differences in a shared gene mean a more recent common ancestor.",
+      "choiceExplanations": [
+        "Fewer differences in a shared gene mean a more recent common ancestor.",
+        "X differs from W at 3 bases and Z at 27, so X and Z cannot have the same sequence.",
+        "Counting differences shows how close species are. It does not show which one is an ancestor.",
+        "Z has the most differences, so it is the most distant of the three."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Look for the smallest number of differences.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Representing data",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

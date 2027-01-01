@@ -151,4 +151,30 @@ export const bank = build("5.1", [
     "0.12 : 0.24 : 0.36 = 1 : 2 : 3.",
     "Divide each rate by the smallest one.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "factors",
+    6,
+    "medium",
+    "Hydrochloric acid reacts with zinc faster when its concentration is 2.0 M than when it is 0.5 M. What is the best explanation?",
+    [
+      [
+        "The activation energy is lower in the 2.0 M acid.",
+        "Concentration does not change the activation energy. A catalyst does.",
+      ],
+      [
+        "Each acid particle moves faster in the 2.0 M acid.",
+        "Speed depends on temperature, which is the same.",
+      ],
+      [
+        "The 2.0 M acid gives the zinc a larger surface.",
+        "The surface of the zinc is the same in both cases.",
+      ],
+      ["More acid particles hit the zinc each second.", null],
+    ],
+    "A",
+    "A higher concentration means more collisions per second, so the rate is higher.",
+    "Ask whether a change affects the number of collisions or their energy.",
+    { bookOnly: true },
+  ),
 ]);

@@ -480,6 +480,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-7-9-b1",
+      "topicId": "chem-7-9",
+      "concept": "see",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "2 NO₂ (brown) ⇌ N₂O₄ (colorless) is exothermic. A sealed tube of the mixture becomes darker brown. Which change could cause this?",
+      "choices": [
+        "A catalyst was added to the tube.",
+        "The tube was placed in hot water.",
+        "Some N₂O₄ was replaced by an equal amount of argon.",
+        "The tube was placed in ice water."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Heating favors the endothermic direction, which is the reverse reaction here. It makes more brown NO₂.",
+      "choiceExplanations": [
+        "A catalyst does not shift an equilibrium.",
+        "Heating favors the endothermic direction, which is the reverse reaction here. It makes more brown NO₂.",
+        "Removing N₂O₄ shifts the reaction to the right and uses up brown NO₂.",
+        "Cooling favors the exothermic direction, which makes colorless N₂O₄."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Decide which side is brown, and then which direction absorbs heat.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

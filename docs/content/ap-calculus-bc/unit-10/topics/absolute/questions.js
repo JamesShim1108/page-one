@@ -124,4 +124,24 @@ export const bank = build("10.9", [
     "It converges for p > 0, and Σ 1/nᵖ diverges for p ≤ 1. Both are true for 0 < p ≤ 1.",
     "Combine two rules.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "rearrange",
+    3,
+    "medium",
+    "For which convergent series can adding the terms in a different order change the sum?",
+    [
+      ["Σ (−1)ⁿ/n", null],
+      [
+        "Σ (−1)ⁿ/n²",
+        "Σ 1/n² converges, so this series converges absolutely, and its order does not matter.",
+      ],
+      ["Σ 1/2ⁿ", "All the terms are positive, so the convergence is absolute."],
+      ["Σ (−1)ⁿ/n!", "Σ 1/n! converges, so the signs are not needed for convergence."],
+    ],
+    "B",
+    "Σ (−1)ⁿ/n converges, but Σ 1/n does not. The convergence is conditional, so the sum depends on the order.",
+    "Take away the signs, and ask whether the series still converges.",
+    { bookOnly: true },
+  ),
 ]);

@@ -548,6 +548,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-4-3-b1",
+      "topicId": "psych-4-3",
+      "concept": "helping",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "A neighbor once helped Dana move. Now Dana feels that she should help the neighbor move. Which norm explains this?",
+      "choices": [
+        "The social responsibility norm",
+        "The bystander effect",
+        "The social reciprocity norm",
+        "Altruism"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The social reciprocity norm says that we should help those who have helped us.",
+      "choiceExplanations": [
+        "This norm is about helping those in need, even if they can never repay us.",
+        "This effect makes people less likely to help.",
+        "The social reciprocity norm says that we should help those who have helped us.",
+        "Altruism is help that expects nothing in return, and it is not a norm about returning favors."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Look for the favor that came first.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

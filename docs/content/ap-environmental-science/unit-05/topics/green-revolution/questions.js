@@ -169,4 +169,30 @@ export const bank = build("5.3", [
     "Hunger depends on whether people can buy or grow food, and not only on how much exists. This challenges the word “alone.”",
     "The claim says “alone.” What else matters?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "both",
+    7,
+    "medium",
+    "Which statement gives both a benefit and a cost of the Green Revolution?",
+    [
+      [
+        "Farms used more pesticides, and runoff increased.",
+        "Both parts of this statement are costs.",
+      ],
+      [
+        "Farms returned to hand tools, and the soil recovered.",
+        "The Green Revolution brought more machines, not fewer.",
+      ],
+      [
+        "Harvests rose, and fewer people went hungry.",
+        "Both parts of this statement are benefits.",
+      ],
+      ["Harvests rose, but farms needed more fertilizer, water, and fuel.", null],
+    ],
+    "C",
+    "High-yield crops produced more food, but they depend on continued inputs.",
+    "Check that one part is good and the other part is not.",
+    { bookOnly: true },
+  ),
 ]);

@@ -673,6 +673,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "micro-3-2-b1",
+      "topicId": "micro-3-2",
+      "concept": "shift",
+      "difficulty": "medium",
+      "skill": "manipulation",
+      "prompt": "The wage of every worker at a firm rises. Labor is the firm’s only variable input. Which of its cost curves shift up?",
+      "choices": [
+        "Only MC",
+        "MC, AVC, and ATC",
+        "MC, AVC, ATC, and AFC",
+        "Only ATC and AFC"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Wages are a variable cost, so they change marginal cost and every average that includes variable cost.",
+      "choiceExplanations": [
+        "AVC and ATC also include the wages.",
+        "Wages are a variable cost, so they change marginal cost and every average that includes variable cost.",
+        "Wages are not a fixed cost, so AFC stays where it was.",
+        "This is the effect of a higher fixed cost, such as rent."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Ask whether the cost that changed is fixed or variable.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

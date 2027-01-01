@@ -159,4 +159,32 @@ export const bank = topicBank("6.11", [
     "The “Vassar” choice is plausible because college gave some women the skills for public work, but it is not itself political influence.",
     { kc: ["KC-6.3.II.B.ii"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "reading-reform",
+    sub: "2.B",
+    lo: "I",
+    kc: ["KC-6.3.I.C"],
+    q: "In Looking Backward, Bellamy compares society to a coach that most people pull while a few ride on top. What is the purpose of this comparison?",
+    right: "To show that the comfort of a few depends on the labor of many",
+    at: 3,
+    wrong: [
+      [
+        "To show that anyone who pulls hard enough can earn a seat",
+        "This is the message of success stories of the time. Bellamy criticizes the system.",
+      ],
+      [
+        "To show that better roads would help farmers",
+        "The road is part of the comparison, not the subject.",
+      ],
+      [
+        "To show that the wealthy did not notice any danger",
+        "The riders do worry, but only about losing their seats.",
+      ],
+    ],
+    why: "The workers pull, and those who live on wealth ride. The picture makes the inequality seem unfair.",
+    d: "The choice about earning a seat fits the popular stories of self-made men, and Bellamy wrote against that idea.",
+    near: 0,
+  },
 ]);

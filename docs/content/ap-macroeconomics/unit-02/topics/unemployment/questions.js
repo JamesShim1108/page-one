@@ -169,4 +169,52 @@ export const bank = build("2.3", [
     "When discouraged workers start to look, they enter the labor force as unemployed. The rate can rise while more people work.",
     "Who has just entered the labor force?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "data",
+    2,
+    "medium",
+    "How does the U.S. unemployment rate usually move during and after a recession?",
+    [
+      [
+        "It falls during the recession and rises during the recovery.",
+        "Firms lay off workers when output falls, so unemployment rises in a recession.",
+      ],
+      ["It rises quickly and then falls slowly over several years.", null],
+      [
+        "It stays at the natural rate the entire time.",
+        "In a recession, cyclical unemployment is added to the natural rate.",
+      ],
+      [
+        "It rises slowly and then falls back in a few months.",
+        "After the recession that began at the end of 2007, the rate needed about seven years to come back down.",
+      ],
+    ],
+    "D",
+    "Layoffs happen quickly, but firms hire again slowly.",
+    "Remember the phrase “up fast, down slowly.”",
+    { bookOnly: true },
+  ),
+  question(
+    "data",
+    1,
+    "medium",
+    "Unemployment jumped in 2020, when a pandemic closed many businesses, and fell as they opened again. Which type of unemployment explains most of the jump?",
+    [
+      ["Cyclical", null],
+      [
+        "Natural",
+        "The natural rate is frictional plus structural unemployment, and it changes slowly.",
+      ],
+      [
+        "Frictional",
+        "This comes from the normal search for a better job and changes slowly.",
+      ],
+      ["Structural", "This comes from a lasting mismatch between workers and jobs."],
+    ],
+    "C",
+    "The jump came from a sudden fall in output, which is a downturn in the business cycle.",
+    "Ask whether the cause was the economy as a whole or the worker’s own search or skills.",
+    { bookOnly: true },
+  ),
 ]);

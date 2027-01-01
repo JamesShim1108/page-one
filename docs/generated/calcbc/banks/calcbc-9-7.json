@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcbc-9-7-b1",
+      "topicId": "calcbc-9-7",
+      "concept": "convert",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "What are the rectangular coordinates of the polar point (−2, π/3)?",
+      "choices": [
+        "(−1, √3)",
+        "(−√3, −1)",
+        "(1, √3)",
+        "(−1, −√3)"
+      ],
+      "correctAnswer": 3,
+      "explanation": "x = −2 cos(π/3) = −1, and y = −2 sin(π/3) = −√3.",
+      "choiceExplanations": [
+        "The negative r multiplies both coordinates.",
+        "This switches the sine and the cosine.",
+        "This uses r = 2. A negative r points the opposite way.",
+        "x = −2 cos(π/3) = −1, and y = −2 sin(π/3) = −√3."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Put the negative r in both formulas.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

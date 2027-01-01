@@ -1,0 +1,2517 @@
+{
+  "schemaVersion": 1,
+  "courseId": "stats",
+  "words": 14450,
+  "sections": 181,
+  "units": [
+    {
+      "id": "stats-1",
+      "number": 1,
+      "title": "Exploring One-Variable Data and Collecting Data",
+      "topics": [
+        {
+          "id": "stats-1-1",
+          "code": "1.1",
+          "title": "Introducing Statistics: What Can We Learn from Data?",
+          "sections": [
+            {
+              "id": "population-and-sample",
+              "title": "All of them, or some of them.",
+              "takeaway": "Population: who you want to know about. Sample: who you measured.",
+              "words": 124,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-1-1-q01",
+                "stats-1-1-q02",
+                "stats-1-1-q07",
+                "stats-1-1-q08"
+              ]
+            },
+            {
+              "id": "good-questions",
+              "title": "A question that data can answer.",
+              "takeaway": "A clear purpose, answers that vary, and data that you could collect.",
+              "words": 101,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-1-q03",
+                "stats-1-1-q05",
+                "stats-1-1-q06"
+              ]
+            },
+            {
+              "id": "context",
+              "title": "Say it in context.",
+              "takeaway": "Name the group, the variable, and the units, every time.",
+              "words": 52,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-1-1-b1",
+                "stats-1-1-q04"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-2",
+          "code": "1.2",
+          "title": "Variables",
+          "sections": [
+            {
+              "id": "units-and-variables",
+              "title": "Rows and columns.",
+              "takeaway": "Units are the rows. Variables are the columns.",
+              "words": 84,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-2-q03",
+                "stats-1-2-b1"
+              ]
+            },
+            {
+              "id": "kinds",
+              "title": "Categorical or quantitative?",
+              "takeaway": "Would an average make sense? If not, it is categorical.",
+              "words": 119,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-1-2-q01",
+                "stats-1-2-q04",
+                "stats-1-2-q05",
+                "stats-1-2-q07"
+              ]
+            },
+            {
+              "id": "parameter-statistic",
+              "title": "Parameter or statistic?",
+              "takeaway": "Parameter: population. Statistic: sample.",
+              "words": 94,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-1-2-q02",
+                "stats-1-2-q06",
+                "stats-1-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-3",
+          "code": "1.3",
+          "title": "Tabular Representation and Summary Statistics for One Categorical Variable",
+          "sections": [
+            {
+              "id": "two-tables",
+              "title": "Count, then divide.",
+              "takeaway": "Relative frequency = count ÷ total.",
+              "words": 91,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-1-3-q01",
+                "stats-1-3-q02",
+                "stats-1-3-q05"
+              ]
+            },
+            {
+              "id": "same-information",
+              "title": "One fact, four forms.",
+              "takeaway": "Proportions, percents, and ratios are different ways to write one fact.",
+              "words": 66,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-1-3-q03",
+                "stats-1-3-q07"
+              ]
+            },
+            {
+              "id": "comparing",
+              "title": "Counts can mislead.",
+              "takeaway": "To compare groups of different sizes, compare proportions.",
+              "words": 90,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-3-q04",
+                "stats-1-3-q06",
+                "stats-1-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-4",
+          "code": "1.4",
+          "title": "Graphical Representations for One Categorical Variable",
+          "sections": [
+            {
+              "id": "bars-and-pies",
+              "title": "Bars and slices.",
+              "takeaway": "Bars compare. Slices show parts of one whole.",
+              "words": 102,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-4-q01",
+                "stats-1-4-q03",
+                "stats-1-4-q04"
+              ]
+            },
+            {
+              "id": "no-shape",
+              "title": "The order means nothing.",
+              "takeaway": "Describe most, least, and how much. Leave shape out.",
+              "words": 92,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-1-4-q05",
+                "stats-1-4-b1"
+              ]
+            },
+            {
+              "id": "honest-graphs",
+              "title": "Look at the axis.",
+              "takeaway": "Start at 0, and use proportions when the groups differ in size.",
+              "words": 40,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-4-q02",
+                "stats-1-4-q06",
+                "stats-1-4-q07",
+                "stats-1-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-5",
+          "code": "1.5",
+          "title": "Graphical Representations for One Quantitative Variable",
+          "sections": [
+            {
+              "id": "every-value",
+              "title": "Graphs that keep every value.",
+              "takeaway": "Dotplots and stemplots show every value, so they suit small data sets.",
+              "words": 114,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-5-q03",
+                "stats-1-5-q04"
+              ]
+            },
+            {
+              "id": "histograms",
+              "title": "Histograms group the values.",
+              "takeaway": "Histograms suit large data sets and trade detail for the big picture.",
+              "words": 102,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-5-q01",
+                "stats-1-5-q02",
+                "stats-1-5-q05",
+                "stats-1-5-q06"
+              ]
+            },
+            {
+              "id": "bin-width",
+              "title": "The width of the bins changes the picture.",
+              "takeaway": "Equal bins, a sensible width, and labels with units.",
+              "words": 66,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-1-5-q07",
+                "stats-1-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-6",
+          "code": "1.6",
+          "title": "Descriptions for One Quantitative Variable Distributions",
+          "sections": [
+            {
+              "id": "shape",
+              "title": "Shape: follow the tail.",
+              "takeaway": "The tail names the skew.",
+              "words": 116,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-1-6-q01",
+                "stats-1-6-q03",
+                "stats-1-6-q07"
+              ]
+            },
+            {
+              "id": "unusual",
+              "title": "What stands out?",
+              "takeaway": "Look for outliers, gaps, and clusters, and ask why they are there.",
+              "words": 85,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-6-q02",
+                "stats-1-6-q04",
+                "stats-1-6-q06"
+              ]
+            },
+            {
+              "id": "full-description",
+              "title": "Put it into words.",
+              "takeaway": "Shape, center, spread, unusual features, and context.",
+              "words": 119,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-1-6-q05",
+                "stats-1-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-7",
+          "code": "1.7",
+          "title": "Summary Statistics for One Quantitative Variable",
+          "sections": [
+            {
+              "id": "center",
+              "title": "Two centers, and positions along the way.",
+              "takeaway": "Mean: balance point. Median: middle value. Quartiles: the middles of the halves.",
+              "words": 159,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-7-q01",
+                "stats-1-7-q08"
+              ]
+            },
+            {
+              "id": "spread",
+              "title": "Three measures of spread.",
+              "takeaway": "Range uses two values, IQR uses the middle half, and s uses them all.",
+              "words": 75,
+              "foldedWords": 14,
+              "questionIds": [
+                "stats-1-7-q03",
+                "stats-1-7-q07"
+              ]
+            },
+            {
+              "id": "outliers",
+              "title": "Two rules for outliers.",
+              "takeaway": "Fences: Q1 − 1.5 × IQR and Q3 + 1.5 × IQR.",
+              "words": 109,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-7-q04",
+                "stats-1-7-b1"
+              ]
+            },
+            {
+              "id": "choosing",
+              "title": "Which ones should you use?",
+              "takeaway": "Skewed or outliers: median and IQR. Symmetric: mean and standard deviation.",
+              "words": 143,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-1-7-q02",
+                "stats-1-7-q05",
+                "stats-1-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-8",
+          "code": "1.8",
+          "title": "Graphical Representations of Summary Statistics for One Quantitative Variable",
+          "sections": [
+            {
+              "id": "five-numbers",
+              "title": "The five-number summary.",
+              "takeaway": "Whiskers stop at the last value that is not an outlier.",
+              "words": 85,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-1-8-q01",
+                "stats-1-8-q04",
+                "stats-1-8-q08"
+              ]
+            },
+            {
+              "id": "reading",
+              "title": "Each piece holds about a quarter.",
+              "takeaway": "Four pieces, about 25% each.",
+              "words": 98,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-1-8-q02",
+                "stats-1-8-q05",
+                "stats-1-8-q06"
+              ]
+            },
+            {
+              "id": "mean-and-median",
+              "title": "Which way does the mean lean?",
+              "takeaway": "The mean moves toward the tail.",
+              "words": 68,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-1-8-q03",
+                "stats-1-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-9",
+          "code": "1.9",
+          "title": "Comparisons of the Distributions for One Quantitative Variable",
+          "sections": [
+            {
+              "id": "two-groups",
+              "title": "Two groups, side by side.",
+              "takeaway": "Name both groups, use a comparing word, and stay in context.",
+              "words": 104,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-1-9-q01",
+                "stats-1-9-q04",
+                "stats-1-9-q07"
+              ]
+            },
+            {
+              "id": "same-statistic",
+              "title": "Compare like with like.",
+              "takeaway": "Median with median, and IQR with IQR.",
+              "words": 50,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-1-9-q06",
+                "stats-1-9-b1"
+              ]
+            },
+            {
+              "id": "z-scores",
+              "title": "How unusual is this value?",
+              "takeaway": "z = (value − mean) ÷ standard deviation.",
+              "words": 183,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-9-q02",
+                "stats-1-9-q03",
+                "stats-1-9-q05",
+                "stats-1-9-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-10",
+          "code": "1.10",
+          "title": "The Investigative Question Revisited and Data Collection",
+          "sections": [
+            {
+              "id": "watch-or-assign",
+              "title": "Observational study or experiment?",
+              "takeaway": "Assigned: experiment. Only recorded: observational study.",
+              "words": 94,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-1-10-q01",
+                "stats-1-10-q03"
+              ]
+            },
+            {
+              "id": "words",
+              "title": "The parts of an experiment.",
+              "takeaway": "Units get treatments. The response is measured after.",
+              "words": 105,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-10-q02",
+                "stats-1-10-q07"
+              ]
+            },
+            {
+              "id": "confounding",
+              "title": "Why watching cannot prove cause.",
+              "takeaway": "Confounding: linked to the explanatory variable and to the response.",
+              "words": 87,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-1-10-q04",
+                "stats-1-10-b1"
+              ]
+            },
+            {
+              "id": "scope",
+              "title": "What may you claim?",
+              "takeaway": "Selection lets you generalize. Assignment lets you say “caused.”",
+              "words": 111,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-1-10-q05",
+                "stats-1-10-q06",
+                "stats-1-10-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-11",
+          "code": "1.11",
+          "title": "Random Sampling",
+          "sections": [
+            {
+              "id": "srs",
+              "title": "Start with a simple random sample.",
+              "takeaway": "Number the units, choose numbers at random, and ignore repeats.",
+              "words": 131,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-1-11-q03",
+                "stats-1-11-q06"
+              ]
+            },
+            {
+              "id": "other-methods",
+              "title": "Three other random methods.",
+              "takeaway": "Stratified: some from every group. Cluster: everyone from some groups.",
+              "words": 90,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-1-11-q01",
+                "stats-1-11-q02",
+                "stats-1-11-q04",
+                "stats-1-11-q07"
+              ]
+            },
+            {
+              "id": "why-choose",
+              "title": "Why not always use an SRS?",
+              "takeaway": "Stratify to be precise. Cluster to save time.",
+              "words": 116,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-1-11-q05",
+                "stats-1-11-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-12",
+          "code": "1.12",
+          "title": "Potential Problems with Sampling",
+          "sections": [
+            {
+              "id": "four-kinds",
+              "title": "Four kinds of bias.",
+              "takeaway": "Who is missing, when did they go missing, or are the answers wrong?",
+              "words": 104,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-1-12-q01",
+                "stats-1-12-q02",
+                "stats-1-12-q04",
+                "stats-1-12-q06",
+                "stats-1-12-q07"
+              ]
+            },
+            {
+              "id": "convenience",
+              "title": "Easy samples.",
+              "takeaway": "If chance did not choose, expect bias.",
+              "words": 63,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-1-12-b2",
+                "stats-1-12-b1"
+              ]
+            },
+            {
+              "id": "direction",
+              "title": "Say which way it leans.",
+              "takeaway": "Who, how they differ, and which way it pushes.",
+              "words": 122,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-1-12-q03",
+                "stats-1-12-q05",
+                "stats-1-12-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-1-13",
+          "code": "1.13",
+          "title": "Experimental Design",
+          "sections": [
+            {
+              "id": "four-principles",
+              "title": "Four things that a good experiment has.",
+              "takeaway": "Compare, randomize, replicate, and control.",
+              "words": 86,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-1-13-q01",
+                "stats-1-13-q06"
+              ]
+            },
+            {
+              "id": "blinding",
+              "title": "Placebos and blinding.",
+              "takeaway": "Blinding keeps expectations from changing the results.",
+              "words": 110,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-1-13-q02",
+                "stats-1-13-q05"
+              ]
+            },
+            {
+              "id": "designs",
+              "title": "Three designs.",
+              "takeaway": "Block first on what you know. Randomize for what you do not.",
+              "words": 97,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-1-13-q03",
+                "stats-1-13-q08"
+              ]
+            },
+            {
+              "id": "why-block",
+              "title": "Why block?",
+              "takeaway": "Blocking removes a known source of variation, so the comparison is more precise.",
+              "words": 139,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-1-13-q04",
+                "stats-1-13-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stats-2",
+      "number": 2,
+      "title": "Probability, Random Variables, and Probability Distributions",
+      "topics": [
+        {
+          "id": "stats-2-1",
+          "code": "2.1",
+          "title": "Tabular and Graphical Representations for the Distributions of Two Categorical Variables",
+          "sections": [
+            {
+              "id": "tables",
+              "title": "One table for two variables.",
+              "takeaway": "Each cell answers two questions at once.",
+              "words": 84,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-1-q01",
+                "stats-2-1-q08"
+              ]
+            },
+            {
+              "id": "graphs",
+              "title": "Three graphs for the same table.",
+              "takeaway": "Side by side, stacked, or stacked with widths.",
+              "words": 26,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-1-q02",
+                "stats-2-1-q05",
+                "stats-2-1-q07"
+              ]
+            },
+            {
+              "id": "association",
+              "title": "Is there an association?",
+              "takeaway": "Different splits mean an association.",
+              "words": 94,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-2-1-q03",
+                "stats-2-1-q04",
+                "stats-2-1-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-2",
+          "code": "2.2",
+          "title": "Summary Statistics for Two Categorical Variables",
+          "sections": [
+            {
+              "id": "three-kinds",
+              "title": "Three kinds of relative frequency.",
+              "takeaway": "Joint: a cell over everything. Marginal: an edge over everything. Conditional: a cell over one group.",
+              "words": 103,
+              "foldedWords": 16,
+              "questionIds": [
+                "stats-2-2-q01",
+                "stats-2-2-q02"
+              ]
+            },
+            {
+              "id": "find-the-group",
+              "title": "Find the group first.",
+              "takeaway": "“Of” and “among” name the bottom number.",
+              "words": 59,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-2-q03",
+                "stats-2-2-q06",
+                "stats-2-2-q07"
+              ]
+            },
+            {
+              "id": "claims",
+              "title": "Use them to make a claim.",
+              "takeaway": "Same question, different groups, and then compare.",
+              "words": 93,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-2-q04",
+                "stats-2-2-q05",
+                "stats-2-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-3",
+          "code": "2.3",
+          "title": "Estimating Probabilities Using Simulation",
+          "sections": [
+            {
+              "id": "long-run",
+              "title": "What does 0.5 mean?",
+              "takeaway": "Early on, wild. In the long run, steady.",
+              "words": 90,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-3-q01",
+                "stats-2-3-q02",
+                "stats-2-3-q06"
+              ]
+            },
+            {
+              "id": "steps",
+              "title": "Run a simulation.",
+              "takeaway": "Assign, run one trial, record, repeat, and divide.",
+              "words": 77,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-3-q05",
+                "stats-2-3-q07"
+              ]
+            },
+            {
+              "id": "estimate",
+              "title": "Read the results.",
+              "takeaway": "Estimated probability = trials in which it happened ÷ all trials.",
+              "words": 106,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-2-3-q03",
+                "stats-2-3-q04",
+                "stats-2-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-4",
+          "code": "2.4",
+          "title": "Introduction to Probability",
+          "sections": [
+            {
+              "id": "sample-space",
+              "title": "List everything that can happen.",
+              "takeaway": "P(E) = outcomes in E ÷ all outcomes, if they are equally likely.",
+              "words": 139,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-2-4-q02",
+                "stats-2-4-q05",
+                "stats-2-4-q07"
+              ]
+            },
+            {
+              "id": "rules",
+              "title": "Three rules that never break.",
+              "takeaway": "From 0 to 1, and adding to 1.",
+              "words": 46,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-4-q01",
+                "stats-2-4-q03",
+                "stats-2-4-q06"
+              ]
+            },
+            {
+              "id": "complement",
+              "title": "The shortcut for “at least one.”",
+              "takeaway": "P(at least one) = 1 − P(none).",
+              "words": 106,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-4-q04",
+                "stats-2-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-5",
+          "code": "2.5",
+          "title": "Mutually Exclusive Events",
+          "sections": [
+            {
+              "id": "no-overlap",
+              "title": "No overlap.",
+              "takeaway": "If both can happen, even once, they are not mutually exclusive.",
+              "words": 58,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-2-5-q01",
+                "stats-2-5-q04",
+                "stats-2-5-q08"
+              ]
+            },
+            {
+              "id": "justify",
+              "title": "Prove it with a number.",
+              "takeaway": "Find P(A ∩ B). Is it 0?",
+              "words": 103,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-5-q02",
+                "stats-2-5-q06",
+                "stats-2-5-q07"
+              ]
+            },
+            {
+              "id": "add",
+              "title": "Then you may add.",
+              "takeaway": "No overlap: just add.",
+              "words": 58,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-2-5-q03",
+                "stats-2-5-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-6",
+          "code": "2.6",
+          "title": "Conditional Probability",
+          "sections": [
+            {
+              "id": "shrink",
+              "title": "Shrink the group.",
+              "takeaway": "What comes after the bar goes on the bottom.",
+              "words": 123,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-2-6-q01",
+                "stats-2-6-q02",
+                "stats-2-6-q04",
+                "stats-2-6-q08"
+              ]
+            },
+            {
+              "id": "multiply",
+              "title": "Go the other way: multiply.",
+              "takeaway": "And: multiply. Given: divide.",
+              "words": 101,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-2-6-q03",
+                "stats-2-6-q05"
+              ]
+            },
+            {
+              "id": "tree",
+              "title": "Draw a tree.",
+              "takeaway": "Multiply along a path, and add across paths.",
+              "words": 35,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-6-q06",
+                "stats-2-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-7",
+          "code": "2.7",
+          "title": "Independent Events and Unions of Events",
+          "sections": [
+            {
+              "id": "independent",
+              "title": "Independent: no news.",
+              "takeaway": "Is P(A | B) equal to P(A)?",
+              "words": 113,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-7-q01",
+                "stats-2-7-q03",
+                "stats-2-7-q04"
+              ]
+            },
+            {
+              "id": "at-least-one",
+              "title": "Many independent tries.",
+              "takeaway": "All of them: multiply. At least one: 1 − none.",
+              "words": 63,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-2-7-q06",
+                "stats-2-7-q08"
+              ]
+            },
+            {
+              "id": "union",
+              "title": "Or: take away the overlap.",
+              "takeaway": "Add both, and subtract the overlap once.",
+              "words": 77,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-7-q02",
+                "stats-2-7-q05"
+              ]
+            },
+            {
+              "id": "not-the-same",
+              "title": "Independent is not mutually exclusive.",
+              "takeaway": "If both have a chance, they cannot be both kinds at once.",
+              "words": 73,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-2-7-b1",
+                "stats-2-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-8",
+          "code": "2.8",
+          "title": "Introduction to Random Variables and Probability Distributions",
+          "sections": [
+            {
+              "id": "what-is-it",
+              "title": "A number decided by chance.",
+              "takeaway": "If you can list the values, it is discrete.",
+              "words": 61,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-2-8-q02",
+                "stats-2-8-q06"
+              ]
+            },
+            {
+              "id": "distribution",
+              "title": "Show every value and its chance.",
+              "takeaway": "Every value, every probability, and a sum of 1.",
+              "words": 97,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-2-8-q01",
+                "stats-2-8-q05",
+                "stats-2-8-q08"
+              ]
+            },
+            {
+              "id": "cumulative",
+              "title": "Add as you go.",
+              "takeaway": "At most: ≤. At least: ≥.",
+              "words": 91,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-2-8-q03",
+                "stats-2-8-q04",
+                "stats-2-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-9",
+          "code": "2.9",
+          "title": "Parameters of Random Variables",
+          "sections": [
+            {
+              "id": "mean",
+              "title": "The mean: weigh each value.",
+              "takeaway": "Value times probability, added up.",
+              "words": 87,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-2-9-q01",
+                "stats-2-9-q04",
+                "stats-2-9-q08"
+              ]
+            },
+            {
+              "id": "spread",
+              "title": "The standard deviation: a typical distance.",
+              "takeaway": "Square the distances, weigh them, add, and take the root.",
+              "words": 84,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-2-9-q03",
+                "stats-2-9-q05",
+                "stats-2-9-q06",
+                "stats-2-9-q07"
+              ]
+            },
+            {
+              "id": "interpret",
+              "title": "Say what it means.",
+              "takeaway": "Many tries, on average, in context.",
+              "words": 43,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-2-9-q02",
+                "stats-2-9-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-10",
+          "code": "2.10",
+          "title": "The Binomial Distribution",
+          "sections": [
+            {
+              "id": "check",
+              "title": "Four checks.",
+              "takeaway": "Binary, independent, a fixed number, and the same p.",
+              "words": 63,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-2-10-q01",
+                "stats-2-10-q07"
+              ]
+            },
+            {
+              "id": "formula",
+              "title": "The formula, in three pieces.",
+              "takeaway": "Orders × successes × failures.",
+              "words": 100,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-2-10-q03",
+                "stats-2-10-q04",
+                "stats-2-10-q08"
+              ]
+            },
+            {
+              "id": "center-spread",
+              "title": "The mean and the spread.",
+              "takeaway": "Mean np, standard deviation √(np(1 − p)).",
+              "words": 77,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-10-q02",
+                "stats-2-10-q05",
+                "stats-2-10-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-11",
+          "code": "2.11",
+          "title": "The Normal Distribution",
+          "sections": [
+            {
+              "id": "shape",
+              "title": "A bell with two dials.",
+              "takeaway": "μ moves it. σ stretches it.",
+              "words": 57,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-2-11-q03",
+                "stats-2-11-q08"
+              ]
+            },
+            {
+              "id": "rule",
+              "title": "68, 95, 99.7.",
+              "takeaway": "Within 1, 2, and 3 standard deviations.",
+              "words": 51,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-11-q01",
+                "stats-2-11-q04"
+              ]
+            },
+            {
+              "id": "z-scores",
+              "title": "How many standard deviations away?",
+              "takeaway": "z = (value − mean) ÷ standard deviation.",
+              "words": 110,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-11-q02",
+                "stats-2-11-q05"
+              ]
+            },
+            {
+              "id": "areas",
+              "title": "Find areas, or work backward.",
+              "takeaway": "Value to area, or area to value.",
+              "words": 124,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-2-11-q06",
+                "stats-2-11-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-2-12",
+          "code": "2.12",
+          "title": "Sampling Distributions and the Central Limit Theorem",
+          "sections": [
+            {
+              "id": "three-distributions",
+              "title": "Three distributions. Keep them apart.",
+              "takeaway": "Individuals, chosen individuals, or statistics.",
+              "words": 92,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-2-12-q01",
+                "stats-2-12-q06"
+              ]
+            },
+            {
+              "id": "build-one",
+              "title": "Build one by simulation.",
+              "takeaway": "Sample, calculate, plot, repeat.",
+              "words": 13,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-2-12-q03",
+                "stats-2-12-q08"
+              ]
+            },
+            {
+              "id": "clt",
+              "title": "The central limit theorem.",
+              "takeaway": "Large samples: the means are close to normal.",
+              "words": 101,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-2-12-q02",
+                "stats-2-12-q04",
+                "stats-2-12-q05",
+                "stats-2-12-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stats-3",
+      "number": 3,
+      "title": "Inference for Categorical Data: Proportions",
+      "topics": [
+        {
+          "id": "stats-3-1",
+          "code": "3.1",
+          "title": "Estimators",
+          "sections": [
+            {
+              "id": "statistic-parameter",
+              "title": "A statistic stands in for a parameter.",
+              "takeaway": "p̂ estimates p. x̄ estimates μ.",
+              "words": 107,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-1-q01",
+                "stats-3-1-q02",
+                "stats-3-1-q08"
+              ]
+            },
+            {
+              "id": "bias-variability",
+              "title": "Bias and variability.",
+              "takeaway": "Better methods fix bias. Bigger samples fix variability.",
+              "words": 50,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-3-1-q03",
+                "stats-3-1-q04",
+                "stats-3-1-q05",
+                "stats-3-1-q06",
+                "stats-3-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-2",
+          "code": "3.2",
+          "title": "Sampling Distributions for Sample Proportions",
+          "sections": [
+            {
+              "id": "center-spread",
+              "title": "Center and spread.",
+              "takeaway": "Center: p. Spread: √(p(1 − p)/n).",
+              "words": 104,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-2-q01",
+                "stats-3-2-q02",
+                "stats-3-2-q04",
+                "stats-3-2-q08"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Three conditions.",
+              "takeaway": "Random, 10%, and at least 10 of each.",
+              "words": 110,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-3-2-q03",
+                "stats-3-2-q06"
+              ]
+            },
+            {
+              "id": "probability",
+              "title": "How surprising is this sample?",
+              "takeaway": "Center, spread, z-score, area.",
+              "words": 17,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-3-2-q05",
+                "stats-3-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-3",
+          "code": "3.3",
+          "title": "Constructing a Confidence Interval for a Population Proportion",
+          "sections": [
+            {
+              "id": "the-form",
+              "title": "Estimate ± margin of error.",
+              "takeaway": "Center, critical value, standard error.",
+              "words": 119,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-3-3-q01",
+                "stats-3-3-q02",
+                "stats-3-3-q08"
+              ]
+            },
+            {
+              "id": "do-one",
+              "title": "Do one from start to finish.",
+              "takeaway": "Name, check, calculate, interpret.",
+              "words": 54,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-3-3-q03",
+                "stats-3-3-q04",
+                "stats-3-3-q05"
+              ]
+            },
+            {
+              "id": "sample-size",
+              "title": "How many people should you ask?",
+              "takeaway": "To cut the margin in half, ask four times as many.",
+              "words": 111,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-3-3-q06",
+                "stats-3-3-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-4",
+          "code": "3.4",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Proportion",
+          "sections": [
+            {
+              "id": "two-sentences",
+              "title": "Two sentences.",
+              "takeaway": "One sentence is about this interval. The other is about the method.",
+              "words": 86,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-3-4-q01",
+                "stats-3-4-q04",
+                "stats-3-4-q06"
+              ]
+            },
+            {
+              "id": "wrong-sentences",
+              "title": "Sentences that lose the point.",
+              "takeaway": "p does not move, so do not give it a probability.",
+              "words": 39,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-3-4-q03",
+                "stats-3-4-q08"
+              ]
+            },
+            {
+              "id": "use-it",
+              "title": "Judge a claim.",
+              "takeaway": "Outside: evidence against it. Inside: possible, and no more.",
+              "words": 88,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-4-q02",
+                "stats-3-4-q05",
+                "stats-3-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-5",
+          "code": "3.5",
+          "title": "Setting Up a Test for a Population Proportion",
+          "sections": [
+            {
+              "id": "two-hypotheses",
+              "title": "Two hypotheses.",
+              "takeaway": "Null: equal. Alternative: less, more, or not equal.",
+              "words": 123,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-3-5-q01",
+                "stats-3-5-q06",
+                "stats-3-5-q07"
+              ]
+            },
+            {
+              "id": "direction",
+              "title": "Read the question for its direction.",
+              "takeaway": "Look for the word that gives a direction. If there is none, use ≠.",
+              "words": 13,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-3-5-q02",
+                "stats-3-5-q04"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Name the test and check it.",
+              "takeaway": "For a test, use p₀ everywhere except in the center of your data.",
+              "words": 70,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-3-5-q03",
+                "stats-3-5-q05",
+                "stats-3-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-6",
+          "code": "3.6",
+          "title": "p-Values",
+          "sections": [
+            {
+              "id": "what-it-is",
+              "title": "What a p-value is.",
+              "takeaway": "Assume the null. Then count how often you would see this, or more.",
+              "words": 86,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-3-6-q01",
+                "stats-3-6-q03",
+                "stats-3-6-q07"
+              ]
+            },
+            {
+              "id": "which-tail",
+              "title": "Which tail?",
+              "takeaway": "One side or both: look at Hₐ.",
+              "words": 67,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-3-6-q02",
+                "stats-3-6-q04",
+                "stats-3-6-q08"
+              ]
+            },
+            {
+              "id": "say-it",
+              "title": "Say it right.",
+              "takeaway": "Begin with “if the null is true” every time.",
+              "words": 91,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-6-q05",
+                "stats-3-6-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-7",
+          "code": "3.7",
+          "title": "Carrying Out a Test for a Population Proportion",
+          "sections": [
+            {
+              "id": "the-statistic",
+              "title": "The test statistic.",
+              "takeaway": "Under the square root, use p₀.",
+              "words": 60,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-7-q02",
+                "stats-3-7-q03",
+                "stats-3-7-q04",
+                "stats-3-7-q08"
+              ]
+            },
+            {
+              "id": "decide",
+              "title": "Decide.",
+              "takeaway": "Small p-value: reject. Large: fail to reject. Never “accept.”",
+              "words": 79,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-7-q01",
+                "stats-3-7-q06"
+              ]
+            },
+            {
+              "id": "conclude",
+              "title": "Write the conclusion.",
+              "takeaway": "Compare, decide, and say it in context.",
+              "words": 98,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-3-7-q05",
+                "stats-3-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-8",
+          "code": "3.8",
+          "title": "Potential Errors When Performing Tests",
+          "sections": [
+            {
+              "id": "two-errors",
+              "title": "Two ways to be wrong.",
+              "takeaway": "Type I: evidence for something false. Type II: no evidence for something true.",
+              "words": 36,
+              "foldedWords": 13,
+              "questionIds": [
+                "stats-3-8-q01",
+                "stats-3-8-q07"
+              ]
+            },
+            {
+              "id": "how-likely",
+              "title": "How likely is each one?",
+              "takeaway": "More data is the only free lunch, and it is not free.",
+              "words": 136,
+              "foldedWords": 12,
+              "questionIds": [
+                "stats-3-8-q02",
+                "stats-3-8-q03",
+                "stats-3-8-q05",
+                "stats-3-8-q08"
+              ]
+            },
+            {
+              "id": "in-context",
+              "title": "Say what it would mean.",
+              "takeaway": "Say what you concluded, what was true, and what follows.",
+              "words": 136,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-3-8-q04",
+                "stats-3-8-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-9",
+          "code": "3.9",
+          "title": "Sampling Distributions for the Difference Between Sample Proportions",
+          "sections": [
+            {
+              "id": "mean-sd",
+              "title": "The mean and the spread.",
+              "takeaway": "Means subtract. Variances add.",
+              "words": 104,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-3-9-q01",
+                "stats-3-9-q02",
+                "stats-3-9-q04",
+                "stats-3-9-q08"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "The same three conditions, twice.",
+              "takeaway": "Four counts, all at least 10.",
+              "words": 71,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-9-q03",
+                "stats-3-9-q05",
+                "stats-3-9-q06"
+              ]
+            },
+            {
+              "id": "probability",
+              "title": "How likely is a surprise?",
+              "takeaway": "A sample can point the wrong way.",
+              "words": 25,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-3-9-q07",
+                "stats-3-9-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-10",
+          "code": "3.10",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Proportions",
+          "sections": [
+            {
+              "id": "recipe",
+              "title": "The recipe.",
+              "takeaway": "Estimate ± z* × SE, with a difference in the middle.",
+              "words": 49,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-3-10-q01",
+                "stats-3-10-q02",
+                "stats-3-10-q07"
+              ]
+            },
+            {
+              "id": "work-one",
+              "title": "Work one.",
+              "takeaway": "Say which group comes first, and keep the order.",
+              "words": 66,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-10-q04",
+                "stats-3-10-q05",
+                "stats-3-10-q08"
+              ]
+            },
+            {
+              "id": "watch-out",
+              "title": "Two traps.",
+              "takeaway": "Separate p̂’s for an interval.",
+              "words": 86,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-3-10-q03",
+                "stats-3-10-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-11",
+          "code": "3.11",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Proportions",
+          "sections": [
+            {
+              "id": "say-it",
+              "title": "Say what it means.",
+              "takeaway": "Name both groups, and say which one is higher.",
+              "words": 112,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-11-q02",
+                "stats-3-11-q04",
+                "stats-3-11-q08"
+              ]
+            },
+            {
+              "id": "zero",
+              "title": "Zero, and other claims.",
+              "takeaway": "Find the claimed difference. Is it in the interval?",
+              "words": 68,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-11-q01",
+                "stats-3-11-q03",
+                "stats-3-11-q05",
+                "stats-3-11-q07"
+              ]
+            },
+            {
+              "id": "not-proof",
+              "title": "Zero inside is not proof of no difference.",
+              "takeaway": "“No evidence of a difference” is not “evidence of no difference.”",
+              "words": 53,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-3-11-q06",
+                "stats-3-11-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-12",
+          "code": "3.12",
+          "title": "Setting Up a Test for the Difference Between Two Population Proportions",
+          "sections": [
+            {
+              "id": "hypotheses",
+              "title": "Write the hypotheses.",
+              "takeaway": "Null: no difference. Say which group is which.",
+              "words": 94,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-3-12-q01",
+                "stats-3-12-q04",
+                "stats-3-12-q07"
+              ]
+            },
+            {
+              "id": "pool",
+              "title": "Pool the samples.",
+              "takeaway": "All of the successes over all of the people.",
+              "words": 135,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-12-q02",
+                "stats-3-12-q03",
+                "stats-3-12-q05"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Check, with the pooled proportion.",
+              "takeaway": "Random, 10% if you sampled, and four large counts.",
+              "words": 24,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-12-q06",
+                "stats-3-12-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-13",
+          "code": "3.13",
+          "title": "Carrying Out a Test for the Difference Between Two Population Proportions",
+          "sections": [
+            {
+              "id": "calculate",
+              "title": "Calculate z.",
+              "takeaway": "Difference over pooled standard error.",
+              "words": 34,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-3-13-q01",
+                "stats-3-13-q04",
+                "stats-3-13-q08"
+              ]
+            },
+            {
+              "id": "interpret",
+              "title": "Interpret and conclude.",
+              "takeaway": "Compare, decide, and name both groups.",
+              "words": 83,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-13-q02",
+                "stats-3-13-q05",
+                "stats-3-13-q07"
+              ]
+            },
+            {
+              "id": "test-interval",
+              "title": "The test and the interval.",
+              "takeaway": "A test says whether. An interval says how much.",
+              "words": 90,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-13-q03",
+                "stats-3-13-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-14",
+          "code": "3.14",
+          "title": "Setting Up a Chi-Square Test for Homogeneity or Independence",
+          "sections": [
+            {
+              "id": "the-curve",
+              "title": "The chi-square curve.",
+              "takeaway": "Never negative, and skewed right. Large means far from the null.",
+              "words": 39,
+              "foldedWords": 11,
+              "questionIds": [
+                "stats-3-14-q01",
+                "stats-3-14-q05"
+              ]
+            },
+            {
+              "id": "which-test",
+              "title": "Two tests, one table.",
+              "takeaway": "Several samples: homogeneity. One sample: independence.",
+              "words": 74,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-14-q02",
+                "stats-3-14-q04",
+                "stats-3-14-q07"
+              ]
+            },
+            {
+              "id": "set-up",
+              "title": "Hypotheses and conditions.",
+              "takeaway": "All expected counts greater than 5.",
+              "words": 118,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-3-14-q03",
+                "stats-3-14-q06",
+                "stats-3-14-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-3-15",
+          "code": "3.15",
+          "title": "Carrying Out a Chi-Square Test for Homogeneity or Independence",
+          "sections": [
+            {
+              "id": "expected",
+              "title": "Expected counts.",
+              "takeaway": "Row total × column total ÷ table total.",
+              "words": 109,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-3-15-q01",
+                "stats-3-15-q04"
+              ]
+            },
+            {
+              "id": "calculate",
+              "title": "The statistic and the p-value.",
+              "takeaway": "Add the parts. The right tail is the p-value.",
+              "words": 47,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-15-q02",
+                "stats-3-15-q03",
+                "stats-3-15-q06",
+                "stats-3-15-q08"
+              ]
+            },
+            {
+              "id": "conclude",
+              "title": "Say what you found.",
+              "takeaway": "Test: is there a difference? Parts: where is it?",
+              "words": 114,
+              "foldedWords": 9,
+              "questionIds": [
+                "stats-3-15-q05",
+                "stats-3-15-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stats-4",
+      "number": 4,
+      "title": "Inference for Quantitative Data: Means",
+      "topics": [
+        {
+          "id": "stats-4-1",
+          "code": "4.1",
+          "title": "Sampling Distributions for Sample Means",
+          "sections": [
+            {
+              "id": "center",
+              "title": "Center and spread",
+              "takeaway": "Mean μ, standard deviation σ/√n.",
+              "words": 94,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-4-1-q01",
+                "stats-4-1-q02",
+                "stats-4-1-q04"
+              ]
+            },
+            {
+              "id": "shape",
+              "title": "Shape: the central limit theorem",
+              "takeaway": "Normal population, or n ≥ 30.",
+              "words": 86,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-1-q03",
+                "stats-4-1-q05",
+                "stats-4-1-q07"
+              ]
+            },
+            {
+              "id": "use",
+              "title": "Use it",
+              "takeaway": "Divide by √n before you find z.",
+              "words": 82,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-1-q06",
+                "stats-4-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-2",
+          "code": "4.2",
+          "title": "Constructing a Confidence Interval for a Population Mean or Population Mean Difference",
+          "sections": [
+            {
+              "id": "t-curve",
+              "title": "Why t?",
+              "takeaway": "Wider tails, because s is only an estimate.",
+              "words": 69,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-2-q01",
+                "stats-4-2-q02"
+              ]
+            },
+            {
+              "id": "choose",
+              "title": "One list or pairs?",
+              "takeaway": "Pairs become one list of differences.",
+              "words": 74,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-2-q03",
+                "stats-4-2-b1"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Three conditions",
+              "takeaway": "Random, 10%, and shape.",
+              "words": 75,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-2-q06",
+                "stats-4-2-q08"
+              ]
+            },
+            {
+              "id": "build",
+              "title": "Build one",
+              "takeaway": "x̄ ± t*(s/√n).",
+              "words": 49,
+              "foldedWords": 3,
+              "questionIds": [
+                "stats-4-2-q04",
+                "stats-4-2-q05",
+                "stats-4-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-3",
+          "code": "4.3",
+          "title": "Justifying a Claim Based on a Confidence Interval for a Population Mean or Population Mean Difference",
+          "sections": [
+            {
+              "id": "interpret",
+              "title": "Say what it means",
+              "takeaway": "Name the mean and the population.",
+              "words": 77,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-3-q01",
+                "stats-4-3-b1"
+              ]
+            },
+            {
+              "id": "level",
+              "title": "What 95% describes",
+              "takeaway": "The method works 95% of the time.",
+              "words": 67,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-3-q05",
+                "stats-4-3-q08"
+              ]
+            },
+            {
+              "id": "claim",
+              "title": "Judge a claim",
+              "takeaway": "Is the value in question inside or outside?",
+              "words": 51,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-3-q02",
+                "stats-4-3-q04",
+                "stats-4-3-q07"
+              ]
+            },
+            {
+              "id": "width",
+              "title": "What makes it wide",
+              "takeaway": "Confidence costs width. Data buy it back.",
+              "words": 56,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-3-q03",
+                "stats-4-3-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-4",
+          "code": "4.4",
+          "title": "Setting Up a Test for a Population Mean or Population Mean Difference",
+          "sections": [
+            {
+              "id": "procedure",
+              "title": "Which test?",
+              "takeaway": "A number, one list: one-sample t.",
+              "words": 45,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-4-q01",
+                "stats-4-4-q08"
+              ]
+            },
+            {
+              "id": "hypotheses",
+              "title": "Hypotheses",
+              "takeaway": "Equal sign in H₀. Direction in Hₐ.",
+              "words": 80,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-4-q02",
+                "stats-4-4-q06"
+              ]
+            },
+            {
+              "id": "paired",
+              "title": "Pairs again",
+              "takeaway": "Define the difference before you write the sign.",
+              "words": 71,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-4-q03",
+                "stats-4-4-q04",
+                "stats-4-4-q07"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Conditions, with numbers",
+              "takeaway": "Show the check and not only the name.",
+              "words": 45,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-4-b1",
+                "stats-4-4-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-5",
+          "code": "4.5",
+          "title": "Carrying Out a Test for a Population Mean or Population Mean Difference",
+          "sections": [
+            {
+              "id": "statistic",
+              "title": "The test statistic",
+              "takeaway": "Distance ÷ standard error.",
+              "words": 79,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-5-q01",
+                "stats-4-5-q04"
+              ]
+            },
+            {
+              "id": "pvalue",
+              "title": "The p-value",
+              "takeaway": "“If H₀ is true, …”",
+              "words": 102,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-4-5-q03",
+                "stats-4-5-q05",
+                "stats-4-5-q06"
+              ]
+            },
+            {
+              "id": "decision",
+              "title": "The decision",
+              "takeaway": "At most α: reject.",
+              "words": 37,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-5-q02",
+                "stats-4-5-b1"
+              ]
+            },
+            {
+              "id": "conclusion",
+              "title": "The conclusion",
+              "takeaway": "Compare, decide, and say it in context.",
+              "words": 62,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-5-q07",
+                "stats-4-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-6",
+          "code": "4.6",
+          "title": "Sampling Distributions for the Difference Between Two Sample Means",
+          "sections": [
+            {
+              "id": "center",
+              "title": "Center",
+              "takeaway": "μ₁ − μ₂, in the order you chose.",
+              "words": 35,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-6-q01",
+                "stats-4-6-b1"
+              ]
+            },
+            {
+              "id": "spread",
+              "title": "Spread",
+              "takeaway": "Square, divide, add, root.",
+              "words": 89,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-6-q02",
+                "stats-4-6-q04"
+              ]
+            },
+            {
+              "id": "shape",
+              "title": "Shape",
+              "takeaway": "Check each sample by itself.",
+              "words": 30,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-4-6-q03",
+                "stats-4-6-b2"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Conditions",
+              "takeaway": "Independent groups, or it does not apply.",
+              "words": 61,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-6-q06",
+                "stats-4-6-q08"
+              ]
+            },
+            {
+              "id": "use",
+              "title": "How unusual is it?",
+              "takeaway": "Measure the difference in standard deviations.",
+              "words": 68,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-6-q05",
+                "stats-4-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-7",
+          "code": "4.7",
+          "title": "Constructing a Confidence Interval for the Difference Between Two Population Means",
+          "sections": [
+            {
+              "id": "choose",
+              "title": "Two groups, or pairs?",
+              "takeaway": "No partners: two-sample t.",
+              "words": 37,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-7-q01",
+                "stats-4-7-q07"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Check both samples",
+              "takeaway": "Everything twice.",
+              "words": 51,
+              "foldedWords": 2,
+              "questionIds": [
+                "stats-4-7-q03",
+                "stats-4-7-b1"
+              ]
+            },
+            {
+              "id": "build",
+              "title": "Build one",
+              "takeaway": "(x̄₁ − x̄₂) ± t*√(s₁²/n₁ + s₂²/n₂).",
+              "words": 50,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-7-q02",
+                "stats-4-7-q04",
+                "stats-4-7-q05"
+              ]
+            },
+            {
+              "id": "df",
+              "title": "Degrees of freedom",
+              "takeaway": "From technology, or the smaller n − 1.",
+              "words": 66,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-7-q06",
+                "stats-4-7-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-8",
+          "code": "4.8",
+          "title": "Justifying a Claim Based on a Confidence Interval for the Difference Between Two Population Means",
+          "sections": [
+            {
+              "id": "interpret",
+              "title": "Read the signs",
+              "takeaway": "Negative: the second mean is larger.",
+              "words": 78,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-8-q01",
+                "stats-4-8-q03",
+                "stats-4-8-q07"
+              ]
+            },
+            {
+              "id": "claim",
+              "title": "Where is zero?",
+              "takeaway": "Outside: a difference. Inside: not enough evidence.",
+              "words": 81,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-8-q02",
+                "stats-4-8-q04",
+                "stats-4-8-q05",
+                "stats-4-8-q08"
+              ]
+            },
+            {
+              "id": "cause",
+              "title": "What may you say about cause?",
+              "takeaway": "Random assignment: cause. Random sampling: the whole population.",
+              "words": 25,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-4-8-q06",
+                "stats-4-8-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-9",
+          "code": "4.9",
+          "title": "Setting Up a Test for the Difference Between Two Population Means",
+          "sections": [
+            {
+              "id": "procedure",
+              "title": "Name the test",
+              "takeaway": "Two groups, one number for each.",
+              "words": 37,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-9-q01",
+                "stats-4-9-q05"
+              ]
+            },
+            {
+              "id": "parameter",
+              "title": "Define both means",
+              "takeaway": "Mean, variable, population, twice.",
+              "words": 44,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-9-q06",
+                "stats-4-9-q08"
+              ]
+            },
+            {
+              "id": "hypotheses",
+              "title": "Write the hypotheses",
+              "takeaway": "Equal in H₀, always.",
+              "words": 61,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-9-q02",
+                "stats-4-9-q03"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Check the conditions",
+              "takeaway": "Two of everything, except in an experiment.",
+              "words": 84,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-4-9-q04",
+                "stats-4-9-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-4-10",
+          "code": "4.10",
+          "title": "Carrying Out a Test for the Difference Between Two Population Means",
+          "sections": [
+            {
+              "id": "statistic",
+              "title": "The statistic",
+              "takeaway": "Difference ÷ standard error.",
+              "words": 51,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-4-10-q01",
+                "stats-4-10-q04"
+              ]
+            },
+            {
+              "id": "output",
+              "title": "Read a printout",
+              "takeaway": "t, df, p, and the direction.",
+              "words": 85,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-10-q06",
+                "stats-4-10-q08"
+              ]
+            },
+            {
+              "id": "pvalue",
+              "title": "Say what p means",
+              "takeaway": "Assume that the means are equal.",
+              "words": 64,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-4-10-q05",
+                "stats-4-10-q07"
+              ]
+            },
+            {
+              "id": "decision",
+              "title": "Decide, and then conclude",
+              "takeaway": "Compare, decide, conclude, in context.",
+              "words": 68,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-4-10-q02",
+                "stats-4-10-q03"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stats-5",
+      "number": 5,
+      "title": "Regression Analysis",
+      "topics": [
+        {
+          "id": "stats-5-1",
+          "code": "5.1",
+          "title": "Graphical Representations Between Two Quantitative Variables",
+          "sections": [
+            {
+              "id": "axes",
+              "title": "Set it up",
+              "takeaway": "Explanatory across, response up.",
+              "words": 66,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-5-1-q01",
+                "stats-5-1-q07"
+              ]
+            },
+            {
+              "id": "features",
+              "title": "What to look for",
+              "takeaway": "Direction, form, strength, and what stands apart.",
+              "words": 72,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-5-1-q02",
+                "stats-5-1-q03"
+              ]
+            },
+            {
+              "id": "reading",
+              "title": "Read one",
+              "takeaway": "Describe the pattern, and then the exception.",
+              "words": 51,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-5-1-q04",
+                "stats-5-1-q05"
+              ]
+            },
+            {
+              "id": "describe",
+              "title": "Say it in context",
+              "takeaway": "Name both variables.",
+              "words": 43,
+              "foldedWords": 3,
+              "questionIds": [
+                "stats-5-1-q06",
+                "stats-5-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-5-2",
+          "code": "5.2",
+          "title": "Correlation",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "What r says",
+              "takeaway": "Sign: direction. Size: strength.",
+              "words": 81,
+              "foldedWords": 4,
+              "questionIds": [
+                "stats-5-2-q01",
+                "stats-5-2-q03"
+              ]
+            },
+            {
+              "id": "facts",
+              "title": "Three facts to keep",
+              "takeaway": "Between −1 and 1, with no units.",
+              "words": 37,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-5-2-q02",
+                "stats-5-2-q04"
+              ]
+            },
+            {
+              "id": "shape",
+              "title": "What r cannot see",
+              "takeaway": "Plot first, and then r.",
+              "words": 74,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-5-2-q06",
+                "stats-5-2-q08"
+              ]
+            },
+            {
+              "id": "cause",
+              "title": "What r does not mean",
+              "takeaway": "Correlation does not show cause.",
+              "words": 73,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-5-2-q05",
+                "stats-5-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-5-3",
+          "code": "5.3",
+          "title": "Linear Regression Models",
+          "sections": [
+            {
+              "id": "symbols",
+              "title": "The hat matters",
+              "takeaway": "ŷ is predicted. y is observed.",
+              "words": 56,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-5-3-q02",
+                "stats-5-3-q07"
+              ]
+            },
+            {
+              "id": "predict",
+              "title": "Make a prediction",
+              "takeaway": "Substitute, calculate, and name the units.",
+              "words": 75,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-5-3-q01",
+                "stats-5-3-q05",
+                "stats-5-3-q08"
+              ]
+            },
+            {
+              "id": "range",
+              "title": "Inside or outside?",
+              "takeaway": "Do not trust a line where it has no data.",
+              "words": 54,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-5-3-q03",
+                "stats-5-3-q04",
+                "stats-5-3-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-5-4",
+          "code": "5.4",
+          "title": "Residuals",
+          "sections": [
+            {
+              "id": "compute",
+              "title": "Observed minus predicted",
+              "takeaway": "Actual − predicted.",
+              "words": 68,
+              "foldedWords": 3,
+              "questionIds": [
+                "stats-5-4-q01",
+                "stats-5-4-q04"
+              ]
+            },
+            {
+              "id": "sign",
+              "title": "What the sign says",
+              "takeaway": "Positive: above the line, and underestimated.",
+              "words": 36,
+              "foldedWords": 6,
+              "questionIds": [
+                "stats-5-4-q02",
+                "stats-5-4-q06",
+                "stats-5-4-q08"
+              ]
+            },
+            {
+              "id": "plot",
+              "title": "The residual plot",
+              "takeaway": "No pattern is good news.",
+              "words": 108,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-5-4-q03",
+                "stats-5-4-q05",
+                "stats-5-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stats-5-5",
+          "code": "5.5",
+          "title": "Least-Squares Regression",
+          "sections": [
+            {
+              "id": "line",
+              "title": "Which line?",
+              "takeaway": "Smallest sum of squared residuals, through (x̄, ȳ).",
+              "words": 99,
+              "foldedWords": 8,
+              "questionIds": [
+                "stats-5-5-q01",
+                "stats-5-5-q08"
+              ]
+            },
+            {
+              "id": "slope",
+              "title": "Slope and intercept in words",
+              "takeaway": "“For each additional … the predicted …”",
+              "words": 99,
+              "foldedWords": 7,
+              "questionIds": [
+                "stats-5-5-q02",
+                "stats-5-5-q05"
+              ]
+            },
+            {
+              "id": "rsquared",
+              "title": "r²",
+              "takeaway": "Percent of the variation in y explained by the line.",
+              "words": 99,
+              "foldedWords": 10,
+              "questionIds": [
+                "stats-5-5-q03",
+                "stats-5-5-q04"
+              ]
+            },
+            {
+              "id": "output",
+              "title": "Read a printout",
+              "takeaway": "Constant: intercept. Variable name: slope.",
+              "words": 54,
+              "foldedWords": 5,
+              "questionIds": [
+                "stats-5-5-q06",
+                "stats-5-5-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

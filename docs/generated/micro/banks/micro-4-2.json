@@ -814,6 +814,66 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "micro-4-2-b1",
+      "topicId": "micro-4-2",
+      "concept": "elastic",
+      "difficulty": "hard",
+      "skill": "manipulation",
+      "prompt": "A monopoly sells at a point on its demand curve where the price elasticity is −0.5. How can it raise its profit?",
+      "choices": [
+        "Keep the price, because inelastic demand gives the most profit",
+        "Raise the price, because revenue rises and total cost falls",
+        "Raise the price, although revenue falls",
+        "Lower the price, because revenue rises"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A higher price raises revenue when demand is inelastic, and a smaller output costs less to make.",
+      "choiceExplanations": [
+        "MR is negative here, so selling fewer units would raise revenue.",
+        "A higher price raises revenue when demand is inelastic, and a smaller output costs less to make.",
+        "With inelastic demand, a higher price raises revenue.",
+        "When demand is inelastic, a lower price reduces revenue."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Use the link between elasticity and total revenue.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Manipulation",
+      "skillCode": "3"
+    },
+    {
+      "id": "micro-4-2-b2",
+      "topicId": "micro-4-2",
+      "concept": "natural",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "Why would it be wasteful for two water companies to lay pipes to every home in the same town?",
+      "choices": [
+        "The marginal cost of serving one more home is very high.",
+        "The demand for water is too elastic.",
+        "Two companies would charge more than one monopoly.",
+        "Each would have a higher average total cost than one firm serving everyone."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The large fixed cost is spread over all the homes. With two firms, each spreads it over fewer.",
+      "choiceExplanations": [
+        "One more home costs almost nothing. The fixed cost of the pipes is high.",
+        "The demand for water is inelastic, and the cost is what makes this a natural monopoly.",
+        "Competition would not raise the price. The waste is in the cost.",
+        "The large fixed cost is spread over all the homes. With two firms, each spreads it over fewer."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Think about what happens to a large fixed cost when it is paid twice.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

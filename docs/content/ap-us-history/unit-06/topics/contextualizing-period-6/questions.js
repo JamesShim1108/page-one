@@ -194,4 +194,33 @@ export const bank = topicBank("6.1", [
     "The “decline” choice is plausible because critics wanted fewer giant firms, but corporations continued to grow.",
     { kc: ["KC-6.3.I"] },
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "writing-context",
+    sub: "4.B",
+    lo: "A",
+    kc: ["KC-6.1.I"],
+    q: "A student is writing about reform in American cities in the 1890s. Which passage does the three jobs of a context statement?",
+    right:
+      "Industry drew millions of people to cities such as Chicago, where housing fell far behind. Reformers responded.",
+    at: 3,
+    wrong: [
+      [
+        "Jane Addams opened Hull House in Chicago in 1889. She was a reformer.",
+        "This is a detail about the topic itself, without a broader development.",
+      ],
+      [
+        "Reform is still needed in American cities today. Many people agree.",
+        "This is about the present and gives no background for the 1890s.",
+      ],
+      [
+        "In the years after the Civil War, many important things changed in the United States. Reformers responded.",
+        "This names no broader development and gives no specific detail.",
+      ],
+    ],
+    why: "It names a development (industry and growing cities), gives a detail (Chicago and its housing), and ties them to reform.",
+    d: "The choice about “important things” sounds like context, but it names no development and gives no detail.",
+    near: 2,
+  },
 ]);

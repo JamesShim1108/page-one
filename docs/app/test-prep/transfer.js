@@ -1,6 +1,7 @@
 // Moves PSAT/SAT progress between browsers with a file, and clears it. Practice records
 // live only in this browser, so a student who changes devices needs a way to take them.
 import { escapeHtml as esc } from "../ui.js";
+import { joinAnswers } from "../book/engine.js";
 import {
   MISS_REASONS,
   PROGRESS_KEY,
@@ -8,11 +9,12 @@ import {
   emptyProgress,
   readProgress,
 } from "./progress.js";
+import { answersBefore, cleanAnswers, readAnswers, writeAnswers } from "./answer-list.js";
 import { LESSONS_KEY, mergeLessons, readLessons } from "./lesson-progress.js";
 import { WORDS_KEY, readWords } from "./words.js";
 
 export const TRANSFER_FORMAT = "page-one-sat-progress";
-export const MAX_TRANSFER_BYTES = 2 * 1024 * 1024;
+export const MAX_TRANSFER_BYTES = 4 * 1024 * 1024;
 const PREFIX = "page-one:test-prep:";
 
 const read = (storage, key) => {
@@ -90,12 +92,14 @@ export function mergeProgress(current, incoming) {
 }
 
 export function exportTransfer(storage = browserStorage(), now = new Date()) {
+  const progress = cleanProgress(read(storage, PROGRESS_KEY));
   return JSON.stringify(
     {
       format: TRANSFER_FORMAT,
       version: 1,
       saved: now.toISOString(),
-      progress: cleanProgress(read(storage, PROGRESS_KEY)),
+      progress,
+      answers: cleanAnswers(readAnswers(storage, progress.items)),
       words: readWords(read(storage, WORDS_KEY)),
       lessons: readLessons(read(storage, LESSONS_KEY)),
     },
@@ -117,7 +121,13 @@ export function importTransfer(text, storage = browserStorage()) {
     return { ok: false, message: "That is not a Page One PSAT/SAT progress file." };
   const incoming = cleanProgress(file.progress);
   const words = readWords(file.words);
-  const progress = mergeProgress(cleanProgress(read(storage, PROGRESS_KEY)), incoming);
+  const current = cleanProgress(read(storage, PROGRESS_KEY));
+  const progress = mergeProgress(current, incoming);
+  // Files saved before the books existed have only the last answer to each question.
+  const answers = joinAnswers(
+    readAnswers(storage, current.items),
+    file.answers ? cleanAnswers(file.answers) : answersBefore(incoming.items),
+  );
   const merged = {
     version: 1,
     words: mergeBy(
@@ -135,6 +145,7 @@ export function importTransfer(text, storage = browserStorage()) {
     storage.setItem(LESSONS_KEY, JSON.stringify(lessons));
     storage.setItem(PROGRESS_KEY, JSON.stringify(progress));
     storage.setItem(WORDS_KEY, JSON.stringify(merged));
+    writeAnswers(storage, answers);
   } catch {
     return { ok: false, message: "This browser would not save the file’s progress." };
   }
@@ -146,7 +157,7 @@ export function importTransfer(text, storage = browserStorage()) {
   };
 }
 
-// Removes progress, words, lessons, and any full test in progress.
+// Removes progress, books, words, lessons, and any full test in progress.
 export function clearTestPrep(storage = browserStorage()) {
   if (!storage) return 0;
   const keys = [];
@@ -160,11 +171,11 @@ export function clearTestPrep(storage = browserStorage()) {
 
 export function transferPanel({ open = false, confirming = false, message = "" } = {}) {
   return `<details class="tp-how tp-transfer" ${open ? "open" : ""}><summary>Move or clear your progress</summary>
-    <p>Your answers, reviews, words, and finished lessons are kept in this browser only. To use them on another device, save a file here and load it on the other device.</p>
+    <p>Your answers, reviews, books, words, and finished lessons are kept in this browser only. To use them on another device, save a file here and load it on the other device.</p>
     <div class="actions"><button type="button" class="btn secondary" data-tp-transfer="save">Save a file</button>
       <label class="btn secondary tp-transfer-file">Load a file<input type="file" accept="application/json,.json" data-tp-transfer-file></label>
       <button type="button" class="text-button" data-tp-transfer="clear">Clear progress</button></div>
-    ${confirming ? '<div class="note" role="alert"><p>Clear all PSAT/SAT progress in this browser, including words, finished lessons, and any full test in progress? This cannot be undone.</p><div class="actions"><button type="button" class="btn" data-tp-transfer="confirm">Confirm and clear</button><button type="button" class="btn secondary" data-tp-transfer="cancel">Cancel</button></div></div>' : ""}
+    ${confirming ? '<div class="note" role="alert"><p>Clear all PSAT/SAT progress in this browser, including your books, words, finished lessons, and any full test in progress? This cannot be undone.</p><div class="actions"><button type="button" class="btn" data-tp-transfer="confirm">Confirm and clear</button><button type="button" class="btn secondary" data-tp-transfer="cancel">Cancel</button></div></div>' : ""}
     <p class="tp-transfer-message" role="status">${esc(message)}</p></details>`;
 }
 

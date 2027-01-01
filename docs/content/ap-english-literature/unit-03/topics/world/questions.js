@@ -210,4 +210,30 @@ export const bank = build("3.3", [
     "The best sentence keeps its eye on the kitchen.",
     kitchen,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "history",
+    2,
+    "medium",
+    "What is the best use of history in an essay about a novel?",
+    [
+      [
+        "To add events that the author left out of the novel",
+        "The essay should be about what the text contains.",
+      ],
+      [
+        "To prove that the author’s life caused each event in the plot",
+        "The exam asks about the work and not about the author’s life.",
+      ],
+      [
+        "To open the essay with a full summary of the period",
+        "A summary of the period takes the place of analysis of the text.",
+      ],
+      ["To explain why a detail in the text matters", null],
+    ],
+    "C",
+    "The words on the page lead, and history helps to explain them.",
+    "Ask which one comes first in the sentence: the text or the history.",
+    { bookOnly: true },
+  ),
 ]);

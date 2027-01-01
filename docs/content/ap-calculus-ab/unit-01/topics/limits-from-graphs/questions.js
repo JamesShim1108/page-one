@@ -180,4 +180,30 @@ export const bank = build("1.3", [
     "On both sides of 0 the function equals 1, so the limit is 1. The value f(0) = 2 does not matter.",
     "One stray point does not affect a limit, but a change that covers a whole side does.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "scale",
+    3,
+    "medium",
+    "A calculator graph of f looks like one unbroken line near x = 2. Which step best tests whether lim x→2 f(x) exists?",
+    [
+      [
+        "Conclude that the limit exists, because the line on the screen is unbroken",
+        "The screen can hide a hole or a small jump.",
+      ],
+      [
+        "Widen the window to see more of the graph",
+        "A wider window hides more detail near x = 2.",
+      ],
+      ["Zoom in, and compute f at inputs close to 2 on both sides", null],
+      [
+        "Read f(2) from the graph and use it as the limit",
+        "The value at x = 2 does not decide the limit there.",
+      ],
+    ],
+    "A",
+    "A graph gives only an estimate. Zooming in and checking values on both sides can show a break that the first window hides.",
+    "A calculator joins the points that it plots, even across a small break.",
+    { bookOnly: true },
+  ),
 ]);

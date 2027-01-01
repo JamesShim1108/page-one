@@ -478,6 +478,36 @@
       ],
       "skillLabel": "Interpretation",
       "skillCode": "2"
+    },
+    {
+      "id": "macro-4-2-b1",
+      "topicId": "macro-4-2",
+      "concept": "which",
+      "difficulty": "medium",
+      "skill": "graphing-and-visuals",
+      "prompt": "Which interest rate is on the vertical axis of the loanable funds graph, and why?",
+      "choices": [
+        "The nominal rate, because savers hold cash",
+        "The real rate, because the central bank sets it",
+        "The real rate, because savers and investors care about buying power",
+        "The nominal rate, because it leaves out inflation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Saving and investing look years ahead, so the return after inflation is what matters.",
+      "choiceExplanations": [
+        "The nominal rate belongs on the money market graph.",
+        "The supply and demand for loanable funds set this rate.",
+        "Saving and investing look years ahead, so the return after inflation is what matters.",
+        "The nominal rate includes expected inflation. The real rate leaves it out."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Money market: nominal. Loanable funds: real.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Graphing and visuals",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

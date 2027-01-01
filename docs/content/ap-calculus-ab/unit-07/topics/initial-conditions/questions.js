@@ -130,4 +130,46 @@ export const bank = build("7.7", [
     "ln|y − 5| = −2x + C₁, so y − 5 = Ce^(−2x). At x = 0, 1 − 5 = C = −4.",
     "Solve for y − 5 first. What is y − 5 at x = 0?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "accumulation",
+    1,
+    "medium",
+    "Which function satisfies dy/dx = e^(−x²) and y(0) = 3?",
+    [
+      ["y = 3 + ∫[0, x] e^(−t²) dt", null],
+      [
+        "y = 3 + ∫[x, 0] e^(−t²) dt",
+        "The limits are reversed, so the derivative is −e^(−x²).",
+      ],
+      ["y = 2 + e^(−x²)", "This gives y(0) = 3, but its derivative is −2x e^(−x²)."],
+      [
+        "y = ∫[3, x] e^(−t²) dt",
+        "The 3 is a value of y, so it belongs in front and not at the bottom of the integral.",
+      ],
+    ],
+    "D",
+    "At x = 0 the integral is 0, so y = 3. By the Fundamental Theorem, the derivative is e^(−x²).",
+    "The starting value goes in front, and the starting x goes at the bottom.",
+    { bookOnly: true },
+  ),
+  question(
+    "domain",
+    3,
+    "hard",
+    "The solution to dy/dx = 1/x with y(−1) = 2 is y = ln|x| + 2. On which interval is it the solution?",
+    [
+      ["x ≤ −1", "The curve continues past the starting point until x = 0."],
+      [
+        "x ≠ 0",
+        "A solution is one unbroken curve, and this set has two separate pieces.",
+      ],
+      ["x > 0", "This piece does not contain the starting point, x = −1."],
+      ["x < 0", null],
+    ],
+    "B",
+    "The formula is undefined at x = 0, and the starting point is at x = −1, so the solution is the piece with x < 0.",
+    "Choose the one interval that contains the starting x.",
+    { bookOnly: true },
+  ),
 ]);

@@ -241,4 +241,24 @@ export const bank = build("1.1", [
     "Ask if the sentence could be copied into an essay about another text.",
     july,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "six-parts",
+    1,
+    "medium",
+    "After three accidents in one month, a nurse writes to the director of a hospital to ask for more staff at night. What is the exigence of the letter?",
+    [
+      ["The request for more staff", "This is the purpose: what the writer wants."],
+      ["The director of the hospital", "This is the audience: the person who can act."],
+      ["The three accidents in one month", null],
+      [
+        "The nurse’s work at night",
+        "This belongs to the writer. It did not set the letter off.",
+      ],
+    ],
+    "A",
+    "Exigence is the event or problem that makes someone write now.",
+    "Ask what happened just before the letter that made it necessary.",
+    { bookOnly: true },
+  ),
 ]);

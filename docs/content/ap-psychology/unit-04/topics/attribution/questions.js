@@ -235,4 +235,30 @@ export const bank = build("4.1", [
     "Random placement makes the groups alike at the start. A later difference would come from the grouping, as in a self-fulfilling prophecy.",
     "To show that the grouping created the difference, there must be no difference before it.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "attributions",
+    1,
+    "medium",
+    "After one low grade, a student says, “I am bad at everything, and it will always be this way.” Which term describes this?",
+    [
+      ["A pessimistic explanatory style", null],
+      [
+        "A situational attribution",
+        "The student blames something inside the self, not the circumstances.",
+      ],
+      [
+        "An optimistic explanatory style",
+        "With this style, the grade would be temporary and have a specific cause.",
+      ],
+      [
+        "Diffusion of responsibility",
+        "This is a reason that people in a crowd do not help.",
+      ],
+    ],
+    "B",
+    "The student sees the cause as lasting and as a sign that everything will go badly.",
+    "Ask whether the cause is described as temporary or lasting, and as specific or general.",
+    { bookOnly: true },
+  ),
 ]);

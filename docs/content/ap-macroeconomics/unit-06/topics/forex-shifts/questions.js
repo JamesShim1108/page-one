@@ -169,4 +169,30 @@ export const bank = build("6.4", [
     "One policy raises interest rates, and the other lowers them. The currency follows the larger effect.",
     "Take one policy at a time.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "rates",
+    3,
+    "medium",
+    "Real interest rates fall in the United States and stay the same in Japan. What happens to the dollar, and why?",
+    [
+      [
+        "It appreciates, because borrowing in the United States is cheaper.",
+        "Cheaper borrowing does not attract foreign savings. A higher return does.",
+      ],
+      ["It depreciates, because investors buy fewer U.S. bonds.", null],
+      [
+        "It depreciates, because Japanese investors buy more U.S. bonds.",
+        "They would buy fewer, because the return has fallen.",
+      ],
+      [
+        "It does not change, because only trade in goods moves a currency.",
+        "Trade in bonds moves currencies too, and it can do so within seconds.",
+      ],
+    ],
+    "A",
+    "Demand for dollars falls and the supply of dollars rises as money moves to the higher return.",
+    "Capital goes where the real return is higher.",
+    { bookOnly: true },
+  ),
 ]);

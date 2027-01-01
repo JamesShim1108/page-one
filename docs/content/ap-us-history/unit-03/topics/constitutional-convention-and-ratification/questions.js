@@ -299,4 +299,32 @@ export const bank = topicBank("3.8", [
     d: "The “Federalists” choice is plausible because Federalists argued over amendments, but they supported the argument in the excerpt.",
     stim: excerpts.federalistTen,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "bill-of-rights",
+    sub: "1.B",
+    lo: "I",
+    kc: ["KC-3.2.II.E"],
+    q: "Which of the following describes the purpose of the Bill of Rights?",
+    right: "To list individual rights and to limit the powers of the federal government",
+    at: 2,
+    wrong: [
+      [
+        "To settle how enslaved people would be counted for representation",
+        "The Three-Fifths Compromise in the Constitution did this.",
+      ],
+      [
+        "To list individual rights and to limit the powers of the state governments",
+        "At first, these amendments limited only the federal government.",
+      ],
+      [
+        "To give the federal government the power to tax",
+        "The Constitution itself gave Congress this power.",
+      ],
+    ],
+    why: "The first ten amendments answered the fear that the new central government would be too powerful.",
+    d: "The choice about the state governments names the wrong level. In 1791, the amendments restricted the federal government.",
+    near: 1,
+  },
 ]);

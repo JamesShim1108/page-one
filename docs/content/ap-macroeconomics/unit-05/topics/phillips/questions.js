@@ -160,4 +160,30 @@ export const bank = build("5.2", [
     "There is an inflationary gap. Wages rise, SRPC shifts right, and unemployment returns to the natural rate at a higher rate of inflation.",
     "The two graphs are mirror images.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "long",
+    1,
+    "medium",
+    "A central bank keeps AD growing fast to hold unemployment below the natural rate. What is the result in the long run?",
+    [
+      [
+        "Unemployment stays below the natural rate, and inflation is higher.",
+        "This trade-off lasts only until people expect the higher inflation.",
+      ],
+      [
+        "Unemployment stays below the natural rate, and inflation does not change.",
+        "Fast growth in AD raises inflation.",
+      ],
+      [
+        "Unemployment returns to the natural rate, and inflation is lower.",
+        "Expected inflation has risen, so SRPC has shifted right.",
+      ],
+      ["Unemployment returns to the natural rate, and inflation is higher.", null],
+    ],
+    "A",
+    "Workers come to expect more inflation and ask for higher wages, so SRPC shifts right.",
+    "In the long run, the Phillips curve is vertical.",
+    { bookOnly: true },
+  ),
 ]);

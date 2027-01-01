@@ -142,4 +142,27 @@ export const bank = build("7.9", [
     "There are two dissolved particles on the left and one on the right.",
     "Which side has more dissolved particles?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "see",
+    6,
+    "hard",
+    "2 NO₂ (brown) ⇌ N₂O₄ (colorless) is exothermic. A sealed tube of the mixture becomes darker brown. Which change could cause this?",
+    [
+      ["A catalyst was added to the tube.", "A catalyst does not shift an equilibrium."],
+      ["The tube was placed in hot water.", null],
+      [
+        "Some N₂O₄ was replaced by an equal amount of argon.",
+        "Removing N₂O₄ shifts the reaction to the right and uses up brown NO₂.",
+      ],
+      [
+        "The tube was placed in ice water.",
+        "Cooling favors the exothermic direction, which makes colorless N₂O₄.",
+      ],
+    ],
+    "D",
+    "Heating favors the endothermic direction, which is the reverse reaction here. It makes more brown NO₂.",
+    "Decide which side is brown, and then which direction absorbs heat.",
+    { bookOnly: true },
+  ),
 ]);

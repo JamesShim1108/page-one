@@ -1,0 +1,3101 @@
+{
+  "schemaVersion": 1,
+  "courseId": "calcab",
+  "words": 21147,
+  "sections": 201,
+  "units": [
+    {
+      "id": "calcab-1",
+      "number": 1,
+      "title": "Limits and Continuity",
+      "topics": [
+        {
+          "id": "calcab-1-1",
+          "code": "1.1",
+          "title": "Introducing Calculus: Can Change Occur at an Instant?",
+          "sections": [
+            {
+              "id": "average-rate",
+              "title": "An average rate compares two points.",
+              "takeaway": "An average rate is the slope of a secant line. It is undefined over an interval of length zero.",
+              "words": 123,
+              "foldedWords": 19,
+              "questionIds": [
+                "calcab-1-1-q01",
+                "calcab-1-1-q02",
+                "calcab-1-1-q05"
+              ]
+            },
+            {
+              "id": "shrinking-intervals",
+              "title": "Shrinking intervals close in on an instant.",
+              "takeaway": "The instantaneous rate is the value that average rates approach as the interval shrinks to zero.",
+              "words": 140,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-1-1-q03",
+                "calcab-1-1-q04",
+                "calcab-1-1-q07",
+                "calcab-1-1-q06",
+                "calcab-1-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-2",
+          "code": "1.2",
+          "title": "Defining Limits and Using Limit Notation",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "A limit is about nearby inputs.",
+              "takeaway": "lim x→c f(x) depends on inputs near c and never on f(c).",
+              "words": 134,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-1-2-q01",
+                "calcab-1-2-q04",
+                "calcab-1-2-q06",
+                "calcab-1-2-q08"
+              ]
+            },
+            {
+              "id": "one-sided-notation",
+              "title": "One-sided limits look from one direction.",
+              "takeaway": "A two-sided limit exists exactly when the left-hand and right-hand limits are equal.",
+              "words": 148,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-1-2-q02",
+                "calcab-1-2-q03",
+                "calcab-1-2-q05",
+                "calcab-1-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-3",
+          "code": "1.3",
+          "title": "Estimating Limit Values from Graphs",
+          "sections": [
+            {
+              "id": "reading",
+              "title": "Trace from the left, and then from the right.",
+              "takeaway": "Follow the curve, not the dot. The two-sided limit exists when both sides head to the same height.",
+              "words": 127,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-1-3-q01",
+                "calcab-1-3-q02",
+                "calcab-1-3-q05",
+                "calcab-1-3-q07"
+              ]
+            },
+            {
+              "id": "no-limit",
+              "title": "A limit can fail to exist in three ways.",
+              "takeaway": "No limit: the sides disagree, the function is unbounded, or it oscillates.",
+              "words": 89,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-1-3-q03",
+                "calcab-1-3-q04",
+                "calcab-1-3-q08"
+              ]
+            },
+            {
+              "id": "scale",
+              "title": "A graph’s scale can hide things.",
+              "takeaway": "Treat a limit read from a graph as an estimate, and zoom in before you trust it.",
+              "words": 76,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-1-3-q06",
+                "calcab-1-3-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-4",
+          "code": "1.4",
+          "title": "Estimating Limit Values from Tables",
+          "sections": [
+            {
+              "id": "reading-tables",
+              "title": "Read inward from both ends.",
+              "takeaway": "Compare the trend from the left with the trend from the right, and ignore the entry at c.",
+              "words": 105,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-1-4-q01",
+                "calcab-1-4-q02",
+                "calcab-1-4-q03",
+                "calcab-1-4-q06",
+                "calcab-1-4-q08"
+              ]
+            },
+            {
+              "id": "table-traps",
+              "title": "A table can mislead.",
+              "takeaway": "A table gives evidence and not proof. Use inputs very close to c, from both sides.",
+              "words": 93,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-1-4-q04",
+                "calcab-1-4-q05",
+                "calcab-1-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-5",
+          "code": "1.5",
+          "title": "Determining Limits Using Algebraic Properties of Limits",
+          "sections": [
+            {
+              "id": "limit-laws",
+              "title": "Take the limit of each part.",
+              "takeaway": "If both limits exist, combine them the way the functions are combined. For a quotient, the limit of the denominator cannot be 0.",
+              "words": 144,
+              "foldedWords": 23,
+              "questionIds": [
+                "calcab-1-5-q01",
+                "calcab-1-5-q04",
+                "calcab-1-5-q06",
+                "calcab-1-5-q07"
+              ]
+            },
+            {
+              "id": "substitution",
+              "title": "Often you can substitute.",
+              "takeaway": "Try substitution first. A real number is the limit, and 0/0 means keep working.",
+              "words": 152,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-1-5-q02",
+                "calcab-1-5-q03"
+              ]
+            },
+            {
+              "id": "composition",
+              "title": "Composite limits work from the inside out.",
+              "takeaway": "Find the inner limit first. If the outer function is continuous there, evaluate it at that number.",
+              "words": 112,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-1-5-q05",
+                "calcab-1-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-6",
+          "code": "1.6",
+          "title": "Determining Limits Using Algebraic Manipulation",
+          "sections": [
+            {
+              "id": "factor-and-cancel",
+              "title": "Factor and cancel.",
+              "takeaway": "If substitution gives 0/0 in a rational function, a common factor is hiding. Factor, cancel, and substitute.",
+              "words": 116,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-1-6-q01",
+                "calcab-1-6-q03",
+                "calcab-1-6-q06",
+                "calcab-1-6-q08"
+              ]
+            },
+            {
+              "id": "conjugates",
+              "title": "Multiply by a conjugate.",
+              "takeaway": "A conjugate turns a difference with a square root into a difference without one, and then something cancels.",
+              "words": 115,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-1-6-q02",
+                "calcab-1-6-q04"
+              ]
+            },
+            {
+              "id": "other-rewrites",
+              "title": "Combine fractions, or use an identity.",
+              "takeaway": "Every method has one goal: make the factor that causes 0/0 cancel.",
+              "words": 125,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-1-6-q05",
+                "calcab-1-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-7",
+          "code": "1.7",
+          "title": "Selecting Procedures for Determining Limits",
+          "sections": [
+            {
+              "id": "decision-path",
+              "title": "Substitute, and then read the result.",
+              "takeaway": "Substitution is a diagnosis as well as a method.",
+              "words": 85,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-1-7-q01",
+                "calcab-1-7-q03",
+                "calcab-1-7-q04",
+                "calcab-1-7-q08"
+              ]
+            },
+            {
+              "id": "matching",
+              "title": "Match the method to the expression.",
+              "takeaway": "Look at the form of the expression at c, not only at how complicated it seems.",
+              "words": 79,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-1-7-q02",
+                "calcab-1-7-q05",
+                "calcab-1-7-q06",
+                "calcab-1-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-8",
+          "code": "1.8",
+          "title": "Determining Limits Using the Squeeze Theorem",
+          "sections": [
+            {
+              "id": "the-theorem",
+              "title": "Trap the function.",
+              "takeaway": "Bound the function below and above by functions with the same limit, and it must share that limit.",
+              "words": 88,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-1-8-q01",
+                "calcab-1-8-q03",
+                "calcab-1-8-q08"
+              ]
+            },
+            {
+              "id": "conditions",
+              "title": "Check that the outer limits match.",
+              "takeaway": "Different outer limits give no conclusion.",
+              "words": 76,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-1-8-q05",
+                "calcab-1-8-q06"
+              ]
+            },
+            {
+              "id": "two-famous-limits",
+              "title": "Two limits worth memorizing.",
+              "takeaway": "(sin x)/x approaches 1. If the angle is kx, build kx in the denominator first.",
+              "words": 92,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-1-8-q02",
+                "calcab-1-8-q04",
+                "calcab-1-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-9",
+          "code": "1.9",
+          "title": "Connecting Multiple Representations of Limits",
+          "sections": [
+            {
+              "id": "one-limit-four-ways",
+              "title": "One limit, four ways.",
+              "takeaway": "All forms of the same limit must agree.",
+              "words": 128,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-1-9-q01",
+                "calcab-1-9-q03",
+                "calcab-1-9-q05",
+                "calcab-1-9-q06"
+              ]
+            },
+            {
+              "id": "mixing-forms",
+              "title": "Combine information from different forms.",
+              "takeaway": "Find each limit in its own form, and combine the results with the limit laws.",
+              "words": 76,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-1-9-q02",
+                "calcab-1-9-q04",
+                "calcab-1-9-q07",
+                "calcab-1-9-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-10",
+          "code": "1.10",
+          "title": "Exploring Types of Discontinuities",
+          "sections": [
+            {
+              "id": "three-types",
+              "title": "Three types of discontinuity.",
+              "takeaway": "Removable: the limit exists. Jump: the sides differ. Infinite: the function is unbounded.",
+              "words": 94,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-1-10-q01",
+                "calcab-1-10-q02",
+                "calcab-1-10-q05",
+                "calcab-1-10-q08"
+              ]
+            },
+            {
+              "id": "from-formulas",
+              "title": "Find the type from a formula.",
+              "takeaway": "Factor before you decide. A canceled factor means a hole, and a leftover factor means an asymptote.",
+              "words": 107,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-1-10-q03",
+                "calcab-1-10-q04",
+                "calcab-1-10-q06",
+                "calcab-1-10-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-11",
+          "code": "1.11",
+          "title": "Defining Continuity at a Point",
+          "sections": [
+            {
+              "id": "definition",
+              "title": "Three conditions, all required.",
+              "takeaway": "Continuous at c: the value exists, the limit exists, and they are equal.",
+              "words": 44,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-1-11-q01",
+                "calcab-1-11-q02",
+                "calcab-1-11-q05",
+                "calcab-1-11-q07"
+              ]
+            },
+            {
+              "id": "justify",
+              "title": "Write it as an argument.",
+              "takeaway": "Show both one-sided limits and the value, and then state that they are equal.",
+              "words": 131,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-1-11-q03",
+                "calcab-1-11-q04",
+                "calcab-1-11-q06",
+                "calcab-1-11-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-12",
+          "code": "1.12",
+          "title": "Confirming Continuity over an Interval",
+          "sections": [
+            {
+              "id": "families",
+              "title": "Familiar functions are continuous on their domains.",
+              "takeaway": "Find the domain, and you have found where a familiar function is continuous.",
+              "words": 161,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-1-12-q01",
+                "calcab-1-12-q02",
+                "calcab-1-12-q03",
+                "calcab-1-12-q06",
+                "calcab-1-12-q07",
+                "calcab-1-12-q08"
+              ]
+            },
+            {
+              "id": "endpoints",
+              "title": "At an endpoint, check only one side.",
+              "takeaway": "Closed intervals need one-sided continuity at each end. Check every boundary of a piecewise function.",
+              "words": 108,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-1-12-q04",
+                "calcab-1-12-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-13",
+          "code": "1.13",
+          "title": "Removing Discontinuities",
+          "sections": [
+            {
+              "id": "fill-the-hole",
+              "title": "Fill a hole with the limit.",
+              "takeaway": "Set f(c) equal to the limit. If there is no limit, no value works.",
+              "words": 98,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-1-13-q01",
+                "calcab-1-13-q03",
+                "calcab-1-13-q05",
+                "calcab-1-13-q08"
+              ]
+            },
+            {
+              "id": "solve-for-a-parameter",
+              "title": "Choose a constant so that the pieces meet.",
+              "takeaway": "Set the heights of the pieces equal at the boundary, and solve.",
+              "words": 85,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-1-13-q02",
+                "calcab-1-13-q04",
+                "calcab-1-13-q06",
+                "calcab-1-13-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-14",
+          "code": "1.14",
+          "title": "Connecting Infinite Limits and Vertical Asymptotes",
+          "sections": [
+            {
+              "id": "notation",
+              "title": "Infinity describes and does not count.",
+              "takeaway": "∞ and −∞ describe unbounded behavior. One infinite one-sided limit is enough for a vertical asymptote.",
+              "words": 103,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-1-14-q01",
+                "calcab-1-14-q05",
+                "calcab-1-14-q06"
+              ]
+            },
+            {
+              "id": "sign-analysis",
+              "title": "Use signs to find the direction.",
+              "takeaway": "The size is unbounded, and the signs of the factors give the direction.",
+              "words": 117,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-1-14-q02",
+                "calcab-1-14-q03",
+                "calcab-1-14-q04",
+                "calcab-1-14-q07",
+                "calcab-1-14-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-15",
+          "code": "1.15",
+          "title": "Connecting Limits at Infinity and Horizontal Asymptotes",
+          "sections": [
+            {
+              "id": "horizontal-asymptotes",
+              "title": "Limits at infinity give horizontal asymptotes.",
+              "takeaway": "A finite limit as x→∞ or x→−∞ gives a horizontal asymptote.",
+              "words": 76,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-1-15-q02",
+                "calcab-1-15-q06"
+              ]
+            },
+            {
+              "id": "rational-functions",
+              "title": "For rational functions, compare the degrees.",
+              "takeaway": "Lower over higher gives 0. Equal degrees give the ratio of the leading coefficients.",
+              "words": 110,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-1-15-q01",
+                "calcab-1-15-q04",
+                "calcab-1-15-q05"
+              ]
+            },
+            {
+              "id": "growth",
+              "title": "Exponentials beat powers, and powers beat logarithms.",
+              "takeaway": "To compare two functions, look at the limit of their ratio.",
+              "words": 74,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-1-15-q03",
+                "calcab-1-15-q07",
+                "calcab-1-15-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-1-16",
+          "code": "1.16",
+          "title": "Working with the Intermediate Value Theorem (IVT)",
+          "sections": [
+            {
+              "id": "statement",
+              "title": "What the theorem says.",
+              "takeaway": "Continuous on [a, b], and d between f(a) and f(b): then f(c) = d for at least one c in between.",
+              "words": 110,
+              "foldedWords": 21,
+              "questionIds": [
+                "calcab-1-16-q01",
+                "calcab-1-16-q02",
+                "calcab-1-16-q05",
+                "calcab-1-16-q08"
+              ]
+            },
+            {
+              "id": "using-it",
+              "title": "Show that an equation has a solution.",
+              "takeaway": "State continuity, compute both ends, show that the target is between them, and name the theorem.",
+              "words": 139,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-1-16-q03",
+                "calcab-1-16-q04",
+                "calcab-1-16-q06",
+                "calcab-1-16-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-2",
+      "number": 2,
+      "title": "Differentiation: Definition and Fundamental Properties",
+      "topics": [
+        {
+          "id": "calcab-2-1",
+          "code": "2.1",
+          "title": "Defining Average and Instantaneous Rates of Change at a Point",
+          "sections": [
+            {
+              "id": "average-rate",
+              "title": "A difference quotient gives an average rate.",
+              "takeaway": "Average rate of change = change in output ÷ change in input = slope of the secant line.",
+              "words": 175,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-2-1-q01",
+                "calcab-2-1-q02",
+                "calcab-2-1-q03",
+                "calcab-2-1-q06"
+              ]
+            },
+            {
+              "id": "instantaneous-rate",
+              "title": "Let the interval shrink.",
+              "takeaway": "f′(a) = lim h→0 (f(a + h) − f(a))/h = lim x→a (f(x) − f(a))/(x − a).",
+              "words": 82,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-2-1-q04",
+                "calcab-2-1-q05",
+                "calcab-2-1-q07",
+                "calcab-2-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-2",
+          "code": "2.2",
+          "title": "Defining the Derivative of a Function and Using Derivative Notation",
+          "sections": [
+            {
+              "id": "derivative-function",
+              "title": "Leave x in, and get a function.",
+              "takeaway": "f′(x) = lim h→0 (f(x + h) − f(x))/h. Let h go to 0 and keep x.",
+              "words": 132,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-2-2-q01",
+                "calcab-2-2-q03",
+                "calcab-2-2-q04",
+                "calcab-2-2-q05"
+              ]
+            },
+            {
+              "id": "tangent-line",
+              "title": "The derivative is the slope of the tangent line.",
+              "takeaway": "A tangent line needs two facts: the point (a, f(a)) and the slope f′(a).",
+              "words": 148,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-2-2-q02",
+                "calcab-2-2-q06",
+                "calcab-2-2-q07",
+                "calcab-2-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-3",
+          "code": "2.3",
+          "title": "Estimating Derivatives of a Function at a Point",
+          "sections": [
+            {
+              "id": "from-a-table",
+              "title": "Use the closest values on both sides.",
+              "takeaway": "f′(c) ≈ the slope between the closest table values on each side of c.",
+              "words": 149,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-2-3-q01",
+                "calcab-2-3-q02",
+                "calcab-2-3-q04",
+                "calcab-2-3-q08",
+                "calcab-2-3-q07"
+              ]
+            },
+            {
+              "id": "from-a-graph",
+              "title": "Draw the tangent line and count.",
+              "takeaway": "The slope of the curve at a point is the slope of the tangent line there.",
+              "words": 121,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-2-3-q03",
+                "calcab-2-3-q05",
+                "calcab-2-3-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-4",
+          "code": "2.4",
+          "title": "Connecting Differentiability and Continuity: Determining When Derivatives Do and Do Not Exist",
+          "sections": [
+            {
+              "id": "differentiable-implies-continuous",
+              "title": "Differentiable means continuous, but not the reverse.",
+              "takeaway": "Differentiable ⇒ continuous. Continuous does not imply differentiable.",
+              "words": 152,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-2-4-q01",
+                "calcab-2-4-q04",
+                "calcab-2-4-q08"
+              ]
+            },
+            {
+              "id": "where-derivatives-fail",
+              "title": "Four things to look for.",
+              "takeaway": "No derivative at a discontinuity, corner, cusp, or vertical tangent.",
+              "words": 95,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-2-4-q02",
+                "calcab-2-4-q03",
+                "calcab-2-4-q06",
+                "calcab-2-4-q07"
+              ]
+            },
+            {
+              "id": "smooth-pieces",
+              "title": "Make two pieces join smoothly.",
+              "takeaway": "Match the heights and match the slopes. You need both.",
+              "words": 106,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-2-4-b1",
+                "calcab-2-4-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-5",
+          "code": "2.5",
+          "title": "Applying the Power Rule",
+          "sections": [
+            {
+              "id": "the-pattern",
+              "title": "Bring down the exponent, then subtract 1.",
+              "takeaway": "d/dx [xʳ] = r·xʳ⁻¹ for any real number r.",
+              "words": 112,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-2-5-q01",
+                "calcab-2-5-q04",
+                "calcab-2-5-q06",
+                "calcab-2-5-q07",
+                "calcab-2-5-q08"
+              ]
+            },
+            {
+              "id": "rewrite-first",
+              "title": "Rewrite roots and fractions as powers.",
+              "takeaway": "Write it as xʳ before you use the rule.",
+              "words": 63,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-2-5-q02",
+                "calcab-2-5-q03",
+                "calcab-2-5-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-6",
+          "code": "2.6",
+          "title": "Derivative Rules: Constant, Sum, Difference, and Constant Multiple",
+          "sections": [
+            {
+              "id": "term-by-term",
+              "title": "Four rules for combining.",
+              "takeaway": "Differentiate each term, keep the coefficients, and drop the constants.",
+              "words": 166,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-2-6-q01",
+                "calcab-2-6-q02",
+                "calcab-2-6-q03",
+                "calcab-2-6-q04",
+                "calcab-2-6-q08",
+                "calcab-2-6-q07"
+              ]
+            },
+            {
+              "id": "lines-and-horizontal-tangents",
+              "title": "Put the derivative to work.",
+              "takeaway": "f gives heights. f′ gives slopes.",
+              "words": 92,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-2-6-q05",
+                "calcab-2-6-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-7",
+          "code": "2.7",
+          "title": "Derivatives of cos x, sin x, eˣ, and ln x",
+          "sections": [
+            {
+              "id": "four-derivatives",
+              "title": "Four rules to know by heart.",
+              "takeaway": "(sin x)′ = cos x, (cos x)′ = −sin x, (eˣ)′ = eˣ, and (ln x)′ = 1/x.",
+              "words": 186,
+              "foldedWords": 18,
+              "questionIds": [
+                "calcab-2-7-q01",
+                "calcab-2-7-q02",
+                "calcab-2-7-q03",
+                "calcab-2-7-q05",
+                "calcab-2-7-q08",
+                "calcab-2-7-q07"
+              ]
+            },
+            {
+              "id": "limits-in-disguise",
+              "title": "Recognize a derivative inside a limit.",
+              "takeaway": "If a limit matches the definition, evaluate it with a derivative rule.",
+              "words": 107,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-2-7-q04",
+                "calcab-2-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-8",
+          "code": "2.8",
+          "title": "The Product Rule",
+          "sections": [
+            {
+              "id": "the-rule",
+              "title": "Take turns differentiating.",
+              "takeaway": "(fg)′ = f′g + fg′.",
+              "words": 149,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-2-8-q01",
+                "calcab-2-8-q03",
+                "calcab-2-8-q04",
+                "calcab-2-8-q05",
+                "calcab-2-8-q08"
+              ]
+            },
+            {
+              "id": "tables-and-graphs",
+              "title": "Use the rule without formulas.",
+              "takeaway": "Heights are values and slopes are derivatives. Use two of each.",
+              "words": 88,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-2-8-q02",
+                "calcab-2-8-q06",
+                "calcab-2-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-9",
+          "code": "2.9",
+          "title": "The Quotient Rule",
+          "sections": [
+            {
+              "id": "the-rule",
+              "title": "Top derivative first, then subtract.",
+              "takeaway": "(f/g)′ = (f′g − fg′)/g².",
+              "words": 136,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-2-9-q01",
+                "calcab-2-9-q02",
+                "calcab-2-9-q03",
+                "calcab-2-9-q04",
+                "calcab-2-9-q05",
+                "calcab-2-9-q07",
+                "calcab-2-9-q06"
+              ]
+            },
+            {
+              "id": "rewrite-or-not",
+              "title": "Check whether you need it.",
+              "takeaway": "One term or a constant on the bottom: rewrite. Otherwise, use the rule.",
+              "words": 58,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-2-9-b1",
+                "calcab-2-9-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-2-10",
+          "code": "2.10",
+          "title": "Finding the Derivatives of Tangent, Cotangent, Secant, and/or Cosecant Functions",
+          "sections": [
+            {
+              "id": "derive-them",
+              "title": "Rewrite, then use the quotient rule.",
+              "takeaway": "tan → sec², cot → −csc², sec → sec tan, csc → −csc cot.",
+              "words": 109,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-2-10-q01",
+                "calcab-2-10-q02",
+                "calcab-2-10-q05"
+              ]
+            },
+            {
+              "id": "use-them",
+              "title": "Evaluate and combine.",
+              "takeaway": "Convert to sine and cosine when a value is unfamiliar.",
+              "words": 89,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-2-10-q03",
+                "calcab-2-10-q04",
+                "calcab-2-10-q06",
+                "calcab-2-10-q07",
+                "calcab-2-10-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-3",
+      "number": 3,
+      "title": "Differentiation: Composite, Implicit, and Inverse Functions",
+      "topics": [
+        {
+          "id": "calcab-3-1",
+          "code": "3.1",
+          "title": "The Chain Rule",
+          "sections": [
+            {
+              "id": "the-rule",
+              "title": "Outside derivative, times inside derivative.",
+              "takeaway": "d/dx [f(g(x))] = f′(g(x)) · g′(x).",
+              "words": 155,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-3-1-q01",
+                "calcab-3-1-q02",
+                "calcab-3-1-q04",
+                "calcab-3-1-q05",
+                "calcab-3-1-q06"
+              ]
+            },
+            {
+              "id": "tables-and-layers",
+              "title": "Tables, and more than two layers.",
+              "takeaway": "Evaluate f′ at g(x), not at x.",
+              "words": 91,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-3-1-q03",
+                "calcab-3-1-q07",
+                "calcab-3-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-3-2",
+          "code": "3.2",
+          "title": "Implicit Differentiation",
+          "sections": [
+            {
+              "id": "the-method",
+              "title": "Differentiate both sides, and then solve for dy/dx.",
+              "takeaway": "Each y-term brings dy/dx. Collect those terms, factor, and divide.",
+              "words": 130,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-3-2-q01",
+                "calcab-3-2-q02",
+                "calcab-3-2-q03",
+                "calcab-3-2-q04",
+                "calcab-3-2-q08"
+              ]
+            },
+            {
+              "id": "tangent-lines",
+              "title": "Horizontal and vertical tangents.",
+              "takeaway": "Numerator 0: horizontal. Denominator 0: vertical. Then use the equation of the curve to find the points.",
+              "words": 121,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-3-2-q05",
+                "calcab-3-2-q06",
+                "calcab-3-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-3-3",
+          "code": "3.3",
+          "title": "Differentiating Inverse Functions",
+          "sections": [
+            {
+              "id": "reciprocal-slopes",
+              "title": "Matching points have reciprocal slopes.",
+              "takeaway": "(f⁻¹)′(b) = 1/f′(a), where f(a) = b.",
+              "words": 74,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-3-3-q01",
+                "calcab-3-3-q02",
+                "calcab-3-3-q05"
+              ]
+            },
+            {
+              "id": "find-the-match",
+              "title": "Find the matching input first.",
+              "takeaway": "The number inside g′( ) is an output of f. Find its input before using f′.",
+              "words": 91,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-3-3-q03",
+                "calcab-3-3-q04",
+                "calcab-3-3-q07",
+                "calcab-3-3-q06",
+                "calcab-3-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-3-4",
+          "code": "3.4",
+          "title": "Differentiating Inverse Trigonometric Functions",
+          "sections": [
+            {
+              "id": "derive-arcsine",
+              "title": "Start from sin y = x.",
+              "takeaway": "(arcsin x)′ = 1/√(1 − x²) and (arctan x)′ = 1/(1 + x²).",
+              "words": 111,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-3-4-q01",
+                "calcab-3-4-q02",
+                "calcab-3-4-q05",
+                "calcab-3-4-q07"
+              ]
+            },
+            {
+              "id": "with-the-chain-rule",
+              "title": "Combine them with the chain rule.",
+              "takeaway": "Square the whole inside, and multiply by its derivative.",
+              "words": 82,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-3-4-q03",
+                "calcab-3-4-q04",
+                "calcab-3-4-q06",
+                "calcab-3-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-3-5",
+          "code": "3.5",
+          "title": "Selecting Procedures for Calculating Derivatives",
+          "sections": [
+            {
+              "id": "read-the-structure",
+              "title": "Ask what happens last.",
+              "takeaway": "Work from the outside in. The last operation decides the first rule.",
+              "words": 87,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-3-5-q01",
+                "calcab-3-5-q02",
+                "calcab-3-5-q04",
+                "calcab-3-5-q06",
+                "calcab-3-5-q07",
+                "calcab-3-5-q08"
+              ]
+            },
+            {
+              "id": "simplify-first",
+              "title": "Look for a shorter path.",
+              "takeaway": "Rewrite when it removes a rule. Otherwise, go ahead and differentiate.",
+              "words": 69,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-3-5-q03",
+                "calcab-3-5-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-3-6",
+          "code": "3.6",
+          "title": "Calculating Higher-Order Derivatives",
+          "sections": [
+            {
+              "id": "repeat",
+              "title": "Differentiate again.",
+              "takeaway": "f″ is the rate of change of the slope.",
+              "words": 133,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-3-6-q01",
+                "calcab-3-6-q02",
+                "calcab-3-6-q03",
+                "calcab-3-6-q04",
+                "calcab-3-6-q05",
+                "calcab-3-6-q06",
+                "calcab-3-6-q08"
+              ]
+            },
+            {
+              "id": "implicit-second-derivative",
+              "title": "Second derivatives of implicit curves.",
+              "takeaway": "Differentiate dy/dx, and then replace dy/dx with its expression in x and y.",
+              "words": 73,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-3-6-q07",
+                "calcab-3-6-b1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-4",
+      "number": 4,
+      "title": "Contextual Applications of Differentiation",
+      "topics": [
+        {
+          "id": "calcab-4-1",
+          "code": "4.1",
+          "title": "Interpreting the Meaning of the Derivative in Context",
+          "sections": [
+            {
+              "id": "units",
+              "title": "The units tell you what f′ measures.",
+              "takeaway": "Units of f′: units of the output per one unit of the input.",
+              "words": 109,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-4-1-q01",
+                "calcab-4-1-q05",
+                "calcab-4-1-q06"
+              ]
+            },
+            {
+              "id": "the-sentence",
+              "title": "A complete interpretation has four parts.",
+              "takeaway": "Say when, what, which direction, and how fast, with units.",
+              "words": 93,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-4-1-q02",
+                "calcab-4-1-q03",
+                "calcab-4-1-q04",
+                "calcab-4-1-q07",
+                "calcab-4-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-2",
+          "code": "4.2",
+          "title": "Straight-Line Motion: Connecting Position, Velocity, and Acceleration",
+          "sections": [
+            {
+              "id": "three-functions",
+              "title": "Position, velocity, and acceleration.",
+              "takeaway": "At rest: v = 0. Changes direction: v changes sign.",
+              "words": 154,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-4-2-q01",
+                "calcab-4-2-q02",
+                "calcab-4-2-q04",
+                "calcab-4-2-q05",
+                "calcab-4-2-q07",
+                "calcab-4-2-q08"
+              ]
+            },
+            {
+              "id": "speeding-up",
+              "title": "Compare the signs of v and a.",
+              "takeaway": "Same signs: speeding up. Opposite signs: slowing down. Always use both.",
+              "words": 127,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-4-2-q03",
+                "calcab-4-2-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-3",
+          "code": "4.3",
+          "title": "Rates of Change in Applied Contexts Other Than Motion",
+          "sections": [
+            {
+              "id": "amount-or-rate",
+              "title": "Is the function an amount or already a rate?",
+              "takeaway": "Check the units given. If they already say “per,” the function is a rate.",
+              "words": 136,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-4-3-q01",
+                "calcab-4-3-q03",
+                "calcab-4-3-q04",
+                "calcab-4-3-q06",
+                "calcab-4-3-q07"
+              ]
+            },
+            {
+              "id": "in-and-out",
+              "title": "When something flows in and out.",
+              "takeaway": "Amount in the tank: compare the two rates. Net rate = rate in − rate out.",
+              "words": 114,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-4-3-q02",
+                "calcab-4-3-q05",
+                "calcab-4-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-4",
+          "code": "4.4",
+          "title": "Introduction to Related Rates",
+          "sections": [
+            {
+              "id": "with-respect-to-t",
+              "title": "Differentiate both sides with respect to t.",
+              "takeaway": "Every variable that changes brings its own rate: dr/dt, dh/dt, dx/dt.",
+              "words": 127,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-4-4-q01",
+                "calcab-4-4-q03",
+                "calcab-4-4-q04",
+                "calcab-4-4-q05",
+                "calcab-4-4-q06",
+                "calcab-4-4-q07"
+              ]
+            },
+            {
+              "id": "words-to-symbols",
+              "title": "Turn the words into rates.",
+              "takeaway": "Given, wanted, equation, differentiate, substitute.",
+              "words": 65,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-4-4-q02",
+                "calcab-4-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-5",
+          "code": "4.5",
+          "title": "Solving Related Rates Problems",
+          "sections": [
+            {
+              "id": "the-method",
+              "title": "The ladder, step by step.",
+              "takeaway": "Name, relate, differentiate, substitute, and then answer with units.",
+              "words": 120,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-4-5-q01",
+                "calcab-4-5-q03",
+                "calcab-4-5-q02",
+                "calcab-4-5-q04"
+              ]
+            },
+            {
+              "id": "finding-the-equation",
+              "title": "Where the equation comes from.",
+              "takeaway": "Relationships that always hold can go in early. Values for one moment go in last.",
+              "words": 130,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-4-5-q05",
+                "calcab-4-5-q06",
+                "calcab-4-5-q07",
+                "calcab-4-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-6",
+          "code": "4.6",
+          "title": "Approximating Values of a Function Using Local Linearity and Linearization",
+          "sections": [
+            {
+              "id": "the-estimate",
+              "title": "Use the tangent line in place of the curve.",
+              "takeaway": "L(x) = f(a) + f′(a)(x − a). It works best when x is close to a.",
+              "words": 83,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-4-6-q01",
+                "calcab-4-6-q02",
+                "calcab-4-6-q04",
+                "calcab-4-6-q05",
+                "calcab-4-6-q07",
+                "calcab-4-6-q08"
+              ]
+            },
+            {
+              "id": "high-or-low",
+              "title": "Is the estimate too high or too low?",
+              "takeaway": "f″ > 0: underestimate. f″ < 0: overestimate.",
+              "words": 122,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-4-6-q03",
+                "calcab-4-6-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-4-7",
+          "code": "4.7",
+          "title": "Using L’Hospital’s Rule for Determining Limits of Indeterminate Forms",
+          "sections": [
+            {
+              "id": "the-rule",
+              "title": "Check the form, and then compare the derivatives.",
+              "takeaway": "Confirm 0/0 or ∞/∞ first. Then take the limit of f′(x)/g′(x).",
+              "words": 146,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-4-7-q01",
+                "calcab-4-7-q03",
+                "calcab-4-7-q04",
+                "calcab-4-7-q06",
+                "calcab-4-7-q08"
+              ]
+            },
+            {
+              "id": "when-to-use-it",
+              "title": "When the rule applies, and when it does not.",
+              "takeaway": "Check the form before every use, including the second one.",
+              "words": 82,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-4-7-q02",
+                "calcab-4-7-q05",
+                "calcab-4-7-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-5",
+      "number": 5,
+      "title": "Analytical Applications of Differentiation",
+      "topics": [
+        {
+          "id": "calcab-5-1",
+          "code": "5.1",
+          "title": "Using the Mean Value Theorem",
+          "sections": [
+            {
+              "id": "the-theorem",
+              "title": "Somewhere, the tangent is parallel to the secant.",
+              "takeaway": "Average rate of change = instantaneous rate of change, at least once inside the interval.",
+              "words": 116,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-5-1-q02",
+                "calcab-5-1-q03",
+                "calcab-5-1-q05",
+                "calcab-5-1-q06",
+                "calcab-5-1-q07",
+                "calcab-5-1-q08"
+              ]
+            },
+            {
+              "id": "check-conditions",
+              "title": "No conditions, no conclusion.",
+              "takeaway": "Continuous on [a, b] and differentiable on (a, b). Write both before you use the theorem.",
+              "words": 81,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-5-1-q01",
+                "calcab-5-1-q04"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-2",
+          "code": "5.2",
+          "title": "Extreme Value Theorem, Global Versus Local Extrema, and Critical Points",
+          "sections": [
+            {
+              "id": "the-theorem",
+              "title": "When a maximum and a minimum must exist.",
+              "takeaway": "Continuous + closed interval = an absolute maximum and an absolute minimum.",
+              "words": 99,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-5-2-q03",
+                "calcab-5-2-q05",
+                "calcab-5-2-q06"
+              ]
+            },
+            {
+              "id": "critical-points",
+              "title": "Critical points are the suspects.",
+              "takeaway": "Relative extrema happen only at critical points. Not every critical point is an extremum.",
+              "words": 156,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-5-2-q01",
+                "calcab-5-2-q02",
+                "calcab-5-2-q04",
+                "calcab-5-2-q07",
+                "calcab-5-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-3",
+          "code": "5.3",
+          "title": "Determining Intervals on Which a Function Is Increasing or Decreasing",
+          "sections": [
+            {
+              "id": "sign-of-f-prime",
+              "title": "Read the sign of the slope.",
+              "takeaway": "f′ > 0: f increasing. f′ < 0: f decreasing.",
+              "words": 94,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-3-q01",
+                "calcab-5-3-q03"
+              ]
+            },
+            {
+              "id": "sign-chart",
+              "title": "Test one number in each interval.",
+              "takeaway": "Critical points first, then one test value for each interval.",
+              "words": 117,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-3-q02",
+                "calcab-5-3-q04",
+                "calcab-5-3-q05",
+                "calcab-5-3-q06",
+                "calcab-5-3-q07",
+                "calcab-5-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-4",
+          "code": "5.4",
+          "title": "Using the First Derivative Test to Determine Relative (Local) Extrema",
+          "sections": [
+            {
+              "id": "the-test",
+              "title": "Look for a change of sign.",
+              "takeaway": "Positive to negative: relative maximum. Negative to positive: relative minimum.",
+              "words": 123,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-4-q01",
+                "calcab-5-4-q02",
+                "calcab-5-4-q03",
+                "calcab-5-4-q04",
+                "calcab-5-4-q05",
+                "calcab-5-4-q06",
+                "calcab-5-4-q07"
+              ]
+            },
+            {
+              "id": "no-derivative",
+              "title": "It works where f′ does not exist, too.",
+              "takeaway": "Check that f is continuous at c, and then compare the signs of f′ on both sides.",
+              "words": 101,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-5-4-b1",
+                "calcab-5-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-5",
+          "code": "5.5",
+          "title": "Using the Candidates Test to Determine Absolute (Global) Extrema",
+          "sections": [
+            {
+              "id": "the-method",
+              "title": "Make a short list and compare.",
+              "takeaway": "Critical points inside the interval, plus both endpoints. Compare values of f.",
+              "words": 148,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-5-5-q01",
+                "calcab-5-5-q02",
+                "calcab-5-5-q03",
+                "calcab-5-5-q05",
+                "calcab-5-5-q06",
+                "calcab-5-5-q07"
+              ]
+            },
+            {
+              "id": "watch-the-interval",
+              "title": "The interval decides.",
+              "takeaway": "Check that each critical point is in the interval before you evaluate it.",
+              "words": 67,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-5-5-q04",
+                "calcab-5-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-6",
+          "code": "5.6",
+          "title": "Determining Concavity of Functions over Their Domains",
+          "sections": [
+            {
+              "id": "bending",
+              "title": "Concave up means that the slopes are increasing.",
+              "takeaway": "f″ > 0: concave up. f″ < 0: concave down.",
+              "words": 108,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-6-q01",
+                "calcab-5-6-q03",
+                "calcab-5-6-q04",
+                "calcab-5-6-q07"
+              ]
+            },
+            {
+              "id": "inflection",
+              "title": "Points of inflection are where the bend changes.",
+              "takeaway": "Point of inflection: f″ changes sign, or equivalently f′ changes between increasing and decreasing.",
+              "words": 116,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-5-6-q02",
+                "calcab-5-6-q05",
+                "calcab-5-6-q06",
+                "calcab-5-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-7",
+          "code": "5.7",
+          "title": "Using the Second Derivative Test to Determine Extrema",
+          "sections": [
+            {
+              "id": "the-test",
+              "title": "Flat, and bending which way?",
+              "takeaway": "f′(c) = 0 with f″(c) > 0: minimum. With f″(c) < 0: maximum. With f″(c) = 0: try another test.",
+              "words": 132,
+              "foldedWords": 20,
+              "questionIds": [
+                "calcab-5-7-q01",
+                "calcab-5-7-q02",
+                "calcab-5-7-q03",
+                "calcab-5-7-q04",
+                "calcab-5-7-q05",
+                "calcab-5-7-q08"
+              ]
+            },
+            {
+              "id": "only-one",
+              "title": "When there is only one critical point.",
+              "takeaway": "One critical point + relative extremum = absolute extremum on that interval.",
+              "words": 120,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-5-7-q06",
+                "calcab-5-7-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-8",
+          "code": "5.8",
+          "title": "Sketching Graphs of Functions and Their Derivatives",
+          "sections": [
+            {
+              "id": "four-shapes",
+              "title": "Two signs, four shapes.",
+              "takeaway": "f′ gives the direction, and f″ gives the bend. Together they give the shape.",
+              "words": 119,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-5-8-q02",
+                "calcab-5-8-q05",
+                "calcab-5-8-q08"
+              ]
+            },
+            {
+              "id": "from-f-to-f-prime",
+              "title": "Draw f′ from a graph of f.",
+              "takeaway": "Slope of f = height of f′.",
+              "words": 104,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-5-8-q01",
+                "calcab-5-8-q03",
+                "calcab-5-8-q04",
+                "calcab-5-8-q06",
+                "calcab-5-8-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-9",
+          "code": "5.9",
+          "title": "Connecting a Function, Its First Derivative, and Its Second Derivative",
+          "sections": [
+            {
+              "id": "the-chain",
+              "title": "One rule, used twice.",
+              "takeaway": "A change of sign one level up is an extremum one level down.",
+              "words": 113,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-5-9-q01",
+                "calcab-5-9-q02",
+                "calcab-5-9-q03",
+                "calcab-5-9-q04",
+                "calcab-5-9-q06",
+                "calcab-5-9-q08"
+              ]
+            },
+            {
+              "id": "which-is-which",
+              "title": "Tell three unlabeled graphs apart.",
+              "takeaway": "Match extrema of one curve with zeros of another, and then check the signs.",
+              "words": 104,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-5-9-q05",
+                "calcab-5-9-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-10",
+          "code": "5.10",
+          "title": "Introduction to Optimization Problems",
+          "sections": [
+            {
+              "id": "objective-constraint",
+              "title": "What do you want, and what limits you?",
+              "takeaway": "Objective: the quantity to optimize. Constraint: the equation that limits it.",
+              "words": 95,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-5-10-q01",
+                "calcab-5-10-q07"
+              ]
+            },
+            {
+              "id": "one-variable",
+              "title": "Get down to one variable, with a domain.",
+              "takeaway": "Objective → constraint → one variable → domain. Then differentiate.",
+              "words": 97,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-10-q02",
+                "calcab-5-10-q03",
+                "calcab-5-10-q04",
+                "calcab-5-10-q05",
+                "calcab-5-10-q06",
+                "calcab-5-10-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-11",
+          "code": "5.11",
+          "title": "Solving Optimization Problems",
+          "sections": [
+            {
+              "id": "full-solution",
+              "title": "Prove that your answer is the best.",
+              "takeaway": "Critical point, justification, and answer. Leave none of them out.",
+              "words": 88,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-11-q02",
+                "calcab-5-11-q04",
+                "calcab-5-11-q05",
+                "calcab-5-11-q06",
+                "calcab-5-11-q07",
+                "calcab-5-11-q08"
+              ]
+            },
+            {
+              "id": "interpret",
+              "title": "Say what the numbers mean.",
+              "takeaway": "Give the value, the place or time, and the units.",
+              "words": 94,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-5-11-q01",
+                "calcab-5-11-q03"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-5-12",
+          "code": "5.12",
+          "title": "Exploring Behaviors of Implicit Relations",
+          "sections": [
+            {
+              "id": "tangents",
+              "title": "Zero on top, or zero on the bottom.",
+              "takeaway": "Horizontal: numerator 0. Vertical: denominator 0. In both cases, check that the point is on the curve.",
+              "words": 166,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-5-12-q01",
+                "calcab-5-12-q02",
+                "calcab-5-12-q03",
+                "calcab-5-12-q04",
+                "calcab-5-12-q07",
+                "calcab-5-12-q08"
+              ]
+            },
+            {
+              "id": "second-derivative",
+              "title": "Decide between a maximum and a minimum.",
+              "takeaway": "At a horizontal tangent, the sign of d²y/dx² tells a maximum from a minimum.",
+              "words": 120,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-5-12-q05",
+                "calcab-5-12-q06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-6",
+      "number": 6,
+      "title": "Integration and Accumulation of Change",
+      "topics": [
+        {
+          "id": "calcab-6-1",
+          "code": "6.1",
+          "title": "Exploring Accumulations of Change",
+          "sections": [
+            {
+              "id": "area-as-change",
+              "title": "Rate times time is an amount, and it is also an area.",
+              "takeaway": "The area between a rate graph and the axis is the change in the amount.",
+              "words": 158,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-6-1-q01",
+                "calcab-6-1-q03",
+                "calcab-6-1-q04"
+              ]
+            },
+            {
+              "id": "sign-and-units",
+              "title": "Area below the axis counts as a loss.",
+              "takeaway": "Final amount = starting amount + net area under the rate graph.",
+              "words": 180,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-6-1-q02",
+                "calcab-6-1-q05",
+                "calcab-6-1-q06",
+                "calcab-6-1-q07",
+                "calcab-6-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-2",
+          "code": "6.2",
+          "title": "Approximating Areas with Riemann Sums",
+          "sections": [
+            {
+              "id": "rectangles",
+              "title": "Each rectangle takes its height from the curve.",
+              "takeaway": "Riemann sum = width × height, added over every subinterval.",
+              "words": 210,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-6-2-q01",
+                "calcab-6-2-q03",
+                "calcab-6-2-q05"
+              ]
+            },
+            {
+              "id": "trapezoids",
+              "title": "A trapezoid uses both ends.",
+              "takeaway": "Trapezoid = width × the average of the two heights.",
+              "words": 90,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-6-2-q04",
+                "calcab-6-2-q07"
+              ]
+            },
+            {
+              "id": "too-big-or-small",
+              "title": "The shape of the graph tells you which way you missed.",
+              "takeaway": "Left and right: look at increasing or decreasing. Trapezoid and midpoint: look at concavity.",
+              "words": 140,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-6-2-q02",
+                "calcab-6-2-q06",
+                "calcab-6-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-3",
+          "code": "6.3",
+          "title": "Riemann Sums, Summation Notation, and Definite Integral Notation",
+          "sections": [
+            {
+              "id": "the-limit",
+              "title": "Left and right sums close in on one number.",
+              "takeaway": "Definite integral = the limit of Riemann sums as the widest strip shrinks to 0.",
+              "words": 158,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-6-3-q02",
+                "calcab-6-3-q06"
+              ]
+            },
+            {
+              "id": "sigma",
+              "title": "Sigma notation packs the sum into one line.",
+              "takeaway": "∫[a, b] f(x) dx = lim[n → ∞] Σ[k = 1, n] f(a + kΔx) Δx, where Δx = (b − a)/n.",
+              "words": 135,
+              "foldedWords": 22,
+              "questionIds": [
+                "calcab-6-3-q01",
+                "calcab-6-3-q03"
+              ]
+            },
+            {
+              "id": "translate",
+              "title": "To go from the limit to the integral, find the width first.",
+              "takeaway": "Width → length of the interval → starting point → function.",
+              "words": 157,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-6-3-q04",
+                "calcab-6-3-q05",
+                "calcab-6-3-q07",
+                "calcab-6-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-4",
+          "code": "6.4",
+          "title": "The Fundamental Theorem of Calculus and Accumulation Functions",
+          "sections": [
+            {
+              "id": "area-function",
+              "title": "Let the right end move, and the area becomes a function.",
+              "takeaway": "g(x) = ∫[a, x] f(t) dt is the net area from a to x.",
+              "words": 117,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-6-4-q02",
+                "calcab-6-4-q06"
+              ]
+            },
+            {
+              "id": "the-theorem",
+              "title": "The area grows as fast as the graph is high.",
+              "takeaway": "d/dx ∫[a, x] f(t) dt = f(x).",
+              "words": 144,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-6-4-q01",
+                "calcab-6-4-q03",
+                "calcab-6-4-q07"
+              ]
+            },
+            {
+              "id": "chain",
+              "title": "If the upper limit is a function, use the chain rule.",
+              "takeaway": "Put the upper limit into f, and then multiply by the derivative of the upper limit.",
+              "words": 108,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-6-4-q04",
+                "calcab-6-4-q05",
+                "calcab-6-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-5",
+          "code": "6.5",
+          "title": "Interpreting the Behavior of Accumulation Functions Involving Area",
+          "sections": [
+            {
+              "id": "same-rules",
+              "title": "Read the graph of f as if its label said g′.",
+              "takeaway": "Sign of f → direction of g. Direction of f → concavity of g.",
+              "words": 138,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-6-5-q01",
+                "calcab-6-5-q02",
+                "calcab-6-5-q04",
+                "calcab-6-5-q06",
+                "calcab-6-5-q08"
+              ]
+            },
+            {
+              "id": "values",
+              "title": "Values of g come from counting area.",
+              "takeaway": "Find g at each point where f changes sign and at both ends, and then compare.",
+              "words": 173,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-6-5-q03",
+                "calcab-6-5-q07"
+              ]
+            },
+            {
+              "id": "reasons",
+              "title": "On the exam, name f in your reason.",
+              "takeaway": "Write “g′ = f” first, and then describe f.",
+              "words": 60,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-6-5-q05",
+                "calcab-6-5-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-6",
+          "code": "6.6",
+          "title": "Applying Properties of Definite Integrals",
+          "sections": [
+            {
+              "id": "geometry",
+              "title": "Look for a shape before you do any calculus.",
+              "takeaway": "Line → triangles and rectangles. √(r² − x²) → part of a circle.",
+              "words": 120,
+              "foldedWords": 13,
+              "questionIds": [
+                "calcab-6-6-q03",
+                "calcab-6-6-q05",
+                "calcab-6-6-q08"
+              ]
+            },
+            {
+              "id": "rules",
+              "title": "Four rules do most of the work.",
+              "takeaway": "Pull out constant factors, split sums, flip limits with a minus sign, and join integrals that meet.",
+              "words": 181,
+              "foldedWords": 17,
+              "questionIds": [
+                "calcab-6-6-q01",
+                "calcab-6-6-q02",
+                "calcab-6-6-q04",
+                "calcab-6-6-q06"
+              ]
+            },
+            {
+              "id": "symmetry",
+              "title": "Symmetry can cut the work in half or to nothing.",
+              "takeaway": "On [−a, a]: even functions double, and odd functions give 0.",
+              "words": 85,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-6-6-b1",
+                "calcab-6-6-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-7",
+          "code": "6.7",
+          "title": "The Fundamental Theorem of Calculus and Definite Integrals",
+          "sections": [
+            {
+              "id": "the-theorem",
+              "title": "Subtract the values at the ends.",
+              "takeaway": "∫[a, b] f(x) dx = F(b) − F(a), where F′ = f.",
+              "words": 161,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-6-7-q01",
+                "calcab-6-7-q07"
+              ]
+            },
+            {
+              "id": "steps",
+              "title": "Keep F(a) in parentheses.",
+              "takeaway": "Top value minus (bottom value).",
+              "words": 51,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-6-7-q03",
+                "calcab-6-7-q04",
+                "calcab-6-7-q05",
+                "calcab-6-7-q08"
+              ]
+            },
+            {
+              "id": "net-change",
+              "title": "Read it backward: the integral of a rate is a change.",
+              "takeaway": "End value = start value + integral of the rate.",
+              "words": 167,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-6-7-q02",
+                "calcab-6-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-8",
+          "code": "6.8",
+          "title": "Finding Antiderivatives and Indefinite Integrals: Basic Rules and Notation",
+          "sections": [
+            {
+              "id": "family",
+              "title": "One function has many antiderivatives.",
+              "takeaway": "Indefinite integral: always add + C. One known point fixes C.",
+              "words": 121,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-6-8-q03",
+                "calcab-6-8-q08"
+              ]
+            },
+            {
+              "id": "rules",
+              "title": "Learn these pairs in both directions.",
+              "takeaway": "Check any antiderivative by taking its derivative. You should get back what you started with.",
+              "words": 163,
+              "foldedWords": 15,
+              "questionIds": [
+                "calcab-6-8-q01",
+                "calcab-6-8-q02",
+                "calcab-6-8-q05",
+                "calcab-6-8-q07"
+              ]
+            },
+            {
+              "id": "rewrite",
+              "title": "Rewrite first, and then integrate.",
+              "takeaway": "Expand products and split fractions before you integrate.",
+              "words": 140,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-6-8-q04",
+                "calcab-6-8-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-9",
+          "code": "6.9",
+          "title": "Integrating Using Substitution",
+          "sections": [
+            {
+              "id": "the-method",
+              "title": "Name the inside, and replace everything.",
+              "takeaway": "Choose u, find du, replace everything, integrate, and put x back.",
+              "words": 123,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-6-9-q01",
+                "calcab-6-9-b1"
+              ]
+            },
+            {
+              "id": "choosing-u",
+              "title": "Good choices for u.",
+              "takeaway": "Pick a u whose derivative is already in the integral, apart from a constant.",
+              "words": 167,
+              "foldedWords": 14,
+              "questionIds": [
+                "calcab-6-9-q02",
+                "calcab-6-9-q03",
+                "calcab-6-9-q05",
+                "calcab-6-9-q07"
+              ]
+            },
+            {
+              "id": "definite",
+              "title": "In a definite integral, change the limits too.",
+              "takeaway": "New variable, new limits.",
+              "words": 147,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-6-9-q04",
+                "calcab-6-9-q06",
+                "calcab-6-9-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-10",
+          "code": "6.10",
+          "title": "Integrating Functions Using Long Division and Completing the Square",
+          "sections": [
+            {
+              "id": "divide",
+              "title": "If the top is at least as big as the bottom, divide.",
+              "takeaway": "Degree of top ≥ degree of bottom → long division.",
+              "words": 131,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-6-10-q02",
+                "calcab-6-10-q05",
+                "calcab-6-10-q07"
+              ]
+            },
+            {
+              "id": "square",
+              "title": "If the bottom is a quadratic that does not factor, complete the square.",
+              "takeaway": "Quadratic bottom with a constant top → complete the square, and look for arctan or arcsin.",
+              "words": 186,
+              "foldedWords": 16,
+              "questionIds": [
+                "calcab-6-10-q03",
+                "calcab-6-10-q04",
+                "calcab-6-10-q06",
+                "calcab-6-10-q08"
+              ]
+            },
+            {
+              "id": "which",
+              "title": "Check for substitution before you do either one.",
+              "takeaway": "Substitute if you can. If not, compare degrees.",
+              "words": 43,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-6-10-q01",
+                "calcab-6-10-b1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-6-14",
+          "code": "6.14",
+          "title": "Selecting Techniques for Antidifferentiation",
+          "sections": [
+            {
+              "id": "questions",
+              "title": "Ask the easy questions first.",
+              "takeaway": "Basic rule → rewrite → substitute → divide → complete the square.",
+              "words": 98,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-6-14-q01",
+                "calcab-6-14-q02",
+                "calcab-6-14-q04",
+                "calcab-6-14-q06"
+              ]
+            },
+            {
+              "id": "lookalikes",
+              "title": "A small change can need a different method.",
+              "takeaway": "Before you choose, look at what is on top.",
+              "words": 112,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-6-14-q03",
+                "calcab-6-14-q08"
+              ]
+            },
+            {
+              "id": "identities",
+              "title": "Trigonometric identities are also algebra.",
+              "takeaway": "Split, expand, or use an identity until each piece looks familiar.",
+              "words": 107,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-6-14-q05",
+                "calcab-6-14-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-7",
+      "number": 7,
+      "title": "Differential Equations",
+      "topics": [
+        {
+          "id": "calcab-7-1",
+          "code": "7.1",
+          "title": "Modeling Situations with Differential Equations",
+          "sections": [
+            {
+              "id": "parts",
+              "title": "What a differential equation is",
+              "takeaway": "An equation about a rate, whose answer is a function.",
+              "words": 130,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-7-1-q03",
+                "calcab-7-1-q05",
+                "calcab-7-1-q08"
+              ]
+            },
+            {
+              "id": "words",
+              "title": "From words to symbols",
+              "takeaway": "Rate, equals, constant, and the thing that it depends on.",
+              "words": 123,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-7-1-q01",
+                "calcab-7-1-q02",
+                "calcab-7-1-q04"
+              ]
+            },
+            {
+              "id": "checking",
+              "title": "Check the sign with a number",
+              "takeaway": "Put in a number, and see whether the sign makes sense.",
+              "words": 110,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-7-1-q06",
+                "calcab-7-1-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-2",
+          "code": "7.2",
+          "title": "Verifying Solutions for Differential Equations",
+          "sections": [
+            {
+              "id": "verify",
+              "title": "Put it in, and compare",
+              "takeaway": "Differentiate, substitute, and compare.",
+              "words": 89,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-7-2-q01",
+                "calcab-7-2-q02",
+                "calcab-7-2-q04",
+                "calcab-7-2-q07"
+              ]
+            },
+            {
+              "id": "many",
+              "title": "One equation, many answers",
+              "takeaway": "A general solution has a C in it.",
+              "words": 81,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-7-2-q03",
+                "calcab-7-2-q05"
+              ]
+            },
+            {
+              "id": "find",
+              "title": "Which one is yours?",
+              "takeaway": "Put in the point, and solve for C.",
+              "words": 97,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-7-2-q06",
+                "calcab-7-2-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-3",
+          "code": "7.3",
+          "title": "Sketching Slope Fields",
+          "sections": [
+            {
+              "id": "draw",
+              "title": "One point at a time",
+              "takeaway": "Point in, slope out, short line.",
+              "words": 119,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-7-3-q01",
+                "calcab-7-3-q02",
+                "calcab-7-3-q06"
+              ]
+            },
+            {
+              "id": "read",
+              "title": "What repeats?",
+              "takeaway": "Same down the columns: only x. Same across the rows: only y.",
+              "words": 63,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-7-3-q05",
+                "calcab-7-3-q07"
+              ]
+            },
+            {
+              "id": "match",
+              "title": "Match a field to an equation",
+              "takeaway": "Flat places first, then signs, and then one point.",
+              "words": 56,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-7-3-q03",
+                "calcab-7-3-q04",
+                "calcab-7-3-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-4",
+          "code": "7.4",
+          "title": "Reasoning Using Slope Fields",
+          "sections": [
+            {
+              "id": "sketch",
+              "title": "Follow the segments",
+              "takeaway": "Through the point, along the segments, in both directions.",
+              "words": 91,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-7-4-q01",
+                "calcab-7-4-q02"
+              ]
+            },
+            {
+              "id": "equilibria",
+              "title": "Where nothing changes",
+              "takeaway": "Set the slope to zero. Then find its sign in between.",
+              "words": 84,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-7-4-q03",
+                "calcab-7-4-q04"
+              ]
+            },
+            {
+              "id": "concavity",
+              "title": "How it bends",
+              "takeaway": "Differentiate the equation, and read the sign of y″.",
+              "words": 112,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-7-4-q06",
+                "calcab-7-4-q08"
+              ]
+            },
+            {
+              "id": "family",
+              "title": "A family of curves",
+              "takeaway": "One field holds every solution at once.",
+              "words": 27,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-7-4-q05",
+                "calcab-7-4-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-6",
+          "code": "7.6",
+          "title": "Finding General Solutions Using Separation of Variables",
+          "sections": [
+            {
+              "id": "separate",
+              "title": "First, sort them out",
+              "takeaway": "Factors can move. Terms cannot.",
+              "words": 112,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-7-6-q01",
+                "calcab-7-6-q02",
+                "calcab-7-6-q07"
+              ]
+            },
+            {
+              "id": "integrate",
+              "title": "Then integrate each side",
+              "takeaway": "Two integrals, one constant.",
+              "words": 48,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-7-6-q03",
+                "calcab-7-6-q05",
+                "calcab-7-6-q08"
+              ]
+            },
+            {
+              "id": "constant",
+              "title": "Where the constant goes",
+              "takeaway": "Add C on the line where you integrate.",
+              "words": 103,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-7-6-q04",
+                "calcab-7-6-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-7",
+          "code": "7.7",
+          "title": "Finding Particular Solutions Using Initial Conditions and Separation of Variables",
+          "sections": [
+            {
+              "id": "solve",
+              "title": "The whole routine",
+              "takeaway": "Separate, integrate, C, point, y.",
+              "words": 52,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-7-7-q01",
+                "calcab-7-7-q02",
+                "calcab-7-7-q03",
+                "calcab-7-7-q06"
+              ]
+            },
+            {
+              "id": "sign",
+              "title": "Which root? Which sign?",
+              "takeaway": "The starting point decides.",
+              "words": 104,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-7-7-q04",
+                "calcab-7-7-q08"
+              ]
+            },
+            {
+              "id": "accumulation",
+              "title": "When you cannot integrate",
+              "takeaway": "y = (starting value) + ∫[starting x, x] (the rate).",
+              "words": 80,
+              "foldedWords": 10,
+              "questionIds": [
+                "calcab-7-7-q05",
+                "calcab-7-7-b1"
+              ]
+            },
+            {
+              "id": "domain",
+              "title": "Where the solution lives",
+              "takeaway": "One interval, with the starting point in it.",
+              "words": 73,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-7-7-q07",
+                "calcab-7-7-b2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-7-8",
+          "code": "7.8",
+          "title": "Exponential Models with Differential Equations",
+          "sections": [
+            {
+              "id": "model",
+              "title": "dy/dt = ky",
+              "takeaway": "Starting amount in front, k in the exponent.",
+              "words": 74,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-7-8-q01",
+                "calcab-7-8-q02",
+                "calcab-7-8-q05"
+              ]
+            },
+            {
+              "id": "half-life",
+              "title": "Doubling and halving",
+              "takeaway": "(ln 2) over the rate.",
+              "words": 103,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-7-8-q03",
+                "calcab-7-8-q04"
+              ]
+            },
+            {
+              "id": "cooling",
+              "title": "When it settles somewhere else",
+              "takeaway": "The difference decays exponentially.",
+              "words": 107,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-7-8-q06",
+                "calcab-7-8-q07",
+                "calcab-7-8-q08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calcab-8",
+      "number": 8,
+      "title": "Applications of Integration",
+      "topics": [
+        {
+          "id": "calcab-8-1",
+          "code": "8.1",
+          "title": "Finding the Average Value of a Function on an Interval",
+          "sections": [
+            {
+              "id": "define",
+              "title": "Integral over length",
+              "takeaway": "(1/(b − a)) times the integral.",
+              "words": 124,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-1-q01",
+                "calcab-8-1-q02",
+                "calcab-8-1-q05"
+              ]
+            },
+            {
+              "id": "meaning",
+              "title": "A rectangle with the same area",
+              "takeaway": "Level out the area.",
+              "words": 54,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-8-1-q03",
+                "calcab-8-1-q04"
+              ]
+            },
+            {
+              "id": "theorem",
+              "title": "It is reached somewhere",
+              "takeaway": "Continuous functions reach their average.",
+              "words": 73,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-8-1-b1",
+                "calcab-8-1-q07"
+              ]
+            },
+            {
+              "id": "contexts",
+              "title": "In words",
+              "takeaway": "The average has the same units as f.",
+              "words": 48,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-8-1-q06",
+                "calcab-8-1-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-2",
+          "code": "8.2",
+          "title": "Connecting Position, Velocity, and Acceleration of Functions Using Integrals",
+          "sections": [
+            {
+              "id": "displacement",
+              "title": "Displacement",
+              "takeaway": "∫ v dt is the change in position.",
+              "words": 67,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-8-2-q01",
+                "calcab-8-2-q05"
+              ]
+            },
+            {
+              "id": "distance",
+              "title": "Distance",
+              "takeaway": "Split where v = 0, and add the sizes.",
+              "words": 62,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-2-q02",
+                "calcab-8-2-q04"
+              ]
+            },
+            {
+              "id": "position",
+              "title": "Where is it?",
+              "takeaway": "Start plus change.",
+              "words": 94,
+              "foldedWords": 3,
+              "questionIds": [
+                "calcab-8-2-q03",
+                "calcab-8-2-q06",
+                "calcab-8-2-q08"
+              ]
+            },
+            {
+              "id": "speed",
+              "title": "Speeding up",
+              "takeaway": "Same sign: faster. Opposite signs: slower.",
+              "words": 44,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-2-b1",
+                "calcab-8-2-q07"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-3",
+          "code": "8.3",
+          "title": "Using Accumulation Functions and Definite Integrals in Applied Contexts",
+          "sections": [
+            {
+              "id": "meaning",
+              "title": "What the integral says",
+              "takeaway": "Amount, units, and interval.",
+              "words": 54,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-8-3-q01",
+                "calcab-8-3-q06"
+              ]
+            },
+            {
+              "id": "start",
+              "title": "Do not forget the start",
+              "takeaway": "Then plus change is now.",
+              "words": 66,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-8-3-q02",
+                "calcab-8-3-q07",
+                "calcab-8-3-q08"
+              ]
+            },
+            {
+              "id": "in-out",
+              "title": "In and out",
+              "takeaway": "Net rate = in − out.",
+              "words": 107,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-3-q03",
+                "calcab-8-3-q04",
+                "calcab-8-3-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-4",
+          "code": "8.4",
+          "title": "Finding the Area Between Curves Expressed as Functions of x",
+          "sections": [
+            {
+              "id": "top-bottom",
+              "title": "Top minus bottom",
+              "takeaway": "The height of a strip is a difference.",
+              "words": 50,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-8-4-q01",
+                "calcab-8-4-q03",
+                "calcab-8-4-q05"
+              ]
+            },
+            {
+              "id": "limits",
+              "title": "Where does it begin and end?",
+              "takeaway": "Set them equal, and test a point.",
+              "words": 82,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-4-q02",
+                "calcab-8-4-q04",
+                "calcab-8-4-q06"
+              ]
+            },
+            {
+              "id": "below",
+              "title": "Below the axis",
+              "takeaway": "Top minus bottom, wherever the axis is.",
+              "words": 63,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-4-q07",
+                "calcab-8-4-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-5",
+          "code": "8.5",
+          "title": "Finding the Area Between Curves Expressed as Functions of y",
+          "sections": [
+            {
+              "id": "right-left",
+              "title": "Right minus left",
+              "takeaway": "Width = right − left.",
+              "words": 70,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-8-5-q01",
+                "calcab-8-5-q03",
+                "calcab-8-5-q07"
+              ]
+            },
+            {
+              "id": "solve",
+              "title": "Solve for x",
+              "takeaway": "Functions, limits, and d: all in y.",
+              "words": 73,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-5-q02",
+                "calcab-8-5-q06"
+              ]
+            },
+            {
+              "id": "choose",
+              "title": "Which way is easier?",
+              "takeaway": "Pick the strip whose ends stay on the same two curves.",
+              "words": 74,
+              "foldedWords": 11,
+              "questionIds": [
+                "calcab-8-5-q04",
+                "calcab-8-5-q05",
+                "calcab-8-5-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-6",
+          "code": "8.6",
+          "title": "Finding the Area Between Curves That Intersect at More Than Two Points",
+          "sections": [
+            {
+              "id": "crossings",
+              "title": "Find every crossing",
+              "takeaway": "One integral for each region.",
+              "words": 82,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-8-6-q01",
+                "calcab-8-6-q03",
+                "calcab-8-6-q06"
+              ]
+            },
+            {
+              "id": "absolute",
+              "title": "Or use an absolute value",
+              "takeaway": "The absolute value goes inside the integral.",
+              "words": 56,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-6-q02",
+                "calcab-8-6-q04",
+                "calcab-8-6-q05"
+              ]
+            },
+            {
+              "id": "signs",
+              "title": "What the plain integral tells you",
+              "takeaway": "Net can be zero. Total cannot, unless the curves are the same.",
+              "words": 85,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-8-6-q07",
+                "calcab-8-6-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-7",
+          "code": "8.7",
+          "title": "Volumes with Cross Sections: Squares and Rectangles",
+          "sections": [
+            {
+              "id": "slice",
+              "title": "Add up the slices",
+              "takeaway": "Area of a slice first. Then the integral.",
+              "words": 62,
+              "foldedWords": 8,
+              "questionIds": [
+                "calcab-8-7-q01",
+                "calcab-8-7-q07",
+                "calcab-8-7-q08"
+              ]
+            },
+            {
+              "id": "squares",
+              "title": "Squares",
+              "takeaway": "s = top − bottom, and A = s².",
+              "words": 82,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-7-q02",
+                "calcab-8-7-q04",
+                "calcab-8-7-q05"
+              ]
+            },
+            {
+              "id": "rectangles",
+              "title": "Rectangles",
+              "takeaway": "Base times height, with both in terms of x.",
+              "words": 90,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-7-q03",
+                "calcab-8-7-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-8",
+          "code": "8.8",
+          "title": "Volumes with Cross Sections: Triangles and Semicircles",
+          "sections": [
+            {
+              "id": "triangles",
+              "title": "Triangles",
+              "takeaway": "√3/4 for equilateral, and 1/2 for a right triangle on its leg.",
+              "words": 72,
+              "foldedWords": 12,
+              "questionIds": [
+                "calcab-8-8-q02",
+                "calcab-8-8-q03",
+                "calcab-8-8-q05"
+              ]
+            },
+            {
+              "id": "semicircles",
+              "title": "Semicircles",
+              "takeaway": "Diameter, not radius: πs²/8.",
+              "words": 63,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-8-8-q01",
+                "calcab-8-8-q04"
+              ]
+            },
+            {
+              "id": "base",
+              "title": "Reading the base",
+              "takeaway": "Draw the strip before you write s.",
+              "words": 96,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-8-q06",
+                "calcab-8-8-q07",
+                "calcab-8-8-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-9",
+          "code": "8.9",
+          "title": "Volume with Disc Method: Revolving Around the x- or y-Axis",
+          "sections": [
+            {
+              "id": "radius",
+              "title": "Circles, all the way along",
+              "takeaway": "Square the radius, and then integrate.",
+              "words": 48,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-9-q01",
+                "calcab-8-9-q07",
+                "calcab-8-9-q08"
+              ]
+            },
+            {
+              "id": "compute",
+              "title": "A check that you can do",
+              "takeaway": "π, radius squared, limits, dx.",
+              "words": 79,
+              "foldedWords": 5,
+              "questionIds": [
+                "calcab-8-9-q02",
+                "calcab-8-9-q04",
+                "calcab-8-9-q06"
+              ]
+            },
+            {
+              "id": "y-axis",
+              "title": "Around the y-axis",
+              "takeaway": "Horizontal axis: dx. Vertical axis: dy.",
+              "words": 72,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-9-q03",
+                "calcab-8-9-q05"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-10",
+          "code": "8.10",
+          "title": "Volume with Disc Method: Revolving Around Other Axes",
+          "sections": [
+            {
+              "id": "radius",
+              "title": "How far is the curve?",
+              "takeaway": "Larger minus smaller.",
+              "words": 103,
+              "foldedWords": 3,
+              "questionIds": [
+                "calcab-8-10-q01",
+                "calcab-8-10-q02"
+              ]
+            },
+            {
+              "id": "setup",
+              "title": "Then square the whole thing",
+              "takeaway": "The difference goes inside the square.",
+              "words": 91,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-10-q03",
+                "calcab-8-10-q04",
+                "calcab-8-10-q07"
+              ]
+            },
+            {
+              "id": "vertical",
+              "title": "Around a vertical line",
+              "takeaway": "Vertical line: radius in terms of y.",
+              "words": 60,
+              "foldedWords": 7,
+              "questionIds": [
+                "calcab-8-10-q05",
+                "calcab-8-10-q06",
+                "calcab-8-10-q08"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-11",
+          "code": "8.11",
+          "title": "Volume with Washer Method: Revolving Around the x- or y-Axis",
+          "sections": [
+            {
+              "id": "ring",
+              "title": "A ring",
+              "takeaway": "Big circle minus hole.",
+              "words": 67,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-8-11-q01",
+                "calcab-8-11-q03",
+                "calcab-8-11-q08"
+              ]
+            },
+            {
+              "id": "order",
+              "title": "Which is which?",
+              "takeaway": "Farther curve: R. Nearer curve: r.",
+              "words": 80,
+              "foldedWords": 6,
+              "questionIds": [
+                "calcab-8-11-q02",
+                "calcab-8-11-q04",
+                "calcab-8-11-q07"
+              ]
+            },
+            {
+              "id": "y-axis",
+              "title": "Around the y-axis",
+              "takeaway": "Solve for x, and test one value of y.",
+              "words": 81,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-11-q05",
+                "calcab-8-11-q06"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "calcab-8-12",
+          "code": "8.12",
+          "title": "Volume with Washer Method: Revolving Around Other Axes",
+          "sections": [
+            {
+              "id": "distance",
+              "title": "An axis below the region",
+              "takeaway": "Add 1 to both, and then square each one.",
+              "words": 123,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-12-q01",
+                "calcab-8-12-q04",
+                "calcab-8-12-q05"
+              ]
+            },
+            {
+              "id": "above",
+              "title": "An axis above the region",
+              "takeaway": "Axis above: the lower curve makes the outer edge.",
+              "words": 74,
+              "foldedWords": 9,
+              "questionIds": [
+                "calcab-8-12-q02",
+                "calcab-8-12-q03",
+                "calcab-8-12-q08"
+              ]
+            },
+            {
+              "id": "vertical",
+              "title": "Around a vertical line",
+              "takeaway": "Two distances, larger first.",
+              "words": 69,
+              "foldedWords": 4,
+              "questionIds": [
+                "calcab-8-12-q06",
+                "calcab-8-12-q07"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

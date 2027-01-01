@@ -152,4 +152,30 @@ export const bank = build("3.5", [
     "The gap compares current output with LRAS. The same output can be too low for one country and too high for another.",
     "What do you compare current output with?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "draw",
+    4,
+    "medium",
+    "How does an AD–AS graph show an inflationary gap?",
+    [
+      [
+        "LRAS is drawn as a horizontal line.",
+        "LRAS is always vertical at the full-employment output.",
+      ],
+      [
+        "AD and SRAS cross to the left of LRAS.",
+        "This is a recessionary gap, with output below full employment.",
+      ],
+      [
+        "AD, SRAS, and LRAS all cross at one point.",
+        "This is long-run equilibrium, with no gap.",
+      ],
+      ["AD and SRAS cross to the right of LRAS.", null],
+    ],
+    "B",
+    "In an inflationary gap, output is above the full-employment level, which LRAS marks.",
+    "Compare short-run output with the position of LRAS.",
+    { bookOnly: true },
+  ),
 ]);

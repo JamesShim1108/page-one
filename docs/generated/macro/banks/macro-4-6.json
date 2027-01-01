@@ -478,6 +478,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-4-6-b1",
+      "topicId": "macro-4-6",
+      "concept": "lags",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "A central bank cuts interest rates in the middle of a short recession. Why might the cut come too late to help?",
+      "choices": [
+        "Firms need time to plan new projects, so spending rises slowly.",
+        "Monetary policy cannot change output in the short run.",
+        "Congress must approve the cut before it takes effect.",
+        "A lower interest rate reduces investment at first."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The decision is quick, but the full effect on output can take a year or longer.",
+      "choiceExplanations": [
+        "The decision is quick, but the full effect on output can take a year or longer.",
+        "It can change output in the short run, but with a delay.",
+        "A central bank can act without a vote in Congress.",
+        "A lower rate makes borrowing cheaper and raises investment."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Separate the time to decide from the time to work.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

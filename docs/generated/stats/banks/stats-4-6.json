@@ -544,6 +544,66 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-4-6-b1",
+      "topicId": "stats-4-6",
+      "concept": "center",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "Population 1 has a mean of 50, and population 2 has a mean of 58. What is the mean of the sampling distribution of x̄₁ − x̄₂?",
+      "choices": [
+        "108",
+        "8",
+        "−8",
+        "0"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The mean of x̄₁ − x̄₂ is μ₁ − μ₂ = 50 − 58 = −8.",
+      "choiceExplanations": [
+        "This adds the means. The statistic is a difference.",
+        "This subtracts in the other order.",
+        "The mean of x̄₁ − x̄₂ is μ₁ − μ₂ = 50 − 58 = −8.",
+        "The center is 0 only if the two population means are equal."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Keep the order that the question gives.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
+    },
+    {
+      "id": "stats-4-6-b2",
+      "topicId": "stats-4-6",
+      "concept": "shape",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "Two populations are strongly skewed, and random samples of 100 and 12 are taken. Is the sampling distribution of x̄₁ − x̄₂ approximately normal?",
+      "choices": [
+        "Not necessarily, because the second sample is small",
+        "No, because a difference between means is never normal",
+        "Yes, because the two samples have 112 values in all",
+        "Yes, because the first sample is large"
+      ],
+      "correctAnswer": 0,
+      "explanation": "With skewed populations, both samples need at least 30 values. The second has only 12.",
+      "choiceExplanations": [
+        "With skewed populations, both samples need at least 30 values. The second has only 12.",
+        "It is approximately normal when both samples are large enough.",
+        "Each sample is checked by itself. The sizes are not added.",
+        "One large sample does not make up for a small one."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check each sample by itself.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

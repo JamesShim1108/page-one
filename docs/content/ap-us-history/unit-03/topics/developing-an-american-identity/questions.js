@@ -214,4 +214,33 @@ export const bank = topicBank("3.11", [
     why: "Leaders believed that a republic needed educated, virtuous citizens, which gave education a civic purpose.",
     d: "The “Constitution” choice is plausible because the nation was new, but education remained a matter for the states and families.",
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "regional-variations",
+    sub: "3.B",
+    lo: "M",
+    kc: ["KC-3.2.III.ii"],
+    q: "Which of the following pieces of evidence best supports the claim that regional differences continued in the early republic?",
+    right:
+      "Southern planters and New England merchants took opposing sides on trade policy.",
+    at: 1,
+    wrong: [
+      [
+        "Americans in every region celebrated the Fourth of July.",
+        "This is evidence of a shared national culture.",
+      ],
+      [
+        "Artists in several states painted portraits of George Washington.",
+        "This also shows a shared national identity.",
+      ],
+      [
+        "Congress met in one capital city for the whole nation.",
+        "This shows a common government, not regional differences.",
+      ],
+    ],
+    why: "The regions had different economies, so they wanted different policies.",
+    d: "The choice about the Fourth of July is true, but it supports the opposite claim, that a national culture was growing.",
+    near: 0,
+  },
 ]);

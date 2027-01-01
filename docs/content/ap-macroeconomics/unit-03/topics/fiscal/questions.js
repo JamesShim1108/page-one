@@ -148,4 +148,30 @@ export const bank = build("3.8", [
     "At full employment, more spending pushes output above Yf and raises prices.",
     "Where is the economy when the money arrives?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "graph",
+    3,
+    "medium",
+    "An economy has an inflationary gap. Which fiscal policy and shift would close it?",
+    [
+      [
+        "Lower taxes shift AD to the left.",
+        "Lower taxes raise consumption and shift AD to the right.",
+      ],
+      ["Higher taxes shift AD to the left.", null],
+      [
+        "Higher taxes shift SRAS to the right.",
+        "In this model, fiscal policy moves AD and not SRAS.",
+      ],
+      [
+        "Higher government purchases shift AD to the right.",
+        "This would make the inflationary gap larger.",
+      ],
+    ],
+    "C",
+    "Contractionary policy lowers spending, so AD shifts left, back toward full-employment output.",
+    "First decide whether spending should rise or fall.",
+    { bookOnly: true },
+  ),
 ]);

@@ -142,4 +142,30 @@ export const bank = build("8.2", [
     "800(10)(0.50) + 1,000(10)(1.0) = 4,000 + 10,000 = 14,000 Pa.",
     "Add the pressure of each layer.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "shape",
+    3,
+    "medium",
+    "One diver is 5 m below the surface of a small pool. Another is 5 m below the surface of a large lake. Both are in fresh water. How do the water pressures on the divers compare?",
+    [
+      [
+        "The pressure is greater in the lake, because its water is denser at 5 m.",
+        "Both have fresh water, and its density hardly changes with depth.",
+      ],
+      [
+        "The pressure is greater in the lake, because it holds more water.",
+        "The total amount of water does not matter. The depth does.",
+      ],
+      ["They are equal, because the depth and the density are the same.", null],
+      [
+        "The pressure is greater in the pool, because its walls push the water in.",
+        "The walls do not change the pressure at a given depth.",
+      ],
+    ],
+    "B",
+    "The pressure from a fluid depends on its density, g, and the depth, and not on the shape of the container.",
+    "List what is in ρgh, and ask which of these is different.",
+    { bookOnly: true },
+  ),
 ]);

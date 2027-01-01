@@ -186,4 +186,30 @@ export const bank = build("1.4", [
     "Their main objection was to how far the new plan went.",
     "Opposing one cure is not the same as denying that there was a problem.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "shays",
+    1,
+    "medium",
+    "How did Shays’ Rebellion affect the debate over the Articles of Confederation?",
+    [
+      [
+        "It showed that the national army was too powerful.",
+        "The national government had no real army to send.",
+      ],
+      [
+        "It ended the debate, because the farmers won and wrote a new constitution.",
+        "The rebellion was put down, and delegates wrote the Constitution in 1787.",
+      ],
+      ["It strengthened the case for a stronger national government.", null],
+      [
+        "It led Congress to use its tax power to pay for troops.",
+        "Congress had no power to tax under the Articles.",
+      ],
+    ],
+    "A",
+    "The national government could not respond, which made its weaknesses look like an emergency.",
+    "Ask what the national government was unable to do.",
+    { bookOnly: true },
+  ),
 ]);

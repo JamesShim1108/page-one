@@ -485,6 +485,66 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-1-4-b1",
+      "topicId": "psych-1-4",
+      "concept": "lower-brain",
+      "difficulty": "easy",
+      "skill": "concept-application",
+      "prompt": "An injury to the lowest part of the brain stem stops a person’s breathing. Which structure was damaged?",
+      "choices": [
+        "The medulla",
+        "The cerebellum",
+        "The reticular activating system",
+        "The prefrontal cortex"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The medulla is the lowest part of the brain stem, and it controls heartbeat and breathing.",
+      "choiceExplanations": [
+        "The medulla is the lowest part of the brain stem, and it controls heartbeat and breathing.",
+        "The cerebellum coordinates movement and balance.",
+        "This system controls alertness.",
+        "This area handles planning and decisions, and it is not in the brain stem."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Match the function that was lost to a structure: breathing, balance, or alertness.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
+    },
+    {
+      "id": "psych-1-4-b2",
+      "topicId": "psych-1-4",
+      "concept": "cortex",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "During brain surgery, mild stimulation of one spot makes an awake patient report a touch on the hand, although nothing touched it. Which area was stimulated?",
+      "choices": [
+        "The auditory area in the temporal lobe, near the ear",
+        "The visual area in the occipital lobe",
+        "The motor cortex in the frontal lobe",
+        "The somatosensory cortex in the parietal lobe"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The somatosensory cortex, at the front of the parietal lobe, receives touch from each part of the body.",
+      "choiceExplanations": [
+        "This area would produce sounds.",
+        "This area would produce flashes of light.",
+        "Stimulating this area would move the hand.",
+        "The somatosensory cortex, at the front of the parietal lobe, receives touch from each part of the body."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The motor cortex sends movement out. Its neighbor takes touch in.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

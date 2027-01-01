@@ -144,4 +144,21 @@ export const bank = build("8.5", [
     "10.0/30.0 of the acid is now A⁻, and 20.0/30.0 is still HA. The ratio is 10.0 to 20.0.",
     "What fraction has reacted, and what fraction is left?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "curve",
+    1,
+    "medium",
+    "A weak acid HA is titrated with NaOH. Besides Na⁺ and water, what is the main species in the flask at the equivalence point?",
+    [
+      ["A⁻ and extra OH⁻", "Extra OH⁻ appears only after the equivalence point."],
+      ["Equal amounts of HA and A⁻", "This is the half-equivalence point."],
+      ["A⁻ only", null],
+      ["HA only", "This is the start of the titration."],
+    ],
+    "B",
+    "At the equivalence point, the base has changed all the HA into A⁻.",
+    "Place the point on the curve: start, flat part, equivalence point, or after it.",
+    { bookOnly: true },
+  ),
 ]);

@@ -577,6 +577,36 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-4-2-b1",
+      "topicId": "stats-4-2",
+      "concept": "choose",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "Which study calls for a one-sample t-interval for a mean difference?",
+      "choices": [
+        "Each of 25 runners is timed in two kinds of shoes.",
+        "25 runners are timed in one kind of shoe, and 25 others in another kind.",
+        "The heights of 25 runners are measured once.",
+        "25 runners are asked whether they like their shoes."
+      ],
+      "correctAnswer": 0,
+      "explanation": "Each runner gives a pair of times. Subtracting within the pairs gives one list of differences.",
+      "choiceExplanations": [
+        "Each runner gives a pair of times. Subtracting within the pairs gives one list of differences.",
+        "These are two separate groups, so a two-sample interval fits.",
+        "This gives one list, but there are no pairs to subtract.",
+        "This is a categorical variable, so a proportion fits."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether each person gives one number or two.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

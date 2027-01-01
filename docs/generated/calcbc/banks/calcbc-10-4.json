@@ -523,6 +523,36 @@
       ],
       "skillLabel": "Connecting representations",
       "skillCode": "2"
+    },
+    {
+      "id": "calcbc-10-4-b1",
+      "topicId": "calcbc-10-4",
+      "concept": "picture",
+      "difficulty": "hard",
+      "skill": "representations",
+      "prompt": "Let S = Σ[n = 1, ∞] 1/n². Rectangles of width 1 and heights 1/4, 1/9, 1/16, … fit under y = 1/x² from x = 1 on, and that area is 1. What does this show?",
+      "choices": [
+        "S is equal to 1.",
+        "S is less than 2.",
+        "S is infinite.",
+        "S is greater than 2."
+      ],
+      "correctAnswer": 1,
+      "explanation": "The terms after the first add up to less than 1, and the first term is 1. So S converges, and S < 2.",
+      "choiceExplanations": [
+        "The rectangles do not fill the area, and the first term, 1, is not among them.",
+        "The terms after the first add up to less than 1, and the first term is 1. So S converges, and S < 2.",
+        "The rectangles fit inside a finite area, so their total is finite.",
+        "The rectangles after the first add up to less than 1, not more."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Add the first term back after you compare the rest with the area.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Connecting representations",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

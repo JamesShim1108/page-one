@@ -554,6 +554,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-3-4-b1",
+      "topicId": "psych-3-4",
+      "concept": "adulthood",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A healthy 70-year-old does a new type of logic puzzle more slowly than she did at 30. What best explains the change?",
+      "choices": [
+        "Older adults can no longer learn.",
+        "Crystallized intelligence tends to decline with age.",
+        "Dementia is a normal part of aging.",
+        "Fluid intelligence tends to decline with age."
+      ],
+      "correctAnswer": 3,
+      "explanation": "Quick reasoning about new problems is fluid intelligence, which tends to fall through adulthood.",
+      "choiceExplanations": [
+        "Learning continues. Quick reasoning about new problems slows.",
+        "Crystallized intelligence is stored knowledge, which stays fairly stable.",
+        "Dementia is a group of disorders, and it is not a normal part of aging.",
+        "Quick reasoning about new problems is fluid intelligence, which tends to fall through adulthood."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether the task needs stored knowledge or quick reasoning.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

@@ -604,6 +604,36 @@
       ],
       "skillLabel": "Collect data",
       "skillCode": "2"
+    },
+    {
+      "id": "stats-1-2-b1",
+      "topicId": "stats-1-2",
+      "concept": "units-and-variables",
+      "difficulty": "easy",
+      "skill": "analyze-data",
+      "prompt": "A data set lists the population, the region, and the mean temperature of each of 50 cities. What are the observational units?",
+      "choices": [
+        "The 50 cities",
+        "The population, the region, and the temperature",
+        "The people who live in the cities",
+        "The regions of the country"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The data were collected from each city, so each city is one row of the data set.",
+      "choiceExplanations": [
+        "The data were collected from each city, so each city is one row of the data set.",
+        "These are the variables. They are recorded for each unit.",
+        "No data were collected about single people.",
+        "Region is a variable that describes each city."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what one row of the table would stand for.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

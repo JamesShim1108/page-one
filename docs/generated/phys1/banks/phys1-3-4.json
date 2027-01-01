@@ -464,6 +464,66 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-4-b1",
+      "topicId": "phys1-3-4",
+      "concept": "friction",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 3 kg block slides from rest down a rough ramp that is 2 m high. Friction turns 15 J into thermal energy. What is the kinetic energy of the block at the bottom? (g = 10 m/s²)",
+      "choices": [
+        "15 J",
+        "60 J",
+        "75 J",
+        "45 J"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The block starts with mgh = 3(10)(2) = 60 J, and 60 − 15 = 45 J.",
+      "choiceExplanations": [
+        "This is the energy that friction removes, not what is left.",
+        "This is the potential energy at the top. It leaves out friction.",
+        "This adds the 15 J. Friction takes energy away from the motion.",
+        "The block starts with mgh = 3(10)(2) = 60 J, and 60 − 15 = 45 J."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Start with the potential energy, and subtract what friction takes.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-3-4-b2",
+      "topicId": "phys1-3-4",
+      "concept": "charts",
+      "difficulty": "medium",
+      "skill": "representations",
+      "prompt": "A ball is dropped from rest with 50 J of gravitational potential energy, measured from the floor. Air resistance is negligible. What does an energy bar chart show when the ball is halfway down?",
+      "choices": [
+        "0 J of kinetic and 25 J of potential energy",
+        "25 J of kinetic and 25 J of potential energy",
+        "50 J of kinetic and 0 J of potential energy",
+        "25 J of kinetic and 50 J of potential energy"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Half of the height is left, so half of the potential energy is left. The total stays at 50 J.",
+      "choiceExplanations": [
+        "The missing 25 J has become kinetic energy.",
+        "Half of the height is left, so half of the potential energy is left. The total stays at 50 J.",
+        "This is the chart just before the ball reaches the floor.",
+        "The total would rise to 75 J, but no work is done from outside."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Check that the bars add up to the same total.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Creating representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

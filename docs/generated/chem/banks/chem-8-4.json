@@ -500,6 +500,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-8-4-b1",
+      "topicId": "chem-8-4",
+      "concept": "weak-weak",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "HF (pKa = 3.2) is mixed with NH₃ (NH₄⁺ has pKa = 9.3). Which statement about HF + NH₃ ⇌ F⁻ + NH₄⁺ is correct?",
+      "choices": [
+        "The reaction goes to completion, because all acids react completely with bases.",
+        "Neither side is favored, because both acids are weak.",
+        "The reactants are favored, because HF is a weak acid.",
+        "The products are favored, because NH₄⁺ is a weaker acid than HF."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The equilibrium favors the side with the weaker acid. The higher pKa belongs to NH₄⁺, on the right.",
+      "choiceExplanations": [
+        "Two weak partners reach an equilibrium.",
+        "The pKa values differ by about 6, so one side is strongly favored.",
+        "HF is weak, but it is stronger than NH₄⁺. The weaker acid is on the right.",
+        "The equilibrium favors the side with the weaker acid. The higher pKa belongs to NH₄⁺, on the right."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "Find the acid on each side, and compare the pKa values.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

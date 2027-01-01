@@ -124,4 +124,55 @@ export const bank = build("10.7", [
     "For p > 0, 1/nᵖ decreases to 0. For p ≤ 0, the terms do not go to 0.",
     "When does 1/nᵖ go to 0?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "why",
+    2,
+    "easy",
+    "The terms of an alternating series shrink in size toward 0. What do its partial sums do?",
+    [
+      [
+        "They go back and forth around the sum, in steps of equal size.",
+        "The steps are the terms, and the terms shrink.",
+      ],
+      [
+        "They go to 0, as the terms do.",
+        "The terms go to 0. The partial sums go to the sum of the series.",
+      ],
+      [
+        "They rise toward the sum and never go past it.",
+        "This describes a series of positive terms.",
+      ],
+      ["They go back and forth around the sum, in shorter and shorter steps.", null],
+    ],
+    "B",
+    "Each term changes direction and is smaller than the last, so the sum is trapped between the totals.",
+    "Each term is one step. Think about its direction and its length.",
+    { bookOnly: true },
+  ),
+  question(
+    "why",
+    3,
+    "medium",
+    "An alternating series has terms that decrease in size to 0. Its partial sums include S₃ = 0.83 and S₄ = 0.58. Which statement about its sum S must be true?",
+    [
+      [
+        "S > 0.83, because more terms are still to be added",
+        "S₃ is already past the sum, and each later step is shorter.",
+      ],
+      ["0.58 < S < 0.83", null],
+      [
+        "S < 0.58, because the partial sums are decreasing",
+        "The next term is positive, so S₅ is more than 0.58.",
+      ],
+      [
+        "S = 0.705, halfway between S₃ and S₄",
+        "The sum lies between the two totals, but not always in the middle.",
+      ],
+    ],
+    "C",
+    "Each step goes back over the last one but not as far, so the sum lies between any two neighboring partial sums.",
+    "The sum is always trapped between two totals in a row.",
+    { bookOnly: true },
+  ),
 ]);

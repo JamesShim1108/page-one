@@ -568,6 +568,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-2-14-b1",
+      "topicId": "gov-2-14",
+      "concept": "compliance",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Which statement gives both a benefit and a cost of close monitoring of federal agencies?",
+      "choices": [
+        "It prevents waste, and it increases public trust.",
+        "It keeps spending within the law, but it can slow the work.",
+        "It removes the need for courts, but it lets agencies write laws.",
+        "It slows the work, and it uses up staff time."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Agencies must document what they do. This limits abuse, and it takes time.",
+      "choiceExplanations": [
+        "Both parts of this statement are benefits.",
+        "Agencies must document what they do. This limits abuse, and it takes time.",
+        "Monitoring does neither of these.",
+        "Both parts of this statement are costs."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Check that one half is good and the other half is not.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

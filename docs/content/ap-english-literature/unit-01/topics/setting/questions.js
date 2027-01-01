@@ -197,4 +197,30 @@ export const bank = build("1.2", [
     "Identify a pattern and an effect in the same sentence.",
     street,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "time-and-place",
+    2,
+    "medium",
+    "A story says, “In that town, a widow did not speak first at dinner.” Which part of the setting does this sentence reveal?",
+    [
+      [
+        "The time: when the dinner takes place",
+        "The sentence gives no date, season, or hour.",
+      ],
+      [
+        "The place: what the dining room looks like",
+        "The sentence describes no room or object.",
+      ],
+      ["The society: what people there expect of a widow", null],
+      [
+        "The plot: what the widow does next",
+        "The sentence states a custom. It does not tell an event.",
+      ],
+    ],
+    "A",
+    "Setting includes customs, such as who may speak and when.",
+    "Ask whether the sentence describes a place, a time, or a rule that people live by.",
+    { bookOnly: true },
+  ),
 ]);

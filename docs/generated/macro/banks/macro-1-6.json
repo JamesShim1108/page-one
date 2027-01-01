@@ -558,6 +558,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-1-6-b1",
+      "topicId": "macro-1-6",
+      "concept": "balance",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "prompt": "At a price of $7, buyers want 90 tickets, and sellers offer 50. Which statement is true?",
+      "choices": [
+        "The price is above equilibrium, and there is a surplus of 40 tickets.",
+        "The price is below equilibrium, and there is a shortage of 90 tickets.",
+        "The price is below equilibrium, and there is a shortage of 40 tickets.",
+        "The market is in equilibrium, because 50 tickets are sold."
+      ],
+      "correctAnswer": 2,
+      "explanation": "The shortage is 90 − 50 = 40 tickets, and it pushes the price up.",
+      "choiceExplanations": [
+        "Buyers want more than sellers offer, which is a shortage.",
+        "The shortage is the difference between 90 and 50.",
+        "The shortage is 90 − 50 = 40 tickets, and it pushes the price up.",
+        "At equilibrium, the two quantities are equal."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Compare the quantity demanded with the quantity supplied.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

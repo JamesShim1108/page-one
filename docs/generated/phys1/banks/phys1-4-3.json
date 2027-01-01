@@ -436,6 +436,66 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-3-b1",
+      "topicId": "phys1-4-3",
+      "concept": "center",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A 2 kg cart moving at 6 m/s hits a 4 kg cart at rest on a smooth track. What is the velocity of the center of mass after the collision?",
+      "choices": [
+        "2 m/s",
+        "3 m/s",
+        "6 m/s",
+        "0 m/s"
+      ],
+      "correctAnswer": 0,
+      "explanation": "v_cm = (2 · 6 + 4 · 0)/(2 + 4) = 2 m/s, and the collision does not change it.",
+      "choiceExplanations": [
+        "v_cm = (2 · 6 + 4 · 0)/(2 + 4) = 2 m/s, and the collision does not change it.",
+        "This is the average of the two speeds. The masses are not equal.",
+        "This is the velocity of the first cart before the collision.",
+        "The total momentum is not zero, so the center of mass moves."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Divide the total momentum by the total mass.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
+    },
+    {
+      "id": "phys1-4-3-b2",
+      "topicId": "phys1-4-3",
+      "concept": "two",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "Two pucks have a total momentum of 10 kg·m/s east. After they collide, puck 1 has momentum components of 6 kg·m/s east and 3 kg·m/s north. What is the momentum of puck 2?",
+      "choices": [
+        "4 kg·m/s east and 3 kg·m/s north",
+        "4 kg·m/s east, with no other part",
+        "4 kg·m/s east and 3 kg·m/s south",
+        "10 kg·m/s east and 3 kg·m/s south"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Eastward: 10 − 6 = 4. Northward: 0 − 3 = −3, which is 3 south.",
+      "choiceExplanations": [
+        "The total would then have 6 kg·m/s north, but it started with none.",
+        "Something has to cancel the 3 kg·m/s north of puck 1.",
+        "Eastward: 10 − 6 = 4. Northward: 0 − 3 = −3, which is 3 south.",
+        "The two eastward parts together have to be 10, and puck 1 already has 6."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Conserve each direction by itself.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

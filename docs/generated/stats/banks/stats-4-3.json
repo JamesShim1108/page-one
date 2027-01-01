@@ -544,6 +544,36 @@
       ],
       "skillLabel": "Interpret results",
       "skillCode": "4"
+    },
+    {
+      "id": "stats-4-3-b1",
+      "topicId": "stats-4-3",
+      "concept": "interpret",
+      "difficulty": "medium",
+      "skill": "interpret-results",
+      "prompt": "A 95% confidence interval for the mean weight of all the apples in an orchard is (148, 156) grams. What does the interval describe?",
+      "choices": [
+        "The weights of 95% of the apples in the orchard",
+        "The weights of 95% of the apples in the sample",
+        "Plausible values for the mean weight of all the apples in the orchard",
+        "Plausible values for the mean weight of only those apples in the sample"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A confidence interval for a mean estimates the population mean.",
+      "choiceExplanations": [
+        "Single apples vary much more than the mean does.",
+        "The interval is about a mean, not about single apples.",
+        "A confidence interval for a mean estimates the population mean.",
+        "The mean of the sample is known. It is 152 grams."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask two questions: single values or a mean, and sample or population?",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpret results",
+      "skillCode": "4"
     }
   ],
   "quizzes": [

@@ -1301,7 +1301,13 @@ export async function compileContent(root = projectRoot) {
             .filter(({ unit }) => unit.status === "ready")
             .map(({ unit, topics: unitTopics }) => ({
               unit,
-              topics: unitTopics.filter(({ lesson }) => lesson.status === "ready"),
+              // A topic with typed-answer practice uses it in place of its choices.
+              topics: unitTopics
+                .filter(({ lesson }) => lesson.status === "ready")
+                .map(({ lesson, bank, practice }) => ({
+                  lesson,
+                  bank: practice || bank,
+                })),
             })),
           reservedIds: new Set([
             ...examQuestionIds,
@@ -1388,12 +1394,25 @@ export async function compileContent(root = projectRoot) {
   }
   catalog.sort((a, b) => a.order - b.order || a.id.localeCompare(b.id));
   // PSAT/SAT prep is a separate section with its own schema, not a course.
-  await compileTestPrep({ contentRoot, emit, readModule, optionalModule, exists });
+  const testPrep = await compileTestPrep({
+    contentRoot,
+    emit,
+    readModule,
+    optionalModule,
+    exists,
+  });
+  // The home page names the books of the tests, and it does not load the test index.
+  const tests = (testPrep?.tests || []).map(({ id, title, shortTitle, book }) => ({
+    id,
+    title,
+    shortTitle,
+    ...(book ? { book } : {}),
+  }));
   const revision = createHash("sha256")
     .update(json([...output]))
     .digest("hex")
     .slice(0, 16);
-  emit("catalog.json", { schemaVersion: 1, revision, courses: catalog });
+  emit("catalog.json", { schemaVersion: 1, revision, courses: catalog, tests });
   return output;
 }
 

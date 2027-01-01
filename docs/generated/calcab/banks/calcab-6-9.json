@@ -476,6 +476,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcab-6-9-b1",
+      "topicId": "calcab-6-9",
+      "concept": "the-method",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "With u = x² + 5, what does ∫ x(x² + 5)³ dx become?",
+      "choices": [
+        "∫ u³ du",
+        "2 ∫ u³ du",
+        "∫ x u³ du",
+        "(1/2) ∫ u³ du"
+      ],
+      "correctAnswer": 3,
+      "explanation": "du = 2x dx, so x dx = (1/2) du. The integral becomes (1/2) ∫ u³ du.",
+      "choiceExplanations": [
+        "du = 2x dx, but the integral has only x dx, so a factor of 1/2 is needed.",
+        "x dx is half of du, not twice du.",
+        "Every x has to be replaced before you integrate.",
+        "du = 2x dx, so x dx = (1/2) du. The integral becomes (1/2) ∫ u³ du."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Write du first, and then compare it with what the integral has.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

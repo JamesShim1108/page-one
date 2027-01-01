@@ -19,6 +19,7 @@ import {
   gridInEntryProblem,
 } from "../../docs/app/test-prep/engine.js";
 import { compileLessons, compileStrategy } from "./test-prep-lessons.mjs";
+import { compileTestBook } from "./book.mjs";
 import { labs } from "../../docs/app/test-prep/labs.js";
 
 export const TEST_IDS = Object.freeze(["psat89", "psat10", "psatnmsqt", "sat"]);
@@ -1582,18 +1583,33 @@ export async function compileTestPrep({
                   title: skill.title,
                   ...(skill.variants ? { variants: skill.variants } : {}),
                   itemCount: count(test.id, (place) => place.skill.id === skill.id),
-                  lesson: lessons[skill.id],
+                  lesson: lessons.summaries[skill.id],
                 })),
             }))
             .filter((domain) => domain.skills.length),
         };
       }),
     }));
+  // The lessons of each test, as a book that gets shorter.
+  if (lessons.lessons.length)
+    for (const test of testRecords) {
+      const book = compileTestBook({
+        test,
+        lessons: lessons.lessons,
+        strategy: strategy.lessons,
+        items: items
+          .filter(({ place }) => place.tests.includes(test.id))
+          .map(({ item }) => item),
+      });
+      const path = `test-prep/books/${test.id}.json`;
+      emit(path, book);
+      test.book = { path, words: book.words, sections: book.sections };
+    }
   const body = {
     notice: NOT_AFFILIATED,
     sources,
     tests: testRecords,
-    ...(strategy.length ? { strategy } : {}),
+    ...(strategy.summaries.length ? { strategy: strategy.summaries } : {}),
   };
   const revision = createHash("sha256").update(json(body)).digest("hex").slice(0, 16);
   emit("test-prep/index.json", { schemaVersion: 1, revision, ...body });

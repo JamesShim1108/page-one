@@ -596,6 +596,36 @@
       ],
       "skillLabel": "Concepts and processes",
       "skillCode": "1"
+    },
+    {
+      "id": "hug-5-8-b1",
+      "topicId": "hug-5-8",
+      "concept": "scales",
+      "difficulty": "medium",
+      "skill": "spatial-relationships",
+      "prompt": "Why do vineyards often not fit the rings of the von Thünen model?",
+      "choices": [
+        "Wine has to be sold on the day that it is made.",
+        "Vineyards need more land for each dollar earned than ranches do.",
+        "Grapes cost nothing to transport.",
+        "They depend on climate and soil more than on distance to market."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The model assumes that the land is the same everywhere. Specialty crops grow where conditions suit them.",
+      "choiceExplanations": [
+        "Wine keeps for years, so it does not have to be made near the market.",
+        "Ranching uses the most land for each dollar. Vineyards use little.",
+        "They do cost something to transport, but other factors matter more.",
+        "The model assumes that the land is the same everywhere. Specialty crops grow where conditions suit them."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask which assumption of the model fails.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Spatial relationships",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

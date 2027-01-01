@@ -290,4 +290,32 @@ export const bank = topicBank("5.2", [
     d: "The “gold” choice is plausible because both events involved migration to the Pacific, but the Gold Rush began three years after Polk spoke.",
     stim: excerpts.polkAnnexation,
   },
+  // Asked only by the shrinking book, and not by any quiz.
+  {
+    id: "b1",
+    s: "trade-with-asia",
+    sub: "1.B",
+    lo: "B",
+    kc: ["KC-5.1.I.E"],
+    q: "How did the acquisition of California support the nation's goals in Asia?",
+    right: "It gave American ships ports on the Pacific Ocean.",
+    at: 0,
+    wrong: [
+      [
+        "It ended the need for treaties with Asian nations.",
+        "The United States still negotiated with China and Japan.",
+      ],
+      [
+        "It gave the United States a border with Russia's land in Alaska.",
+        "California does not touch Alaska. The purchase of Alaska came in 1867.",
+      ],
+      [
+        "It gave the United States control of ports in China.",
+        "The Treaty of Wanghia opened Chinese ports to merchants, but the United States did not control them.",
+      ],
+    ],
+    why: "Merchants who wanted to trade with Asia needed harbors on the Pacific coast.",
+    d: "The choice about ports in China confuses permission to trade, which came by treaty, with control of ports.",
+    near: 3,
+  },
 ]);

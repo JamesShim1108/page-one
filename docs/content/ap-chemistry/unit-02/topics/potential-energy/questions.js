@@ -202,4 +202,30 @@ export const bank = build("2.2", [
     "A shorter bond moves the minimum left, and a smaller bond energy makes the well shallower.",
     "Shorter bonds are usually stronger, but F₂ is an exception. Use the numbers that you are given.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "ionic-attraction",
+    6,
+    "medium",
+    "Both NaF and KBr contain ions with charges of 1+ and 1−. Why is the attraction between the ions stronger in NaF?",
+    [
+      [
+        "The ions in NaF have more electrons.",
+        "Na⁺ and F⁻ have fewer electrons than K⁺ and Br⁻.",
+      ],
+      ["The ions in NaF are smaller, so their centers are closer.", null],
+      [
+        "The ions in NaF are larger, so they touch more.",
+        "Na⁺ and F⁻ are the smaller ions.",
+      ],
+      [
+        "The ions in NaF have greater charges, so they attract more.",
+        "The charges are the same in both compounds.",
+      ],
+    ],
+    "D",
+    "The charges are equal, so the distance decides. A shorter distance gives a stronger attraction.",
+    "Compare the charges first. If they are equal, compare the sizes.",
+    { bookOnly: true },
+  ),
 ]);

@@ -536,6 +536,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-2-7-b1",
+      "topicId": "bio-2-7",
+      "concept": "regulation",
+      "difficulty": "medium",
+      "skill": "argumentation",
+      "prompt": "A houseplant that has not been watered droops. After it is watered, it stands up again. What explains this?",
+      "choices": [
+        "The contractile vacuoles pump water out of the cells.",
+        "Water enters the cells and restores turgor pressure.",
+        "The cells make new walls each time the plant is watered.",
+        "Water dissolves the cell walls, so the stem can bend."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Water fills the central vacuoles, and the cells push against their walls, which makes the plant firm.",
+      "choiceExplanations": [
+        "These are found in some freshwater protists, and pumping water out would not firm the plant.",
+        "Water fills the central vacuoles, and the cells push against their walls, which makes the plant firm.",
+        "The change is in the pressure, not in the number of walls.",
+        "The cell walls stay whole. Water pushes against them."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask what pushes against the cell wall.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

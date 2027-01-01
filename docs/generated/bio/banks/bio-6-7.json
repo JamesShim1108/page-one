@@ -616,6 +616,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "bio-6-7-b1",
+      "topicId": "bio-6-7",
+      "concept": "number",
+      "difficulty": "hard",
+      "skill": "argumentation",
+      "prompt": "Why do plants with three sets of chromosomes usually produce no seeds?",
+      "choices": [
+        "The third set removes the genes for flowers.",
+        "Three sets double the number of gametes, which compete.",
+        "Three sets cannot be divided evenly in meiosis.",
+        "Three sets prevent mitosis, so the plant cannot grow."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Homologous chromosomes pair in meiosis. With three of each, the gametes get uneven numbers and usually fail.",
+      "choiceExplanations": [
+        "An extra set adds copies of genes. It does not remove any.",
+        "Most of the gametes are not viable. Their number is not the cause.",
+        "Homologous chromosomes pair in meiosis. With three of each, the gametes get uneven numbers and usually fail.",
+        "The plant grows normally by mitosis. The problem is in making gametes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask how chromosomes pair before they separate.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Argumentation",
+      "skillCode": "6"
     }
   ],
   "quizzes": [

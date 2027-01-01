@@ -217,4 +217,30 @@ export const bank = build("3.2", [
     "Identify the sentence that goes from what happens to why it matters.",
     doll,
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "choices",
+    1,
+    "medium",
+    "At the start of a play, a clerk never questions his employer. At the end, he refuses to sign a false report. Why does the refusal matter most to an interpretation?",
+    [
+      ["He makes a choice that he could not have made at the start.", null],
+      [
+        "It shows that he disliked his employer from the beginning.",
+        "This explains the change away. The play shows him as someone who never questioned anything.",
+      ],
+      [
+        "It tells the audience that the report is false.",
+        "This is a fact of the plot, not the meaning of his change.",
+      ],
+      [
+        "It gives the play a surprising ending.",
+        "This names an effect on the audience but does not say what the change means.",
+      ],
+    ],
+    "B",
+    "The distance between his first choices and his last one shows how he has changed.",
+    "Compare what the character can do at the end with what was possible at the beginning.",
+    { bookOnly: true },
+  ),
 ]);

@@ -842,6 +842,96 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "micro-2-9-b1",
+      "topicId": "micro-2-9",
+      "concept": "export",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "The world price of wheat is higher than a country’s price without trade. Who gains and who loses in that country when trade opens?",
+      "choices": [
+        "Buyers gain, and producers lose.",
+        "Buyers and producers both gain.",
+        "Buyers and producers both lose.",
+        "Producers gain, and buyers lose."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The home price rises to the world price, so sellers receive more and buyers pay more.",
+      "choiceExplanations": [
+        "This happens when the world price is lower and the country imports.",
+        "Total surplus rises, but buyers pay a higher price.",
+        "Producers sell more at a higher price, and total surplus rises.",
+        "The home price rises to the world price, so sellers receive more and buyers pay more."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask in which direction the home price moves.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
+    },
+    {
+      "id": "micro-2-9-b2",
+      "topicId": "micro-2-9",
+      "concept": "export",
+      "difficulty": "easy",
+      "skill": "interpretation",
+      "prompt": "Without trade, coffee costs $5 in a country. The world price is $8. What happens when trade opens?",
+      "choices": [
+        "The home price rises to $8, and the country imports coffee.",
+        "The home price falls below $5, and the country imports coffee.",
+        "The home price rises to $8, and the country exports its extra coffee.",
+        "The home price stays at $5, and the country exports coffee."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Sellers can get $8 abroad, so the home price rises to $8, and the surplus is sold to other countries.",
+      "choiceExplanations": [
+        "At $8, home sellers offer more than home buyers want, so the extra is exported.",
+        "This would need a world price below $5.",
+        "Sellers can get $8 abroad, so the home price rises to $8, and the surplus is sold to other countries.",
+        "No seller would accept $5 at home while the world pays $8."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Compare the world price with the home price.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
+    },
+    {
+      "id": "micro-2-9-b3",
+      "topicId": "micro-2-9",
+      "concept": "quota",
+      "difficulty": "medium",
+      "skill": "principles-and-models",
+      "prompt": "A country limits imports with a quota and gives the import licenses away. Who receives the difference between the home price and the world price?",
+      "choices": [
+        "The firms that hold the import licenses",
+        "The home buyers",
+        "No one, because the two prices are equal",
+        "The home government"
+      ],
+      "correctAnswer": 0,
+      "explanation": "License holders buy at the world price and sell at the higher home price.",
+      "choiceExplanations": [
+        "License holders buy at the world price and sell at the higher home price.",
+        "Buyers pay the higher home price, so they lose.",
+        "The quota raises the home price above the world price.",
+        "The government would receive it with a tariff, or if it sold the licenses."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Follow the gap between the two prices.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Principles and models",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

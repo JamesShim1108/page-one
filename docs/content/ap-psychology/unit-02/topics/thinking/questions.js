@@ -209,4 +209,30 @@ export const bank = build("2.2", [
     "Planning, organizing, and holding back an impulse are executive functions.",
     "Identify goal-directed control. Nothing here involves changing a category.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "concepts-and-schemas",
+    1,
+    "medium",
+    "Most people agree faster that an apple is a fruit than that an olive is a fruit. What best explains the difference?",
+    [
+      [
+        "An apple is a schema, and an olive is a concept.",
+        "Both are members of one concept.",
+      ],
+      [
+        "An olive requires assimilation, and an apple requires accommodation.",
+        "Those terms describe how new information changes a schema, not how typical an example is.",
+      ],
+      ["An apple is closer to the prototype of a fruit.", null],
+      [
+        "An olive does not belong to the concept of fruit.",
+        "It does belong. It is only a less typical example.",
+      ],
+    ],
+    "B",
+    "A prototype is the best example of a concept. Items that are like it are recognized faster.",
+    "Think of the first example that comes to mind.",
+    { bookOnly: true },
+  ),
 ]);

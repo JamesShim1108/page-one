@@ -9,7 +9,7 @@ import {
 } from "../ui.js";
 import { cover, coverArt, coverCaption, coverKind } from "../covers.js";
 import { HOME_QUESTIONS } from "../home-questions.js";
-import { bookStack, pagesLeft, thickCover } from "../book/cover.js";
+import { bookLinks, bookRow, bookStack, pagesLeft, thickCover } from "../book/cover.js";
 
 const isReady = (course) => course.status === "ready" && course.readyTopicCount > 0;
 const number = (value) => value.toLocaleString("en-US");
@@ -124,6 +124,9 @@ function questionCard(index) {
 
 // The day picks the first question, so a returning student meets a new one.
 export function enhanceHome(root, today = Date.now()) {
+  // The list of books is long on a phone, so there it starts closed.
+  if (globalThis.matchMedia?.("(max-width: 700px)").matches)
+    root.querySelector(".home-books-list")?.removeAttribute("open");
   const card = root.querySelector("[data-home-question]");
   if (!card) return () => {};
   let index = Math.floor(today / 86400000) % HOME_QUESTIONS.length;
@@ -173,17 +176,38 @@ function satSection() {
 }
 
 // Checks wait for a certain day, so the home page says when some are ready.
-function booksDue(courses, books) {
-  return courses
-    .filter((course) => books.get(course.id)?.due)
-    .map((course) => {
-      const { due, pages } = books.get(course.id);
-      return `<p class="book-due"><span><strong>${esc(course.shortTitle)} book:</strong> ${pagesLeft(pages)}. ${due === 1 ? "One check is" : `${due} checks are`} ready today.</span>${link(`/book/${course.id}?view=check`, `Answer ${due === 1 ? "it" : "them"} ${arrow}`, "text-link")}</p>`;
+function booksDue(owners, books) {
+  return owners
+    .filter(({ id }) => books.get(id)?.due)
+    .map(({ id, shortTitle }) => {
+      const { due, pages } = books.get(id);
+      return `<p class="book-due"><span><strong>${esc(shortTitle)} book:</strong> ${pagesLeft(pages)}. ${due === 1 ? "One check is" : `${due} checks are`} ready today.</span>${link(`/book/${id}?view=check`, `Answer ${due === 1 ? "it" : "them"} ${arrow}`, "text-link")}</p>`;
     })
     .join("");
 }
 
-export function homePage({ courses }, recent = null, books = new Map()) {
+// Shows what a book is before the student has one, with the sizes of a real course.
+function booksSection(courses, tests, books) {
+  const withBooks = listed(courses)
+    .filter(({ id }) => books.get(id))
+    .toSorted((a, b) => enrollmentRank(a) - enrollmentRank(b));
+  if (!withBooks.length) return "";
+  const example = withBooks.find(({ id }) => id === "world") || withBooks[0];
+  const { startPages } = books.get(example.id);
+  const stage = (pages, label) =>
+    `<li>${bookStack({ pages, startPages })}<span>${label}</span></li>`;
+  const named = (list) => list.map(({ id, shortTitle }) => ({ id, title: shortTitle }));
+  return `<section class="home-books" id="books" aria-labelledby="home-books-title">
+    <div class="home-books-copy"><h2 id="home-books-title">A book that gets shorter</h2>
+      <p>Each course and each test has a book with all of its reading. Answer correctly about a section on two different days, and the section folds to its main point. A miss opens it again, with the reason in the margin.</p>
+      <p>When what is left fits on one page, print it. You are ready for the exam.</p></div>
+    <ol class="home-books-stages" aria-label="The ${esc(example.shortTitle)} book as it gets shorter">${stage(startPages, `${startPages} pages on the first day`)}${stage(Math.round(startPages * 0.45), "Fewer after each section that you know")}${stage(1, "One page for the morning of the exam")}</ol>
+    <details class="home-books-list" open><summary>Choose a book</summary><h3>AP courses</h3>${bookLinks(named(withBooks), books)}
+      ${tests.length ? `<h3>PSAT and SAT</h3>${bookLinks(named(tests), books)}` : ""}</details>
+  </section>`;
+}
+
+export function homePage({ courses, tests = [] }, recent = null, books = new Map()) {
   const work =
     recent && (Object.hasOwn(recent, "resume") || Object.hasOwn(recent, "items"))
       ? recent
@@ -217,14 +241,16 @@ export function homePage({ courses }, recent = null, books = new Map()) {
         <div class="actions">${resume ? link(recentRoute(resume), "Resume", "btn") : link("/?section=courses", "Browse courses", "btn")}
           ${link("/test-prep", "PSAT and SAT practice", "btn secondary")}
         </div>
+        ${books.size ? `<p class="home-book-line">Each course is also a book that gets shorter with each section that you know. ${link("/?section=books", "See how it works", "text-link")}</p>` : ""}
       </div>
       <div class="home-question" data-home-question aria-label="Sample question">${questionCard(0)}</div>
     </section>
     ${recentWorkSection(work)}
     <section class="home-courses" id="courses" aria-labelledby="courses-title">
       <div class="section-heading"><h2 id="courses-title">Courses</h2>${link("/courses", "Compare all courses", "text-link")}</div>
-      ${booksDue(courses, books)}${shelf(courses, books)}
+      ${booksDue([...courses, ...tests], books)}${shelf(courses, books)}
     </section>
+    ${booksSection(courses, tests, books)}
     ${satSection()}
   </div>`;
 }
@@ -308,16 +334,6 @@ function multipleChoiceRow(course, units) {
     <div><h3>Multiple-choice practice</h3><p>${count} four-choice sets by unit and by topic, each with a reason for every choice.</p></div></a></div>`;
 }
 
-function bookRow(course, book) {
-  if (!book) return "";
-  return `<a href="#/book/${esc(course.id)}" class="book-row">${bookStack(book)}
-    <span><strong>${pagesLeft(book.pages)}</strong> ${
-      book.started
-        ? `Your book started at ${book.startPages} pages. ${book.due ? `${book.due === 1 ? "One check is" : `${book.due} checks are`} ready today.` : "Continue reading."}`
-        : "All the reading in this course, as a book that gets shorter as you show that you know it."
-    }</span>${arrow}</a>`;
-}
-
 export function coursePage({ course, units, exams = [], book = null }) {
   const firstTopic = course.firstTopic;
   if (!units.length && course.emptyShell) {
@@ -337,7 +353,7 @@ export function coursePage({ course, units, exams = [], book = null }) {
       ${firstTopic ? `<div class="actions">${link(`/topic/${firstTopic.id}`, `Start with ${esc(firstTopic.code)}, ${esc(firstTopic.title)}`, "btn")}</div>` : ""}
       ${coverCaption(course.id) ? `<p class="cover-caption">On the cover: ${esc(coverCaption(course.id))}</p>` : ""}</div>
     </header>
-    ${bookRow(course, book)}
+    ${bookRow(course.id, book, "All the reading in this course")}
     <h2 class="list-title">Units</h2>
     <ol class="unit-list">${units.map((unit) => unitRow(unit)).join("")}</ol>
     ${multipleChoiceRow(course, units)}

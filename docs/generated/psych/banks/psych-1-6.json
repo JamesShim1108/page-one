@@ -486,6 +486,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "4"
+    },
+    {
+      "id": "psych-1-6-b1",
+      "topicId": "psych-1-6",
+      "concept": "chemical-senses",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "Food seems to have little flavor when a person has a blocked nose. What best explains this?",
+      "choices": [
+        "The person has synesthesia.",
+        "Flavor depends on smell as well as taste.",
+        "The person is a supertaster.",
+        "A cold destroys the taste receptors on the tongue."
+      ],
+      "correctAnswer": 1,
+      "explanation": "Smell and taste work together, which is an example of sensory interaction.",
+      "choiceExplanations": [
+        "In synesthesia, one sense sets off another, such as sounds that bring colors to mind.",
+        "Smell and taste work together, which is an example of sensory interaction.",
+        "Supertasters find flavors stronger than most people do.",
+        "The tongue still detects the basic tastes."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Ask which sense a blocked nose affects.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

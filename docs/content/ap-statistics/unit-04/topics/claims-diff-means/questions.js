@@ -151,4 +151,30 @@ export const bank = build("4.8", [
     "The lower limit of 0.2 is close to 0, and the 95% interval stretches farther in both directions.",
     "Does the interval grow or shrink? How close is 0?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "cause",
+    4,
+    "hard",
+    "Sixty volunteers are assigned at random to a new or an old training plan. The interval for the difference in mean improvement (new − old) is entirely above 0. What can be claimed?",
+    [
+      [
+        "The new plan caused more improvement, for all adults.",
+        "The volunteers were not a random sample of all adults.",
+      ],
+      ["The new plan caused more improvement, for people like these volunteers.", null],
+      [
+        "The new plan is linked to more improvement, but it cannot be called the cause.",
+        "The plans were assigned at random, so a claim about cause is justified.",
+      ],
+      [
+        "Nothing can be claimed, because volunteers were used.",
+        "Using volunteers limits who the result applies to. It does not remove the result.",
+      ],
+    ],
+    "A",
+    "Random assignment allows a claim about cause. Without random sampling, the result applies only to similar people.",
+    "Ask two questions: was there random assignment, and was there random sampling?",
+    { bookOnly: true },
+  ),
 ]);

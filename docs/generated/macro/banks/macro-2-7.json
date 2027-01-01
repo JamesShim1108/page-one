@@ -706,6 +706,36 @@
       ],
       "skillLabel": "Manipulation",
       "skillCode": "3"
+    },
+    {
+      "id": "macro-2-7-b1",
+      "topicId": "macro-2-7",
+      "concept": "trend",
+      "difficulty": "medium",
+      "skill": "interpretation",
+      "prompt": "Real GDP has passed its trough and is rising, but it is still lower than before the recession. Which phase is the economy in?",
+      "choices": [
+        "A recession",
+        "A peak",
+        "Long-run equilibrium",
+        "An expansion"
+      ],
+      "correctAnswer": 3,
+      "explanation": "The phase depends on the direction of output, not on its level.",
+      "choiceExplanations": [
+        "In a recession, output is falling. Here it is rising.",
+        "A peak is the highest point before output begins to fall.",
+        "Output is still below its earlier level, so there is probably a gap.",
+        "The phase depends on the direction of output, not on its level."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask whether output is rising or falling.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Interpretation",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

@@ -565,6 +565,36 @@
       ],
       "skillLabel": "Justification",
       "skillCode": "3"
+    },
+    {
+      "id": "calcab-2-4-b1",
+      "topicId": "calcab-2-4",
+      "concept": "smooth-pieces",
+      "difficulty": "medium",
+      "skill": "procedures",
+      "prompt": "Let f(x) = x² for x ≤ 1 and f(x) = ax + b for x > 1. For which a and b is f differentiable at x = 1?",
+      "choices": [
+        "a = 2 and b = −1",
+        "a = 1 and b = 0",
+        "a = 2 and b = 1",
+        "a = 2 and b = 0"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The slope of x² at 1 is 2, so a = 2. The heights match when 2(1) + b = 1, so b = −1.",
+      "choiceExplanations": [
+        "The slope of x² at 1 is 2, so a = 2. The heights match when 2(1) + b = 1, so b = −1.",
+        "The heights match at 1, but the slopes are 2 and 1, so there is a corner.",
+        "The slopes match, but the heights are 1 and 3, so the graph jumps.",
+        "The slopes match, but the line has a height of 2 at x = 1, and the parabola has a height of 1."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Use the slopes to find a, and then use the heights to find b.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Implementing mathematical processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

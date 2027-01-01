@@ -154,4 +154,30 @@ export const bank = build("2.6", [
     "A reading above mg means that the acceleration is up. An elevator that moves down with an upward acceleration slows down.",
     "The reading indicates the direction of the acceleration.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "masses",
+    3,
+    "hard",
+    "A person in a closed box with no windows drops a ball, and it accelerates toward the floor at 10 m/s². What can the person conclude?",
+    [
+      [
+        "The box must be at rest on Earth.",
+        "A box that accelerates at 10 m/s² in empty space gives the same result.",
+      ],
+      [
+        "The box must be moving at a constant velocity through empty space.",
+        "The ball would then float and not move toward the floor.",
+      ],
+      [
+        "The gravitational mass of the ball is greater than its inertial mass.",
+        "Experiments show that the two masses are equal.",
+      ],
+      ["The box may be at rest on a planet or accelerating through empty space.", null],
+    ],
+    "A",
+    "The equivalence principle says that no experiment inside the box can tell the two cases apart.",
+    "Ask what would look the same from inside the box.",
+    { bookOnly: true },
+  ),
 ]);

@@ -160,4 +160,33 @@ export const bank = build("5.10", [
     "Building up, close to transport, uses little new land and reduces driving.",
     "Which plan uses the least new land for each person?",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "salt",
+    1,
+    "medium",
+    "How does saltwater intrusion differ from salinization?",
+    [
+      [
+        "Intrusion is caused by rain, and salinization is caused by melting ice.",
+        "Pumping causes the first, and evaporating irrigation water causes the second.",
+      ],
+      [
+        "Intrusion leaves salt in farm soil, and salinization brings seawater into an aquifer.",
+        "The two definitions are switched.",
+      ],
+      [
+        "Intrusion brings seawater into an aquifer, and salinization leaves salt in farm soil.",
+        null,
+      ],
+      [
+        "Intrusion happens in rivers, and salinization happens in the ocean.",
+        "Intrusion affects groundwater near a coast, and salinization affects irrigated soil.",
+      ],
+    ],
+    "B",
+    "Pumping near a coast pulls seawater into the aquifer. Irrigation water that evaporates leaves its salt behind.",
+    "Ask where the salt ends up.",
+    { bookOnly: true },
+  ),
 ]);

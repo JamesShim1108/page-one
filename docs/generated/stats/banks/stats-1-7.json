@@ -574,6 +574,36 @@
       ],
       "skillLabel": "Analyze data",
       "skillCode": "3"
+    },
+    {
+      "id": "stats-1-7-b1",
+      "topicId": "stats-1-7",
+      "concept": "outliers",
+      "difficulty": "medium",
+      "skill": "analyze-data",
+      "prompt": "A data set has Q1 = 20 and Q3 = 32. By the 1.5 × IQR rule, which value is an outlier?",
+      "choices": [
+        "45",
+        "52",
+        "3",
+        "48"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The IQR is 12, so the fences are 20 − 18 = 2 and 32 + 18 = 50. Only 52 is outside them.",
+      "choiceExplanations": [
+        "This is more than 1 IQR above Q3, but the rule uses 1.5 IQRs.",
+        "The IQR is 12, so the fences are 20 − 18 = 2 and 32 + 18 = 50. Only 52 is outside them.",
+        "The lower fence is 20 − 18 = 2, and 3 is above it.",
+        "The upper fence is 32 + 18 = 50, and 48 is below it."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Measure the fences from Q1 and Q3.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Analyze data",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

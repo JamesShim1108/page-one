@@ -496,6 +496,36 @@
       ],
       "skillLabel": "Formulate questions",
       "skillCode": "1"
+    },
+    {
+      "id": "stats-1-10-b1",
+      "topicId": "stats-1-10",
+      "concept": "confounding",
+      "difficulty": "medium",
+      "skill": "collect-data",
+      "prompt": "On days when more ice cream is sold, more people drown. Which choice explains a confounding variable?",
+      "choices": [
+        "Ice cream itself, which makes swimmers tired",
+        "The number of lifeguards, which changes how many people drown",
+        "Hot weather, which raises ice cream sales and brings more people to the water",
+        "The price of ice cream, which changes how much is sold"
+      ],
+      "correctAnswer": 2,
+      "explanation": "A confounding variable is related to both the explanatory variable and the response.",
+      "choiceExplanations": [
+        "This claims that ice cream is the cause. It is not a third variable.",
+        "This is linked to drowning, but no link to ice cream sales is given.",
+        "A confounding variable is related to both the explanatory variable and the response.",
+        "This is linked to sales, but no link to drowning is given."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Check for two links, not one.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Collect data",
+      "skillCode": "2"
     }
   ],
   "quizzes": [

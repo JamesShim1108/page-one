@@ -572,6 +572,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "6"
+    },
+    {
+      "id": "chem-5-6-b1",
+      "topicId": "chem-5-6",
+      "concept": "transition",
+      "difficulty": "medium",
+      "skill": "models",
+      "prompt": "Two particles collide and reach the transition state. What can happen next?",
+      "choices": [
+        "They stay there as a stable substance that can be collected.",
+        "They need more energy from a catalyst before anything happens.",
+        "They can form products or go back to the reactants.",
+        "They must form products, because they have passed the activation energy."
+      ],
+      "correctAnswer": 2,
+      "explanation": "At the top of the energy profile, bonds are partly broken and partly formed, and the particles can go either way.",
+      "choiceExplanations": [
+        "The transition state lasts for only an instant.",
+        "From the top of the hill, both directions lead down in energy.",
+        "At the top of the energy profile, bonds are partly broken and partly formed, and the particles can go either way.",
+        "Reaching the top does not guarantee products."
+      ],
+      "nearMissIndex": 3,
+      "distinguisher": "Picture a ball at the top of a hill.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Models and representations",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

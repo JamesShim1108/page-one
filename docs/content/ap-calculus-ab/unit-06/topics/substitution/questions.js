@@ -127,4 +127,24 @@ export const bank = build("6.9", [
     "With u = 2x + 1, the limits become 1 and 5, and dx = (1/2) du. Therefore, the integral is (1/2)(12) = 6.",
     "The graph is squeezed to half its width, so the area is half as large.",
   ),
+  // Asked only by the shrinking book, and not by any quiz.
+  question(
+    "the-method",
+    1,
+    "medium",
+    "With u = x² + 5, what does ∫ x(x² + 5)³ dx become?",
+    [
+      [
+        "∫ u³ du",
+        "du = 2x dx, but the integral has only x dx, so a factor of 1/2 is needed.",
+      ],
+      ["2 ∫ u³ du", "x dx is half of du, not twice du."],
+      ["∫ x u³ du", "Every x has to be replaced before you integrate."],
+      ["(1/2) ∫ u³ du", null],
+    ],
+    "A",
+    "du = 2x dx, so x dx = (1/2) du. The integral becomes (1/2) ∫ u³ du.",
+    "Write du first, and then compare it with what the integral has.",
+    { bookOnly: true },
+  ),
 ]);

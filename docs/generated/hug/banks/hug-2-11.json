@@ -480,6 +480,36 @@
       ],
       "skillLabel": "Spatial relationships",
       "skillCode": "2"
+    },
+    {
+      "id": "hug-2-11-b1",
+      "topicId": "hug-2-11",
+      "concept": "gray-area",
+      "difficulty": "medium",
+      "skill": "concepts-and-processes",
+      "prompt": "A flood destroys a village, and its people move to a city in the same country. Which term fits them best?",
+      "choices": [
+        "Asylum seekers",
+        "Refugees",
+        "Internally displaced persons",
+        "Guest workers"
+      ],
+      "correctAnswer": 2,
+      "explanation": "They were forced to move, and they did not leave their country.",
+      "choiceExplanations": [
+        "Asylum seekers ask another country for protection.",
+        "Refugees cross an international border.",
+        "They were forced to move, and they did not leave their country.",
+        "Guest workers move to another country for a limited time to work."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask whether anyone crossed a border.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concepts and processes",
+      "skillCode": "1"
     }
   ],
   "quizzes": [

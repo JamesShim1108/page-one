@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Scientific questioning and argument",
       "skillCode": "3"
+    },
+    {
+      "id": "phys1-2-6-b1",
+      "topicId": "phys1-2-6",
+      "concept": "masses",
+      "difficulty": "hard",
+      "skill": "questioning-and-argument",
+      "prompt": "A person in a closed box with no windows drops a ball, and it accelerates toward the floor at 10 m/s². What can the person conclude?",
+      "choices": [
+        "The box must be at rest on Earth.",
+        "The box must be moving at a constant velocity through empty space.",
+        "The gravitational mass of the ball is greater than its inertial mass.",
+        "The box may be at rest on a planet or accelerating through empty space."
+      ],
+      "correctAnswer": 3,
+      "explanation": "The equivalence principle says that no experiment inside the box can tell the two cases apart.",
+      "choiceExplanations": [
+        "A box that accelerates at 10 m/s² in empty space gives the same result.",
+        "The ball would then float and not move toward the floor.",
+        "Experiments show that the two masses are equal.",
+        "The equivalence principle says that no experiment inside the box can tell the two cases apart."
+      ],
+      "nearMissIndex": 0,
+      "distinguisher": "Ask what would look the same from inside the box.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Scientific questioning and argument",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

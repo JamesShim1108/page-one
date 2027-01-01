@@ -517,6 +517,36 @@
       ],
       "skillLabel": "Implementing mathematical processes",
       "skillCode": "1"
+    },
+    {
+      "id": "calcbc-8-1-b1",
+      "topicId": "calcbc-8-1",
+      "concept": "theorem",
+      "difficulty": "medium",
+      "skill": "justification",
+      "prompt": "A function f is continuous on [0, 6], and its average value on that interval is 4. Which statement must be true?",
+      "choices": [
+        "The mean of f(0) and f(6) is 4.",
+        "f(c) = 4 for some c in [0, 6].",
+        "f(3) = 4, because 3 is the midpoint.",
+        "∫[0, 6] f(x) dx = 4"
+      ],
+      "correctAnswer": 1,
+      "explanation": "A continuous function takes on its average value at least once. The theorem does not say where.",
+      "choiceExplanations": [
+        "The average value depends on the whole interval, not only on the endpoints.",
+        "A continuous function takes on its average value at least once. The theorem does not say where.",
+        "The average value is reached somewhere, but not necessarily in the middle.",
+        "The integral is the average times the length of the interval, 4 · 6 = 24."
+      ],
+      "nearMissIndex": 2,
+      "distinguisher": "The theorem promises that a point exists. It does not name the point.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Justification",
+      "skillCode": "3"
     }
   ],
   "quizzes": [

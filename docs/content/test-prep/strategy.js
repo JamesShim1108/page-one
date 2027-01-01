@@ -3,6 +3,7 @@
 // Timing and formats follow the College Board. The methods were checked against The
 // Princeton Review's free SAT pages. The builders are the same as for the skill lessons.
 import {
+  aboutReading,
   axis,
   check,
   example,
@@ -411,17 +412,22 @@ export const lessons = [
             ],
           ),
         ],
-        check(
-          "“Owls hunted nearer to roads in winter, and the researchers proved that this was because of mice.” What is wrong with it?",
-          [
-            ["It is too broad, because it concerns all birds.", "It concerns only owls."],
-            ["The first half is correct, and the second half goes too far.", null],
+        aboutReading(
+          check(
+            "“Owls hunted nearer to roads in winter, and the researchers proved that this was because of mice.” What is wrong with it?",
             [
-              "Nothing is wrong with it.",
-              "Consider “proved.” The researchers only suggest a reason.",
+              [
+                "It is too broad, because it concerns all birds.",
+                "It concerns only owls.",
+              ],
+              ["The first half is correct, and the second half goes too far.", null],
+              [
+                "Nothing is wrong with it.",
+                "Consider “proved.” The researchers only suggest a reason.",
+              ],
             ],
-          ],
-          "This is the most tempting type. Read to the end of every choice, because the mistake is often in the last few words.",
+            "This is the most tempting type. Read to the end of every choice, because the mistake is often in the last few words.",
+          ),
         ),
       ),
       part(
@@ -436,20 +442,22 @@ export const lessons = [
           ),
           "When a choice closely echoes the text, read it with particular care. Locate the sentence and compare the meaning, not the words.",
         ],
-        check(
-          "Which choice about the owl study is best supported?",
-          [
+        aboutReading(
+          check(
+            "Which choice about the owl study is best supported?",
             [
-              "Snow on cleared ground kept owls away from roads in winter.",
-              "The words are familiar, but the owls came closer.",
+              [
+                "Snow on cleared ground kept owls away from roads in winter.",
+                "The words are familiar, but the owls came closer.",
+              ],
+              [
+                "The mice hunted by owls moved closer to roads in summer.",
+                "The text does not address where mice moved.",
+              ],
+              ["The season affected where the owls searched for food.", null],
             ],
-            [
-              "The mice hunted by owls moved closer to roads in summer.",
-              "The text does not address where mice moved.",
-            ],
-            ["The season affected where the owls searched for food.", null],
-          ],
-          "“Hunted closer to roads in winter than in summer” means that the place changed with the season.",
+            "“Hunted closer to roads in winter than in summer” means that the place changed with the season.",
+          ),
         ),
       ),
       part(

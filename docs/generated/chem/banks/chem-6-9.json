@@ -522,6 +522,36 @@
       ],
       "skillLabel": "Mathematical routines",
       "skillCode": "5"
+    },
+    {
+      "id": "chem-6-9-b1",
+      "topicId": "chem-6-9",
+      "concept": "path",
+      "difficulty": "medium",
+      "skill": "mathematical-routines",
+      "prompt": "A → B has ΔH = +40 kJ/mol, and B → C has ΔH = −100 kJ/mol. What is ΔH for A → C in one step?",
+      "choices": [
+        "−60 kJ/mol",
+        "−140 kJ/mol",
+        "+140 kJ/mol",
+        "It cannot be found, because the one-step path is different."
+      ],
+      "correctAnswer": 0,
+      "explanation": "The sum of the steps is +40 + (−100) = −60 kJ/mol, and any path from A to C gives the same total.",
+      "choiceExplanations": [
+        "The sum of the steps is +40 + (−100) = −60 kJ/mol, and any path from A to C gives the same total.",
+        "This treats the first step as if it released heat.",
+        "This adds the sizes and ignores the signs.",
+        "ΔH depends only on the start and the end."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Keep each sign when you add the steps.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Mathematical routines",
+      "skillCode": "5"
     }
   ],
   "quizzes": [

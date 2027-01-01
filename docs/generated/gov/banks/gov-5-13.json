@@ -540,6 +540,36 @@
       ],
       "skillLabel": "Argumentation",
       "skillCode": "5"
+    },
+    {
+      "id": "gov-5-13-b1",
+      "topicId": "gov-5-13",
+      "concept": "check",
+      "difficulty": "medium",
+      "skill": "concept-application",
+      "prompt": "A website with a clear point of view reports an unemployment rate. What is the best way to treat the number?",
+      "choices": [
+        "Accept it if many people have shared the page.",
+        "Reject it, because a biased source cannot give accurate facts.",
+        "Compare it with the original data and with another source.",
+        "Accept it, because numbers cannot be biased."
+      ],
+      "correctAnswer": 2,
+      "explanation": "Bias is not the same as falsehood. Checking the evidence shows whether the number is correct.",
+      "choiceExplanations": [
+        "Shares show that a claim is popular, not that it is true.",
+        "A source with a point of view may still be accurate.",
+        "Bias is not the same as falsehood. Checking the evidence shows whether the number is correct.",
+        "Numbers can be chosen or shown in a misleading way."
+      ],
+      "nearMissIndex": 1,
+      "distinguisher": "Ask what the evidence is, and who else reports it.",
+      "distinguisherIsHint": true,
+      "sourceIds": [
+        "ced"
+      ],
+      "skillLabel": "Concept application",
+      "skillCode": "1"
     }
   ],
   "quizzes": [
