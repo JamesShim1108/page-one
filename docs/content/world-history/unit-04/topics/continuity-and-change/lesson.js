@@ -30,7 +30,7 @@ export const lesson = {
       blocks: [
         {
           type: "paragraph",
-          text: "For the first time, sea routes linked every inhabited continent. The Columbian Exchange transformed diets and environments, and American silver created a global economy centered on Chinese demand.",
+          text: "For the first time, regular sea routes linked the Americas with Africa, Asia, and Europe. The Columbian Exchange transformed diets and environments, and American silver created a global economy centered on Chinese demand.",
         },
         {
           type: "paragraph",
