@@ -16,7 +16,7 @@ export const bank = {
       choices: [
         "American silver began flowing across the Pacific to China",
         "Asian merchants continued to carry most Indian Ocean trade",
-        "Ships began to link every inhabited continent",
+        "Ships began to link the Americas with Afro-Eurasia",
         "Millions of Africans were forced to the Americas",
       ],
       correctAnswer: 1,
@@ -25,7 +25,7 @@ export const bank = {
       choiceExplanations: [
         "The American silver trade was new.",
         "Asian merchants dominated Indian Ocean trade before and after 1450.",
-        "Global sea links were new.",
+        "Regular sea links between the Americas and Afro-Eurasia were new.",
         "The Atlantic slave trade on this scale was new.",
       ],
       nearMissIndex: 0,
@@ -187,7 +187,7 @@ export const bank = {
       prompt: "Which of the following is presented in the passage as a continuity?",
       choices: [
         "The forced migration of Africans to the Americas",
-        "Sea routes linking every inhabited continent",
+        "Sea routes linking the Americas with Afro-Eurasia",
         "The creation of new Atlantic societies",
         "Demand for Chinese and Indian manufactured goods",
       ],
@@ -196,7 +196,7 @@ export const bank = {
       sourceIds: ["ced-topic-4-8"],
       choiceExplanations: [
         "This is described as a change in the Atlantic world.",
-        "Global sea links were new.",
+        "The passage says that these sea routes were new.",
         "New Atlantic societies were a change.",
         "The passage says Chinese and Indian goods remained in high demand.",
       ],

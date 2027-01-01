@@ -963,7 +963,7 @@ export const excerpts = {
     amsco_review: "pending",
     attribution:
       "Practice passage written for Page One, summarizing continuity and change in global trade, 1450–1750",
-    text: "Between 1450 and 1750, sea routes linked every inhabited continent for the first time. Yet many older patterns continued. Asian merchants still carried most Indian Ocean trade, Chinese and Indian manufactured goods remained in high demand, and land-based empires such as the Ottomans and Mughals remained far larger and richer than any European colony in Asia.\n\nWhat changed most was the Atlantic world. There, European empires, new crops and diseases, and the forced migration of Africans created societies that had no earlier parallel.",
+    text: "Between 1450 and 1750, regular sea routes linked the Americas with Africa, Asia, and Europe for the first time. Yet many older patterns continued. Asian merchants still carried most Indian Ocean trade, Chinese and Indian manufactured goods remained in high demand, and land-based empires such as the Ottomans and Mughals remained far larger and richer than any European colony in Asia.\n\nWhat changed most was the Atlantic world. There, European empires, new crops and diseases, and the forced migration of Africans created societies that had no earlier parallel.",
   },
   // END unit-04
   // BEGIN unit-05
